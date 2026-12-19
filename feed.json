@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-19T11:58:53.187Z",
+  "generatedAt": "2026-12-19T12:25:34.269Z",
   "stupid": [
+    {
+      "id": "odr9on",
+      "feed": "stupid",
+      "headline": "TVK MLA gets fancy number plate for govt car; BJP targets Vijay",
+      "summary": "A TVK MLA reportedly wanted a fancy registration number for a new government car, and the district collector obliged. The BJP has used the episode to take a jibe at party chief Vijay. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tvk-mla-fancy-number-plate-government-car-bjp-attacks-vijay-3064853-2026-12-19?utm_source=rss",
+      "publishedAt": "2026-12-19T12:04:36.000Z",
+      "absurdity": 2,
+      "india": true,
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/tvk-mla-red-scorpio-194818936-16x9_0.png?VersionId=NF6vO_2ynHCu9PX5wfv3aiCRLI01en8i",
+      "emoji": "🚗"
+    },
     {
       "id": "4gpg01",
       "feed": "stupid",
@@ -10,7 +23,8 @@
       "url": "https://www.hindustantimes.com/trending/ai-brings-saas-bahu-drama-to-feeds-as-users-test-meta-s-muse-video-2-101797665658912.html",
       "publishedAt": "2026-12-19T07:45:36.000Z",
       "absurdity": 2,
-      "india": true
+      "india": true,
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/AI_Muse_Video_2_Saas_Bahu_Drama_Viral_1797666253909_ikL8_1797666254117_RtGb_741e5ab8-4ec2-416f-91f3-d156a57162f4_0204.jpg"
     },
     {
       "id": "1eesel3",
@@ -21,7 +35,8 @@
       "url": "https://www.india.com/viral/dj-snake-wants-indian-citizenship-after-pm-modi-uses-magenta-riddim-in-brussels-post-fans-call-song-choice-next-level-8554620/",
       "publishedAt": "2026-12-18T11:34:40.000Z",
       "absurdity": 2,
-      "india": true
+      "india": true,
+      "image": "https://static.india.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-170338.png"
     },
     {
       "id": "1i98gi1",
@@ -32,7 +47,8 @@
       "url": "https://www.india.com/viral/haryana-hosts-6-hour-sewing-machine-challenge-for-women-days-after-bihar-car-contest-viral-8554611/",
       "publishedAt": "2026-12-18T11:01:33.000Z",
       "absurdity": 3,
-      "india": true
+      "india": true,
+      "image": "https://static.india.com/wp-content/uploads/2026/12/Haryana-1.jpg"
     },
     {
       "id": "1ireu3e",
@@ -43,7 +59,8 @@
       "url": "https://www.india.com/viral/alcohol-on-vande-bharat-more-than-95-liquor-bottles-found-on-indias-fastest-train-8554593/",
       "publishedAt": "2026-12-18T10:53:54.000Z",
       "absurdity": 3,
-      "india": true
+      "india": true,
+      "image": "https://static.india.com/wp-content/uploads/2026/12/vande-bharat-2.jpg"
     },
     {
       "id": "1x6gkx7",
@@ -54,7 +71,8 @@
       "url": "https://www.ndtv.com/offbeat/momo-seller-finds-diamond-worth-rs-10-lakh-in-madhya-pradesh-12481821#publisher=newsstand",
       "publishedAt": "2026-12-18T07:13:51.000Z",
       "absurdity": 2,
-      "india": true
+      "india": true,
+      "image": "https://c.ndtvimg.com/2026-12/lm5yztmx0_panna-momo-seller_625x300_18_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
     },
     {
       "id": "1cjcfke",
@@ -65,7 +83,21 @@
       "url": "https://www.india.com/viral/principal-vs-students-who-wins-the-plank-challenge-up-principal-shows-how-its-done-8554311/",
       "publishedAt": "2026-12-17T14:00:09.000Z",
       "absurdity": 2,
-      "india": true
+      "india": true,
+      "image": "https://static.india.com/wp-content/uploads/2026/12/Viral-28.jpg"
+    },
+    {
+      "id": "1emjmqd",
+      "feed": "stupid",
+      "headline": "Deaf cat in UK sets Guinness record for loudest meow",
+      "summary": "A deaf cat from the UK has set a Guinness World Record for its ear-splitting meow. The report invites readers to watch the video to believe it. No other details, such as the cat's name or the measured volume, were given in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/trending-news/story/deaf-uk-cat-donut-sets-guinness-world-record-with-ear-splitting-meow-watch-to-believe-3064897-2026-12-19?utm_source=rss",
+      "publishedAt": "2026-12-19T12:16:24.000Z",
+      "absurdity": 2,
+      "india": false,
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/donut-191304488-16x9_0.jpg?VersionId=mpLezEqL9k_7Tc6kmcXJCa_mKpGaYL1X",
+      "emoji": "🐱"
     },
     {
       "id": "13yzxcf",
@@ -76,7 +108,8 @@
       "url": "https://www.hindustantimes.com/trending/hr-firm-ceo-faces-backlash-for-using-party-emoji-to-announce-service-that-helps-companies-fire-employees-101797678156818.html",
       "publishedAt": "2026-12-19T11:22:14.000Z",
       "absurdity": 2,
-      "india": false
+      "india": false,
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/bfdbgfbfgb_v_1797679079294_tLlN_1797679079450_EAqy_6c7215b5-23f5-4a15-a3b7-d91d734d90af_0UaF.png"
     },
     {
       "id": "1jryrxk",
@@ -87,7 +120,8 @@
       "url": "https://www.hindustantimes.com/trending/american-ceo-says-200-000-vp-hire-ghosted-firm-after-taking-macbook-pro-i-never-heard-from-him-again-101797678275226.html",
       "publishedAt": "2026-12-19T11:14:26.000Z",
       "absurdity": 3,
-      "india": false
+      "india": false,
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/CEO_LinkedIn_Candidate_Macbook_Pro_Ghosted_1797678498054_mgr0_1797678498237_UWdQ_b2be897c-c097-41bf-96e7-7802aef8d479_jn66.png"
     },
     {
       "id": "r6w6e9",
@@ -98,7 +132,8 @@
       "url": "https://www.ndtv.com/offbeat/astronauts-float-upside-down-in-santa-hats-as-christmas-vibes-reach-space-see-pics-12486934#publisher=newsstand",
       "publishedAt": "2026-12-19T10:14:37.000Z",
       "absurdity": 2,
-      "india": false
+      "india": false,
+      "image": "https://c.ndtvimg.com/2026-12/j15lbl2sk_christmas-in-space_625x300_19_December_26.jpeg"
     },
     {
       "id": "5iykos",
@@ -109,7 +144,8 @@
       "url": "https://www.ndtv.com/offbeat/just-like-punch-baby-monkey-pablo-clinging-to-plushie-at-mexican-zoo-leaves-internet-emotional-12486416#publisher=newsstand",
       "publishedAt": "2026-12-19T07:30:45.000Z",
       "absurdity": 1,
-      "india": false
+      "india": false,
+      "image": "https://c.ndtvimg.com/2026-12/prrwzk35o_as_625x300_19_December_26.jpeg"
     },
     {
       "id": "190csxv",
@@ -120,7 +156,8 @@
       "url": "https://www.ndtv.com/offbeat/watch-woman-ends-up-in-hospital-after-swallowing-best-friends-engagement-ring-in-a-prank-12485585#publisher=newsstand",
       "publishedAt": "2026-12-19T05:26:17.000Z",
       "absurdity": 3,
-      "india": false
+      "india": false,
+      "image": "https://c.ndtvimg.com/2026-12/hzi9it107_as_625x300_19_December_26.jpeg"
     },
     {
       "id": "1wxsdva",
@@ -131,7 +168,8 @@
       "url": "https://www.ndtv.com/offbeat/hes-103-but-british-officials-think-hes-3-and-deny-him-a-passport-heres-why-12485599#publisher=newsstand",
       "publishedAt": "2026-12-19T02:46:57.000Z",
       "absurdity": 4,
-      "india": false
+      "india": false,
+      "image": "https://c.ndtvimg.com/2026-12/u7k3jwx0v_hes-103-but-british-officials-think-hes-3-and-deny-him-a-passport-heres-why_625x300_19_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720"
     },
     {
       "id": "1h9zd7x",
@@ -142,7 +180,8 @@
       "url": "https://www.hindustantimes.com/trending/all-we-want-for-christmas-is-you-2-suspects-surrender-after-receiving-christmas-cards-from-uk-police-101797645276278.html",
       "publishedAt": "2026-12-19T02:19:26.000Z",
       "absurdity": 3,
-      "india": false
+      "india": false,
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/Christmas_Card_UK_Police_Viral_Suspect_1797646483265_h3xQ_1797646483528_tR8L_40c89ca0-141c-4a49-99ca-6ce83fe8e8d6_E7KO.jpg"
     },
     {
       "id": "owkbjc",
@@ -153,7 +192,8 @@
       "url": "https://www.upi.com/Odd_News/2026/12/18/chicago-midway-airport-mysterious-object/1901797613937/",
       "publishedAt": "2026-12-18T17:16:01.000Z",
       "absurdity": 3,
-      "india": false
+      "india": false,
+      "image": "https://cdnph.upi.com/ph/st/th/1901797613937/2026/upi/85771c104d7c6e9039a87f0cc183b302/v1.5/Pilots-spot-mysterious-large-object-in-the-sky-over-Chicago.jpg"
     },
     {
       "id": "sfdulh",
@@ -164,7 +204,8 @@
       "url": "https://www.upi.com/Odd_News/2026/12/18/lotto-ohio-lottery-christmas-shopping/7911797613398/",
       "publishedAt": "2026-12-18T17:04:45.000Z",
       "absurdity": 2,
-      "india": false
+      "india": false,
+      "image": "https://cdnph.upi.com/ph/st/th/7911797613398/2026/upi/6c1790ea3fd8de7d2e59ee98604c164e/v1.5/Woman-wins-100000-lottery-prize-while-Christmas-shopping.jpg"
     },
     {
       "id": "3391as",
@@ -175,7 +216,8 @@
       "url": "https://www.hindustantimes.com/trending/us-library-gets-overdue-book-back-after-nearly-20-years-charges-no-late-fee-101797608086004.html",
       "publishedAt": "2026-12-18T16:31:21.000Z",
       "absurdity": 3,
-      "india": false
+      "india": false,
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/Vintage_Library_Book_Stack_1797608428374_vCpC_1797608459137_fSr9_23a13c2d-1ab5-4644-a6b0-c5b8cabb6e77_yGMQ.png"
     },
     {
       "id": "166tm3b",
@@ -186,7 +228,8 @@
       "url": "https://www.upi.com/Odd_News/2026/12/18/taiwan-paochien-hospital-gallstone-pyramid-christmas-tree/2961797609032/",
       "publishedAt": "2026-12-18T15:56:46.000Z",
       "absurdity": 4,
-      "india": false
+      "india": false,
+      "image": "https://cdnph.upi.com/ph/st/th/2961797609032/2026/i/17976093647986/v1.5/Gallstone-Christmas-tree-draws-attention-at-Taiwan-hospital.jpg"
     },
     {
       "id": "1o6v4u8",
@@ -197,7 +240,8 @@
       "url": "https://www.upi.com/Odd_News/2026/12/18/red-fox-captured-manhattan/9351797604037/",
       "publishedAt": "2026-12-18T14:31:36.000Z",
       "absurdity": 3,
-      "india": false
+      "india": false,
+      "image": "https://cdnph.upi.com/ph/st/th/9351797604037/2026/i/17976042728538/v1.5/Red-fox-making-rare-Manhattan-visit-captured-by-police.jpg"
     },
     {
       "id": "47v1i5",
@@ -208,7 +252,8 @@
       "url": "https://www.upi.com/Odd_News/2026/12/18/thailand-two-escaped-capybaras-one-still-missing/9241797602675/",
       "publishedAt": "2026-12-18T14:08:23.000Z",
       "absurdity": 3,
-      "india": false
+      "india": false,
+      "image": "https://cdnph.upi.com/ph/st/th/9241797602675/2026/i/17976028666022/v1.5/One-escaped-capybara-found-one-still-missing-in-Thailand.jpg"
     },
     {
       "id": "5fe8i7",
@@ -219,18 +264,8 @@
       "url": "https://www.upi.com/Odd_News/2026/12/18/sea-lion-california-brentwood/3011797601914/",
       "publishedAt": "2026-12-18T13:57:43.000Z",
       "absurdity": 4,
-      "india": false
-    },
-    {
-      "id": "19qrman",
-      "feed": "stupid",
-      "headline": "Deaf cat Donut from Nottingham named world's loudest domestic cat",
-      "summary": "Donut, a deaf cat from Nottingham in the UK, has been named the world's loudest domestic cat by Guinness World Records. According to the headline, the cat's meow measured 82.7 decibels, which earned it the record.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-worlds-loudest-cat-101797594876033.html",
-      "publishedAt": "2026-12-18T12:34:36.000Z",
-      "absurdity": 3,
-      "india": false
+      "india": false,
+      "image": "https://cdnph.upi.com/ph/st/th/3011797601914/2026/i/17976022033271/v1.5/Sea-lion-hits-California-highway-lounges-on-outdoor-couch.jpg"
     },
     {
       "id": "l1zja",
@@ -241,7 +276,8 @@
       "url": "https://www.hindustantimes.com/trending/teslas-driving-display-gets-a-festive-christmas-makeover-musk-calls-it-winter-wonderland-mode-101797591191882.html",
       "publishedAt": "2026-12-18T11:39:19.000Z",
       "absurdity": 2,
-      "india": false
+      "india": false,
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/Untitled_Design_1797591735294_qUIN_1797591739733_Es35_9cb9095a-1b92-4b81-af9d-ad8fba79ba2e_JXSj.png"
     },
     {
       "id": "6jbk5b",
@@ -252,7 +288,8 @@
       "url": "https://www.hindustantimes.com/trending/police-in-spain-find-100-kg-cocaine-hidden-inside-fake-onions-6-arrested-101797590358460.html",
       "publishedAt": "2026-12-18T10:43:28.000Z",
       "absurdity": 3,
-      "india": false
+      "india": false,
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/HZpqkvGXkAAW2WB_1797590580615_wdL6_1797590585416_b0Eq_5784a537-5742-4752-b808-4407d1dcd42b_FYxV.jpg"
     },
     {
       "id": "yi7v1g",
@@ -263,7 +300,8 @@
       "url": "https://www.hindustantimes.com/trending/mexicos-baby-monkey-pablito-clings-to-soft-toy-reminds-internet-of-japan-s-punch-101797587683244.html",
       "publishedAt": "2026-12-18T10:21:43.000Z",
       "absurdity": 2,
-      "india": false
+      "india": false,
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/Untitled_Design_1797588159894_jmta_1797588163700_qGQt_de34b89b-0645-4657-8452-69764d1ad06e_7fwu.png"
     },
     {
       "id": "idhai1",
@@ -274,7 +312,8 @@
       "url": "https://www.ndtv.com/offbeat/canadian-school-bans-students-from-performing-cartwheels-parents-push-back-12481690#publisher=newsstand",
       "publishedAt": "2026-12-18T06:42:03.000Z",
       "absurdity": 3,
-      "india": false
+      "india": false,
+      "image": "https://c.ndtvimg.com/2026-12/jw2qcxmfo_as_625x300_18_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720"
     },
     {
       "id": "1a5fv2e",
@@ -285,7 +324,8 @@
       "url": "https://www.upi.com/Odd_News/2026/12/17/plano-texas-loose-horse/1921797529118/",
       "publishedAt": "2026-12-17T17:42:10.000Z",
       "absurdity": 3,
-      "india": false
+      "india": false,
+      "image": "https://cdnph.upi.com/ph/st/th/1921797529118/2026/i/17975293021399/v1.5/Loose-horse-leads-Texas-police-on-early-morning-chase.jpg"
     },
     {
       "id": "ug3p4u",
@@ -296,7 +336,8 @@
       "url": "https://www.upi.com/Odd_News/2026/12/17/guinness-world-records-pez-dispensers/2921797522161/",
       "publishedAt": "2026-12-17T15:45:54.000Z",
       "absurdity": 3,
-      "india": false
+      "india": false,
+      "image": "https://cdnph.upi.com/ph/st/th/2921797522161/2026/i/17975223263900/v1.5/New-Jersey-man-collects-7009-different-Pez-dispensers.jpg"
     },
     {
       "id": "1fm64x6",
@@ -307,7 +348,8 @@
       "url": "https://www.upi.com/Odd_News/2026/12/17/loose-bull-rochester-massachusetts/1081797519480/",
       "publishedAt": "2026-12-17T15:05:55.000Z",
       "absurdity": 3,
-      "india": false
+      "india": false,
+      "image": "https://cdnph.upi.com/ph/st/th/1081797519480/2026/i/17975198912845/v1.5/Loose-bull-leads-to-impromptu-rodeo-in-Massachusetts-town.jpg"
     },
     {
       "id": "1v07nty",
@@ -318,119 +360,126 @@
       "url": "https://www.upi.com/Odd_News/2026/12/17/odd-2026-oddest-guinness-world-records-of-the-year/9961797448158/",
       "publishedAt": "2026-12-17T14:25:37.000Z",
       "absurdity": 4,
-      "india": false
-    },
-    {
-      "id": "vq12dq",
-      "feed": "stupid",
-      "headline": "Alaska moose fight paused when one animal gets tangled in Christmas lights",
-      "summary": "Two bull moose were fighting in an Alaska family's yard when the contest came to a temporary halt. One of the animals became tangled in Christmas lights, interrupting the tussle.",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/16/alaska-moose-fight-christmas-lights/2951797442465/",
-      "publishedAt": "2026-12-16T17:38:07.000Z",
-      "absurdity": 3,
-      "india": false
+      "india": false,
+      "image": "https://cdnph.upi.com/ph/st/th/9961797448158/2026/i/17974503427858/v1.5/Odd-2026-The-10-oddest-Guinness-World-Records-of-the-year.jpg"
     }
   ],
   "serious": [
     {
-      "id": "gxau8n",
+      "id": "16r4pl",
       "feed": "serious",
-      "headline": "Fadnavis says Lawrence Bishnoi runs no gang per se, outsources attacks",
-      "summary": "Maharashtra's Devendra Fadnavis has said Lawrence Bishnoi does not run a gang per se and instead outsources attacks. The available text gives no further details of his remarks.",
+      "headline": "Congress calls FIR against Sonia Gandhi politically motivated",
+      "summary": "Congress has said the FIR against Sonia Gandhi is politically motivated. The party described the matter as a 40-year-old imaginary mistake. The available text gives no further details about the case, the court order or the allegations involved.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india-today-insight/story/why-devendra-fadnavis-said-lawrence-bishnoi-runs-no-gang-per-se-outsources-attacks-3064857-2026-12-19?utm_source=rss",
-      "publishedAt": "2026-12-19T11:54:03.000Z",
+      "url": "https://www.indiatoday.in/india/story/sonia-gandhi-1980-voter-roll-case-priyanka-calls-fir-order-political-bjp-congress-3064882-2026-12-19?utm_source=rss",
+      "publishedAt": "2026-12-19T12:18:14.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/40-year-old-imaginary-mistake-congress-says-fir-against-sonia-politically-motivated-191725112-16x9_0.jpg?VersionId=1uvr5qVj_sbIZKZViTkSaTy3Ow6gEA3G",
+      "emoji": "⚖️"
     },
     {
-      "id": "1eyqtvy",
+      "id": "1bdd70e",
       "feed": "serious",
-      "headline": "Congress asks Shah to provide data or apologise over infiltrator remark",
-      "summary": "Congress has demanded that Home Minister Amit Shah provide data or apologise for misleading the nation. This came a day after Mr. Shah said the government would identify and deport every infiltrator and delete their names from electoral rolls. He said the policy would proceed regardless of opposition from political parties.",
+      "headline": "CJP leader Saurav Das says SIR, Constitution Amendment Bill exposed BJP",
+      "summary": "CJP leader Saurav Das says the movement has mainstreamed the issue of electoral fraud in people's minds. He said the demand for accountability from Chief Election Commissioner Gyanesh Kumar continues. In the headline, he claims the SIR and the Constitution Amendment Bill exposed PM Modi and the BJP.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/provide-data-or-apologise-for-misleading-nation-congress-to-shah-on-infiltrator-remark/article71834521.ece",
-      "publishedAt": "2026-12-19T11:53:41.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/sir-constitution-amendment-bill-exposed-pm-modi-bjp-says-cjp-leader-saurav-das/article71834721.ece",
+      "publishedAt": "2026-12-19T12:17:50.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://th-i.thgim.com/public/incoming/j6qjjo/article71834794.ece/alternates/LANDSCAPE_1200/2026-11-24T114641Z_146387629_RC2AUOAHJ80P_RTRMADP_3_INDIA-POLITICS.JPG",
+      "emoji": "🗳️"
     },
     {
-      "id": "ojsfl4",
+      "id": "n0sz0n",
       "feed": "serious",
-      "headline": "Delhi court orders FIR over Sonia Gandhi's early electoral roll entry",
-      "summary": "A Delhi court has directed police to register an FIR over allegations concerning Sonia Gandhi's inclusion in the electoral roll before she acquired Indian citizenship. The court asked the Station House Officer of Tughlak Road police station to register the FIR and investigate the allegations.",
+      "headline": "Policymakers seek rebalancing of district collector's powers and responsibilities",
+      "summary": "Policymakers have called for a rebalancing of the powers and responsibilities of the district collector. Participants urged greater financial and administrative autonomy for the office. They also asked for better coordination among departments. No further details on the event were available.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/delhi-court-orders-fir-against-sonia-gandhi-for-alleged-voter-roll-entry-before-citizenship/article71834588.ece",
-      "publishedAt": "2026-12-19T11:53:26.000Z",
+      "url": "https://www.thehindu.com/news/national/punjab/policymakers-seek-rebalancing-of-powers-and-responsibilities-of-district-collector/article71834891.ece",
+      "publishedAt": "2026-12-19T12:17:14.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://www.thehindu.com/theme/images/og-image.png",
+      "emoji": "🏛️"
     },
     {
-      "id": "1mu73i3",
+      "id": "5jpv4u",
       "feed": "serious",
-      "headline": "Chief Minister to launch privately developed aerostat at Vignan",
-      "summary": "A privately developed aerostat will be launched at Vignan by the Chief Minister. The programme will feature Mission AURA, which will demonstrate VISTA, an indigenous super-pressure balloon platform. The platform carries payloads into the stratosphere.",
+      "headline": "BJP demands answers from Sonia, Rahul after court orders FIR",
+      "summary": "BJP spokesperson Sambit Patra said the country wants an answer on how Sonia Gandhi allegedly stole votes and how she became a voter. The BJP says she and Rahul Gandhi should respond on the 'vote chori' allegation, after a court ordered an FIR.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/privately-developed-aerostat-to-be-launched-at-vignan-by-chief-minister/article71834569.ece",
-      "publishedAt": "2026-12-19T11:50:30.000Z",
+      "url": "https://www.thehindu.com/news/national/sonia-gandhi-rahul-should-answer-on-her-vote-chori-bjp-on-court-ordering-fir/article71834977.ece",
+      "publishedAt": "2026-12-19T12:15:38.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://th-i.thgim.com/public/incoming/ascsc5/article71821348.ece/alternates/LANDSCAPE_1200/PTI10_06_2026_000073B.jpg",
+      "emoji": "📢"
     },
     {
-      "id": "1926p3x",
+      "id": "1s31gug",
       "feed": "serious",
-      "headline": "Sonia Gandhi case: what has happened so far after FIR order",
-      "summary": "A report explains developments in the Sonia Gandhi case, which involves a 1980 voter card, citizenship in 1983 and an order in 2026 to register an FIR. The text provided gives no further details of the case.",
+      "headline": "Company director linked to Chinakuri mine surrenders after West Bengal blast",
+      "summary": "A director of the company linked to the Chinakuri mine in West Bengal has surrendered before an Asansol court following the mine explosion. Officials said rescue teams have reached areas where the remaining trapped workers are suspected to be, while eight bodies are yet to be retrieved.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
+      "publishedAt": "2026-12-19T12:15:12.000Z",
+      "absurdity": 0,
+      "india": true,
+      "image": "https://th-i.thgim.com/public/incoming/q4w4vg/article71834386.ece/alternates/LANDSCAPE_1200/2026-12-19T070036Z_598778721_RC2UAPAFWW8E_RTRMADP_3_INDIA-BLAST-MINE.JPG"
+    },
+    {
+      "id": "1edi739",
+      "feed": "serious",
+      "headline": "Yogi government's Kamal scheme of Rs 10,000 challenged in High Court",
+      "summary": "The Uttar Pradesh government's Kamal scheme, under which Rs 10,000 is to be given before 25 December, has been challenged in the High Court. No further details about the petition or the scheme were available in the given text.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/sonia-gandhi-fake-voter-list-case-timeline-delhi-court-fir-order-ntc-drmt-dskc-2725862-2026-12-19?utm_source=rss",
-      "publishedAt": "2026-12-19T11:48:02.000Z",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/uttar-pradesh-karmashil-atmanirbhar-mahila-labh-yojana-pil-challenge-ntc-acwi-dskc-2725884-2026-12-19?utm_source=rss",
+      "publishedAt": "2026-12-19T12:15:05.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2670ecd4bb1-cm-kamal-yojana-195627746-16x9.png",
+      "emoji": "⚖️"
     },
     {
-      "id": "7j8f0i",
+      "id": "1ppjml3",
       "feed": "serious",
-      "headline": "Violence in Bengal over pledged jewellery; police vehicle set on fire",
-      "summary": "Violence has broken out in West Bengal over jewellery, with people demanding the immediate return of their pledged ornaments. A police vehicle was set on fire during the unrest. No further details are available in the provided text.",
+      "headline": "Indian-origin researcher quits Google DeepMind, warns about pace of AI",
+      "summary": "An Indian-origin researcher has left his job at Google DeepMind and issued a warning, saying the speed of AI development is worrying. The available text gives no further details about his name, his reasons or the specifics of the warning.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/west-bengal/story/west-bengal-hasnabad-police-car-torched-mob-violence-gold-jewellery-37-arrested-ntc-amkr-dskc-2725860-2026-12-19?utm_source=rss",
-      "publishedAt": "2026-12-19T11:48:02.000Z",
+      "url": "https://www.aajtak.in/technology/tech-news/story/google-deepmind-indian-origin-researcher-quits-job-over-ai-safety-ntc-vdot-dskc-2725870-2026-12-19?utm_source=rss",
+      "publishedAt": "2026-12-19T12:15:05.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b266ed5a173c-goggle-employee-resigns-194732520-16x9.jpeg",
+      "emoji": "🤖"
     },
     {
-      "id": "lduijc",
+      "id": "16luwov",
       "feed": "serious",
-      "headline": "Azam Khan warns SP workers 2027 will be difficult",
-      "summary": "Azam Khan has cautioned Samajwadi Party workers not to assume that a government has already been formed, saying the road to 2027 is difficult. No further details were provided in the text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/elections/assembly-chunav/story/azam-khan-addresses-samajwadi-party-workers-akhilesh-yadav-up-elections-2027-ntc-vdot-dskc-2725852-2026-12-19?utm_source=rss",
-      "publishedAt": "2026-12-19T11:48:02.000Z",
-      "absurdity": 0,
-      "india": true
-    },
-    {
-      "id": "15kge1e",
-      "feed": "serious",
-      "headline": "Four JeM associates held in Pulwama; weapons and grenades recovered",
-      "summary": "Four alleged associates of Jaish-e-Mohammed have been arrested in Pulwama, Jammu and Kashmir. Recovered from the accused were two AK rifles, four AK magazines, 119 rounds of rifle ammunition, two pistols, three pistol magazines, 29 rounds of 9 mm ammunition and four China-made hand grenades.",
+      "headline": "Revanth Reddy dares KTR to seek CBI or ED probe into oocyte racket",
+      "summary": "Telangana Chief Minister Revanth Reddy has challenged KTR to seek a CBI or ED investigation into the oocyte procurement racket. No further details about the racket or the response were available in the given text.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/four-jem-associates-held-in-jks-pulwama-ak-rifles-four-chinese-hand-grenades-recovered/article71834909.ece",
-      "publishedAt": "2026-12-19T11:41:09.000Z",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-cm-revanth-challenges-ktr-to-seek-cbi-or-ed-probe-into-oocyte-procurement-racket/article71834719.ece",
+      "publishedAt": "2026-12-19T12:11:45.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://th-i.thgim.com/public/incoming/1nf3rc/article71835023.ece/alternates/LANDSCAPE_1200/P1-Nearby-1_GMGGMNGV0KVI.3.jpg.jpg",
+      "emoji": "🔍"
     },
     {
-      "id": "1hzs22p",
+      "id": "1a7cad4",
       "feed": "serious",
-      "headline": "Keralam aims for zero road deaths by 2047 under Jeeva-Suyathra Mission",
-      "summary": "Keralam has set a target of zero road fatalities by 2047 under the Jeeva-Suyathra Mission. Ministers also called for better emergency care and coordinated response among the health, transport and police departments and local bodies, to create safer roads across the State.",
+      "headline": "Panel formed to draft Keralam's new water policy",
+      "summary": "A panel has been constituted to formulate a new water policy for Keralam. No further details, such as its members or timeline, were available in the given text.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/jeeva-suyathra-mission-keralam-targets-zero-road-fatalities-by-2047/article71834868.ece",
-      "publishedAt": "2026-12-19T11:39:22.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/panel-constituted-for-formulating-keralams-new-water-policy/article71834239.ece",
+      "publishedAt": "2026-12-19T12:05:33.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://th-i.thgim.com/public/incoming/q0savq/article71835026.ece/alternates/LANDSCAPE_1200/NH17MonsJoseph03.JPG",
+      "emoji": "💧"
     },
     {
       "id": "1afq7r0",
@@ -441,7 +490,8 @@
       "url": "https://www.ndtv.com/india-news/punjab-election-aap-i-am-also-hindu-manish-sisodia-on-attending-religious-events-in-punjab-12487100",
       "publishedAt": "2026-12-19T11:04:23.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://c.ndtvimg.com/2026-12/vlt5nw2tz_manish-sisodia_625x300_19_December_26.jpg"
     },
     {
       "id": "g73sda",
@@ -452,7 +502,8 @@
       "url": "https://www.ndtvprofit.com/business/i-want-to-buy-this-new-india-foreign-funds-are-ditching-it-and-fmcg-for-these-stocks-12486849",
       "publishedAt": "2026-12-19T10:07:30.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://c.ndtvimg.com/2026-09/3g9lohtc_bse-building-photo-pti_625x300_22_September_26.jpg"
     },
     {
       "id": "1s3u08o",
@@ -463,7 +514,8 @@
       "url": "https://www.ndtvprofit.com/business/bank-of-maharashtra-hit-by-cyber-security-incident-denies-material-impact-on-operations-12486783",
       "publishedAt": "2026-12-19T09:52:41.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://c.ndtvimg.com/2026-12/ozoh78m7s_bank-of-maharashtra-reports-cybersecurity-incident-says-business-operations-unlikely-to-be-affected_625x300_19_December_26.jpg"
     },
     {
       "id": "ds6gj1",
@@ -474,7 +526,8 @@
       "url": "https://timesofindia.indiatimes.com/science/earth/an-indian-origin-researcher-at-the-university-of-melbourne-led-a-study-comparing-todays-climate-with-the-pre-industrial-era-it-found-that-warming-made-an-el-nio-of-the-forecast-strength-6-5-times-more-likely/articleshow/136826384.cms",
       "publishedAt": "2026-12-19T08:36:28.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://static.toiimg.com/photo/msid-136826540,imgsize-72151.cms"
     },
     {
       "id": "1ahazfq",
@@ -485,7 +538,21 @@
       "url": "https://www.ndtvprofit.com/business/8th-pay-commission-why-repeating-2-57-fitment-factor-could-lift-salaries-more-than-in-2016-12486498",
       "publishedAt": "2026-12-19T08:16:33.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://c.ndtvimg.com/2026-11/1rbsrndk_8th-pay-commission_625x300_14_November_26.jpeg"
+    },
+    {
+      "id": "ub91kc",
+      "feed": "serious",
+      "headline": "Delhi sets new rules for protests at Ramlila Maidan: 10 am to 5 pm, one day",
+      "summary": "Delhi has issued new rules for protests at Ramlila Maidan, allowing them only between 10 am and 5 pm and for a single day. Separate permission from the district DCP will be needed to use loudspeakers and public address systems. Vehicles carrying such systems will also require permission.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/delhis-new-rules-for-protests-at-ramlila-maidan-10-am-to-5-pm-only-for-1-day-12486380",
+      "publishedAt": "2026-12-19T07:23:18.000Z",
+      "absurdity": 0,
+      "india": true,
+      "image": "https://c.ndtvimg.com/2026-12/jsgkoikw2_ramlila-maidan_625x300_19_December_26.jpeg",
+      "emoji": "📢"
     },
     {
       "id": "156pf1v",
@@ -496,7 +563,8 @@
       "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-keralam-cities-december-19-check-24k-22k-and-18k-gold-prices-in-thrissur-thiruvananthapuram-kochi-and-more-12485536",
       "publishedAt": "2026-12-19T02:31:57.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://c.ndtvimg.com/2026-12/vumpfhlqf_gold-rate-in-keralam-source-unsplash_625x300_19_December_26.jpg"
     },
     {
       "id": "aifb12",
@@ -507,18 +575,21 @@
       "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-december-18-live-updates-check-24k-22k-18k-city-wise-gold-rates-in-mumbai-delhi-ncr-ahmedabad-bengaluru-chennai-kolkata-12480661",
       "publishedAt": "2026-12-18T17:55:14.000Z",
       "absurdity": 0,
-      "india": true
+      "india": true,
+      "image": "https://c.ndtvimg.com/2026-12/jdv0hv5a8_jewellery-gold_625x300_17_December_26.jpg"
     },
     {
-      "id": "zthfpm",
+      "id": "obwi87",
       "feed": "serious",
-      "headline": "India observes Minorities Rights Day on December 18",
-      "summary": "India is observing Minorities Rights Day today, December 18. The day commemorates the UN Declaration on minority rights. It also reaffirms the Constitutional guarantee of equality, protection from discrimination and equal opportunity for all citizens.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/minorities-rights-day-2026-what-it-means-why-december-18-matters-12480724#publisher=newsstand",
-      "publishedAt": "2026-12-18T01:29:11.000Z",
+      "headline": "Displaced Iraqis return home as Kataib Hezbollah withdraws from Jurf al-Sakhar",
+      "summary": "Displaced Iraqis are returning home after fighters from the Iran-backed Kataib Hezbollah withdrew from their stronghold of Jurf al-Sakhar in central Iraq.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+      "publishedAt": "2026-12-19T12:10:09.000Z",
       "absurdity": 0,
-      "india": true
+      "india": false,
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Horizontal-thumbnail-1797682159.jpg?resize=1920%2C1080&quality=80",
+      "emoji": "🏠"
     },
     {
       "id": "1phz1y0",
@@ -529,7 +600,8 @@
       "url": "https://timesofindia.indiatimes.com/science/discovery/harvard-scientists-say-americans-already-eat-more-protein-than-they-need-with-men-averaging-90-to-100-g-a-day-while-only-6-get-enough-fibre-and-the-idea-that-plant-protein-is-incomplete-is-largely-a-myth/articleshow/136840342.cms",
       "publishedAt": "2026-12-19T00:25:00.000Z",
       "absurdity": 0,
-      "india": false
+      "india": false,
+      "image": "https://static.toiimg.com/photo/msid-136840554,imgsize-2082720.cms"
     },
     {
       "id": "2tn375",
@@ -540,21 +612,23 @@
       "url": "https://timesofindia.indiatimes.com/science/wildlife/a-weir-built-across-a-stream-in-bradford-in-2005-obstructed-the-movement-of-fish-for-more-than-two-decades-when-conservationists-finally-removed-the-concrete-barrier-fish-were-spotted-moving-upstream-within-an-hour/articleshow/136819307.cms",
       "publishedAt": "2026-12-18T21:27:00.000Z",
       "absurdity": 0,
-      "india": false
-    },
-    {
-      "id": "e5fjpg",
-      "feed": "serious",
-      "headline": "Two Plateosaurus trapped in mud reveal new pterosaur species in Switzerland",
-      "summary": "At Switzerland's Gruhalde pit, two Plateosaurus became trapped in mud over 200 million years ago. Beside them lay reptile remains, including pterosaur fragments from two previously unknown species. One is Europe's earliest terrestrial pterosaur; the other belongs to a group linked to azhdarchids. Rhynchocephalians also appear in the deposit, which helps researchers study relationships among nearby animals.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/two-six-metre-dinosaurs-became-trapped-in-mud-more-than-200-million-years-ago-scientists-studying-their-entwined-skeletons-in-switzerland-have-also-identified-two-previously-unknown-species-of-flying-reptiles/articleshow/136859041.cms",
-      "publishedAt": "2026-12-18T19:27:00.000Z",
-      "absurdity": 0,
-      "india": false
+      "india": false,
+      "image": "https://static.toiimg.com/photo/msid-136819518,imgsize-1764231.cms"
     }
   ],
   "held": [
+    {
+      "id": "v5fs5",
+      "feed": "serious",
+      "headline": "Man collapses on road in Mumbai, four traffic cops rush to save him with CPR",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/man-collapses-on-road-in-mumbai-four-traffic-cops-rush-to-save-him-with-cpr-101797681752033.html",
+      "publishedAt": "2026-12-19T12:17:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
     {
       "id": "x2putz",
       "feed": "stupid",
@@ -566,6 +640,18 @@
       "absurdity": 2,
       "india": false,
       "confidence": 0.5
+    },
+    {
+      "id": "1azs24y",
+      "feed": "stupid",
+      "headline": "CISF Personnel Rescue Mother Dog And Puppies From Freezing Cold, Find Them Warm Shelter",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/cisf-personnel-rescue-mother-dog-and-puppies-from-freezing-cold-find-them-warm-shelter-12487096#publisher=newsstand",
+      "publishedAt": "2026-12-19T11:24:10.000Z",
+      "absurdity": 1,
+      "india": true,
+      "confidence": 0.6
     },
     {
       "id": "rcfzj7",
@@ -868,6 +954,30 @@
       "confidence": 0.7
     },
     {
+      "id": "11vvgu7",
+      "feed": "serious",
+      "headline": "Balaji Telefilms firing case: Two accused sent to police custody till December 24",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/mumbai/story/balaji-telefilms-office-firing-two-remanded-multi-state-hunt-for-himanshu-3064888-2026-12-19?utm_source=rss",
+      "publishedAt": "2026-12-19T12:12:27.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "dotwsq",
+      "feed": "serious",
+      "headline": "Additional flights from Thiruvananthapuram during Xmas-New Year festive season",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/additional-flights-from-thiruvananthapuram-during-xmas-new-year-festive-season/article71834903.ece",
+      "publishedAt": "2026-12-19T11:55:57.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
       "id": "1ixksx3",
       "feed": "serious",
       "headline": "How L-G's 5 nominations to J&K assembly alter ground realities for Omar Abdullah govt",
@@ -878,42 +988,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
-    },
-    {
-      "id": "269zk4",
-      "feed": "serious",
-      "headline": "How did Trump make this mistake? Incoming Senate panel chief eyes Iran war probe",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/iran-war-inquiry-chris-coons-examine-trump-decision-making-3064846-2026-12-19?utm_source=rss",
-      "publishedAt": "2026-12-19T11:53:29.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
-    },
-    {
-      "id": "1yyfa5z",
-      "feed": "serious",
-      "headline": "Dalai Lama row hits Dune: Part Three, China cancels premiere and screenings",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/movies/hollywood/story/dalai-lama-row-hits-dune-part-three-china-cancels-premiere-and-screenings-3064841-2026-12-19?utm_source=rss",
-      "publishedAt": "2026-12-19T11:36:37.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "152nbp8",
-      "feed": "serious",
-      "headline": "Chalapathi University showcases 245 innovations at Innoverse 2026",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/chalapathi-university-showcases-245-innovations-at-innoverse-2026/article71834688.ece",
-      "publishedAt": "2026-12-19T11:33:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
     }
   ]
 }
