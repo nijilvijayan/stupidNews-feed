@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T20:13:46.833Z",
+  "generatedAt": "2026-12-20T20:26:36.873Z",
   "stupid": [
     {
       "id": "117jz37",
@@ -33,7 +33,7 @@
       "summary": "A report says rising demand for AI has had an unusual effect: a Nvidia vice president had to fill out a form to buy a graphics card. The given text offers no further details, so the exact reason and process are not available here.",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/nvidia-vp-buy-graphics-card-for-son-asked-fill-kyc-at-us-store-know-reason-ntc-drmt-dskc-2726827-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T20:06:03.000Z",
+      "publishedAt": "2026-12-20T20:15:05.000Z",
       "absurdity": 3,
       "india": false,
       "emoji": "🖥️"
@@ -414,18 +414,6 @@
       "emoji": "🚔"
     },
     {
-      "id": "1i0lx1u",
-      "feed": "serious",
-      "headline": "BJP National Executive focuses on winning formula for next year's polls",
-      "summary": "The BJP National Executive is focusing on a winning formula for next year's polls. The fresh enthusiasm marks a shift from the past few months, during which the party had faced pressure following movements led by 'Gen Z'.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/at-bjp-national-executive-focus-on-winning-formula-for-next-years-polls-12491634#publisher=newsstand",
-      "publishedAt": "2026-12-20T18:15:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🪷"
-    },
-    {
       "id": "hh5bu7",
       "feed": "serious",
       "headline": "Cashfree CEO says company is not for sale despite acquisition rumours",
@@ -436,6 +424,30 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏢"
+    },
+    {
+      "id": "juwv26",
+      "feed": "serious",
+      "headline": "US Senate passes three bills to tighten chip exports to China",
+      "summary": "The US Senate has passed three bills aimed at tightening exports of chips to China. The move comes in the wake of a scandal involving Nvidia. The text provided gives no further details on what the bills contain, how the votes went, or what steps are needed before they can become law.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/us-news/story/us-senate-passes-3-bills-to-tighten-china-chip-exports-in-wake-of-nvidia-scandal-3065574-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-20T20:19:14.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💻"
+    },
+    {
+      "id": "kof7ua",
+      "feed": "serious",
+      "headline": "US Senate rejects $1.15 trillion defence bill, fourth defeat this month",
+      "summary": "Lawmakers in the US Senate have rejected a $1.15 trillion defence policy bill. The vote marks the bill's fourth defeat in Congress this month. The failure may break a 65-year streak, according to the report. No further details were given on the reasons for the rejection or on what lawmakers plan to do next.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "publishedAt": "2026-12-20T20:01:23.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏛️"
     },
     {
       "id": "lbear2",
@@ -544,18 +556,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
-    },
-    {
-      "id": "1975kl2",
-      "feed": "serious",
-      "headline": "Three new IPOs open on December 22; six companies set to list",
-      "summary": "Three new public issues open for subscription this week. Sagar Defence Engineering, Krishna Buildspace and Supreet Chemicals will open their IPOs on December 22, with bidding scheduled to close on December 24. Six other companies are set to list during the week.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/initial-public-offering-ipos-this-week-three-new-issues-to-open-six-set-to-list-check-subscription-status-12486494",
-      "publishedAt": "2026-12-20T02:30:01.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📈"
     }
   ],
   "drop": {
