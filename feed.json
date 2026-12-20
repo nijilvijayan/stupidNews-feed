@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T23:27:02.268Z",
+  "generatedAt": "2026-12-20T23:45:29.083Z",
   "stupid": [
     {
       "id": "117jz37",
@@ -378,40 +378,52 @@
       "emoji": "🏛️"
     },
     {
-      "id": "1bulq1w",
+      "id": "l4d1ym",
       "feed": "serious",
-      "headline": "PM Modi criticises Congress for no woman Minister in Karnataka Cabinet",
-      "summary": "Prime Minister Narendra Modi targeted the Congress for not appointing a woman Minister in the Karnataka Cabinet. He spoke in a recorded video address to the Janata Dal (Secular)'s women's convention, 'Matru Shakti Abhivandana', held at Maruru Hand Post in Magadi, on the outskirts of Bengaluru. He said the Congress was attacking women MPs who had supported the Bills in Parliament.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/indian-prime-minister-narendra-modi-targets-congress-for-not-appointing-a-woman-minister-in-karnataka-cabinet/article71837921.ece",
-      "publishedAt": "2026-12-20T18:51:32.000Z",
+      "headline": "US Congress puts brake on key Trump appointment",
+      "summary": "The US Congress has put a brake on an important appointment by President Donald Trump, according to the report's title. It adds that the nominee had not given a direct answer to a question related to pregnant women. No further details were provided in the text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/us-senate-donald-trump-nominee-matt-zandi-pregnant-woman-eeoc-ntc-vhrw-dskc-2726891-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-20T23:39:02.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🎤"
+      "india": false,
+      "emoji": "🏛️"
     },
     {
-      "id": "jdgdos",
+      "id": "57a0pa",
       "feed": "serious",
-      "headline": "Kumaraswamy urges JD(S) women to prepare to contest 112 Assembly seats in 2028",
-      "summary": "JD(S) leader H.D. Kumaraswamy urged women to prepare to contest 112 Assembly seats in 2028. He said the public should begin working now towards a \"Rama Rajya\" administration envisioned by Mahatma Gandhi. He called for relief from the hardships facing women, youth and low-income families, along with stronger backing for women.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-jds-leader-hd-kumaraswamy-urges-women-to-prepare-to-contest-112-assembly-seats-in-2028/article71838530.ece",
-      "publishedAt": "2026-12-20T18:51:04.000Z",
+      "headline": "Lebanon's PM calls for national unity after shots fired at Hezbollah supporters",
+      "summary": "Lebanese Prime Minister Nawaf Salam has called for national unity after shots were fired at Hezbollah supporters in Beirut. The incident took place at a Hezbollah protest and, according to the report's headline, led to a death. The text gives no further details on the shooting.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+      "publishedAt": "2026-12-20T23:32:15.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
+      "india": false,
+      "emoji": "🇱🇧"
     },
     {
-      "id": "3ii1ma",
+      "id": "13dpv5u",
       "feed": "serious",
-      "headline": "Bank of Maharashtra cyber fraud: ₹9 crore frozen, ₹2.5 crore restored",
-      "summary": "In the Bank of Maharashtra cyber fraud, ₹9 crore has been traced and frozen, while ₹2.5 crore has gone back into the original accounts. Police are examining the technical aspects of the cyber intrusion, including its source, with the help of ethical hackers and technical experts.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece",
-      "publishedAt": "2026-12-20T18:46:46.000Z",
+      "headline": "Trump nominee Matt Zandi denied Senate vote after pregnancy rights controversy",
+      "summary": "Matt Zandi, a nominee put forward by US President Donald Trump, has been denied a Senate vote following a controversy over pregnancy rights. The available text gives no further details on the nature of the controversy or on what happens next with the nomination.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/matt-zandi-eeoc-nomination-blocked-pregnancy-discrimination-stance-3065580-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-20T23:31:13.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
+      "india": false,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "4ixzzf",
+      "feed": "serious",
+      "headline": "Lula names Audo Faleiro as Brazil's next foreign minister",
+      "summary": "Brazilian President Luiz Inácio Lula da Silva, who has been re-elected, has named close adviser Audo Faleiro as the country's next foreign minister. He also appointed three other cabinet members, all of whom are current ministers. The text gives no further details on their roles.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+      "publishedAt": "2026-12-20T23:31:06.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇧🇷"
     },
     {
       "id": "1sim7dx",
@@ -424,18 +436,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🤝"
-    },
-    {
-      "id": "l4d1ym",
-      "feed": "serious",
-      "headline": "US Congress puts brake on key Trump appointment",
-      "summary": "The US Congress has put a brake on an important appointment by President Donald Trump, according to the report's title. It adds that the nominee had not given a direct answer to a question related to pregnant women. No further details were provided in the text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/us-senate-donald-trump-nominee-matt-zandi-pregnant-woman-eeoc-ntc-vhrw-dskc-2726891-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-20T23:15:03.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏛️"
     },
     {
       "id": "1lpllq0",
