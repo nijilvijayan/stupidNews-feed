@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T18:02:04.394Z",
+  "generatedAt": "2026-12-20T19:27:00.738Z",
   "stupid": [
     {
       "id": "117jz37",
@@ -27,6 +27,18 @@
       "emoji": "🚆"
     },
     {
+      "id": "29xvrl",
+      "feed": "stupid",
+      "headline": "Nvidia VP had to fill a form to buy a graphics card",
+      "summary": "A report says rising demand for AI has had an unusual effect: a Nvidia vice president had to fill out a form to buy a graphics card. The given text offers no further details, so the exact reason and process are not available here.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/nvidia-vp-buy-graphics-card-for-son-asked-fill-kyc-at-us-store-know-reason-ntc-drmt-dskc-2726827-2026-12-20?utm_source=rss",
+      "publishedAt": "2026-12-20T19:15:03.000Z",
+      "absurdity": 3,
+      "india": false,
+      "emoji": "🖥️"
+    },
+    {
       "id": "ssijm8",
       "feed": "stupid",
       "headline": "Indian CA in Switzerland quoted Rs 70,000 to rescue drone from tree",
@@ -37,18 +49,6 @@
       "absurdity": 3,
       "india": true,
       "emoji": "🚁"
-    },
-    {
-      "id": "29xvrl",
-      "feed": "stupid",
-      "headline": "Nvidia VP had to fill a form to buy a graphics card",
-      "summary": "A report says rising demand for AI has had an unusual effect: a Nvidia vice president had to fill out a form to buy a graphics card. The given text offers no further details, so the exact reason and process are not available here.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/nvidia-vp-buy-graphics-card-for-son-asked-fill-kyc-at-us-store-know-reason-ntc-drmt-dskc-2726827-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T17:57:01.000Z",
-      "absurdity": 3,
-      "india": false,
-      "emoji": "🖥️"
     },
     {
       "id": "7fb50d",
@@ -318,28 +318,124 @@
   ],
   "serious": [
     {
-      "id": "w8rqgf",
-      "feed": "serious",
-      "headline": "Winter Session begins tomorrow with 7 sittings and 6 Bills",
-      "summary": "The Winter Session of Parliament begins tomorrow, with seven sittings and six Bills listed. The short duration of the session has triggered a row. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/parliament-winter-session-six-bills-seven-sittings-opposition-row-short-duration-bjp-congress-nda-india-bloc-3065552-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T17:58:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
       "id": "1vsk4zc",
       "feed": "serious",
       "headline": "PM Modi tells BJP leaders to end VIP culture, including hooters and sirens",
       "summary": "Prime Minister Narendra Modi has advised BJP leaders on VIP culture. According to the report's headline, he said that the red beacon light is gone and that hooters and sirens should now be stopped as well. No further details were provided in the text available.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/pm-modi-on-vip-culture-bjp-national-executive-meeting-ntc-acwi-rptc-2726829-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T17:57:01.000Z",
+      "publishedAt": "2026-12-20T19:15:03.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚨"
+    },
+    {
+      "id": "1vsp0te",
+      "feed": "serious",
+      "headline": "Karnataka special legislature session to adopt resolution against delimitation",
+      "summary": "Karnataka's Legislature is set to adopt a resolution against delimitation during a special session. The government is also expected to reiterate its support for women's reservation. It will articulate its concerns about the delimitation exercise and its possible impact on southern States.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
+      "publishedAt": "2026-12-20T18:55:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "1bulq1w",
+      "feed": "serious",
+      "headline": "PM Modi criticises Congress for no woman Minister in Karnataka Cabinet",
+      "summary": "Prime Minister Narendra Modi targeted the Congress for not appointing a woman Minister in the Karnataka Cabinet. He spoke in a recorded video address to the Janata Dal (Secular)'s women's convention, 'Matru Shakti Abhivandana', held at Maruru Hand Post in Magadi, on the outskirts of Bengaluru. He said the Congress was attacking women MPs who had supported the Bills in Parliament.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/indian-prime-minister-narendra-modi-targets-congress-for-not-appointing-a-woman-minister-in-karnataka-cabinet/article71837921.ece",
+      "publishedAt": "2026-12-20T18:51:32.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎤"
+    },
+    {
+      "id": "jdgdos",
+      "feed": "serious",
+      "headline": "Kumaraswamy urges JD(S) women to prepare to contest 112 Assembly seats in 2028",
+      "summary": "JD(S) leader H.D. Kumaraswamy urged women to prepare to contest 112 Assembly seats in 2028. He said the public should begin working now towards a \"Rama Rajya\" administration envisioned by Mahatma Gandhi. He called for relief from the hardships facing women, youth and low-income families, along with stronger backing for women.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-jds-leader-hd-kumaraswamy-urges-women-to-prepare-to-contest-112-assembly-seats-in-2028/article71838530.ece",
+      "publishedAt": "2026-12-20T18:51:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "3ii1ma",
+      "feed": "serious",
+      "headline": "Bank of Maharashtra cyber fraud: ₹9 crore frozen, ₹2.5 crore restored",
+      "summary": "In the Bank of Maharashtra cyber fraud, ₹9 crore has been traced and frozen, while ₹2.5 crore has gone back into the original accounts. Police are examining the technical aspects of the cyber intrusion, including its source, with the help of ethical hackers and technical experts.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece",
+      "publishedAt": "2026-12-20T18:46:46.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
+      "id": "1fctuo2",
+      "feed": "serious",
+      "headline": "PM draws generational contrast with BJP president Nitin Nabin",
+      "summary": "Prime Minister Narendra Modi drew a generational contrast with BJP president Nitin Nabin, noting that Nabin was born in independent India. No further details are available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/pm-modi-nitin-nabin-generational-shift-bjp-new-era-trade-deals-executive-national-meeting-3065562-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-20T18:34:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🇮🇳"
+    },
+    {
+      "id": "t3dtf9",
+      "feed": "serious",
+      "headline": "Laser lights at weddings endanger pilots near Delhi's IGI Airport",
+      "summary": "Delhi recorded 147 laser-interference incidents in 2025, nearly 30% of those reported across 21 major airports. Laser-lit weddings are putting pilots' vision at risk near IGI Airport. Police say two to three complaints from air traffic control in the past 15-16 months yielded no actionable findings during ground verification.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/laser-lit-weddings-put-pilots-vision-at-risk-near-delhis-igi-airport/article71838435.ece",
+      "publishedAt": "2026-12-20T18:27:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "7vpf4n",
+      "feed": "serious",
+      "headline": "Punjab Police bust terror modules, arrest 25 operatives in 50-day crackdown",
+      "summary": "Punjab Police have busted terror modules and arrested 25 operatives in a 50-day crackdown. According to the police chief, an emerging and particularly worrying trend is the use of juveniles by foreign-based handlers to carry out subversive activities.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/punjab-police-bust-terror-modules-arrest-25-operatives-in-50-day-crackdown-12491641#publisher=newsstand",
+      "publishedAt": "2026-12-20T18:19:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
+      "id": "1i0lx1u",
+      "feed": "serious",
+      "headline": "BJP National Executive focuses on winning formula for next year's polls",
+      "summary": "The BJP National Executive is focusing on a winning formula for next year's polls. The fresh enthusiasm marks a shift from the past few months, during which the party had faced pressure following movements led by 'Gen Z'.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/at-bjp-national-executive-focus-on-winning-formula-for-next-years-polls-12491634#publisher=newsstand",
+      "publishedAt": "2026-12-20T18:15:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🪷"
+    },
+    {
+      "id": "15iusd5",
+      "feed": "serious",
+      "headline": "Stalin says courts are running Tamil Nadu, slams CM Vijay's government",
+      "summary": "MK Stalin has criticised the seven-month-old government of Chief Minister Vijay, saying courts are running Tamil Nadu. No further details are available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/mk-stalin-attacks-vijay-tvk-government-over-courts-economy-porur-approvals-3065555-2026-12-20?utm_source=rss",
+      "publishedAt": "2026-12-20T18:14:22.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
     },
     {
       "id": "1v0oz5",
@@ -348,22 +444,22 @@
       "summary": "DMK leader M.K. Stalin has said his party will never act against the interests of minorities. He also alleged that the TVK-led government has cheated people in the name of 'change'. No further details were given in the available text.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-will-never-act-against-interests-of-minorities-stalin/article71839031.ece",
-      "publishedAt": "2026-12-20T17:55:44.000Z",
+      "publishedAt": "2026-12-20T18:13:37.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🗳️"
     },
     {
-      "id": "8k2tao",
+      "id": "13md9zq",
       "feed": "serious",
-      "headline": "Traders renew protest over rise in unauthorised street vending",
-      "summary": "Traders in various municipal areas of the district say a surge in street vendors is hurting their business. Those dealing in textiles, household utensils, home decor items and fruits have complained repeatedly to the authorities. They say enforcement has not been sustained, and the issue has reignited their agitation.",
+      "headline": "West Bengal mine blast: 35 of 42 bodies brought to surface",
+      "summary": "One more body has been recovered in the West Bengal mine explosion, taking the number brought to the surface to 35 out of 42. The search and rescue operation has faced several challenges, including hazardous gases inside the mine, extensive damage to underground infrastructure, and limited ventilation.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/surge-in-unauthorised-street-vending-puts-licensed-traders-on-warpath/article71837939.ece",
-      "publishedAt": "2026-12-20T17:54:00.000Z",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-chinakuri-mine-asansol-blast-live-updates-search-rescue-operation-death-toll-news/article71837352.ece",
+      "publishedAt": "2026-12-20T18:11:55.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛒"
+      "emoji": "🚨"
     },
     {
       "id": "1isyaci",
@@ -372,82 +468,10 @@
       "summary": "Three friends were killed and two others critically injured when a speeding car rammed into a roadside grill near Elan Miracle Mall on the Dwarka Expressway in Gurugram. The five men, all residents of Delhi, were returning from a party and heading to Gurugram for parathas. Police have collected the driver's samples to check whether he had been drinking.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/cities/Delhi/three-friends-killed-two-critically-injured-as-speeding-car-crashes-on-dwarka-expressway-in-gurugram/article71838099.ece",
-      "publishedAt": "2026-12-20T17:49:48.000Z",
+      "publishedAt": "2026-12-20T18:10:11.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚗"
-    },
-    {
-      "id": "jtdtbo",
-      "feed": "serious",
-      "headline": "Kashi biscuits find a market in Oman, PM Modi links it to trade deal",
-      "summary": "Prime Minister Narendra Modi has pointed to biscuits from Kashi finding a market in Oman as an example connected to India's trade deal. He explained how the deal relates to such exports. The available text gives no further details or figures.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/kashi-biscuits-find-a-market-in-oman-pm-modi-explains-the-trade-deal-connection-3065547-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T17:41:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🍪"
-    },
-    {
-      "id": "1t4x0jj",
-      "feed": "serious",
-      "headline": "Rural Development Ministry disputes NREGA Sangharsh Morcha's findings on employment and wages",
-      "summary": "The Rural Development Ministry has disputed findings by the NREGA Sangharsh Morcha on employment and wages. It says average employment is 49.44 days when work under both VB-G RAM G and MGNREGA is counted together, with 3.5 months of the financial year still left. The new VB-G RAM G programme promises 125 work days.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/rural-development-ministry-disputes-nrega-sangharsh-morchas-findings-on-employment-wages/article71838333.ece",
-      "publishedAt": "2026-12-20T17:38:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "👷"
-    },
-    {
-      "id": "12xkgdx",
-      "feed": "serious",
-      "headline": "India at historic juncture with women's reservation and trade deals: PM Modi",
-      "summary": "Prime Minister Narendra Modi has said India is at a historic juncture with women's reservation and trade deals. He said the next 25 years are crucial for the BJP and urged the party to embrace new ideas. He called trade agreements an opportunity for the Indian economy to grow multifold in coming years.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
-      "publishedAt": "2026-12-20T17:38:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🇮🇳"
-    },
-    {
-      "id": "1dr9vrv",
-      "feed": "serious",
-      "headline": "Singur agitation dropped from Class 8 history textbook in West Bengal",
-      "summary": "The Singur agitation has been dropped from a Class 8 history textbook in West Bengal. The BJP government has also added references to the 2018 Darivit language agitation in the book. The available text does not give further details about the changes.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/singur-agitation-dropped-from-class-8-history-textbook-in-west-bengal/article71838945.ece",
-      "publishedAt": "2026-12-20T17:14:43.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📖"
-    },
-    {
-      "id": "14m2d9c",
-      "feed": "serious",
-      "headline": "Palaniswami criticises T.N. government on Mekedatu, drinking water and farmers' concerns",
-      "summary": "Palaniswami has criticised the Tamil Nadu government over the Mekedatu project, drinking water and farmers' concerns. He said farmers in the Cauvery delta districts had been demanding a complete waiver of crop loans, compensation for crop loss, and the declaration of the districts as drought-hit.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-slams-tn-government-over-mekedatu-project-drinking-water-and-farmers-concerns/article71838355.ece",
-      "publishedAt": "2026-12-20T16:59:30.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌾"
-    },
-    {
-      "id": "do9d1",
-      "feed": "serious",
-      "headline": "Opposition parties seek debates on key issues in seven-day Parliament session",
-      "summary": "At an all-party meeting ahead of the seven-day Parliament session, the Congress raised tribal discontent and SIR. Other parties sought discussion on the West Bengal coal mine explosion, recent trade deals and the fewer sittings of Parliament.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece",
-      "publishedAt": "2026-12-20T16:53:59.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
     },
     {
       "id": "hh5bu7",
@@ -462,6 +486,42 @@
       "emoji": "🏢"
     },
     {
+      "id": "1jlfhbf",
+      "feed": "serious",
+      "headline": "CII says free trade agreements could boost India's exports by $162 billion",
+      "summary": "The Confederation of Indian Industry says free trade agreements can lead to a $162-billion boost in India's exports. To secure benefits from preferential market access, companies must meet rules of origin, non-tariff measures, product standards and technical regulations.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/economy/free-trade-agreements-can-lead-to-162-billion-boost-in-india-exports-says-cii-12489437",
+      "publishedAt": "2026-12-20T06:40:24.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚢"
+    },
+    {
+      "id": "d2vyuc",
+      "feed": "serious",
+      "headline": "Ukraine attacks Crimea bridge with over 200 drones, missiles before holiday truce",
+      "summary": "Ukraine attacked the Crimea bridge with more than 200 drones and missiles ahead of a holiday truce. No further details are available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/ukraine-attacks-crimea-bridge-with-over-200-drones-missiles-ahead-of-holiday-truce-with-russia-3065565-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-20T18:38:38.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌉"
+    },
+    {
+      "id": "19ny0uk",
+      "feed": "serious",
+      "headline": "More than 60 Palestinians arrested in Israeli raids on West Bank",
+      "summary": "More than 60 Palestinians have been arrested in Israeli raids across the occupied West Bank. The arrests coincided with a string of settler attacks across the territory. France has condemned what it called 'acts of terror'. No further details on locations, those detained or the circumstances of the raids were given in the report.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+      "publishedAt": "2026-12-20T18:37:44.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚨"
+    },
+    {
       "id": "19xgjf2",
       "feed": "serious",
       "headline": "Assam forest officials rescue endangered pangolin allegedly offered for sale at ₹50 lakh",
@@ -474,25 +534,13 @@
       "emoji": "🦔"
     },
     {
-      "id": "hay1xr",
+      "id": "1k5lun1",
       "feed": "serious",
-      "headline": "Tens of thousands of Hezbollah supporters protest in central Beirut",
-      "summary": "Tens of thousands of Hezbollah supporters staged a mass protest in central Beirut. The demonstration by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T17:57:08.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "📢"
-    },
-    {
-      "id": "1xrkmr7",
-      "feed": "serious",
-      "headline": "Hezbollah holds biggest anti-government rally in Lebanon; two killed in gunfire",
-      "summary": "Hezbollah has staged its biggest anti-government rally in Lebanon, according to the report. Two people were killed in gunfire linked to the events. The provided text offers no further details on where the shooting took place, who was responsible or what the rally demanded.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/beirut-hezbollah-stages-biggest-anti-government-rally-in-lebanon-2-killed-in-gunfire-3065546-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T17:52:52.000Z",
+      "headline": "Israeli protests against new Eisenkot government intensify, Ayalon highway blocked",
+      "summary": "Protests in Israel against the new government, referred to as the Eisenkot government, are intensifying. Over 7,000 protesters blocked Tel Aviv's Ayalon highway. The report, from a Jerusalem Daily roundup, gives no further details on the reasons for the protests, any arrests or the response from authorities.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+      "publishedAt": "2026-12-20T18:25:29.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "📢"
@@ -508,53 +556,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🌲"
-    },
-    {
-      "id": "znr2t5",
-      "feed": "serious",
-      "headline": "Melania Trump calls Epstein allegations by Republican Thomas Massie 'lies'",
-      "summary": "First Lady Melania Trump has called allegations made by Republican Thomas Massie about Epstein 'lies'. Massie did not back down on Sunday and described the first lady's comments as a political 'distraction'. The provided text does not specify the content of the allegations or give further details on the exchange.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T17:12:28.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "yji3e0",
-      "feed": "serious",
-      "headline": "Michael Dell says AI is biggest change in computing since the mouse",
-      "summary": "Dell CEO Michael Dell has called AI the 'biggest change since the mouse' in how people use computers. He said AI tools such as OpenAI's Skydive and Claude Quick Write could change the way people interact with their computers. The text gives no further details on the products or on Dell's plans.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/dell-ceo-michael-dell-calls-ai-the-biggest-change-since-the-mouse-in-how-we-use-computers-101797754477160.html",
-      "publishedAt": "2026-12-20T08:57:01.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💻"
-    },
-    {
-      "id": "ds6gj1",
-      "feed": "serious",
-      "headline": "Study says climate change made a strong El Niño 6.5 times more likely",
-      "summary": "Researchers at the University of Melbourne say human-driven warming has made an exceptionally strong El Niño forecast about 6.5 times more likely. Using a relative oceanic index, they separated Pacific temperature patterns from warming across tropical oceans. Simulations put such an event at once in 1,900 preindustrial years against once in 290 today, with implications for monsoons, rainfall, heat, drought and fire risks in India and Australia.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/earth/an-indian-origin-researcher-at-the-university-of-melbourne-led-a-study-comparing-todays-climate-with-the-pre-industrial-era-it-found-that-warming-made-an-el-nio-of-the-forecast-strength-6-5-times-more-likely/articleshow/136826384.cms",
-      "publishedAt": "2026-12-19T08:36:28.000Z",
-      "absurdity": 0,
-      "india": true
-    },
-    {
-      "id": "1ipt5i5",
-      "feed": "serious",
-      "headline": "Fault behind Japan's 2011 quake is locking and storing strain again",
-      "summary": "New seafloor measurements suggest the Tohoku fault has resumed locking, much as before the 2011 earthquake. Researchers combined ocean-floor and land data with repeating earthquakes. Afterslip near the trench stopped around 2021, though deeper sections keep creeping. The findings do not predict an imminent magnitude-nine quake but stress preparedness for frequent magnitude seven-to-eight events.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/earth/the-fault-behind-japans-2011-earthquake-and-tsunami-is-locked-and-storing-strain-again-14-years-of-seafloor-data-show-after-one-station-moved-31-metres-in-the-quake-though-scientists-say-no-giant-quake-is-imminent/articleshow/136846880.cms",
-      "publishedAt": "2026-12-19T17:35:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌊"
     }
   ],
   "drop": {
@@ -913,6 +914,30 @@
   },
   "held": [
     {
+      "id": "1rb1hll",
+      "feed": "serious",
+      "headline": "Ancient Bible passages predicting the return of Jesus discovered after nearly 2,000 years",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/ancient-bible-passages-predicting-the-return-of-jesus-discovered-after-nearly-2000-years-egyptian-papyrus-fragment-is-among-the-earliest-known-manuscripts-of-the-book-of-revelation/articleshow/136890398.cms",
+      "publishedAt": "2026-12-20T18:25:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1ddv1p1",
+      "feed": "serious",
+      "headline": "Gold, Silver Rates Highlights: Where Are Precious Metals Cheapest Today?",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-december-20-live-updates-check-24k-22k-18k-city-wise-gold-rates-in-mumbai-delhi-ncr-ahmedabad-bengaluru-chennai-kolkata-12489073",
+      "publishedAt": "2026-12-20T17:40:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "1e0k7o8",
       "feed": "stupid",
       "headline": "Singapore Airlines flight attendant leaves flying after 4 years, now earns more as tattoo artist",
@@ -935,18 +960,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.75
-    },
-    {
-      "id": "7d772x",
-      "feed": "stupid",
-      "headline": "Lion Spotted Near Mount Datar In Gujarat's Junagadh, Video Goes Viral",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/lion-spotted-near-mount-datar-in-gujarats-junagadh-video-goes-viral-12490550",
-      "publishedAt": "2026-12-20T12:12:27.000Z",
-      "absurdity": 2,
-      "india": true,
-      "confidence": 0.6
     },
     {
       "id": "15pw6q3",
@@ -1030,18 +1043,6 @@
       "publishedAt": "2026-12-20T04:31:00.000Z",
       "absurdity": 0,
       "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "rbvild",
-      "feed": "serious",
-      "headline": "Gold, Silver Rates Today, Dec 20: Check 24K, 22K, 18K City-Wise Gold Prices In India",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-dec-20-check-24k-22k-18k-city-wise-gold-rates-in-india-for-delhi-mumbai-bengaluru-chennai-12488992",
-      "publishedAt": "2026-12-20T02:00:55.000Z",
-      "absurdity": 0,
-      "india": true,
       "confidence": 0.6
     },
     {
@@ -1174,18 +1175,6 @@
       "publishedAt": "2026-12-18T20:27:00.000Z",
       "absurdity": 0,
       "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "f3h706",
-      "feed": "serious",
-      "headline": "KCR hands over BLR Trust cheques to six MBBS students",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/kcr-hands-over-blr-trust-cheques-to-six-mbbs-students/article71839050.ece",
-      "publishedAt": "2026-12-20T17:04:48.000Z",
-      "absurdity": 0,
-      "india": true,
       "confidence": 0.6
     }
   ]
