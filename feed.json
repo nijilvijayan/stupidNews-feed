@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T20:26:36.873Z",
+  "generatedAt": "2026-12-20T21:26:42.876Z",
   "stupid": [
     {
       "id": "117jz37",
@@ -33,7 +33,7 @@
       "summary": "A report says rising demand for AI has had an unusual effect: a Nvidia vice president had to fill out a form to buy a graphics card. The given text offers no further details, so the exact reason and process are not available here.",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/nvidia-vp-buy-graphics-card-for-son-asked-fill-kyc-at-us-store-know-reason-ntc-drmt-dskc-2726827-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T20:15:05.000Z",
+      "publishedAt": "2026-12-20T21:15:03.000Z",
       "absurdity": 3,
       "india": false,
       "emoji": "🖥️"
@@ -318,6 +318,30 @@
   ],
   "serious": [
     {
+      "id": "12qhrxc",
+      "feed": "serious",
+      "headline": "Bank of Maharashtra cyber fraud: Rs 9 crore frozen, Rs 2.5 crore returned",
+      "summary": "In a cyber fraud case involving Bank of Maharashtra, Rs 9 crore has been frozen and Rs 2.5 crore has been returned. The available report gives no further details on how the fraud took place, who was involved or whose money was recovered.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/bank-of-maharashtra-cyber-fraud-rs-9-crore-frozen-ptag-3065557-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-20T20:58:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
+      "id": "5jrtbx",
+      "feed": "serious",
+      "headline": "BJP adopts three resolutions praising PM, targets Congress over 'anarchic politics'",
+      "summary": "The BJP has adopted three resolutions that praise the Prime Minister. The party also targeted the Congress over what it called 'anarchic politics'. The available text does not give details of the resolutions or the occasion on which they were adopted.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/bjp-national-executive-viksit-bharat-trade-deals-womens-reservation-ptag-3065560-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-20T20:52:37.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
       "id": "3zljhc",
       "feed": "serious",
       "headline": "Wildlife scientist warns Mekedatu project could worsen human-elephant conflict",
@@ -366,52 +390,28 @@
       "emoji": "🗳️"
     },
     {
-      "id": "3ii1ma",
+      "id": "ifrf42",
       "feed": "serious",
-      "headline": "Bank of Maharashtra cyber fraud: ₹9 crore frozen, ₹2.5 crore restored",
-      "summary": "In the Bank of Maharashtra cyber fraud, ₹9 crore has been traced and frozen, while ₹2.5 crore has gone back into the original accounts. Police are examining the technical aspects of the cyber intrusion, including its source, with the help of ethical hackers and technical experts.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece",
-      "publishedAt": "2026-12-20T18:46:46.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
-    },
-    {
-      "id": "1fctuo2",
-      "feed": "serious",
-      "headline": "PM draws generational contrast with BJP president Nitin Nabin",
-      "summary": "Prime Minister Narendra Modi drew a generational contrast with BJP president Nitin Nabin, noting that Nabin was born in independent India. No further details are available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/pm-modi-nitin-nabin-generational-shift-bjp-new-era-trade-deals-executive-national-meeting-3065562-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-20T18:34:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🇮🇳"
-    },
-    {
-      "id": "t3dtf9",
-      "feed": "serious",
-      "headline": "Laser lights at weddings endanger pilots near Delhi's IGI Airport",
-      "summary": "Delhi recorded 147 laser-interference incidents in 2025, nearly 30% of those reported across 21 major airports. Laser-lit weddings are putting pilots' vision at risk near IGI Airport. Police say two to three complaints from air traffic control in the past 15-16 months yielded no actionable findings during ground verification.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/laser-lit-weddings-put-pilots-vision-at-risk-near-delhis-igi-airport/article71838435.ece",
-      "publishedAt": "2026-12-20T18:27:54.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "7vpf4n",
-      "feed": "serious",
-      "headline": "Punjab Police bust terror modules, arrest 25 operatives in 50-day crackdown",
-      "summary": "Punjab Police have busted terror modules and arrested 25 operatives in a 50-day crackdown. According to the police chief, an emerging and particularly worrying trend is the use of juveniles by foreign-based handlers to carry out subversive activities.",
+      "headline": "Two Nihangs injured in Punjab clash; police cite monetary dispute, politics heats up",
+      "summary": "Two Nihangs were injured in a violent clash in Punjab, and politics has erupted over an alleged 'drug link'. Police have called it a monetary dispute between relatives and have ruled out any religious angle. Further details of the incident were not provided in the available text.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/punjab-police-bust-terror-modules-arrest-25-operatives-in-50-day-crackdown-12491641#publisher=newsstand",
-      "publishedAt": "2026-12-20T18:19:45.000Z",
+      "url": "https://www.ndtv.com/india-news/2-nihang-sikhs-injured-in-bloody-clash-in-punjabs-sangrur-family-alleges-drug-link-12490793",
+      "publishedAt": "2026-12-20T14:34:08.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚔"
+    },
+    {
+      "id": "16wr3ea",
+      "feed": "serious",
+      "headline": "India summons Pakistani diplomat after Rangers refuse to take intruder's body",
+      "summary": "India has summoned a Pakistani diplomat to lodge a protest. The move followed the Pakistan Rangers' refusal to identify or take custody of the body of an armed Pakistani intruder who was shot dead by the Border Security Force (BSF).",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/india-summons-pak-diplomat-after-islamabad-denies-body-of-armed-intruder-12490147",
+      "publishedAt": "2026-12-20T09:59:48.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛂"
     },
     {
       "id": "hh5bu7",
@@ -426,6 +426,18 @@
       "emoji": "🏢"
     },
     {
+      "id": "1l7ss53",
+      "feed": "serious",
+      "headline": "Latin Patriarch Cardinal Pizzaballa leads pre-Christmas Mass in Gaza",
+      "summary": "Jerusalem's Latin Patriarch, Cardinal Pizzaballa, led the pre-Christmas Mass in Gaza. The service took place amid the ongoing war. The available text does not provide further details about the gathering or those who attended.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "publishedAt": "2026-12-20T20:47:08.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⛪"
+    },
+    {
       "id": "juwv26",
       "feed": "serious",
       "headline": "US Senate passes three bills to tighten chip exports to China",
@@ -436,6 +448,18 @@
       "absurdity": 0,
       "india": false,
       "emoji": "💻"
+    },
+    {
+      "id": "epibv9",
+      "feed": "serious",
+      "headline": "Iran's parliament approves Hamid Bovard as new oil minister",
+      "summary": "Iran's parliament has approved Hamid Bovard as the country's new oil minister. The approval comes amid mounting US sanctions and energy pressures. The available text does not give further details about his background or his plans for the ministry.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "publishedAt": "2026-12-20T20:19:08.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛢️"
     },
     {
       "id": "kof7ua",
@@ -474,18 +498,6 @@
       "emoji": "🚨"
     },
     {
-      "id": "1jlfhbf",
-      "feed": "serious",
-      "headline": "CII says free trade agreements could boost India's exports by $162 billion",
-      "summary": "The Confederation of Indian Industry says free trade agreements can lead to a $162-billion boost in India's exports. To secure benefits from preferential market access, companies must meet rules of origin, non-tariff measures, product standards and technical regulations.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/economy/free-trade-agreements-can-lead-to-162-billion-boost-in-india-exports-says-cii-12489437",
-      "publishedAt": "2026-12-20T06:40:24.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚢"
-    },
-    {
       "id": "d2vyuc",
       "feed": "serious",
       "headline": "Ukraine attacks Crimea bridge with over 200 drones, missiles before holiday truce",
@@ -522,18 +534,6 @@
       "emoji": "🦔"
     },
     {
-      "id": "1k5lun1",
-      "feed": "serious",
-      "headline": "Israeli protests against new Eisenkot government intensify, Ayalon highway blocked",
-      "summary": "Protests in Israel against the new government, referred to as the Eisenkot government, are intensifying. Over 7,000 protesters blocked Tel Aviv's Ayalon highway. The report, from a Jerusalem Daily roundup, gives no further details on the reasons for the protests, any arrests or the response from authorities.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-      "publishedAt": "2026-12-20T18:25:29.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "📢"
-    },
-    {
       "id": "b6j5cj",
       "feed": "serious",
       "headline": "11,625 more acres of Idaho-Washington forest protected from development",
@@ -546,16 +546,16 @@
       "emoji": "🌲"
     },
     {
-      "id": "1hptc7k",
+      "id": "yji3e0",
       "feed": "serious",
-      "headline": "Four arrested, including a minor, over alleged gang-rape of Tamil Nadu woman",
-      "summary": "Four people, including a minor, have been arrested in Tamil Nadu over the alleged gang-rape of a woman at her home. Four men from the same locality allegedly broke into the house, assaulted a visitor and then sexually assaulted the woman.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/tamil-nadu-shocker-4-including-minor-sexually-assault-woman-in-tirunelveli-12488571",
-      "publishedAt": "2026-12-20T04:09:40.000Z",
+      "headline": "Michael Dell says AI is biggest change in computing since the mouse",
+      "summary": "Dell CEO Michael Dell has called AI the 'biggest change since the mouse' in how people use computers. He said AI tools such as OpenAI's Skydive and Claude Quick Write could change the way people interact with their computers. The text gives no further details on the products or on Dell's plans.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/dell-ceo-michael-dell-calls-ai-the-biggest-change-since-the-mouse-in-how-we-use-computers-101797754477160.html",
+      "publishedAt": "2026-12-20T08:57:01.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
+      "india": false,
+      "emoji": "💻"
     }
   ],
   "drop": {
@@ -914,6 +914,30 @@
   },
   "held": [
     {
+      "id": "10lkv2r",
+      "feed": "serious",
+      "headline": "Archaeology student finds 2,000-year-old Roman gold chain on first dig day",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-first-year-archaeology-student-found-a-7-cm-roman-gold-chain-on-her-very-first-day-of-excavation-in-england-the-nearly-2000-year-old-jewellery-was-remarkably-well-preserved/articleshow/136842129.cms",
+      "publishedAt": "2026-12-20T21:00:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.55
+    },
+    {
+      "id": "1cjauh2",
+      "feed": "stupid",
+      "headline": "Marine worms nicknamed penis worms date back about 540 million years, and their genomes show they once doubled all their DNA, an event often linked to big leaps in evolution, yet only 22 species exist today",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/marine-worms-nicknamed-penis-worms-date-back-about-540-million-years-and-their-genomes-show-they-once-doubled-all-their-dna-an-event-often-linked-to-big-leaps-in-evolution-yet-only-22-species-exist-today/articleshow/136891613.cms",
+      "publishedAt": "2026-12-20T20:25:00.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
       "id": "9dg2n7",
       "feed": "serious",
       "headline": "Scientists installed 20 cages on the seabed off California and fed sea urchins",
@@ -947,18 +971,6 @@
       "publishedAt": "2026-12-20T18:25:00.000Z",
       "absurdity": 0,
       "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "1ddv1p1",
-      "feed": "serious",
-      "headline": "Gold, Silver Rates Highlights: Where Are Precious Metals Cheapest Today?",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-december-20-live-updates-check-24k-22k-18k-city-wise-gold-rates-in-mumbai-delhi-ncr-ahmedabad-bengaluru-chennai-kolkata-12489073",
-      "publishedAt": "2026-12-20T17:40:55.000Z",
-      "absurdity": 0,
-      "india": true,
       "confidence": 0.6
     },
     {
@@ -1190,13 +1202,13 @@
       "confidence": 0.5
     },
     {
-      "id": "1t31zb0",
+      "id": "1u9q1m6",
       "feed": "serious",
-      "headline": "A 6,620-foot bridge in Texas was turned to an artificial reef; 7 types of fish already documented around",
+      "headline": "Local New York governments sue Trump over Lake Ontario name change",
       "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/a-6620-foot-bridge-in-texas-deteriorated-into-a-safety-hazard-officials-moved-its-concrete-remains-offshore-to-create-an-artificial-reef-surveys-have-already-documented-seven-types-of-fish-around-the-rubble/articleshow/136819070.cms",
-      "publishedAt": "2026-12-18T20:27:00.000Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "publishedAt": "2026-12-20T20:40:02.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
@@ -1204,7 +1216,7 @@
     {
       "id": "bdk4w0",
       "feed": "serious",
-      "headline": "Watch LIVE: Musk's SpaceX to catch Starship Super Heavy falling from space",
+      "headline": "Elon Musk's SpaceX aborts Starship Super Heavy launch minutes before liftoff",
       "summary": "",
       "source": "India Today",
       "url": "https://www.indiatoday.in/science/story/spacex-starship-flight-16-live-stream-elon-musks-double-catch-bid-24-starlink-v3-satellite-deployment-3065551-2026-12-21?utm_source=rss",
