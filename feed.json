@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T17:58:50.643Z",
+  "generatedAt": "2026-12-20T18:02:04.394Z",
   "stupid": [
     {
       "id": "117jz37",
@@ -45,7 +45,7 @@
       "summary": "A report says rising demand for AI has had an unusual effect: a Nvidia vice president had to fill out a form to buy a graphics card. The given text offers no further details, so the exact reason and process are not available here.",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/nvidia-vp-buy-graphics-card-for-son-asked-fill-kyc-at-us-store-know-reason-ntc-drmt-dskc-2726827-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T17:48:02.000Z",
+      "publishedAt": "2026-12-20T17:57:01.000Z",
       "absurdity": 3,
       "india": false,
       "emoji": "🖥️"
@@ -314,21 +314,21 @@
       "publishedAt": "2026-12-18T13:57:43.000Z",
       "absurdity": 4,
       "india": false
-    },
-    {
-      "id": "3tn4yy",
-      "feed": "stupid",
-      "headline": "Maine library book returned after nearly 20 years, no late fee",
-      "summary": "A public library in Maine has said it will not charge any late fees to a patron who recently returned a book that was nearly 20 years overdue. The library has welcomed the book back, and the long-delayed return has ended without any penalty for the borrower.",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/17/turner-public-library-overdue/9971797529687/",
-      "publishedAt": "2026-12-17T17:59:17.000Z",
-      "absurdity": 3,
-      "india": false,
-      "emoji": "📚"
     }
   ],
   "serious": [
+    {
+      "id": "w8rqgf",
+      "feed": "serious",
+      "headline": "Winter Session begins tomorrow with 7 sittings and 6 Bills",
+      "summary": "The Winter Session of Parliament begins tomorrow, with seven sittings and six Bills listed. The short duration of the session has triggered a row. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/parliament-winter-session-six-bills-seven-sittings-opposition-row-short-duration-bjp-congress-nda-india-bloc-3065552-2026-12-20?utm_source=rss",
+      "publishedAt": "2026-12-20T17:58:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
     {
       "id": "1vsk4zc",
       "feed": "serious",
@@ -336,7 +336,7 @@
       "summary": "Prime Minister Narendra Modi has advised BJP leaders on VIP culture. According to the report's headline, he said that the red beacon light is gone and that hooters and sirens should now be stopped as well. No further details were provided in the text available.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/pm-modi-on-vip-culture-bjp-national-executive-meeting-ntc-acwi-rptc-2726829-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T17:48:02.000Z",
+      "publishedAt": "2026-12-20T17:57:01.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚨"
@@ -348,10 +348,34 @@
       "summary": "DMK leader M.K. Stalin has said his party will never act against the interests of minorities. He also alleged that the TVK-led government has cheated people in the name of 'change'. No further details were given in the available text.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-will-never-act-against-interests-of-minorities-stalin/article71839031.ece",
-      "publishedAt": "2026-12-20T17:42:47.000Z",
+      "publishedAt": "2026-12-20T17:55:44.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🗳️"
+    },
+    {
+      "id": "8k2tao",
+      "feed": "serious",
+      "headline": "Traders renew protest over rise in unauthorised street vending",
+      "summary": "Traders in various municipal areas of the district say a surge in street vendors is hurting their business. Those dealing in textiles, household utensils, home decor items and fruits have complained repeatedly to the authorities. They say enforcement has not been sustained, and the issue has reignited their agitation.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/surge-in-unauthorised-street-vending-puts-licensed-traders-on-warpath/article71837939.ece",
+      "publishedAt": "2026-12-20T17:54:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛒"
+    },
+    {
+      "id": "1isyaci",
+      "feed": "serious",
+      "headline": "Three killed, two critically hurt as car crashes on Dwarka Expressway",
+      "summary": "Three friends were killed and two others critically injured when a speeding car rammed into a roadside grill near Elan Miracle Mall on the Dwarka Expressway in Gurugram. The five men, all residents of Delhi, were returning from a party and heading to Gurugram for parathas. Police have collected the driver's samples to check whether he had been drinking.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/three-friends-killed-two-critically-injured-as-speeding-car-crashes-on-dwarka-expressway-in-gurugram/article71838099.ece",
+      "publishedAt": "2026-12-20T17:49:48.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚗"
     },
     {
       "id": "jtdtbo",
@@ -426,30 +450,6 @@
       "emoji": "🏛️"
     },
     {
-      "id": "13md9zq",
-      "feed": "serious",
-      "headline": "West Bengal mine blast: 35 of 42 bodies brought to surface",
-      "summary": "One more body has been recovered in the West Bengal mine explosion, taking the number brought to the surface to 35 out of 42. The search and rescue operation has faced several challenges, including hazardous gases inside the mine, extensive damage to underground infrastructure, and limited ventilation.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-chinakuri-mine-asansol-blast-live-updates-search-rescue-operation-death-toll-news/article71837352.ece",
-      "publishedAt": "2026-12-20T16:52:36.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "n2ayix",
-      "feed": "serious",
-      "headline": "Thomas Isaac criticises Keralam Higher Education Secretary over remarks on CET",
-      "summary": "Former Keralam Finance Minister Thomas Isaac has criticised Higher Education Secretary B. Ashok over his remarks against the College of Engineering Thiruvananthapuram. Isaac demanded that Ashok withdraw the remarks, or that Higher Education Minister Roji M. John take steps to remove him from the post.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/thomas-isaac-criticises-keralam-higher-education-secretary-over-remarks-on-cet/article71838236.ece",
-      "publishedAt": "2026-12-20T16:49:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎓"
-    },
-    {
       "id": "hh5bu7",
       "feed": "serious",
       "headline": "Cashfree CEO says company is not for sale despite acquisition rumours",
@@ -474,6 +474,18 @@
       "emoji": "🦔"
     },
     {
+      "id": "hay1xr",
+      "feed": "serious",
+      "headline": "Tens of thousands of Hezbollah supporters protest in central Beirut",
+      "summary": "Tens of thousands of Hezbollah supporters staged a mass protest in central Beirut. The demonstration by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T17:57:08.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "📢"
+    },
+    {
       "id": "1xrkmr7",
       "feed": "serious",
       "headline": "Hezbollah holds biggest anti-government rally in Lebanon; two killed in gunfire",
@@ -484,30 +496,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "📢"
-    },
-    {
-      "id": "12ji7tk",
-      "feed": "serious",
-      "headline": "Cuba's UN ambassador says country is ready for dialogue",
-      "summary": "Cuba's ambassador to the United Nations has said the country is ready for dialogue. The remarks come amid growing speculation that Washington is planning a military operation to overthrow the Cuban government. The text does not give further details on the ambassador's statement or any response from the United States.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-      "publishedAt": "2026-12-20T17:46:07.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇨🇺"
-    },
-    {
-      "id": "f4o78a",
-      "feed": "serious",
-      "headline": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-      "summary": "The head of the World Health Organization has called for a ceasefire during a visit to an Ebola-hit district in eastern Democratic Republic of the Congo. The appeal was made during his visit to the affected area. The text provides no further details on the outbreak or the conflict.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-      "publishedAt": "2026-12-20T17:39:17.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🩺"
     },
     {
       "id": "b6j5cj",
