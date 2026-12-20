@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T22:27:01.643Z",
+  "generatedAt": "2026-12-20T23:27:02.268Z",
   "stupid": [
     {
       "id": "117jz37",
@@ -306,6 +306,18 @@
   ],
   "serious": [
     {
+      "id": "1jaxj4t",
+      "feed": "serious",
+      "headline": "West Bengal coal mine blast death toll rises to 50",
+      "summary": "The death toll from the coal mine explosion in West Bengal has risen to 50, a week after the blast. Rescue operations have entered their final phase. Authorities have urged the families of the missing miners to prepare for the worst.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "publishedAt": "2026-12-20T22:28:58.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
       "id": "1jsdygm",
       "feed": "serious",
       "headline": "Woman in Saharanpur arrested for selling drugs while selling garlands",
@@ -414,6 +426,18 @@
       "emoji": "🤝"
     },
     {
+      "id": "l4d1ym",
+      "feed": "serious",
+      "headline": "US Congress puts brake on key Trump appointment",
+      "summary": "The US Congress has put a brake on an important appointment by President Donald Trump, according to the report's title. It adds that the nominee had not given a direct answer to a question related to pregnant women. No further details were provided in the text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/us-senate-donald-trump-nominee-matt-zandi-pregnant-woman-eeoc-ntc-vhrw-dskc-2726891-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-20T23:15:03.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏛️"
+    },
+    {
       "id": "1lpllq0",
       "feed": "serious",
       "headline": "Ukraine says fresh strikes on Crimean Bridge halt rail traffic",
@@ -520,30 +544,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🦔"
-    },
-    {
-      "id": "12v598t",
-      "feed": "serious",
-      "headline": "Kathak dancer Khushboo Panchal dies after her Activa is crushed between two cars",
-      "summary": "Kathak dancer Khushboo Panchal has died after her Activa was caught between two colliding cars while she was travelling. The dancer had earlier appeared on Dance India Dance.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/entertainment/kathak-dancer-and-choreographer-khushboo-panchal-dies-in-ujjain-road-accident-12489414",
-      "publishedAt": "2026-12-20T05:43:19.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "b6j5cj",
-      "feed": "serious",
-      "headline": "11,625 more acres of Idaho-Washington forest protected from development",
-      "summary": "A second phase of conservation along the Idaho-Washington border has added 11,625 acres of working forest to protected lands, taking the total to nearly 34,000 acres. An American paper company sold the development rights but keeps ownership, can continue timber operations and pays property taxes. The agreement keeps public access, and protects aquifers, wildlife corridors and forests managed to lower wildfire risk.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/nature/an-american-paper-company-has-sold-development-rights-on-another-11625-acres-along-the-idaho-washington-border-while-retaining-ownership-bringing-the-area-of-permanently-protected-working-forest-to-nearly-34000-acres/articleshow/136883575.cms",
-      "publishedAt": "2026-12-20T17:31:33.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌲"
     }
   ],
   "drop": {
