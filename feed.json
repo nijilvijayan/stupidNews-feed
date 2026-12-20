@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T21:26:42.876Z",
+  "generatedAt": "2026-12-20T22:27:01.643Z",
   "stupid": [
     {
       "id": "117jz37",
@@ -27,26 +27,14 @@
       "emoji": "🚆"
     },
     {
-      "id": "29xvrl",
+      "id": "conch7",
       "feed": "stupid",
-      "headline": "Nvidia VP had to fill a form to buy a graphics card",
-      "summary": "A report says rising demand for AI has had an unusual effect: a Nvidia vice president had to fill out a form to buy a graphics card. The given text offers no further details, so the exact reason and process are not available here.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/nvidia-vp-buy-graphics-card-for-son-asked-fill-kyc-at-us-store-know-reason-ntc-drmt-dskc-2726827-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T21:15:03.000Z",
-      "absurdity": 3,
-      "india": false,
-      "emoji": "🖥️"
-    },
-    {
-      "id": "ssijm8",
-      "feed": "stupid",
-      "headline": "Indian CA in Switzerland quoted Rs 70,000 to rescue drone from tree",
-      "summary": "An Indian chartered accountant living in Switzerland was reportedly quoted Rs 70,000 to get a drone down from a tree, which has sparked debate online. He used the experience to compare living costs in Switzerland and India, suggesting that travelling abroad can make people appreciate how affordable everyday life is in India.",
+      "headline": "Indian man's Rs 70,000 drone rescue in Switzerland goes viral",
+      "summary": "An Indian man's experience in Switzerland, where rescuing a drone reportedly cost Rs 70,000, has gone viral. He used the episode to compare living costs in Switzerland and India. He suggested that travelling abroad can sometimes make people appreciate how affordable everyday life is in India.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/indian-chartered-accountant-in-switzerland-quoted-rs-70-000-to-rescue-drone-from-tree-sparks-debate-12489675#publisher=newsstand",
+      "url": "https://www.ndtv.com/offbeat/indian-chartered-accountant-in-switzerland-quoted-rs-70-000-to-rescue-drone-from-tree-sparks-debate-12489675",
       "publishedAt": "2026-12-20T07:12:24.000Z",
-      "absurdity": 3,
+      "absurdity": 2,
       "india": true,
       "emoji": "🚁"
     },
@@ -318,25 +306,37 @@
   ],
   "serious": [
     {
-      "id": "12qhrxc",
+      "id": "1jsdygm",
       "feed": "serious",
-      "headline": "Bank of Maharashtra cyber fraud: Rs 9 crore frozen, Rs 2.5 crore returned",
-      "summary": "In a cyber fraud case involving Bank of Maharashtra, Rs 9 crore has been frozen and Rs 2.5 crore has been returned. The available report gives no further details on how the fraud took place, who was involved or whose money was recovered.",
+      "headline": "Woman in Saharanpur arrested for selling drugs while selling garlands",
+      "summary": "A woman in Uttar Pradesh's Saharanpur has been arrested on charges of selling smack on the side. According to the report, she sold garlands during the day. No further details on the arrest, the quantity of drugs or the investigation were provided in the available text.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/bank-of-maharashtra-cyber-fraud-rs-9-crore-frozen-ptag-3065557-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-20T20:58:02.000Z",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/saharanpur-woman-arrested-35-grams-smack-garland-seller-cover-3065579-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-20T22:02:04.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏦"
+      "emoji": "🚔"
     },
     {
-      "id": "5jrtbx",
+      "id": "hlam0q",
       "feed": "serious",
-      "headline": "BJP adopts three resolutions praising PM, targets Congress over 'anarchic politics'",
-      "summary": "The BJP has adopted three resolutions that praise the Prime Minister. The party also targeted the Congress over what it called 'anarchic politics'. The available text does not give details of the resolutions or the occasion on which they were adopted.",
+      "headline": "Apna Dal worker, 55, dies after collapsing at Anupriya Patel's Varanasi rally",
+      "summary": "A 55-year-old Apna Dal worker collapsed and died after a rally addressed by Anupriya Patel in Varanasi. The available text does not give the cause of death, the worker's name or any other details about the incident. Further information was not provided in the report.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/bjp-national-executive-viksit-bharat-trade-deals-womens-reservation-ptag-3065560-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-20T20:52:37.000Z",
+      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/apna-dal-worker-dies-after-suspected-cardiac-arrest-varanasi-rally-3065576-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-20T21:31:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕊️"
+    },
+    {
+      "id": "iaw8cx",
+      "feed": "serious",
+      "headline": "Punjab polls: Akali Dal promises Rs 10 lakh loans for recovering drug addicts",
+      "summary": "Ahead of the Punjab elections, the Akali Dal has promised loans of Rs 10 lakh to help drug addicts start businesses. The available text does not offer details on eligibility, how the scheme would work or how it would be funded.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/elections/assembly/story/punjab-drug-rehabilitation-sad-bjp-rs-10-lakh-business-loans-ptag-3065486-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-20T21:27:53.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🗳️"
@@ -390,28 +390,40 @@
       "emoji": "🗳️"
     },
     {
-      "id": "ifrf42",
+      "id": "3ii1ma",
       "feed": "serious",
-      "headline": "Two Nihangs injured in Punjab clash; police cite monetary dispute, politics heats up",
-      "summary": "Two Nihangs were injured in a violent clash in Punjab, and politics has erupted over an alleged 'drug link'. Police have called it a monetary dispute between relatives and have ruled out any religious angle. Further details of the incident were not provided in the available text.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/2-nihang-sikhs-injured-in-bloody-clash-in-punjabs-sangrur-family-alleges-drug-link-12490793",
-      "publishedAt": "2026-12-20T14:34:08.000Z",
+      "headline": "Bank of Maharashtra cyber fraud: ₹9 crore frozen, ₹2.5 crore restored",
+      "summary": "In the Bank of Maharashtra cyber fraud, ₹9 crore has been traced and frozen, while ₹2.5 crore has gone back into the original accounts. Police are examining the technical aspects of the cyber intrusion, including its source, with the help of ethical hackers and technical experts.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece",
+      "publishedAt": "2026-12-20T18:46:46.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚔"
+      "emoji": "🏦"
     },
     {
-      "id": "16wr3ea",
+      "id": "1sim7dx",
       "feed": "serious",
-      "headline": "India summons Pakistani diplomat after Rangers refuse to take intruder's body",
-      "summary": "India has summoned a Pakistani diplomat to lodge a protest. The move followed the Pakistan Rangers' refusal to identify or take custody of the body of an armed Pakistani intruder who was shot dead by the Border Security Force (BSF).",
+      "headline": "UP seat-sharing talks between Congress and SP stall, leaving decision to Rahul, Akhilesh",
+      "summary": "Seat-sharing talks between the Congress and the Samajwadi Party in Uttar Pradesh have slowed, with the matter now resting between Rahul Gandhi and Akhilesh Yadav. The last formal round was held on November 24. The top leaders have remained diplomatic, even as middle-rung leaders exchange barbs and set deadlines.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/india-summons-pak-diplomat-after-islamabad-denies-body-of-armed-intruder-12490147",
-      "publishedAt": "2026-12-20T09:59:48.000Z",
+      "url": "https://www.ndtv.com/india-news/60-vs-85-its-between-rahul-gandhi-akhilesh-yadav-as-up-seat-talks-crawl-focus-now-on-2024-samajwadi-congress-lok-sabha-formula-12488341",
+      "publishedAt": "2026-12-20T11:20:12.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛂"
+      "emoji": "🤝"
+    },
+    {
+      "id": "1lpllq0",
+      "feed": "serious",
+      "headline": "Ukraine says fresh strikes on Crimean Bridge halt rail traffic",
+      "summary": "Ukraine says fresh strikes on the Crimean Bridge have halted rail traffic. Services across the bridge have been suspended while officials inspect the structure for damage. The available text gives no further details on the extent of any damage or when services might resume.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T22:19:15.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌉"
     },
     {
       "id": "hh5bu7",
@@ -498,30 +510,6 @@
       "emoji": "🚨"
     },
     {
-      "id": "d2vyuc",
-      "feed": "serious",
-      "headline": "Ukraine attacks Crimea bridge with over 200 drones, missiles before holiday truce",
-      "summary": "Ukraine attacked the Crimea bridge with more than 200 drones and missiles ahead of a holiday truce. No further details are available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/ukraine-attacks-crimea-bridge-with-over-200-drones-missiles-ahead-of-holiday-truce-with-russia-3065565-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-20T18:38:38.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌉"
-    },
-    {
-      "id": "19ny0uk",
-      "feed": "serious",
-      "headline": "More than 60 Palestinians arrested in Israeli raids on West Bank",
-      "summary": "More than 60 Palestinians have been arrested in Israeli raids across the occupied West Bank. The arrests coincided with a string of settler attacks across the territory. France has condemned what it called 'acts of terror'. No further details on locations, those detained or the circumstances of the raids were given in the report.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-      "publishedAt": "2026-12-20T18:37:44.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚨"
-    },
-    {
       "id": "19xgjf2",
       "feed": "serious",
       "headline": "Assam forest officials rescue endangered pangolin allegedly offered for sale at ₹50 lakh",
@@ -534,6 +522,18 @@
       "emoji": "🦔"
     },
     {
+      "id": "12v598t",
+      "feed": "serious",
+      "headline": "Kathak dancer Khushboo Panchal dies after her Activa is crushed between two cars",
+      "summary": "Kathak dancer Khushboo Panchal has died after her Activa was caught between two colliding cars while she was travelling. The dancer had earlier appeared on Dance India Dance.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/entertainment/kathak-dancer-and-choreographer-khushboo-panchal-dies-in-ujjain-road-accident-12489414",
+      "publishedAt": "2026-12-20T05:43:19.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
+    },
+    {
       "id": "b6j5cj",
       "feed": "serious",
       "headline": "11,625 more acres of Idaho-Washington forest protected from development",
@@ -544,18 +544,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🌲"
-    },
-    {
-      "id": "yji3e0",
-      "feed": "serious",
-      "headline": "Michael Dell says AI is biggest change in computing since the mouse",
-      "summary": "Dell CEO Michael Dell has called AI the 'biggest change since the mouse' in how people use computers. He said AI tools such as OpenAI's Skydive and Claude Quick Write could change the way people interact with their computers. The text gives no further details on the products or on Dell's plans.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/dell-ceo-michael-dell-calls-ai-the-biggest-change-since-the-mouse-in-how-we-use-computers-101797754477160.html",
-      "publishedAt": "2026-12-20T08:57:01.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💻"
     }
   ],
   "drop": {
@@ -1200,6 +1188,18 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.5
+    },
+    {
+      "id": "phh5d0",
+      "feed": "serious",
+      "headline": "53 rare turtles worth Rs 5.3 lakh rescued from Varanasi railway station",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/varanasi-turtle-seizure-53-protected-reptiles-recovered-ahead-of-pm-modi-visit-3065577-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-20T21:45:12.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
     },
     {
       "id": "1u9q1m6",
