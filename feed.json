@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T19:27:00.738Z",
+  "generatedAt": "2026-12-20T20:13:46.833Z",
   "stupid": [
     {
       "id": "117jz37",
@@ -33,7 +33,7 @@
       "summary": "A report says rising demand for AI has had an unusual effect: a Nvidia vice president had to fill out a form to buy a graphics card. The given text offers no further details, so the exact reason and process are not available here.",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/nvidia-vp-buy-graphics-card-for-son-asked-fill-kyc-at-us-store-know-reason-ntc-drmt-dskc-2726827-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T19:15:03.000Z",
+      "publishedAt": "2026-12-20T20:06:03.000Z",
       "absurdity": 3,
       "india": false,
       "emoji": "🖥️"
@@ -318,16 +318,16 @@
   ],
   "serious": [
     {
-      "id": "1vsk4zc",
+      "id": "3zljhc",
       "feed": "serious",
-      "headline": "PM Modi tells BJP leaders to end VIP culture, including hooters and sirens",
-      "summary": "Prime Minister Narendra Modi has advised BJP leaders on VIP culture. According to the report's headline, he said that the red beacon light is gone and that hooters and sirens should now be stopped as well. No further details were provided in the text available.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/pm-modi-on-vip-culture-bjp-national-executive-meeting-ntc-acwi-rptc-2726829-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T19:15:03.000Z",
+      "headline": "Wildlife scientist warns Mekedatu project could worsen human-elephant conflict",
+      "summary": "Wildlife scientist Dr. Sanjay Gubbi has warned that the proposed Mekedatu Balancing Reservoir Project could escalate human-elephant conflict if built at its present location. In a letter to the Minister, he compared the likely impact to Hassan. His warning follows the National Board for Wildlife granting approval for survey and investigation for the project.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
+      "publishedAt": "2026-12-20T19:22:05.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚨"
+      "emoji": "🐘"
     },
     {
       "id": "1vsp0te",
@@ -426,54 +426,6 @@
       "emoji": "🪷"
     },
     {
-      "id": "15iusd5",
-      "feed": "serious",
-      "headline": "Stalin says courts are running Tamil Nadu, slams CM Vijay's government",
-      "summary": "MK Stalin has criticised the seven-month-old government of Chief Minister Vijay, saying courts are running Tamil Nadu. No further details are available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/mk-stalin-attacks-vijay-tvk-government-over-courts-economy-porur-approvals-3065555-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T18:14:22.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "1v0oz5",
-      "feed": "serious",
-      "headline": "DMK will never act against minorities' interests, says Stalin",
-      "summary": "DMK leader M.K. Stalin has said his party will never act against the interests of minorities. He also alleged that the TVK-led government has cheated people in the name of 'change'. No further details were given in the available text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-will-never-act-against-interests-of-minorities-stalin/article71839031.ece",
-      "publishedAt": "2026-12-20T18:13:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "13md9zq",
-      "feed": "serious",
-      "headline": "West Bengal mine blast: 35 of 42 bodies brought to surface",
-      "summary": "One more body has been recovered in the West Bengal mine explosion, taking the number brought to the surface to 35 out of 42. The search and rescue operation has faced several challenges, including hazardous gases inside the mine, extensive damage to underground infrastructure, and limited ventilation.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-chinakuri-mine-asansol-blast-live-updates-search-rescue-operation-death-toll-news/article71837352.ece",
-      "publishedAt": "2026-12-20T18:11:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "1isyaci",
-      "feed": "serious",
-      "headline": "Three killed, two critically hurt as car crashes on Dwarka Expressway",
-      "summary": "Three friends were killed and two others critically injured when a speeding car rammed into a roadside grill near Elan Miracle Mall on the Dwarka Expressway in Gurugram. The five men, all residents of Delhi, were returning from a party and heading to Gurugram for parathas. Police have collected the driver's samples to check whether he had been drinking.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/three-friends-killed-two-critically-injured-as-speeding-car-crashes-on-dwarka-expressway-in-gurugram/article71838099.ece",
-      "publishedAt": "2026-12-20T18:10:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚗"
-    },
-    {
       "id": "hh5bu7",
       "feed": "serious",
       "headline": "Cashfree CEO says company is not for sale despite acquisition rumours",
@@ -484,6 +436,30 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏢"
+    },
+    {
+      "id": "lbear2",
+      "feed": "serious",
+      "headline": "US Senate bans sexual relationships between senators and staff after scandals",
+      "summary": "The US Senate has banned sexual relationships between senators and their staff following scandals. The available report gives no further details on the rule, such as how it will be enforced or which scandals prompted the move.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/us-news/story/us-senate-bans-sexual-relationships-between-senators-and-staff-after-scandals-3065571-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-20T19:41:20.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "56onhj",
+      "feed": "serious",
+      "headline": "One dead, several wounded in Beirut gunfire after Hezbollah rally",
+      "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters. One person was killed and many others were wounded. No further details were provided in the report about who fired the shots or what led to the violence.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "publishedAt": "2026-12-20T19:32:57.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚨"
     },
     {
       "id": "1jlfhbf",
@@ -556,6 +532,30 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🌲"
+    },
+    {
+      "id": "1hptc7k",
+      "feed": "serious",
+      "headline": "Four arrested, including a minor, over alleged gang-rape of Tamil Nadu woman",
+      "summary": "Four people, including a minor, have been arrested in Tamil Nadu over the alleged gang-rape of a woman at her home. Four men from the same locality allegedly broke into the house, assaulted a visitor and then sexually assaulted the woman.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/tamil-nadu-shocker-4-including-minor-sexually-assault-woman-in-tirunelveli-12488571",
+      "publishedAt": "2026-12-20T04:09:40.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "1975kl2",
+      "feed": "serious",
+      "headline": "Three new IPOs open on December 22; six companies set to list",
+      "summary": "Three new public issues open for subscription this week. Sagar Defence Engineering, Krishna Buildspace and Supreet Chemicals will open their IPOs on December 22, with bidding scheduled to close on December 24. Six other companies are set to list during the week.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/initial-public-offering-ipos-this-week-three-new-issues-to-open-six-set-to-list-check-subscription-status-12486494",
+      "publishedAt": "2026-12-20T02:30:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📈"
     }
   ],
   "drop": {
@@ -914,6 +914,30 @@
   },
   "held": [
     {
+      "id": "9dg2n7",
+      "feed": "serious",
+      "headline": "Scientists installed 20 cages on the seabed off California and fed sea urchins",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/scientists-installed-20-cages-on-the-seabed-off-california-and-fed-sea-urchins-different-amounts-of-detached-and-living-kelp-they-discovered-that-the-animals-switched-to-eating-living-kelp-when-drifting-food-ran-low/articleshow/136882823.cms",
+      "publishedAt": "2026-12-20T19:23:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1a98tba",
+      "feed": "serious",
+      "headline": "Archaeologists found a small perfume bottle at the ancient city of Colossae in Turkey",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/archaeologists-found-a-small-perfume-bottle-at-the-ancient-city-of-colossae-in-turkey-nearly-2000-years-after-it-was-made-advanced-imaging-revealed-greek-writing-invoking-archangels-and-asking-for-protection-suggesting-it-may-have-served-as-an-ancient-protective-talisman/articleshow/136883028.cms",
+      "publishedAt": "2026-12-20T19:20:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.55
+    },
+    {
       "id": "1rb1hll",
       "feed": "serious",
       "headline": "Ancient Bible passages predicting the return of Jesus discovered after nearly 2,000 years",
@@ -1176,6 +1200,42 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
+    },
+    {
+      "id": "bdk4w0",
+      "feed": "serious",
+      "headline": "Watch LIVE: Musk's SpaceX to catch Starship Super Heavy falling from space",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/spacex-starship-flight-16-live-stream-elon-musks-double-catch-bid-24-starlink-v3-satellite-deployment-3065551-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-20T20:00:23.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1q263d4",
+      "feed": "serious",
+      "headline": "AMPRS develops plant-based mosquito-repellent cream",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece",
+      "publishedAt": "2026-12-20T19:55:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.5
+    },
+    {
+      "id": "1m5hou3",
+      "feed": "serious",
+      "headline": "Haryana Congress holds women’s empowerment, leadership training camp",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece",
+      "publishedAt": "2026-12-20T19:45:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     }
   ]
 }
