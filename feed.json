@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T10:12:03.857Z",
+  "generatedAt": "2026-12-20T14:19:44.122Z",
   "stupid": [
+    {
+      "id": "8vuxg3",
+      "feed": "stupid",
+      "headline": "Passenger finds rubber band in meal on Bengaluru-Ernakulam Vande Bharat",
+      "summary": "A woman travelling on the Bengaluru-Ernakulam Vande Bharat Express has shared her experience of finding a rubber band in her meal on board. The passenger's account drew a response from IRCTC, which handles catering on the train. No further details about the complaint or any action taken were given in the available text.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/vande-bharat-passenger-finds-rubber-band-in-food-on-bengaluru-ernakulam-route-irctc-responds-101797759946055.html",
+      "publishedAt": "2026-12-20T11:00:24.000Z",
+      "absurdity": 2,
+      "india": true,
+      "emoji": "🚆"
+    },
     {
       "id": "ssijm8",
       "feed": "stupid",
@@ -12,81 +24,7 @@
       "publishedAt": "2026-12-20T07:12:24.000Z",
       "absurdity": 3,
       "india": true,
-      "image": "https://c.ndtvimg.com/2026-12/r46iorz05_drone-from-tree_625x300_20_December_26.jpeg",
       "emoji": "🚁"
-    },
-    {
-      "id": "4gpg01",
-      "feed": "stupid",
-      "headline": "Users make saas-bahu drama videos using Meta's Muse Video 2",
-      "summary": "Social media users are testing Meta's Muse Video 2 to create AI-generated videos built around prime-time saas-bahu rivalries. The clips feature dramatic zooms and over-the-top reactions, giving the familiar television genre a new life on social media feeds.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/ai-brings-saas-bahu-drama-to-feeds-as-users-test-meta-s-muse-video-2-101797665658912.html",
-      "publishedAt": "2026-12-19T07:45:36.000Z",
-      "absurdity": 2,
-      "india": true,
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/AI_Muse_Video_2_Saas_Bahu_Drama_Viral_1797666253909_ikL8_1797666254117_RtGb_741e5ab8-4ec2-416f-91f3-d156a57162f4_0204.jpg"
-    },
-    {
-      "id": "1eesel3",
-      "feed": "stupid",
-      "headline": "DJ Snake jokes about Indian citizenship after PM Modi uses Magenta Riddim",
-      "summary": "A social media exchange between DJ Snake and Prime Minister Modi has excited fans. The buzz followed PM Modi's use of the song Magenta Riddim in a Brussels post. Fans are celebrating the unexpected connection between the international DJ and India's Prime Minister, and calling the song choice 'next level'.",
-      "source": "India.com",
-      "url": "https://www.india.com/viral/dj-snake-wants-indian-citizenship-after-pm-modi-uses-magenta-riddim-in-brussels-post-fans-call-song-choice-next-level-8554620/",
-      "publishedAt": "2026-12-18T11:34:40.000Z",
-      "absurdity": 2,
-      "india": true,
-      "image": "https://static.india.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-170338.png"
-    },
-    {
-      "id": "1i98gi1",
-      "feed": "stupid",
-      "headline": "Bhiwani hosts six-hour sewing machine contest for women",
-      "summary": "A contest called 'Hunar Dikhaao, Silaai Machine Ghar Le Jaao' was organised by Ritu Talent Hub in Bhiwani, Haryana. It aimed to give women a stage to show their talent and move toward self-reliance, while testing their patience, determination and stamina. It came days after a car contest in Bihar.",
-      "source": "India.com",
-      "url": "https://www.india.com/viral/haryana-hosts-6-hour-sewing-machine-challenge-for-women-days-after-bihar-car-contest-viral-8554611/",
-      "publishedAt": "2026-12-18T11:01:33.000Z",
-      "absurdity": 3,
-      "india": true,
-      "image": "https://static.india.com/wp-content/uploads/2026/12/Haryana-1.jpg"
-    },
-    {
-      "id": "1ireu3e",
-      "feed": "stupid",
-      "headline": "Man arrested for carrying 96 liquor bottles on Vande Bharat",
-      "summary": "The Railway Protection Force arrested a 19-year-old man for allegedly smuggling 96 liquor bottles aboard the Varanasi-Deoghar Vande Bharat Express. The case has drawn attention because alcohol was found on one of India's fastest trains.",
-      "source": "India.com",
-      "url": "https://www.india.com/viral/alcohol-on-vande-bharat-more-than-95-liquor-bottles-found-on-indias-fastest-train-8554593/",
-      "publishedAt": "2026-12-18T10:53:54.000Z",
-      "absurdity": 3,
-      "india": true,
-      "image": "https://static.india.com/wp-content/uploads/2026/12/vande-bharat-2.jpg"
-    },
-    {
-      "id": "1cjcfke",
-      "feed": "stupid",
-      "headline": "Hapur school principal takes up plank challenge with students",
-      "summary": "Varsha Singh Tevatia, principal of a school in Hapur, Uttar Pradesh, posted a video of herself taking the plank challenge with students. She stressed that building a bond with students matters as much as maintaining discipline in the classroom.",
-      "source": "India.com",
-      "url": "https://www.india.com/viral/principal-vs-students-who-wins-the-plank-challenge-up-principal-shows-how-its-done-8554311/",
-      "publishedAt": "2026-12-17T14:00:09.000Z",
-      "absurdity": 2,
-      "india": true,
-      "image": "https://static.india.com/wp-content/uploads/2026/12/Viral-28.jpg"
-    },
-    {
-      "id": "tk8yv6",
-      "feed": "stupid",
-      "headline": "Iran bans sale of GTA 6 over violence and nudity",
-      "summary": "Iran has banned the sale of GTA 6 over violence and nudity. The country's gaming regulator says the game also features \"unconventional relationships\" that it considers unsuitable for children.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T09:37:08.000Z",
-      "absurdity": 3,
-      "india": false,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
-      "emoji": "🎮"
     },
     {
       "id": "7fb50d",
@@ -98,7 +36,6 @@
       "publishedAt": "2026-12-20T09:24:39.000Z",
       "absurdity": 2,
       "india": false,
-      "image": "https://c.ndtvimg.com/2026-12/thvbkwgrt_amazon-home_625x300_20_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
       "emoji": "🏠"
     },
     {
@@ -111,21 +48,7 @@
       "publishedAt": "2026-12-20T09:15:29.000Z",
       "absurdity": 3,
       "india": false,
-      "image": "https://c.ndtvimg.com/2026-12/hgzj9bb4n_offbeat_625x300_20_December_26.jpeg",
       "emoji": "🕷️"
-    },
-    {
-      "id": "nqr6oi",
-      "feed": "stupid",
-      "headline": "Two-storey tiny house with spiral staircase listed on Amazon for $42,000",
-      "summary": "A two-storey tiny house with a spiral staircase and balconies has been listed on Amazon for $42,000. The listing says it comes with modern amenities. It reportedly took just two days to assemble.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/twostorey-tiny-house-with-spiral-staircase-and-balconies-listed-on-amazon-for-42000-101797741448927.html",
-      "publishedAt": "2026-12-20T05:21:08.000Z",
-      "absurdity": 2,
-      "india": false,
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/20/1600x900/logo/brfbgcccdcscxxxccccffccc_1797742807985_elew_1797742813204_dHSL_53091e6b-0fc2-4b5c-9e09-3defb24e0dc4_VRaM.jpg",
-      "emoji": "🏡"
     },
     {
       "id": "hputp7",
@@ -137,7 +60,6 @@
       "publishedAt": "2026-12-20T04:30:00.000Z",
       "absurdity": 2,
       "india": false,
-      "image": "https://static.toiimg.com/photo/msid-136854232,imgsize-151431.cms",
       "emoji": "🦍"
     },
     {
@@ -150,7 +72,6 @@
       "publishedAt": "2026-12-20T03:51:37.000Z",
       "absurdity": 2,
       "india": false,
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/20/1600x900/logo/fbdbfgbf_1797738130755_5y66_1797738136660_Ldls_ae5977b3-8ee2-49ab-bb9d-af9f43971775_HwEg.png",
       "emoji": "🐦"
     },
     {
@@ -163,7 +84,6 @@
       "publishedAt": "2026-12-20T02:37:58.000Z",
       "absurdity": 3,
       "india": false,
-      "image": "https://c.ndtvimg.com/2026-12/fvk9v2u0q_emma-roys_625x300_20_December_26.jpeg",
       "emoji": "🍼"
     },
     {
@@ -176,8 +96,22 @@
       "publishedAt": "2026-12-19T22:30:00.000Z",
       "absurdity": 2,
       "india": false,
-      "image": "https://static.toiimg.com/photo/msid-136755322,imgsize-1875125.cms",
-      "emoji": "🐍"
+      "emoji": "🐍",
+      "crowd": {
+        "avg": 5,
+        "n": 1
+      }
+    },
+    {
+      "id": "4gpg01",
+      "feed": "stupid",
+      "headline": "Users make saas-bahu drama videos using Meta's Muse Video 2",
+      "summary": "Social media users are testing Meta's Muse Video 2 to create AI-generated videos built around prime-time saas-bahu rivalries. The clips feature dramatic zooms and over-the-top reactions, giving the familiar television genre a new life on social media feeds.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/ai-brings-saas-bahu-drama-to-feeds-as-users-test-meta-s-muse-video-2-101797665658912.html",
+      "publishedAt": "2026-12-19T07:45:36.000Z",
+      "absurdity": 2,
+      "india": true
     },
     {
       "id": "d705pz",
@@ -189,7 +123,6 @@
       "publishedAt": "2026-12-19T15:21:52.000Z",
       "absurdity": 3,
       "india": false,
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/kilimanjaro-comedy-header-image_1797693370912_PkL3_1797693378857_IXyh_b49d9d5d-0c20-4f50-9bc2-0629da28539f_ZAhQ.jpg",
       "emoji": "🎤"
     },
     {
@@ -202,7 +135,6 @@
       "publishedAt": "2026-12-19T14:07:29.000Z",
       "absurdity": 3,
       "india": false,
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/Italy-Chile-6_1797689197498_Yu7K_1797689210285_VCsZ_72567f4e-961e-4b93-a903-c2d1cad7ed60_88f2.jpg",
       "emoji": "🛣️"
     },
     {
@@ -214,8 +146,7 @@
       "url": "https://www.hindustantimes.com/trending/hr-firm-ceo-faces-backlash-for-using-party-emoji-to-announce-service-that-helps-companies-fire-employees-101797678156818.html",
       "publishedAt": "2026-12-19T11:22:14.000Z",
       "absurdity": 2,
-      "india": false,
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/bfdbgfbfgb_v_1797679079294_tLlN_1797679079450_EAqy_6c7215b5-23f5-4a15-a3b7-d91d734d90af_0UaF.png"
+      "india": false
     },
     {
       "id": "1jryrxk",
@@ -226,8 +157,7 @@
       "url": "https://www.hindustantimes.com/trending/american-ceo-says-200-000-vp-hire-ghosted-firm-after-taking-macbook-pro-i-never-heard-from-him-again-101797678275226.html",
       "publishedAt": "2026-12-19T11:14:26.000Z",
       "absurdity": 3,
-      "india": false,
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/CEO_LinkedIn_Candidate_Macbook_Pro_Ghosted_1797678498054_mgr0_1797678498237_UWdQ_b2be897c-c097-41bf-96e7-7802aef8d479_jn66.png"
+      "india": false
     },
     {
       "id": "r6w6e9",
@@ -238,8 +168,7 @@
       "url": "https://www.ndtv.com/offbeat/astronauts-float-upside-down-in-santa-hats-as-christmas-vibes-reach-space-see-pics-12486934#publisher=newsstand",
       "publishedAt": "2026-12-19T10:14:37.000Z",
       "absurdity": 2,
-      "india": false,
-      "image": "https://c.ndtvimg.com/2026-12/j15lbl2sk_christmas-in-space_625x300_19_December_26.jpeg"
+      "india": false
     },
     {
       "id": "5iykos",
@@ -250,8 +179,7 @@
       "url": "https://www.ndtv.com/offbeat/just-like-punch-baby-monkey-pablo-clinging-to-plushie-at-mexican-zoo-leaves-internet-emotional-12486416#publisher=newsstand",
       "publishedAt": "2026-12-19T07:30:45.000Z",
       "absurdity": 1,
-      "india": false,
-      "image": "https://c.ndtvimg.com/2026-12/prrwzk35o_as_625x300_19_December_26.jpeg"
+      "india": false
     },
     {
       "id": "190csxv",
@@ -262,20 +190,7 @@
       "url": "https://www.ndtv.com/offbeat/watch-woman-ends-up-in-hospital-after-swallowing-best-friends-engagement-ring-in-a-prank-12485585#publisher=newsstand",
       "publishedAt": "2026-12-19T05:26:17.000Z",
       "absurdity": 3,
-      "india": false,
-      "image": "https://c.ndtvimg.com/2026-12/hzi9it107_as_625x300_19_December_26.jpeg"
-    },
-    {
-      "id": "1wxsdva",
-      "feed": "stupid",
-      "headline": "103-year-old British man's passport trouble as systems read 1923 as 2023",
-      "summary": "A 103-year-old man in Britain is facing passport and travel problems because computer systems have mistaken his birth year, 1923, for 2023. As a result, officials appear to treat him as a three-year-old child, and he has been denied a passport.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/hes-103-but-british-officials-think-hes-3-and-deny-him-a-passport-heres-why-12485599#publisher=newsstand",
-      "publishedAt": "2026-12-19T02:46:57.000Z",
-      "absurdity": 4,
-      "india": false,
-      "image": "https://c.ndtvimg.com/2026-12/u7k3jwx0v_hes-103-but-british-officials-think-hes-3-and-deny-him-a-passport-heres-why_625x300_19_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720"
+      "india": false
     },
     {
       "id": "1h9zd7x",
@@ -286,8 +201,40 @@
       "url": "https://www.hindustantimes.com/trending/all-we-want-for-christmas-is-you-2-suspects-surrender-after-receiving-christmas-cards-from-uk-police-101797645276278.html",
       "publishedAt": "2026-12-19T02:19:26.000Z",
       "absurdity": 3,
-      "india": false,
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/Christmas_Card_UK_Police_Viral_Suspect_1797646483265_h3xQ_1797646483528_tR8L_40c89ca0-141c-4a49-99ca-6ce83fe8e8d6_E7KO.jpg"
+      "india": false
+    },
+    {
+      "id": "1eesel3",
+      "feed": "stupid",
+      "headline": "DJ Snake jokes about Indian citizenship after PM Modi uses Magenta Riddim",
+      "summary": "A social media exchange between DJ Snake and Prime Minister Modi has excited fans. The buzz followed PM Modi's use of the song Magenta Riddim in a Brussels post. Fans are celebrating the unexpected connection between the international DJ and India's Prime Minister, and calling the song choice 'next level'.",
+      "source": "India.com",
+      "url": "https://www.india.com/viral/dj-snake-wants-indian-citizenship-after-pm-modi-uses-magenta-riddim-in-brussels-post-fans-call-song-choice-next-level-8554620/",
+      "publishedAt": "2026-12-18T11:34:40.000Z",
+      "absurdity": 2,
+      "india": true
+    },
+    {
+      "id": "1i98gi1",
+      "feed": "stupid",
+      "headline": "Bhiwani hosts six-hour sewing machine contest for women",
+      "summary": "A contest called 'Hunar Dikhaao, Silaai Machine Ghar Le Jaao' was organised by Ritu Talent Hub in Bhiwani, Haryana. It aimed to give women a stage to show their talent and move toward self-reliance, while testing their patience, determination and stamina. It came days after a car contest in Bihar.",
+      "source": "India.com",
+      "url": "https://www.india.com/viral/haryana-hosts-6-hour-sewing-machine-challenge-for-women-days-after-bihar-car-contest-viral-8554611/",
+      "publishedAt": "2026-12-18T11:01:33.000Z",
+      "absurdity": 3,
+      "india": true
+    },
+    {
+      "id": "1ireu3e",
+      "feed": "stupid",
+      "headline": "Man arrested for carrying 96 liquor bottles on Vande Bharat",
+      "summary": "The Railway Protection Force arrested a 19-year-old man for allegedly smuggling 96 liquor bottles aboard the Varanasi-Deoghar Vande Bharat Express. The case has drawn attention because alcohol was found on one of India's fastest trains.",
+      "source": "India.com",
+      "url": "https://www.india.com/viral/alcohol-on-vande-bharat-more-than-95-liquor-bottles-found-on-indias-fastest-train-8554593/",
+      "publishedAt": "2026-12-18T10:53:54.000Z",
+      "absurdity": 3,
+      "india": true
     },
     {
       "id": "owkbjc",
@@ -298,8 +245,7 @@
       "url": "https://www.upi.com/Odd_News/2026/12/18/chicago-midway-airport-mysterious-object/1901797613937/",
       "publishedAt": "2026-12-18T17:16:01.000Z",
       "absurdity": 3,
-      "india": false,
-      "image": "https://cdnph.upi.com/ph/st/th/1901797613937/2026/upi/85771c104d7c6e9039a87f0cc183b302/v1.5/Pilots-spot-mysterious-large-object-in-the-sky-over-Chicago.jpg"
+      "india": false
     },
     {
       "id": "sfdulh",
@@ -310,8 +256,7 @@
       "url": "https://www.upi.com/Odd_News/2026/12/18/lotto-ohio-lottery-christmas-shopping/7911797613398/",
       "publishedAt": "2026-12-18T17:04:45.000Z",
       "absurdity": 2,
-      "india": false,
-      "image": "https://cdnph.upi.com/ph/st/th/7911797613398/2026/upi/6c1790ea3fd8de7d2e59ee98604c164e/v1.5/Woman-wins-100000-lottery-prize-while-Christmas-shopping.jpg"
+      "india": false
     },
     {
       "id": "3391as",
@@ -322,8 +267,7 @@
       "url": "https://www.hindustantimes.com/trending/us-library-gets-overdue-book-back-after-nearly-20-years-charges-no-late-fee-101797608086004.html",
       "publishedAt": "2026-12-18T16:31:21.000Z",
       "absurdity": 3,
-      "india": false,
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/Vintage_Library_Book_Stack_1797608428374_vCpC_1797608459137_fSr9_23a13c2d-1ab5-4644-a6b0-c5b8cabb6e77_yGMQ.png"
+      "india": false
     },
     {
       "id": "166tm3b",
@@ -334,8 +278,7 @@
       "url": "https://www.upi.com/Odd_News/2026/12/18/taiwan-paochien-hospital-gallstone-pyramid-christmas-tree/2961797609032/",
       "publishedAt": "2026-12-18T15:56:46.000Z",
       "absurdity": 4,
-      "india": false,
-      "image": "https://cdnph.upi.com/ph/st/th/2961797609032/2026/i/17976093647986/v1.5/Gallstone-Christmas-tree-draws-attention-at-Taiwan-hospital.jpg"
+      "india": false
     },
     {
       "id": "1o6v4u8",
@@ -346,8 +289,7 @@
       "url": "https://www.upi.com/Odd_News/2026/12/18/red-fox-captured-manhattan/9351797604037/",
       "publishedAt": "2026-12-18T14:31:36.000Z",
       "absurdity": 3,
-      "india": false,
-      "image": "https://cdnph.upi.com/ph/st/th/9351797604037/2026/i/17976042728538/v1.5/Red-fox-making-rare-Manhattan-visit-captured-by-police.jpg"
+      "india": false
     },
     {
       "id": "47v1i5",
@@ -358,8 +300,7 @@
       "url": "https://www.upi.com/Odd_News/2026/12/18/thailand-two-escaped-capybaras-one-still-missing/9241797602675/",
       "publishedAt": "2026-12-18T14:08:23.000Z",
       "absurdity": 3,
-      "india": false,
-      "image": "https://cdnph.upi.com/ph/st/th/9241797602675/2026/i/17976028666022/v1.5/One-escaped-capybara-found-one-still-missing-in-Thailand.jpg"
+      "india": false
     },
     {
       "id": "5fe8i7",
@@ -370,153 +311,246 @@
       "url": "https://www.upi.com/Odd_News/2026/12/18/sea-lion-california-brentwood/3011797601914/",
       "publishedAt": "2026-12-18T13:57:43.000Z",
       "absurdity": 4,
-      "india": false,
-      "image": "https://cdnph.upi.com/ph/st/th/3011797601914/2026/i/17976022033271/v1.5/Sea-lion-hits-California-highway-lounges-on-outdoor-couch.jpg"
+      "india": false
+    },
+    {
+      "id": "1a5fv2e",
+      "feed": "stupid",
+      "headline": "Loose horse leads Texas police on early morning chase",
+      "summary": "Police in Texas responded to an early morning call about an escaped horse. The animal had found its way into an intersection. The incident was captured in a video and led officers on a chase.",
+      "source": "UPI",
+      "url": "https://www.upi.com/Odd_News/2026/12/17/plano-texas-loose-horse/1921797529118/",
+      "publishedAt": "2026-12-17T17:42:10.000Z",
+      "absurdity": 3,
+      "india": false
+    },
+    {
+      "id": "ug3p4u",
+      "feed": "stupid",
+      "headline": "New Jersey man's Pez dispenser collection grows to 7,009 pieces",
+      "summary": "A man in New Jersey who holds the world's largest collection of Pez candy dispensers has expanded it further. His collection now stands at 7,009 pieces.",
+      "source": "UPI",
+      "url": "https://www.upi.com/Odd_News/2026/12/17/guinness-world-records-pez-dispensers/2921797522161/",
+      "publishedAt": "2026-12-17T15:45:54.000Z",
+      "absurdity": 3,
+      "india": false
+    },
+    {
+      "id": "1fm64x6",
+      "feed": "stupid",
+      "headline": "Police in Massachusetts town try to wrangle loose bull",
+      "summary": "Police in a Massachusetts town tried to catch a bull that had got loose, creating an impromptu rodeo. The attempt did not go smoothly. Officers reportedly learned that watching five seasons of 'Yellowstone' does not make you a cowboy.",
+      "source": "UPI",
+      "url": "https://www.upi.com/Odd_News/2026/12/17/loose-bull-rochester-massachusetts/1081797519480/",
+      "publishedAt": "2026-12-17T15:05:55.000Z",
+      "absurdity": 3,
+      "india": false
     }
   ],
   "serious": [
     {
-      "id": "1nj3v3n",
+      "id": "19kc2u",
       "feed": "serious",
-      "headline": "Can working women also get CM Kamal Yojana benefit? Details on ₹20,000",
-      "summary": "A report asks whether working women can also benefit from the CM Kamal Yojana, and who would receive ₹20,000 under it. The available text gives no further details on eligibility or the scheme.",
+      "headline": "One dead after chawl wall collapses in Thane",
+      "summary": "A wall of a chawl collapsed in Thane, killing one person. No further details about the incident, such as the time, the cause or the number of people injured, were available in the given text.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/information/story/cm-kamal-yojana-private-government-job-women-eligibility-20000-rttw-dskc-2726577-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T10:06:02.000Z",
+      "url": "https://www.aajtak.in/india/maharashtra/story/maharashtra-thane-dilapidated-chawl-wall-collapses-dead-injured-ntc-drmt-dskc-2726743-2026-12-20?utm_source=rss",
+      "publishedAt": "2026-12-20T14:15:04.000Z",
       "absurdity": 0,
       "india": true,
-      "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b27a084aea2a-20-000-203147474-16x9.jpg",
-      "emoji": "👩"
+      "emoji": "🏚️"
     },
     {
-      "id": "19gg59f",
+      "id": "p4mjv3",
       "feed": "serious",
-      "headline": "Nearly 200 Private Members' Bills pending in Lok Sabha",
-      "summary": "Nearly 200 Private Members' Bills are pending in the Lok Sabha. A Lok Sabha bulletin issued on December 18 says these bills have been introduced since 2024 and remain pending in the House. The 18th Lok Sabha was constituted in June 2024.",
+      "headline": "Ganja trafficking continues in three Rayalaseema districts despite police crackdown",
+      "summary": "Chittoor, Annamayya and Sri Sathya Sai districts together account for seizures of nearly 774 kg of ganja, 69 NDPS cases and 297 arrests in 2026. Police have intensified checks at railway stations, bus stands and other vulnerable locations. They have also deployed sniffer dogs and drug-detection kits to curb the trafficking.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/nearly-200-private-members-bills-pending-in-lok-sabha/article71837790.ece",
-      "publishedAt": "2026-12-20T10:00:45.000Z",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/ganja-trafficking-persists-in-three-rayalaseema-districts-despite-crackdown/article71838034.ece",
+      "publishedAt": "2026-12-20T14:12:59.000Z",
       "absurdity": 0,
       "india": true,
-      "image": "https://th-i.thgim.com/public/incoming/kpln23/article71837807.ece/alternates/LANDSCAPE_1200/03_Parliament.jpg",
-      "emoji": "🏛️"
+      "emoji": "🚔"
     },
     {
-      "id": "13md9zq",
+      "id": "pgped",
       "feed": "serious",
-      "headline": "West Bengal mine blast: 35 of 42 bodies brought to surface",
-      "summary": "One more body has been recovered in the West Bengal mine explosion, taking the number brought to the surface to 35 out of 42. The search and rescue operation has faced several challenges, including hazardous gases inside the mine, extensive damage to underground infrastructure, and limited ventilation.",
+      "headline": "Kharge announces five guarantees for Punjab polls, including ₹2,100 monthly for women",
+      "summary": "Congress president Mallikarjun Kharge announced five guarantees for the Punjab elections. They include ₹2,100 a month for women of the general category and ₹3,100 for Scheduled Caste women, and ₹2,500 monthly for the elderly, widows and the disabled. Also promised are a legal right to 125 days of work a year, 400 units of free power a month, and self-employment for youth.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-chinakuri-mine-asansol-blast-live-updates-search-rescue-operation-death-toll-news/article71837352.ece",
-      "publishedAt": "2026-12-20T09:57:29.000Z",
+      "url": "https://www.thehindu.com/news/national/punjab/400-units-of-free-power-up-to-3100-for-women-among-congresss-five-poll-guarantees-in-punjab/article71837845.ece",
+      "publishedAt": "2026-12-20T14:07:51.000Z",
       "absurdity": 0,
       "india": true,
-      "image": "https://th-i.thgim.com/public/incoming/eja7u1/article71837351.ece/alternates/LANDSCAPE_1200/2026-12-19T201620Z_1194178827_RC2ZAPA303DC_RTRMADP_3_INDIA-BLAST-MINE.JPG",
-      "emoji": "🚨"
-    },
-    {
-      "id": "zs6lyi",
-      "feed": "serious",
-      "headline": "Thousands of Sabarimala pilgrims stranded in traffic gridlock; government faces criticism",
-      "summary": "The government faces criticism as thousands of Sabarimala pilgrims were stranded in a traffic gridlock. The Travancore Devaswom Board has sought help from media channels and influencers to persuade pilgrims not to head to Sabarimala without reservations or assured booking. Spot booking was closed on December 26 and 27 for the conclusion of the Mandala pooja.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/tdb-scrambles-to-clear-massive-traffic-jams-and-queues-at-sabarimala/article71837522.ece",
-      "publishedAt": "2026-12-20T09:57:25.000Z",
-      "absurdity": 0,
-      "india": true,
-      "image": "https://th-i.thgim.com/public/incoming/sywh4s/article71837581.ece/alternates/LANDSCAPE_1200/Heavy-pilgrim-rGBAGUVR2D.4.jpg.jpg",
-      "emoji": "🚦"
-    },
-    {
-      "id": "1o7mq1j",
-      "feed": "serious",
-      "headline": "India summons Pakistani diplomat after Rangers refuse to take intruder's body",
-      "summary": "India lodged a diplomatic protest after the Pakistan Rangers refused to identify or take custody of the body of an armed Pakistani intruder. The intruder was shot dead by the Border Security Force (BSF). The summons followed the Rangers' refusal in the matter.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/india-summons-pak-diplomat-after-islamabad-denies-body-of-armed-intruder-12490147#publisher=newsstand",
-      "publishedAt": "2026-12-20T09:54:15.000Z",
-      "absurdity": 0,
-      "india": true,
-      "image": "https://c.ndtvimg.com/2026-11/kofn06d_bsf_625x300_23_November_26.jpg",
-      "emoji": "🇮🇳"
-    },
-    {
-      "id": "17jaxeh",
-      "feed": "serious",
-      "headline": "MEA summons Pakistani diplomat over infiltration incident in Punjab sector",
-      "summary": "The Ministry of External Affairs summoned a Pakistani diplomat over an infiltration incident along the frontier in the Punjab sector. The MEA warned the diplomat that definitive measures will be taken to prevent such incidents from happening again.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/ministry-of-external-affairs-india-summons-pakistan-diplomat-cross-border-infiltration-ferozepur-border-security/article71837751.ece",
-      "publishedAt": "2026-12-20T09:53:53.000Z",
-      "absurdity": 0,
-      "india": true,
-      "image": "https://th-i.thgim.com/public/news/national/6qs13e/article70702517.ece/alternates/LANDSCAPE_1200/iStock-1394947049.jpg",
-      "emoji": "🛂"
-    },
-    {
-      "id": "936f93",
-      "feed": "serious",
-      "headline": "Coach of Mangaluru Junction-CSMT Express derails on Konkan Railway; no casualties",
-      "summary": "A coach of the Mangaluru Junction-CSMT Express derailed on the Konkan Railway route, and no casualties were reported. Porters helped around 300 passengers board the Madgaon Junction-Lokmanya Tilak Terminus Express (11100). They seated passengers in vacant seats and transferred their luggage.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/coach-of-mangaluru-junction-csmt-express-derails-on-konkan-railway-route-no-casualties/article71837733.ece",
-      "publishedAt": "2026-12-20T09:52:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "image": "https://www.thehindu.com/theme/images/og-image.png",
-      "emoji": "🚆"
-    },
-    {
-      "id": "1s4yu3r",
-      "feed": "serious",
-      "headline": "FIR seeks probe into Sonia Gandhi's inclusion in 1980 electoral rolls",
-      "summary": "An FIR at Tughlak Road seeks a probe into Sonia Gandhi's inclusion in the 1980 electoral rolls. The complaint points out that this was three years before she became an Indian citizen. The matter has become a controversy over her voter list entry.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/sonia-gandhi-electoral-list-row-controversy-explained-fraudulent-inclusion-delhi-court-fir-police-complaint/article71837705.ece",
-      "publishedAt": "2026-12-20T09:47:22.000Z",
-      "absurdity": 0,
-      "india": true,
-      "image": "https://th-i.thgim.com/public/incoming/ihz412/article71837694.ece/alternates/LANDSCAPE_1200/19_KHARGE_FLAG_HOISTING_28_12_DELHI.jpg",
       "emoji": "🗳️"
     },
     {
-      "id": "ekm795",
+      "id": "1hhapus",
       "feed": "serious",
-      "headline": "Delhi civic body plans Rs 5.09-crore audit of waste services across 250 wards",
-      "summary": "The Delhi civic body plans a Rs 5.09-crore audit of waste services across 250 wards of the city.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-civic-body-plans-rs-509-crore-audit-of-waste-services-across-250-wards-3065149-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T09:41:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/delhi-municipal-corporation-waste-management-at-site-204050149-16x9_0.jpg?VersionId=6S6aGf_VLt3cT0nh.PQLATuaOIUxUg2I",
-      "emoji": "🗑️"
-    },
-    {
-      "id": "byg2s",
-      "feed": "serious",
-      "headline": "Kerala police travel 3,500 km to crack gold heist case in J&K",
-      "summary": "Three men armed with a gun and knives looted a jewellery showroom in Peringottukurissi, Kerala, on November 27. Kerala police later travelled around 3,500 km and made a three-hour trek in Jammu and Kashmir as part of the investigation that cracked the heist.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/kerala-to-snow-covered-kashmir-how-cops-cracked-a-daring-palakkad-jewellery-heist-in-peringottukurissi-12490001#publisher=newsstand",
-      "publishedAt": "2026-12-20T09:38:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "image": "https://c.ndtvimg.com/2026-12/6jtfniue0_kerala-gold-heist_625x300_20_December_26.jpeg",
-      "emoji": "👮"
-    },
-    {
-      "id": "gh4x7p",
-      "feed": "serious",
-      "headline": "Environmental groups seek social monitoring of Kerala river sand mining plan",
-      "summary": "Environmental organisations have demanded social monitoring of the plan for sand mining in Kerala's rivers. Mr. Rajan said the quantity of sand extracted from rivers in Keralam should be subjected to social monitoring, and an effective oversight mechanism should be put in place.",
+      "headline": "Doctors explain symptoms, diagnosis and management of thyroid disorders",
+      "summary": "Doctors have discussed thyroid disorders, noting that such conditions can affect several aspects of health, including metabolism, menstrual health and fertility. They stressed the importance of timely evaluation and appropriate treatment for people showing symptoms.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/environmental-organisations-demand-social-monitoring-for-kerala-river-sand-mining-plan/article71837695.ece",
-      "publishedAt": "2026-12-20T09:30:27.000Z",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/doctors-discuss-symptoms-diagnosis-and-management-of-thyroid-disorders/article71837772.ece",
+      "publishedAt": "2026-12-20T14:07:21.000Z",
       "absurdity": 0,
       "india": true,
-      "image": "https://th-i.thgim.com/public/incoming/t5q3sk/article71837778.ece/alternates/LANDSCAPE_1200/Bharathapuzha_1.JPG",
-      "emoji": "🏞️"
+      "emoji": "🩺"
+    },
+    {
+      "id": "18cdq4k",
+      "feed": "serious",
+      "headline": "Hridayaragam project to bring preventive healthcare to people's doorsteps",
+      "summary": "Chief Minister V.D. Satheesan will inaugurate Hridayaragam, a project aimed at taking preventive healthcare to people's doorsteps. At the launch, he will also distribute Hridayaragam unique health identifier (UHID) cards.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/hridayaragam-to-take-preventive-healthcare-to-peoples-doorsteps/article71838276.ece",
+      "publishedAt": "2026-12-20T14:05:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏥"
+    },
+    {
+      "id": "nnp0lv",
+      "feed": "serious",
+      "headline": "One arrested for sexual assault of school student inside car",
+      "summary": "A school student was sexually assaulted inside a car, and one person has been arrested in connection with the case. No further details were available in the given text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/school-student-sexually-assaulted-inside-car-one-arrested/article71838229.ece",
+      "publishedAt": "2026-12-20T14:03:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "sk7oy0",
+      "feed": "serious",
+      "headline": "Two Kanniyakumari endemic fish species assessed 'Vulnerable'; captive breeding offers hope",
+      "summary": "Two fish species endemic to Kanniyakumari district have been assessed as 'Vulnerable'. Captive breeding by Dr. M.G.R. Fisheries College and Research Institute offers hope for one of them, Rohan's barb. The technology can help entrepreneurs and fish breeders take up mass production of the endangered and valuable native species for conservation and propagation.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/two-species-of-fish-endemic-to-kanniyakumari-district-have-been-assessed-vulnerable/article71838093.ece",
+      "publishedAt": "2026-12-20T14:01:43.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🐟"
+    },
+    {
+      "id": "1odr2bz",
+      "feed": "serious",
+      "headline": "Residents say highways on Chennai's outskirts need street lighting",
+      "summary": "Residents on Chennai's outskirts say highway roads need lighting. Several roads have been widened in recent years but remain unlit. According to residents, this poses a threat to motorists, cattle and pedestrians.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/highway-roads-on-chennais-outskirts-need-lighting-say-residents/article71836078.ece",
+      "publishedAt": "2026-12-20T14:00:29.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💡"
+    },
+    {
+      "id": "ez2s18",
+      "feed": "serious",
+      "headline": "Collector suspends Midthur Tahsildar over land mutation irregularities",
+      "summary": "Collector Rajakumari has suspended the Midthur Tahsildar over land mutation irregularities. An official press release said the suspension is part of disciplinary proceedings and will remain in effect until further inquiry is completed. Midthur had been ranked the worst-performing mandal in Andhra Pradesh in the 'Public Perception Assessment' of revenue services.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-collector-suspends-midthur-tahsildar-over-land-mutation-irregularities/article71837492.ece",
+      "publishedAt": "2026-12-20T13:58:41.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📄"
+    },
+    {
+      "id": "omi2vg",
+      "feed": "serious",
+      "headline": "Thousands pass through Vaikunta Dwaram at Tirumala on Vaikunta Ekadasi",
+      "summary": "Thousands of devotees passed through the Vaikunta Dwaram at Tirumala on Vaikunta Ekadasi. The Tirumala Tirupati Devasthanams (TTD) aims to complete darshan within three to four hours for devotees who report in their allotted slots, according to its Executive Officer.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/thousands-of-devotees-pass-through-vaikunta-dwaram-at-tirumala-on-vaikunta-ekadasi/article71837791.ece",
+      "publishedAt": "2026-12-20T13:58:25.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛕"
+    },
+    {
+      "id": "3v9ssn",
+      "feed": "serious",
+      "headline": "Chennai ranks third among metros for road accident deaths; Delhi tops list",
+      "summary": "A report from the Ministry of Road Transport and Highways says Chennai recorded 503 road accident deaths in 2025. The figure is a small reduction from the previous year but still places the city third among Indian metros on the list of road accident statistics. Delhi holds the top slot, with Bengaluru just behind it.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/chennai-records-third-highest-number-of-road-accidents-in-india/article71835499.ece",
+      "publishedAt": "2026-12-20T13:58:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚦"
+    },
+    {
+      "id": "n2ayix",
+      "feed": "serious",
+      "headline": "Thomas Isaac criticises Keralam Higher Education Secretary over remarks on CET",
+      "summary": "Former Keralam Finance Minister Thomas Isaac has criticised Higher Education Secretary B. Ashok over his remarks against the College of Engineering Thiruvananthapuram. Isaac demanded that Ashok withdraw the remarks, or that Higher Education Minister Roji M. John take steps to remove him from the post.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/thomas-isaac-criticises-keralam-higher-education-secretary-over-remarks-on-cet/article71838236.ece",
+      "publishedAt": "2026-12-20T13:56:29.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎓"
+    },
+    {
+      "id": "1jo8bmi",
+      "feed": "serious",
+      "headline": "Traffic diversions in Mysuru for Railway Under Bridge construction",
+      "summary": "Traffic diversions have been put in place in Mysuru for the construction of Railway Under Bridges. The diversions will remain in force till December 31.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/traffic-diversion-for-construction-of-railway-under-bridges-in-mysuru/article71837999.ece",
+      "publishedAt": "2026-12-20T13:56:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚧"
+    },
+    {
+      "id": "1vd03eo",
+      "feed": "serious",
+      "headline": "Why 14,000 Indian tech workers returned home in 2026, amid H-1B concerns",
+      "summary": "The report asks whether US President Donald Trump's policies are ending the H-1B dream, and why around 14,000 Indian tech professionals returned home in 2026. The text provided gives no further details on the reasons or the figures.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/indians-abroad/story/h1b-visa-uncertainty-us-tech-layoffs-14000-indian-tech-professionals-returned-home-from-us-in-2026-3065444-2026-12-20?utm_source=rss",
+      "publishedAt": "2026-12-20T13:55:50.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "1ie9lsy",
+      "feed": "serious",
+      "headline": "NC raises concerns over L-G nominations to J&K Assembly at all-party meet",
+      "summary": "A National Conference Rajya Sabha MP told an all-party meet in Delhi that the Lieutenant Governor's nominations to the J&K Assembly set a \"disturbing precedent\". He said an elected government is sidelined while unelected authority assumes greater influence over the functioning and composition of a democratic institution.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/nc-raises-concerns-over-l-g-nominations-to-jk-assembly-during-all-party-meet-in-delhi/article71838028.ece",
+      "publishedAt": "2026-12-20T13:54:39.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "r03oz2",
+      "feed": "serious",
+      "headline": "Telangana completes 6,630 km of rural roads under employment guarantee schemes",
+      "summary": "Telangana has completed 6,630 km of rural roads under employment guarantee schemes in three years. A sum of ₹2,984.44 crore was spent on 1.21 lakh road connectivity works. Water conservation and irrigation account for 38% of the total expenditure on rural development works.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-completes-6630-km-of-rural-roads-under-employment-guarantee-schemes-in-three-years/article71838170.ece",
+      "publishedAt": "2026-12-20T13:51:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛣️"
+    },
+    {
+      "id": "1bk31b1",
+      "feed": "serious",
+      "headline": "Uttar Pradesh's rush for ₹10,000 scheme brings OTP waits and Aadhaar queues",
+      "summary": "Uttar Pradesh's rush for a ₹10,000 scheme has meant midnight OTPs, Aadhaar queues and household tiffs. Booth Level Officers remark that earlier they searched for voters, and now voters chase them. BJP grassroots leaders see the scheme as a tool for voter outreach, and wish it had come a day sooner.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/inside-ups-rush-for-10000-midnight-otps-aadhaar-queues-and-household-tiffs/article71838049.ece",
+      "publishedAt": "2026-12-20T13:51:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📱"
     },
     {
       "id": "hh5bu7",
@@ -528,34 +562,19 @@
       "publishedAt": "2026-12-20T09:22:52.000Z",
       "absurdity": 0,
       "india": true,
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/20/1600x900/logo/Screenshot_2026-12-20_144639_1797758224045_7b0v_1797758233051_Uebq_0b17b194-18a4-4701-8530-f6b16e15e728_gj1l.png",
       "emoji": "🏢"
     },
     {
-      "id": "9t1zdg",
+      "id": "l6xf96",
       "feed": "serious",
-      "headline": "Falling start-up valuations put venture capital funds under cash test in 2027",
-      "summary": "Start-up valuations are falling, and venture capital funds face a cash test in 2027. Earlier this month, the US Federal Reserve raised interest rates by 25 basis points to 4.00-4.25%. It was the second rate hike this year.",
+      "headline": "Man arrested for smashing CCTV after Asansol mine blast; 35 bodies recovered",
+      "summary": "A man has been arrested for smashing CCTV after the Asansol mine blast, in which 35 bodies have been recovered. The arrest came a day after three other accused, including a key director of the operating firm, surrendered before an Asansol court. Another director is on the run.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/start-up-valuations-are-falling-indias-venture-capital-funds-face-cash-test-in-2027-12487902",
-      "publishedAt": "2026-12-20T08:28:56.000Z",
+      "url": "https://www.ndtv.com/india-news/man-arrested-for-smashing-cctv-after-asansol-mine-blast-35-bodies-recovered-12489340",
+      "publishedAt": "2026-12-20T06:37:32.000Z",
       "absurdity": 0,
       "india": true,
-      "image": "https://i.ndtvimg.com/i/2016-08/start-up-650-400_650x400_41470560407.jpg",
-      "emoji": "📉"
-    },
-    {
-      "id": "1jlfhbf",
-      "feed": "serious",
-      "headline": "CII says free trade agreements could boost India's exports by $162 billion",
-      "summary": "The Confederation of Indian Industry says free trade agreements can lead to a $162-billion boost in India's exports. To secure benefits from preferential market access, companies must meet rules of origin, non-tariff measures, product standards and technical regulations.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/economy/free-trade-agreements-can-lead-to-162-billion-boost-in-india-exports-says-cii-12489437",
-      "publishedAt": "2026-12-20T06:40:24.000Z",
-      "absurdity": 0,
-      "india": true,
-      "image": "https://c.ndtvimg.com/2026-12/790mghyuq_indias-exports_625x300_20_December_26.png",
-      "emoji": "🚢"
+      "emoji": "⚠️"
     },
     {
       "id": "19xgjf2",
@@ -567,75 +586,376 @@
       "publishedAt": "2026-12-20T06:30:02.000Z",
       "absurdity": 0,
       "india": true,
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/20/1600x900/logo/Screenshot_2026-12-20_115439_1797747899274_mkxM_1797747909548_CpJJ_c797c2aa-5878-46df-b12d-81b5b4b5cd18_WzyC.png",
       "emoji": "🦔"
-    },
-    {
-      "id": "12v598t",
-      "feed": "serious",
-      "headline": "Kathak dancer Khushboo Panchal dies after her Activa is crushed between two cars",
-      "summary": "Kathak dancer Khushboo Panchal has died after her Activa was caught between two colliding cars while she was travelling. The dancer had earlier appeared on Dance India Dance.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/entertainment/kathak-dancer-and-choreographer-khushboo-panchal-dies-in-ujjain-road-accident-12489414",
-      "publishedAt": "2026-12-20T05:43:19.000Z",
-      "absurdity": 0,
-      "india": true,
-      "image": "https://c.ndtvimg.com/2026-12/5q9yojb4y_dancer_625x300_20_December_26.png",
-      "emoji": "🕯️"
-    },
-    {
-      "id": "fj8se8",
-      "feed": "serious",
-      "headline": "Man kills wife in Bengaluru by strangling her and slitting her throat",
-      "summary": "A man named Jiten, who belonged to Assam, has killed his wife in Bengaluru. He strangled her with a scarf, or veil, and then slit her throat with a knife, killing her.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/man-kills-wife-in-bengaluru-chokes-her-with-veil-before-slitting-her-throat-12488470",
-      "publishedAt": "2026-12-19T18:16:12.000Z",
-      "absurdity": 0,
-      "india": true,
-      "image": "https://c.ndtvimg.com/2026-12/98hak39q9_murder_625x300_19_December_26.jpg",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "ds6gj1",
-      "feed": "serious",
-      "headline": "Study says climate change made a strong El Niño 6.5 times more likely",
-      "summary": "Researchers at the University of Melbourne say human-driven warming has made an exceptionally strong El Niño forecast about 6.5 times more likely. Using a relative oceanic index, they separated Pacific temperature patterns from warming across tropical oceans. Simulations put such an event at once in 1,900 preindustrial years against once in 290 today, with implications for monsoons, rainfall, heat, drought and fire risks in India and Australia.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/earth/an-indian-origin-researcher-at-the-university-of-melbourne-led-a-study-comparing-todays-climate-with-the-pre-industrial-era-it-found-that-warming-made-an-el-nio-of-the-forecast-strength-6-5-times-more-likely/articleshow/136826384.cms",
-      "publishedAt": "2026-12-19T08:36:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "image": "https://static.toiimg.com/photo/msid-136826540,imgsize-72151.cms"
-    },
-    {
-      "id": "1y3yc4l",
-      "feed": "serious",
-      "headline": "Palestinians in Sheikh Jarrah face renewed pressure over evictions, five years on",
-      "summary": "Five years after a global campaign stalled evictions in the Sheikh Jarrah neighbourhood of East Jerusalem, the state and settlers are back. Palestinian residents continue to fight to stay in their homes.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
-      "publishedAt": "2026-12-20T09:38:58.000Z",
-      "absurdity": 0,
-      "india": false,
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/s2-copy-1797751087.jpg?resize=1920%2C1440",
-      "emoji": "🏚️"
-    },
-    {
-      "id": "1878j3f",
-      "feed": "serious",
-      "headline": "US boat strikes kill four in Caribbean Sea; three survive Pacific attack",
-      "summary": "US strikes on boats have killed four people in the Caribbean Sea. In a separate attack in the Pacific, three people survived.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/us-boat-strikes-kill-four-in-caribbean-as-three-survive-pacific-attack-3065166-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T09:35:29.000Z",
-      "absurdity": 0,
-      "india": false,
-      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/video-us-strike-on-suspected-drug-boat-near-venezuela-kills-4-203455216-16x9_0.jpg?VersionId=V8eWMfHvHmu6w8SsxeCoZ_nm8PgqSpze",
-      "emoji": "🚤"
     }
   ],
+  "drop": {
+    "id": "2026-12-20",
+    "publishedAt": "2026-12-20T14:19:44.124Z",
+    "stupid": [
+      {
+        "id": "ssijm8",
+        "feed": "stupid",
+        "headline": "Indian CA in Switzerland quoted Rs 70,000 to rescue drone from tree",
+        "summary": "An Indian chartered accountant living in Switzerland was reportedly quoted Rs 70,000 to get a drone down from a tree, which has sparked debate online. He used the experience to compare living costs in Switzerland and India, suggesting that travelling abroad can make people appreciate how affordable everyday life is in India.",
+        "source": "NDTV",
+        "url": "https://www.ndtv.com/offbeat/indian-chartered-accountant-in-switzerland-quoted-rs-70-000-to-rescue-drone-from-tree-sparks-debate-12489675#publisher=newsstand",
+        "publishedAt": "2026-12-20T07:12:24.000Z",
+        "absurdity": 3,
+        "india": true,
+        "emoji": "🚁"
+      },
+      {
+        "id": "166tm3b",
+        "feed": "stupid",
+        "headline": "Taiwan hospital's Christmas tree made from over 3,000 gallstones goes viral",
+        "summary": "An unusual Christmas tree at a hospital in Taiwan is going viral because of what it is made from. The tree uses more than 3,000 gallstones that were surgically removed from patients. The materials used have drawn wide attention to the festive display.",
+        "source": "UPI",
+        "url": "https://www.upi.com/Odd_News/2026/12/18/taiwan-paochien-hospital-gallstone-pyramid-christmas-tree/2961797609032/",
+        "publishedAt": "2026-12-18T15:56:46.000Z",
+        "absurdity": 4,
+        "india": false
+      },
+      {
+        "id": "5fe8i7",
+        "feed": "stupid",
+        "headline": "Sea lion wanders onto California highway, then rests on outdoor couch",
+        "summary": "A sea lion in California made its way onto a busy highway and was later found lounging on an outdoor couch in a yard in Brentwood. The animal was subsequently taken to a rescue facility.",
+        "source": "UPI",
+        "url": "https://www.upi.com/Odd_News/2026/12/18/sea-lion-california-brentwood/3011797601914/",
+        "publishedAt": "2026-12-18T13:57:43.000Z",
+        "absurdity": 4,
+        "india": false
+      },
+      {
+        "id": "1i98gi1",
+        "feed": "stupid",
+        "headline": "Bhiwani hosts six-hour sewing machine contest for women",
+        "summary": "A contest called 'Hunar Dikhaao, Silaai Machine Ghar Le Jaao' was organised by Ritu Talent Hub in Bhiwani, Haryana. It aimed to give women a stage to show their talent and move toward self-reliance, while testing their patience, determination and stamina. It came days after a car contest in Bihar.",
+        "source": "India.com",
+        "url": "https://www.india.com/viral/haryana-hosts-6-hour-sewing-machine-challenge-for-women-days-after-bihar-car-contest-viral-8554611/",
+        "publishedAt": "2026-12-18T11:01:33.000Z",
+        "absurdity": 3,
+        "india": true
+      },
+      {
+        "id": "1ireu3e",
+        "feed": "stupid",
+        "headline": "Man arrested for carrying 96 liquor bottles on Vande Bharat",
+        "summary": "The Railway Protection Force arrested a 19-year-old man for allegedly smuggling 96 liquor bottles aboard the Varanasi-Deoghar Vande Bharat Express. The case has drawn attention because alcohol was found on one of India's fastest trains.",
+        "source": "India.com",
+        "url": "https://www.india.com/viral/alcohol-on-vande-bharat-more-than-95-liquor-bottles-found-on-indias-fastest-train-8554593/",
+        "publishedAt": "2026-12-18T10:53:54.000Z",
+        "absurdity": 3,
+        "india": true
+      },
+      {
+        "id": "8vuxg3",
+        "feed": "stupid",
+        "headline": "Passenger finds rubber band in meal on Bengaluru-Ernakulam Vande Bharat",
+        "summary": "A woman travelling on the Bengaluru-Ernakulam Vande Bharat Express has shared her experience of finding a rubber band in her meal on board. The passenger's account drew a response from IRCTC, which handles catering on the train. No further details about the complaint or any action taken were given in the available text.",
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/trending/vande-bharat-passenger-finds-rubber-band-in-food-on-bengaluru-ernakulam-route-irctc-responds-101797759946055.html",
+        "publishedAt": "2026-12-20T11:00:24.000Z",
+        "absurdity": 2,
+        "india": true,
+        "emoji": "🚆"
+      },
+      {
+        "id": "1ypjpc0",
+        "feed": "stupid",
+        "headline": "Woman calls emergency number because she couldn't deal with giant spider",
+        "summary": "A woman dialled the emergency number because she reportedly could not deal with a giant spider. North Wales Police shared the video on Instagram as part of its Make the Right Call campaign, which is about when and how to use emergency calls.",
+        "source": "NDTV",
+        "url": "https://www.ndtv.com/offbeat/woman-dials-emergency-number-because-she-couldnt-deal-with-giant-spider-12490043#publisher=newsstand",
+        "publishedAt": "2026-12-20T09:15:29.000Z",
+        "absurdity": 3,
+        "india": false,
+        "emoji": "🕷️"
+      },
+      {
+        "id": "67byo9",
+        "feed": "stupid",
+        "headline": "Woman angry after airport security makes her discard 200 ounces of breast milk",
+        "summary": "A woman was left furious after airport security forced her to throw away 200 ounces of breast milk. A supervisor told her the milk had to be discarded because the bags held more than three ounces each.",
+        "source": "NDTV",
+        "url": "https://www.ndtv.com/offbeat/woman-furious-after-airport-security-in-mexico-forces-her-to-discard-200-ounces-of-breast-milk-12489032#publisher=newsstand",
+        "publishedAt": "2026-12-20T02:37:58.000Z",
+        "absurdity": 3,
+        "india": false,
+        "emoji": "🍼"
+      },
+      {
+        "id": "d705pz",
+        "feed": "stupid",
+        "headline": "US dentist sets Guinness record for stand-up show on Kilimanjaro",
+        "summary": "An American dentist has set a Guinness World Record for a stand-up comedy show held atop Mount Kilimanjaro, Africa's highest peak. He combined his love for hiking and comedy to achieve the unusual feat.",
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/trending/us-dentist-sets-guinness-world-record-for-stand-up-comedy-show-atop-mount-kilimanjaro-101797693026913.html",
+        "publishedAt": "2026-12-19T15:21:52.000Z",
+        "absurdity": 3,
+        "india": false,
+        "emoji": "🎤"
+      },
+      {
+        "id": "hmu48z",
+        "feed": "stupid",
+        "headline": "Spanish man writes to Meloni about potholes on ancient Roman road",
+        "summary": "A Spanish man has written a humorous letter to Italian Prime Minister Giorgia Meloni, asking her to get an ancient Roman road repaired. The letter, which seeks repairs to the road built by the Romans, has gone viral.",
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/trending/spanish-man-urges-italian-pm-giorgia-meloni-to-fix-potholes-on-road-built-by-ancient-romans-101797687405119.html",
+        "publishedAt": "2026-12-19T14:07:29.000Z",
+        "absurdity": 3,
+        "india": false,
+        "emoji": "🛣️"
+      },
+      {
+        "id": "1jryrxk",
+        "feed": "stupid",
+        "headline": "US CEO says $200,000 VP hire vanished after receiving MacBook Pro",
+        "summary": "An American CEO has claimed that a candidate hired for a vice president role, reportedly at $200,000, never turned up on his start date. According to the CEO, the new hire ghosted everyone at the firm instead of joining. The CEO said he never heard from the man again after the MacBook Pro was taken.",
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/trending/american-ceo-says-200-000-vp-hire-ghosted-firm-after-taking-macbook-pro-i-never-heard-from-him-again-101797678275226.html",
+        "publishedAt": "2026-12-19T11:14:26.000Z",
+        "absurdity": 3,
+        "india": false
+      },
+      {
+        "id": "4gpg01",
+        "feed": "stupid",
+        "headline": "Users make saas-bahu drama videos using Meta's Muse Video 2",
+        "summary": "Social media users are testing Meta's Muse Video 2 to create AI-generated videos built around prime-time saas-bahu rivalries. The clips feature dramatic zooms and over-the-top reactions, giving the familiar television genre a new life on social media feeds.",
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/trending/ai-brings-saas-bahu-drama-to-feeds-as-users-test-meta-s-muse-video-2-101797665658912.html",
+        "publishedAt": "2026-12-19T07:45:36.000Z",
+        "absurdity": 2,
+        "india": true
+      },
+      {
+        "id": "190csxv",
+        "feed": "stupid",
+        "headline": "Woman hospitalised after swallowing best friend's engagement ring in prank",
+        "summary": "A woman needed medical attention after swallowing her best friend's engagement ring during a prank. A video of the incident has been shared online.",
+        "source": "NDTV",
+        "url": "https://www.ndtv.com/offbeat/watch-woman-ends-up-in-hospital-after-swallowing-best-friends-engagement-ring-in-a-prank-12485585#publisher=newsstand",
+        "publishedAt": "2026-12-19T05:26:17.000Z",
+        "absurdity": 3,
+        "india": false
+      },
+      {
+        "id": "1h9zd7x",
+        "feed": "stupid",
+        "headline": "Two suspects surrender after receiving Christmas cards from Bedfordshire Police",
+        "summary": "Two suspects turned themselves in after receiving Christmas cards from Bedfordshire Police in the UK. The cards, carrying the message 'All we want for Christmas is you', were sent as part of Operation Advent and encouraged suspects to surrender to the police.",
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/trending/all-we-want-for-christmas-is-you-2-suspects-surrender-after-receiving-christmas-cards-from-uk-police-101797645276278.html",
+        "publishedAt": "2026-12-19T02:19:26.000Z",
+        "absurdity": 3,
+        "india": false
+      },
+      {
+        "id": "owkbjc",
+        "feed": "stupid",
+        "headline": "Pilots report unidentified 'rather large object' while preparing to land in Chicago",
+        "summary": "The flight crew of a plane preparing to land in Chicago reported seeing a mysterious object in the sky. They described it as \"rather large\" and said they could not identify it. The text does not say what the object turned out to be.",
+        "source": "UPI",
+        "url": "https://www.upi.com/Odd_News/2026/12/18/chicago-midway-airport-mysterious-object/1901797613937/",
+        "publishedAt": "2026-12-18T17:16:01.000Z",
+        "absurdity": 3,
+        "india": false
+      },
+      {
+        "id": "3391as",
+        "feed": "stupid",
+        "headline": "Maine library gets book back nearly 20 years late, charges no fine",
+        "summary": "Turner Public Library in Maine recently received a book that had been due back in September 2007. That means the book returned after nearly two decades. According to the headline, the library did not charge any late fee for the overdue return.",
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/trending/us-library-gets-overdue-book-back-after-nearly-20-years-charges-no-late-fee-101797608086004.html",
+        "publishedAt": "2026-12-18T16:31:21.000Z",
+        "absurdity": 3,
+        "india": false
+      },
+      {
+        "id": "1o6v4u8",
+        "feed": "stupid",
+        "headline": "Red fox seen repeatedly in Manhattan captured by police",
+        "summary": "A red fox that was repeatedly sighted wandering around New York's Manhattan borough this month has been captured. Police caught the animal and handed it over to animal rescuers. Such visits by a red fox to Manhattan are rare.",
+        "source": "UPI",
+        "url": "https://www.upi.com/Odd_News/2026/12/18/red-fox-captured-manhattan/9351797604037/",
+        "publishedAt": "2026-12-18T14:31:36.000Z",
+        "absurdity": 3,
+        "india": false
+      },
+      {
+        "id": "47v1i5",
+        "feed": "stupid",
+        "headline": "One of two escaped capybaras found in Thailand, other still missing",
+        "summary": "A rescue organisation in Thailand said one of two capybaras that have been on the loose since Wednesday has been found. The other capybara remains missing. The text gives no further details on how the animals escaped or where the search is under way.",
+        "source": "UPI",
+        "url": "https://www.upi.com/Odd_News/2026/12/18/thailand-two-escaped-capybaras-one-still-missing/9241797602675/",
+        "publishedAt": "2026-12-18T14:08:23.000Z",
+        "absurdity": 3,
+        "india": false
+      },
+      {
+        "id": "1eesel3",
+        "feed": "stupid",
+        "headline": "DJ Snake jokes about Indian citizenship after PM Modi uses Magenta Riddim",
+        "summary": "A social media exchange between DJ Snake and Prime Minister Modi has excited fans. The buzz followed PM Modi's use of the song Magenta Riddim in a Brussels post. Fans are celebrating the unexpected connection between the international DJ and India's Prime Minister, and calling the song choice 'next level'.",
+        "source": "India.com",
+        "url": "https://www.india.com/viral/dj-snake-wants-indian-citizenship-after-pm-modi-uses-magenta-riddim-in-brussels-post-fans-call-song-choice-next-level-8554620/",
+        "publishedAt": "2026-12-18T11:34:40.000Z",
+        "absurdity": 2,
+        "india": true
+      },
+      {
+        "id": "1a5fv2e",
+        "feed": "stupid",
+        "headline": "Loose horse leads Texas police on early morning chase",
+        "summary": "Police in Texas responded to an early morning call about an escaped horse. The animal had found its way into an intersection. The incident was captured in a video and led officers on a chase.",
+        "source": "UPI",
+        "url": "https://www.upi.com/Odd_News/2026/12/17/plano-texas-loose-horse/1921797529118/",
+        "publishedAt": "2026-12-17T17:42:10.000Z",
+        "absurdity": 3,
+        "india": false
+      }
+    ],
+    "serious": [
+      {
+        "id": "19kc2u",
+        "feed": "serious",
+        "headline": "One dead after chawl wall collapses in Thane",
+        "summary": "A wall of a chawl collapsed in Thane, killing one person. No further details about the incident, such as the time, the cause or the number of people injured, were available in the given text.",
+        "source": "India Today",
+        "url": "https://www.aajtak.in/india/maharashtra/story/maharashtra-thane-dilapidated-chawl-wall-collapses-dead-injured-ntc-drmt-dskc-2726743-2026-12-20?utm_source=rss",
+        "publishedAt": "2026-12-20T14:15:04.000Z",
+        "absurdity": 0,
+        "india": true,
+        "emoji": "🏚️"
+      },
+      {
+        "id": "p4mjv3",
+        "feed": "serious",
+        "headline": "Ganja trafficking continues in three Rayalaseema districts despite police crackdown",
+        "summary": "Chittoor, Annamayya and Sri Sathya Sai districts together account for seizures of nearly 774 kg of ganja, 69 NDPS cases and 297 arrests in 2026. Police have intensified checks at railway stations, bus stands and other vulnerable locations. They have also deployed sniffer dogs and drug-detection kits to curb the trafficking.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/ganja-trafficking-persists-in-three-rayalaseema-districts-despite-crackdown/article71838034.ece",
+        "publishedAt": "2026-12-20T14:12:59.000Z",
+        "absurdity": 0,
+        "india": true,
+        "emoji": "🚔"
+      },
+      {
+        "id": "pgped",
+        "feed": "serious",
+        "headline": "Kharge announces five guarantees for Punjab polls, including ₹2,100 monthly for women",
+        "summary": "Congress president Mallikarjun Kharge announced five guarantees for the Punjab elections. They include ₹2,100 a month for women of the general category and ₹3,100 for Scheduled Caste women, and ₹2,500 monthly for the elderly, widows and the disabled. Also promised are a legal right to 125 days of work a year, 400 units of free power a month, and self-employment for youth.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/punjab/400-units-of-free-power-up-to-3100-for-women-among-congresss-five-poll-guarantees-in-punjab/article71837845.ece",
+        "publishedAt": "2026-12-20T14:07:51.000Z",
+        "absurdity": 0,
+        "india": true,
+        "emoji": "🗳️"
+      },
+      {
+        "id": "1hhapus",
+        "feed": "serious",
+        "headline": "Doctors explain symptoms, diagnosis and management of thyroid disorders",
+        "summary": "Doctors have discussed thyroid disorders, noting that such conditions can affect several aspects of health, including metabolism, menstrual health and fertility. They stressed the importance of timely evaluation and appropriate treatment for people showing symptoms.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/doctors-discuss-symptoms-diagnosis-and-management-of-thyroid-disorders/article71837772.ece",
+        "publishedAt": "2026-12-20T14:07:21.000Z",
+        "absurdity": 0,
+        "india": true,
+        "emoji": "🩺"
+      },
+      {
+        "id": "18cdq4k",
+        "feed": "serious",
+        "headline": "Hridayaragam project to bring preventive healthcare to people's doorsteps",
+        "summary": "Chief Minister V.D. Satheesan will inaugurate Hridayaragam, a project aimed at taking preventive healthcare to people's doorsteps. At the launch, he will also distribute Hridayaragam unique health identifier (UHID) cards.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/kerala/hridayaragam-to-take-preventive-healthcare-to-peoples-doorsteps/article71838276.ece",
+        "publishedAt": "2026-12-20T14:05:14.000Z",
+        "absurdity": 0,
+        "india": true,
+        "emoji": "🏥"
+      },
+      {
+        "id": "nnp0lv",
+        "feed": "serious",
+        "headline": "One arrested for sexual assault of school student inside car",
+        "summary": "A school student was sexually assaulted inside a car, and one person has been arrested in connection with the case. No further details were available in the given text.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/kerala/school-student-sexually-assaulted-inside-car-one-arrested/article71838229.ece",
+        "publishedAt": "2026-12-20T14:03:21.000Z",
+        "absurdity": 0,
+        "india": true,
+        "emoji": "🚨"
+      },
+      {
+        "id": "sk7oy0",
+        "feed": "serious",
+        "headline": "Two Kanniyakumari endemic fish species assessed 'Vulnerable'; captive breeding offers hope",
+        "summary": "Two fish species endemic to Kanniyakumari district have been assessed as 'Vulnerable'. Captive breeding by Dr. M.G.R. Fisheries College and Research Institute offers hope for one of them, Rohan's barb. The technology can help entrepreneurs and fish breeders take up mass production of the endangered and valuable native species for conservation and propagation.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/two-species-of-fish-endemic-to-kanniyakumari-district-have-been-assessed-vulnerable/article71838093.ece",
+        "publishedAt": "2026-12-20T14:01:43.000Z",
+        "absurdity": 0,
+        "india": true,
+        "emoji": "🐟"
+      },
+      {
+        "id": "1odr2bz",
+        "feed": "serious",
+        "headline": "Residents say highways on Chennai's outskirts need street lighting",
+        "summary": "Residents on Chennai's outskirts say highway roads need lighting. Several roads have been widened in recent years but remain unlit. According to residents, this poses a threat to motorists, cattle and pedestrians.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/cities/chennai/highway-roads-on-chennais-outskirts-need-lighting-say-residents/article71836078.ece",
+        "publishedAt": "2026-12-20T14:00:29.000Z",
+        "absurdity": 0,
+        "india": true,
+        "emoji": "💡"
+      },
+      {
+        "id": "ez2s18",
+        "feed": "serious",
+        "headline": "Collector suspends Midthur Tahsildar over land mutation irregularities",
+        "summary": "Collector Rajakumari has suspended the Midthur Tahsildar over land mutation irregularities. An official press release said the suspension is part of disciplinary proceedings and will remain in effect until further inquiry is completed. Midthur had been ranked the worst-performing mandal in Andhra Pradesh in the 'Public Perception Assessment' of revenue services.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-collector-suspends-midthur-tahsildar-over-land-mutation-irregularities/article71837492.ece",
+        "publishedAt": "2026-12-20T13:58:41.000Z",
+        "absurdity": 0,
+        "india": true,
+        "emoji": "📄"
+      },
+      {
+        "id": "omi2vg",
+        "feed": "serious",
+        "headline": "Thousands pass through Vaikunta Dwaram at Tirumala on Vaikunta Ekadasi",
+        "summary": "Thousands of devotees passed through the Vaikunta Dwaram at Tirumala on Vaikunta Ekadasi. The Tirumala Tirupati Devasthanams (TTD) aims to complete darshan within three to four hours for devotees who report in their allotted slots, according to its Executive Officer.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/thousands-of-devotees-pass-through-vaikunta-dwaram-at-tirumala-on-vaikunta-ekadasi/article71837791.ece",
+        "publishedAt": "2026-12-20T13:58:25.000Z",
+        "absurdity": 0,
+        "india": true,
+        "emoji": "🛕"
+      }
+    ]
+  },
   "held": [
+    {
+      "id": "1ou86bm",
+      "feed": "serious",
+      "headline": "A nomad in current-day Kazakhstan was buried with Chinese silk centuries before the Silk Road opened",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-nomad-in-current-day-kazakhstan-was-buried-with-chinese-silk-2400-years-ago-centuries-before-the-silk-road-officially-opened/articleshow/136849537.cms",
+      "publishedAt": "2026-12-20T13:33:33.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.75
+    },
     {
       "id": "15pw6q3",
       "feed": "stupid",
@@ -757,18 +1077,6 @@
       "confidence": 0.7
     },
     {
-      "id": "x2putz",
-      "feed": "stupid",
-      "headline": "Metal detectorist finds 3,200-year-old £150,000 gold torc in England",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-metal-detectorist-discovers-a-3200-year-old-gold-torc-near-an-english-town-valued-at-150000-the-rare-bronze-age-jewellery-was-modified-from-a-waist-ornament-into-a-neck-ring/articleshow/136825603.cms",
-      "publishedAt": "2026-12-19T11:30:00.000Z",
-      "absurdity": 2,
-      "india": false,
-      "confidence": 0.5
-    },
-    {
       "id": "1azs24y",
       "feed": "stupid",
       "headline": "CISF Personnel Rescue Mother Dog And Puppies From Freezing Cold, Find Them Warm Shelter",
@@ -877,18 +1185,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1m893ai",
-      "feed": "serious",
-      "headline": "Sachin Tendulkar Uses ChatGPT To Preserve Late Father's Work, Makes His Writings Accessible Online",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/sachin-tendulkar-uses-chatgpt-to-preserve-late-fathers-books-and-writings-12484463#publisher=newsstand",
-      "publishedAt": "2026-12-18T16:23:45.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.5
-    },
-    {
       "id": "1x07v5x",
       "feed": "serious",
       "headline": "‘More people can discover his teachings’: Sachin Tendulkar uses ChatGPT to bring late father's writings together",
@@ -901,61 +1197,37 @@
       "confidence": 0.5
     },
     {
-      "id": "2blx79",
+      "id": "1wlkva0",
       "feed": "serious",
-      "headline": "फोन पर मीठी बातें, नौकरी का सपना... Noida की 'क्वीन' ने बेरोजगार लड़कों से ठग लिए 55 लाख",
+      "headline": "Undertrial prisoner who ‘broke out of prison’ found with fractured leg at collectorate",
       "summary": "",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/uttar-pradesh/story/noida-fake-call-center-busted-calling-hot-queen-job-fraud-unemployed-youth-55-lakh-scam-lcly-strc-2726576-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T10:06:02.000Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/undertrial-prisoner-who-broke-out-of-prison-found-with-fractured-leg-at-collectorate/article71837687.ece",
+      "publishedAt": "2026-12-20T14:11:39.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
     },
     {
-      "id": "9eky5d",
+      "id": "1x1zqtx",
       "feed": "serious",
-      "headline": "\"Get Your A** Up Here\": JD Vance As He Gets Booed During Speech",
+      "headline": "‘Vaikunta Ekadasi’ fervour grips Rayalaseema districts",
       "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/get-your-a-up-here-us-vice-president-jd-vance-as-he-gets-booed-during-speech-2028-republican-presidential-nomination-12490174#publisher=newsstand",
-      "publishedAt": "2026-12-20T09:55:54.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
-    },
-    {
-      "id": "tpgvsp",
-      "feed": "serious",
-      "headline": "Laser, Botox, Tightening: How Much Indians Spent On Skin Treatments In 2026?",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/laser-botox-tightening-how-much-indians-spent-on-skin-treatments-in-2026-12490159#publisher=newsstand",
-      "publishedAt": "2026-12-20T09:52:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.5
-    },
-    {
-      "id": "hvi64v",
-      "feed": "serious",
-      "headline": "Very bad character: AIADMK leader slams TN minister's dressing choice, sparks row",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/aiadmk-leader-sellur-raju-makes-controversial-remarks-against-tamil-nadu-tvk-minister-keerthana-dressing-choice-3065278-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T09:44:00.000Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/vaikunta-ekadasi-fervour-grips-rayalaseema-districts/article71838079.ece",
+      "publishedAt": "2026-12-20T14:08:36.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.55
     },
     {
-      "id": "17w5j03",
+      "id": "1o1jwdv",
       "feed": "serious",
-      "headline": "She quit her US job to turn waste into packaging. Today, her startup earns Rs 2 crore",
+      "headline": "In a first, IIST plans sessions on space economy for Indian Economic Service officer trainees",
       "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/jobs/in-focus/story/from-us-job-to-rs-2-crore-startup-how-a-pune-woman-is-turning-waste-into-packaging-educ-3065267-2026-12-20?utm_source=rss",
-      "publishedAt": "2026-12-20T09:29:34.000Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/in-a-first-iist-plans-sessions-on-space-economy-for-indian-economic-service-officer-trainees/article71838055.ece",
+      "publishedAt": "2026-12-20T14:07:37.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
