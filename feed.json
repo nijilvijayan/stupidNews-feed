@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T00:27:25.614Z",
+  "generatedAt": "2026-12-21T01:27:03.456Z",
   "stupid": [
     {
       "id": "117jz37",
@@ -27,14 +27,14 @@
       "emoji": "🚆"
     },
     {
-      "id": "ssijm8",
+      "id": "conch7",
       "feed": "stupid",
-      "headline": "Indian CA in Switzerland quoted Rs 70,000 to rescue drone from tree",
-      "summary": "An Indian chartered accountant living in Switzerland was reportedly quoted Rs 70,000 to get a drone down from a tree, which has sparked debate online. He used the experience to compare living costs in Switzerland and India, suggesting that travelling abroad can make people appreciate how affordable everyday life is in India.",
+      "headline": "Indian man's Rs 70,000 drone rescue in Switzerland goes viral",
+      "summary": "An Indian man's experience in Switzerland, where rescuing a drone reportedly cost Rs 70,000, has gone viral. He used the episode to compare living costs in Switzerland and India. He suggested that travelling abroad can sometimes make people appreciate how affordable everyday life is in India.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/indian-chartered-accountant-in-switzerland-quoted-rs-70-000-to-rescue-drone-from-tree-sparks-debate-12489675#publisher=newsstand",
+      "url": "https://www.ndtv.com/offbeat/indian-chartered-accountant-in-switzerland-quoted-rs-70-000-to-rescue-drone-from-tree-sparks-debate-12489675",
       "publishedAt": "2026-12-20T07:12:24.000Z",
-      "absurdity": 3,
+      "absurdity": 2,
       "india": true,
       "emoji": "🚁"
     },
@@ -306,6 +306,30 @@
   ],
   "serious": [
     {
+      "id": "ob5a68",
+      "feed": "serious",
+      "headline": "Lawrence Bishnoi gang claims responsibility for firing in US, shares video",
+      "summary": "The Lawrence Bishnoi gang has claimed responsibility for a firing incident in the United States and has shared a video. The provided text gives no further details on the location, the target or any casualties.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/lawrence-bishnoi-gang-post-claims-california-house-firing-3065584-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T01:21:53.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "fkztob",
+      "feed": "serious",
+      "headline": "India's high edible oil imports raise question of self-sufficiency",
+      "summary": "India's imports of edible oil are very high, and the story asks whether the country can achieve self-sufficiency in this area. The text provided does not give figures, timelines or specific policy measures.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/india-edible-oil-imports-dependence-nmeo-op-scheme-palm-oil-mission-itspc-3064892-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛢️"
+    },
+    {
       "id": "1jaxj4t",
       "feed": "serious",
       "headline": "West Bengal coal mine blast death toll rises to 50",
@@ -366,16 +390,16 @@
       "emoji": "🤝"
     },
     {
-      "id": "and5wv",
+      "id": "27wolq",
       "feed": "serious",
-      "headline": "Bank of Maharashtra hit by Rs 92.5 crore cyber heist",
-      "summary": "Bank of Maharashtra has been hit by a cyber heist worth Rs 92.5 crore. So far, it has not been revealed that the accounts or personal banking credentials of ordinary depositors were compromised in the incident. Customers are being advised on what they need to know about the safety of their accounts.",
+      "headline": "Gold ETFs draw Rs 58,500 crore as mutual fund growth slows in 2026",
+      "summary": "Gold ETFs attracted Rs 58,500 crore in 2026 as equity inflows moderated and debt funds saw heavy redemptions. The mutual fund industry is now looking towards the Rs 100 lakh crore assets under management milestone, which it eyes for 2027.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/bank-of-maharashtra-rs-92-5-crore-cyber-heist-is-your-account-safe-what-customers-should-know-12491028",
-      "publishedAt": "2026-12-20T16:01:43.000Z",
+      "url": "https://www.ndtvprofit.com/markets/mutual-fund-growth-nearly-halves-to-11-gold-funds-draw-rs-58-500-crore-how-india-invested-in-2026-12490964",
+      "publishedAt": "2026-12-20T15:44:55.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏦"
+      "emoji": "🪙"
     },
     {
       "id": "l4d1ym",
@@ -384,10 +408,46 @@
       "summary": "The US Congress has put a brake on an important appointment by President Donald Trump, according to the report's title. It adds that the nominee had not given a direct answer to a question related to pregnant women. No further details were provided in the text.",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/us-senate-donald-trump-nominee-matt-zandi-pregnant-woman-eeoc-ntc-vhrw-dskc-2726891-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T00:15:05.000Z",
+      "publishedAt": "2026-12-21T01:15:04.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🏛️"
+    },
+    {
+      "id": "1cy7e90",
+      "feed": "serious",
+      "headline": "Hezbollah chief Naim Qassem says Israel has killed 10,000 people",
+      "summary": "Hezbollah leader Naim Qassem has said that 10,000 people have been killed and at least 30,000 wounded in less than two years. The statement attributes the deaths to Israel. The text provided does not offer independent verification or other details.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "publishedAt": "2026-12-21T00:51:23.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕊️"
+    },
+    {
+      "id": "15yzn8g",
+      "feed": "serious",
+      "headline": "Cyberattack hits Libyan government websites and disrupts services",
+      "summary": "A cyberattack has targeted Libya's government websites and disrupted services. Technical teams are investigating the attack on the country's servers. Its origins and full impact remain unclear at this stage.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+      "publishedAt": "2026-12-21T00:37:47.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💻"
+    },
+    {
+      "id": "b7bbh0",
+      "feed": "serious",
+      "headline": "Mahamid Arab families flee Niger for northeastern Nigeria",
+      "summary": "Mahamid Arab families who have fled Niger are now sheltering in northeastern Nigeria. They say they were forced to abandon their homes and livelihoods. The text provided does not explain the reasons in detail.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+      "publishedAt": "2026-12-21T00:10:26.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏕️"
     },
     {
       "id": "78vhy4",
@@ -450,6 +510,18 @@
       "emoji": "🇧🇷"
     },
     {
+      "id": "1vurqek",
+      "feed": "serious",
+      "headline": "Punjab party leader tells shopkeepers they need not pay ransom if it wins power",
+      "summary": "Amid a spate of extortion threats and targeted shootings across Punjab, Ajaypal Singh has told shopkeepers they need not pay ransom if his organisation comes to power. The promise is linked in the headline to a party associated with Amritpal Singh.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/dont-pay-gangsters-we-will-waris-punjab-de-gurdaspur-candidate-ajaypal-singhs-poll-promise-to-traders-punjab-elections-12490076",
+      "publishedAt": "2026-12-20T10:34:56.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏪"
+    },
+    {
       "id": "1lpllq0",
       "feed": "serious",
       "headline": "Ukraine says fresh strikes on Crimean Bridge halt rail traffic",
@@ -460,78 +532,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🌉"
-    },
-    {
-      "id": "hh5bu7",
-      "feed": "serious",
-      "headline": "Cashfree CEO says company is not for sale despite acquisition rumours",
-      "summary": "Cashfree CEO Akash Sinha has said the company is not for sale. He clarified that neither he nor co-founder Reeju Datta had any plans to sell the company or step down. He said acquisition rumours have left employees' families worried.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/cashfree-ceo-says-acquisition-rumours-leave-employees-families-worried-insists-company-is-not-for-sale-101797757421129.html",
-      "publishedAt": "2026-12-20T09:22:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏢"
-    },
-    {
-      "id": "1l7ss53",
-      "feed": "serious",
-      "headline": "Latin Patriarch Cardinal Pizzaballa leads pre-Christmas Mass in Gaza",
-      "summary": "Jerusalem's Latin Patriarch, Cardinal Pizzaballa, led the pre-Christmas Mass in Gaza. The service took place amid the ongoing war. The available text does not provide further details about the gathering or those who attended.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-      "publishedAt": "2026-12-20T20:47:08.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⛪"
-    },
-    {
-      "id": "juwv26",
-      "feed": "serious",
-      "headline": "US Senate passes three bills to tighten chip exports to China",
-      "summary": "The US Senate has passed three bills aimed at tightening exports of chips to China. The move comes in the wake of a scandal involving Nvidia. The text provided gives no further details on what the bills contain, how the votes went, or what steps are needed before they can become law.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/us-news/story/us-senate-passes-3-bills-to-tighten-china-chip-exports-in-wake-of-nvidia-scandal-3065574-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-20T20:19:14.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💻"
-    },
-    {
-      "id": "epibv9",
-      "feed": "serious",
-      "headline": "Iran's parliament approves Hamid Bovard as new oil minister",
-      "summary": "Iran's parliament has approved Hamid Bovard as the country's new oil minister. The approval comes amid mounting US sanctions and energy pressures. The available text does not give further details about his background or his plans for the ministry.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-      "publishedAt": "2026-12-20T20:19:08.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛢️"
-    },
-    {
-      "id": "kof7ua",
-      "feed": "serious",
-      "headline": "US Senate rejects $1.15 trillion defence bill, fourth defeat this month",
-      "summary": "Lawmakers in the US Senate have rejected a $1.15 trillion defence policy bill. The vote marks the bill's fourth defeat in Congress this month. The failure may break a 65-year streak, according to the report. No further details were given on the reasons for the rejection or on what lawmakers plan to do next.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-      "publishedAt": "2026-12-20T20:01:23.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "lbear2",
-      "feed": "serious",
-      "headline": "US Senate bans sexual relationships between senators and staff after scandals",
-      "summary": "The US Senate has banned sexual relationships between senators and their staff following scandals. The available report gives no further details on the rule, such as how it will be enforced or which scandals prompted the move.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/us-news/story/us-senate-bans-sexual-relationships-between-senators-and-staff-after-scandals-3065571-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-20T19:41:20.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏛️"
     }
   ],
   "drop": {
@@ -962,30 +962,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1qen46z",
-      "feed": "serious",
-      "headline": "Flydubai Hero Captain Smit Machchhar Visits Abu Dhabi Temple After Recovery",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/world/flydubai-hero-captain-smit-machchhar-visits-abu-dhabi-temple-after-recovery-seeks-prayers-for-fellow-pilots-12491587",
-      "publishedAt": "2026-12-20T17:56:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.5
-    },
-    {
-      "id": "14eilak",
-      "feed": "serious",
-      "headline": "'What's Your Problem?' Tamil Nadu Minister Slams Trolling Over Airport Attire",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/so-much-vendetta-tamil-nadu-minister-keerthana-slams-trolling-over-her-airport-attire-temple-visit-row-12490563",
-      "publishedAt": "2026-12-20T15:48:24.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.5
-    },
-    {
       "id": "1e0k7o8",
       "feed": "stupid",
       "headline": "Singapore Airlines flight attendant leaves flying after 4 years, now earns more as tattoo artist",
@@ -1091,18 +1067,6 @@
       "publishedAt": "2026-12-20T04:31:00.000Z",
       "absurdity": 0,
       "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "17rf7xa",
-      "feed": "serious",
-      "headline": "Corporate Actions This Week: GAIL, Bosch, Bambino Agro Industries In Focus | Full List",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/corporate-actions-this-week-gail-bosch-bambino-agro-industries-in-focus-full-list-12488026",
-      "publishedAt": "2026-12-20T01:30:01.000Z",
-      "absurdity": 0,
-      "india": true,
       "confidence": 0.6
     },
     {
@@ -1236,42 +1200,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "bdk4w0",
-      "feed": "serious",
-      "headline": "Elon Musk's SpaceX aborts Starship Super Heavy launch minutes before liftoff",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/science/story/spacex-starship-flight-16-live-stream-elon-musks-double-catch-bid-24-starlink-v3-satellite-deployment-3065551-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-20T20:00:23.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "1q263d4",
-      "feed": "serious",
-      "headline": "AMPRS develops plant-based mosquito-repellent cream",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece",
-      "publishedAt": "2026-12-20T19:55:38.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.5
-    },
-    {
-      "id": "1m5hou3",
-      "feed": "serious",
-      "headline": "Haryana Congress holds women’s empowerment, leadership training camp",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece",
-      "publishedAt": "2026-12-20T19:45:38.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     }
   ]
 }
