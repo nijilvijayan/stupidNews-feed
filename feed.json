@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T22:26:22.195Z",
+  "generatedAt": "2026-12-21T23:09:53.159Z",
   "stupid": [
     {
-      "id": "f2xeaa",
+      "id": "1s40jjr",
       "feed": "stupid",
-      "headline": "Man complains of no vegetarian meal on Rs 3 lakh Lufthansa flight",
-      "summary": "An Indian passenger complained that he did not get a vegetarian meal on a Business Class flight that cost about Rs 3 lakh. He said he had bought the ticket only 10 hours before departure. Lufthansa responded that it requires passengers to reserve special meals at least 24 hours before their flight.",
+      "headline": "CA complains of no vegetarian meal on Rs 3 lakh flight; Lufthansa rule cited",
+      "summary": "An Indian chartered accountant complained that he was not served a vegetarian meal on a Business Class flight costing about Rs 3 lakh. He clarified that he had bought the ticket just 10 hours before departure. Users pointed out that Lufthansa requires passengers to reserve special meals at least 24 hours before the flight.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/indian-chartered-accountant-complains-of-no-veg-meal-on-rs-3-lakh-flight-users-point-to-lufthansa-rule-12494579",
+      "url": "https://www.ndtv.com/offbeat/indian-chartered-accountant-complains-of-no-veg-meal-on-rs-3-lakh-flight-users-point-to-lufthansa-rule-12494579#publisher=newsstand",
       "publishedAt": "2026-12-21T12:34:27.000Z",
       "absurdity": 2,
       "india": true,
@@ -123,12 +123,12 @@
       "emoji": "🐒"
     },
     {
-      "id": "1rfh7mm",
+      "id": "17y0su1",
       "feed": "stupid",
-      "headline": "Man picks up his bag from burning SUV on US highway",
-      "summary": "A video shows a man staying remarkably calm as an SUV burns on a highway. Instead of moving away from the vehicle at once, he opened the rear door, picked up a bag from the back seat and then walked away while the SUV continued to burn. Viewers online have called him the calmest man in America.",
+      "headline": "Man picks up bag from burning SUV and walks away calmly",
+      "summary": "A man whose SUV caught fire did not rush away from the vehicle. According to the report, he opened the rear door, picked up a bag from the back seat and then walked away while the SUV continued to burn. The calm way he went about it has earned him the label \"calmest man in America\".",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/video-us-man-casually-walks-away-with-his-bag-as-car-catches-fire-calmest-man-in-america-12494878#publisher=newsstand",
+      "url": "https://www.ndtv.com/offbeat/video-us-man-casually-walks-away-with-his-bag-as-car-catches-fire-calmest-man-in-america-12494878",
       "publishedAt": "2026-12-21T13:06:15.000Z",
       "absurdity": 3,
       "india": false,
@@ -221,13 +221,25 @@
   ],
   "serious": [
     {
+      "id": "76w4px",
+      "feed": "serious",
+      "headline": "PM Modi to transfer first instalment of CM Kamal scheme today",
+      "summary": "Prime Minister Narendra Modi will transfer the first instalment of the CM Kamal scheme today. According to the headline, women beneficiaries will receive ₹10,000 each in their bank accounts. No further details about the scheme were provided in the text available.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/cm-kalyan-yojana-ki-pahli-kist-pm-modi-varanasi-cm-yogi-ntc-vhrw-dskc-2727729-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-21T23:06:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💰"
+    },
+    {
       "id": "8qp60z",
       "feed": "serious",
       "headline": "Gurugram building fire: boy, 12, saved by pigeon net; mother dies after fall",
       "summary": "Videos from a building fire in Gurugram show a 12-year-old boy named Samad being saved after he was caught by a pigeon net. His mother, who was panicking, fell from the 16th floor and died. The available text is limited to a video, so further details on the fire are not provided.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/haryana/story/gurugram-ild-grand-society-fire-woman-dies-videos-ntc-vhrw-dskc-2727726-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T22:15:03.000Z",
+      "publishedAt": "2026-12-21T23:06:03.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🔥"
@@ -239,10 +251,34 @@
       "summary": "India has responded to Pakistan's allegations about the Reko Diq attack. According to the headline, India said that repeating worn-out falsehoods will not make them true. No further details were provided in the available text.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/reko-diq-attack-india-mea-reply-pakistan-barrick-gold-ntc-vhrw-dskc-2727720-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T22:15:03.000Z",
+      "publishedAt": "2026-12-21T23:06:03.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🇮🇳"
+    },
+    {
+      "id": "1jzuclr",
+      "feed": "serious",
+      "headline": "NIA recovers ammunition in 2021 Lanjhi IED blast case in Jharkhand",
+      "summary": "The National Investigation Agency has recovered ammunition in connection with the 2021 Lanjhi IED blast case in Jharkhand. Three personnel of the Jharkhand Jaguar were killed in the blast. Three others were grievously injured, including one Assistant Sub-Inspector and Radio Operator of the CRPF.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/bihar/nia-recovers-ammunition-in-2021-lanjhi-ied-blast-case-of-jharkhand/article71842982.ece",
+      "publishedAt": "2026-12-21T22:47:30.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔍"
+    },
+    {
+      "id": "cawtul",
+      "feed": "serious",
+      "headline": "Mumbai Police freeze assets worth ₹4.51 crore in drug trafficking case",
+      "summary": "Mumbai Police have frozen assets worth ₹4.51 crore in a drug trafficking case. The assets include 20 flats across Mumbai, Virar and Gujarat, along with bank deposits and seized cash. The two accused have 30 previous cases registered against them.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/mumbai-police-freeze-assets-worth-451-crore-in-drug-trafficking-case/article71842981.ece",
+      "publishedAt": "2026-12-21T22:40:39.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
     },
     {
       "id": "4uac8",
@@ -269,40 +305,16 @@
       "emoji": "💧"
     },
     {
-      "id": "1o8ty7c",
+      "id": "1btso62",
       "feed": "serious",
-      "headline": "Assam begins fresh review of 28 COVID compensation cases",
-      "summary": "Assam has started a fresh review of 28 COVID compensation cases. The move follows a social media appeal by the daughter of a deceased government employee.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/assam/assam-initiates-fresh-review-of-28-covid-compensation-cases/article71841767.ece",
-      "publishedAt": "2026-12-21T21:01:38.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📋"
-    },
-    {
-      "id": "dstqvq",
-      "feed": "serious",
-      "headline": "Delhi Jan Adalat 'impeaches' CEC Gyanesh Kumar, passes 10 resolutions against SIR",
-      "summary": "A Jan Adalat in Delhi publicly impeached Chief Election Commissioner Gyanesh Kumar and adopted 10 resolutions against the SIR. Several citizens alleged their names were removed before the exercise began, without notice or due process. Others said they were wrongly placed in the ASDD list or asked to submit Form 6 despite being on the roll earlier.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/jan-adalat-in-delhi-publicly-impeaches-cec-gyanesh-kumar-adopts-10-resolutions-against-sir/article71842518.ece",
-      "publishedAt": "2026-12-21T20:30:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1ot2tkx",
-      "feed": "serious",
-      "headline": "17-year-old stabbed outside Pune college; police search for accused",
-      "summary": "A 17-year-old boy was stabbed outside a college in Pune around 10 am. Police have launched a hunt for the accused, who is also a minor and a former student of the college. He allegedly arrived on a two-wheeler and attacked the victim with a knife.",
+      "headline": "India amends immigration rules, bars foreigners from protests and strikes",
+      "summary": "India has amended its immigration rules to bar foreigners from taking part in protests and strikes. The order also prohibits foreigners from undertaking activities outside their visa permissions. Employers are now required to verify passports and valid work authorisations of foreign nationals they engage.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/pune-news/17-year-old-boy-stabbed-outside-pune-college-police-launch-hunt-12496527#publisher=newsstand",
-      "publishedAt": "2026-12-21T20:21:57.000Z",
+      "url": "https://www.ndtvprofit.com/india/india-amends-immigration-rules-bars-foreigners-from-participating-in-protests-and-strikes-12496308",
+      "publishedAt": "2026-12-21T17:58:11.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚓"
+      "emoji": "🛂"
     },
     {
       "id": "eqjvju",
@@ -317,28 +329,52 @@
       "emoji": "🚀"
     },
     {
-      "id": "1nqder2",
+      "id": "ikadtt",
       "feed": "serious",
-      "headline": "Qazi opens up about growing up amid violence in Kashmir",
-      "summary": "In a conversation with PTI, Qazi said he has seen bullets being fired while growing up in Kashmir. He said this was the first time he was speaking openly about growing up in an atmosphere of violence.",
+      "headline": "SEBI official accused of taking bribes and faking order in IPO probe",
+      "summary": "A SEBI official is accused of taking bribes and faking an order to influence an IPO probe. It is alleged that the officer was pledged 2.50 lakh shares of a company at a steep discount as a \"secure payment plan\" for a multi-crore bribe, meant to influence a regulatory investigation.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/entertainment/i-have-seen-bullets-being-fired-qazi-touqeer-on-growing-up-in-violence-hit-kashmir-12495397",
-      "publishedAt": "2026-12-21T14:32:33.000Z",
+      "url": "https://www.ndtvprofit.com/markets/sebi-official-accused-of-taking-bribes-and-faking-an-order-to-influence-an-ipo-probe-cbi-books-three-12495194",
+      "publishedAt": "2026-12-21T13:56:55.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏔️"
+      "emoji": "⚖️"
     },
     {
-      "id": "1rn0kn",
+      "id": "1fb4g87",
       "feed": "serious",
-      "headline": "Axis Bank expects 8th Pay Commission fitment factor of 1.83, payout after Oct 2027",
-      "summary": "Axis Bank sees a fitment factor of 1.83 under the 8th Pay Commission, with payout not before October 2027. It expects arrears to be paid in a 40:60 split across FY28 and FY29. The bank also assumes there will be no arrears on allowances such as house rent allowance.",
+      "headline": "HDFC Bank to announce Q3 FY27 results on January 16",
+      "summary": "HDFC Bank Ltd. is scheduled to declare its financial results for the third quarter of the financial year 2026-27 on Saturday, January 16, 2027. The announcement is the main event for investors tracking the lender, with attention also on dividend news and the earnings call.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-axis-bank-sees-fitment-factor-of-1-83-payout-not-before-oct-2027-12494670",
-      "publishedAt": "2026-12-21T12:20:51.000Z",
+      "url": "https://www.ndtvprofit.com/markets/hdfc-bank-q3-results-date-dividend-news-earnings-call-share-price-history-and-more-12494455",
+      "publishedAt": "2026-12-21T12:24:52.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💰"
+      "emoji": "🏦"
+    },
+    {
+      "id": "xqno07",
+      "feed": "serious",
+      "headline": "8th Pay Commission: what a ₹30,000 pension could become",
+      "summary": "The article looks at what a ₹30,000 pension could become under the 8th Pay Commission. It recalls that when the 7th Pay Commission was implemented, the government settled on a fitment factor of 2.57 for revising the basic pay and pensions of central government employees.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-8th-pay-commission-pension-calculator-what-could-a-rs-30-000-pension-become-12493746",
+      "publishedAt": "2026-12-21T11:11:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🧮"
+    },
+    {
+      "id": "svh7kg",
+      "feed": "serious",
+      "headline": "Greenland PM feared Maduro-style US raid after Venezuelan leader's capture",
+      "summary": "Greenland's Prime Minister said he feared a US raid similar to the one involving Venezuelan leader Maduro, following the capture of the Venezuelan leader. The available text gives no further details on the remarks or their context.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/greenland-pm-feared-us-capture-after-maduro-raid-trump-threats-jens-frederik-nielsen-3066326-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-21T23:03:15.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇬🇱"
     },
     {
       "id": "nun8e2",
@@ -353,6 +389,66 @@
       "emoji": "🏛️"
     },
     {
+      "id": "5vc9kk",
+      "feed": "serious",
+      "headline": "US Congress passes AI chip export restrictions after Nvidia scandal",
+      "summary": "The US Congress has passed restrictions on exports of AI chips, following a scandal involving Nvidia. Lawmakers have been increasingly concerned in recent weeks about the United States maintaining its edge over China in the battle for chip technology.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T22:52:24.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💻"
+    },
+    {
+      "id": "1v01x9g",
+      "feed": "serious",
+      "headline": "Kim Jong Un vows to bolster North Korea's nuclear forces",
+      "summary": "North Korean leader Kim Jong Un has vowed to bolster the country's nuclear forces. North Korea has accelerated its nuclear programmes in recent years, particularly since a second summit between Washington and Pyongyang collapsed without an agreement in early 2019.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/north-koreas-kim-jong-un-vows-to-bolster-nuclear-forces-12496718#publisher=newsstand",
+      "publishedAt": "2026-12-21T22:47:58.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "☢️"
+    },
+    {
+      "id": "yjtoop",
+      "feed": "serious",
+      "headline": "Israeli strikes in Gaza kill seven, say health officials",
+      "summary": "Israeli strikes in Gaza killed seven people, health officials said, after Eisenkot met the Board of Peace. Israel's military says it was targeting Hamas fighters in the strikes. One of the strikes killed a child who was sheltering in a closed UN office building.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T22:44:35.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕊️"
+    },
+    {
+      "id": "18y5ga0",
+      "feed": "serious",
+      "headline": "Netanyahu accuses Eisenkot of scrapping planned Iran strike after taking office",
+      "summary": "Israeli Prime Minister Benjamin Netanyahu has accused Eisenkot of cancelling a planned strike on Iran after he took office. The available text gives no further details, such as when the strike was planned, what response Eisenkot has made, or what evidence supports the accusation.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/israel-iran-strike-row-netanyahu-eisenkot-liberman-gaza-us-commitments-3066324-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-21T22:23:44.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇮🇷"
+    },
+    {
+      "id": "czl06w",
+      "feed": "serious",
+      "headline": "UN Security Council picks senior official Pollard as interim chief",
+      "summary": "The UN Security Council has picked a top official as interim chief. Pollard, born in 1960, is a trained accountant. He currently serves as UN under-secretary-general for management strategy, policy and compliance. The text provided does not say what the interim role is, how long it will last, or why the appointment was made.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/un-security-council-picks-top-official-catherine-pollard-as-interim-chief-12496686#publisher=newsstand",
+      "publishedAt": "2026-12-21T22:20:55.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇺🇳"
+    },
+    {
       "id": "1uqwkvc",
       "feed": "serious",
       "headline": "Boat allegedly carrying over a dozen migrants reaches San Diego beach",
@@ -363,102 +459,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🚤"
-    },
-    {
-      "id": "1gtucv2",
-      "feed": "serious",
-      "headline": "US House votes to tighten AI chip exports to China",
-      "summary": "The US House has voted to tighten exports of AI chips to China, amid a scandal involving Nvidia. The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-      "publishedAt": "2026-12-21T21:55:59.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💻"
-    },
-    {
-      "id": "yz9mnr",
-      "feed": "serious",
-      "headline": "UN-backed panel warns of possible famine in South Sudan by March 2027",
-      "summary": "A UN-backed panel has warned that famine could hit parts of South Sudan by March 2027. Millions of people in the country are already facing severe hunger, and the panel says the situation is worsening. The warning points to a growing risk for communities across the country if conditions do not improve.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-      "publishedAt": "2026-12-21T21:41:29.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌾"
-    },
-    {
-      "id": "1tnyiwx",
-      "feed": "serious",
-      "headline": "Venezuelan families mark Christmas with empty chairs for jailed political prisoners",
-      "summary": "Families in Venezuela marked Christmas with empty chairs set aside for political prisoners who remain behind bars. The absence of jailed dissidents from the celebrations has been a visible sign of their relatives' longing for them to return home. The families continue to wait for the release of their loved ones.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-      "publishedAt": "2026-12-21T21:37:11.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🪑"
-    },
-    {
-      "id": "4si463",
-      "feed": "serious",
-      "headline": "Israel orders Anata residents near Jerusalem to demolish their own homes",
-      "summary": "Israel has ordered Palestinians in Anata, near Jerusalem, to tear down their own homes and businesses. Residents have until January 7 to comply. They say the structures were built with permits issued by the Palestinian authorities.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
-      "publishedAt": "2026-12-21T21:21:22.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏚️"
-    },
-    {
-      "id": "14ut4b8",
-      "feed": "serious",
-      "headline": "Four killed in drone attack on Iraq highway",
-      "summary": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq. The incident has been described as a drone attack.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-      "publishedAt": "2026-12-21T21:05:29.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚨"
-    },
-    {
-      "id": "8k8dxg",
-      "feed": "serious",
-      "headline": "British court gives man life sentence for raping ex-wife in case like Pelicot's",
-      "summary": "A British court has sentenced a man to life in prison for raping his ex-wife in a case compared to the Pelicot case. The victim, Joanne Young, chose to waive her anonymity. She said she hoped the case would encourage other victims to come forward.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
-      "publishedAt": "2026-12-21T20:59:07.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "oveuh9",
-      "feed": "serious",
-      "headline": "Buffalo supermarket shooter Payton Gendron convicted of federal hate crimes",
-      "summary": "Payton Gendron, a US white supremacist who killed 10 Black people, has been convicted of hate crimes. The US Justice Department took him to trial on federal charges. He is already serving a life sentence after pleading guilty in state court to murder over the 2022 massacre at Tops Friendly Market in Buffalo.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/us-white-supremacist-payton-gendron-who-killed-10-black-people-in-new-york-convicted-of-hate-crimes-12496568#publisher=newsstand",
-      "publishedAt": "2026-12-21T20:45:12.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "a2xegg",
-      "feed": "serious",
-      "headline": "Spain's traffic authority hit by cyberattack, services disrupted",
-      "summary": "Spain's traffic authority has been hit by a cyberattack that disrupted its services. The authority says citizens' information was protected. The incident comes just days after a cyberattack on Spain's rail operator.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
-      "publishedAt": "2026-12-21T20:27:31.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💻"
     }
   ],
   "drop": {
@@ -750,6 +750,18 @@
   },
   "held": [
     {
+      "id": "1puicoa",
+      "feed": "serious",
+      "headline": "Princess Anne's secret mission beyond royal duties: Why the 76-year-old is breeding Britain's critically endangered horses at her 730-acre estate",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/princess-annes-secret-mission-beyond-royal-duties-the-76-year-old-is-breeding-a-critically-endangered-horse-at-her-730-acre-estate-where-fewer-than-500-purebred-suffolk-punch-horses-remain-in-the-uk/articleshow/136915831.cms",
+      "publishedAt": "2026-12-21T22:27:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.5
+    },
+    {
       "id": "1f0nbxc",
       "feed": "stupid",
       "headline": "Owl Returns to Wild: 11 donor feathers restore silent flight; released after seven months",
@@ -784,18 +796,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "ekjz2f",
-      "feed": "serious",
-      "headline": "Google Antigravity Mobile App Expected to Launch Soon",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.gadgets360.com/apps/news/google-antigravity-mobile-app-works-varun-mohan-12494975",
-      "publishedAt": "2026-12-21T13:49:04.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.55
     },
     {
       "id": "1oj0ckp",
@@ -844,18 +844,6 @@
       "absurdity": 2,
       "india": true,
       "confidence": 0.55
-    },
-    {
-      "id": "fswet8",
-      "feed": "serious",
-      "headline": "Goa Is Enemy Of Goa Tourism': Radhika Gupta Flags Rs 1,000 Fare For 700-Metre Cab Ride",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/goa-is-enemy-of-goa-tourism-radhika-gupta-says-relative-paid-rs-1-000-cab-fare-for-700-metre-distance-12493559",
-      "publishedAt": "2026-12-21T10:04:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.5
     },
     {
       "id": "1h1wka0",
@@ -1098,18 +1086,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1ou86bm",
-      "feed": "serious",
-      "headline": "A nomad in current-day Kazakhstan was buried with Chinese silk centuries before the Silk Road opened",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-nomad-in-current-day-kazakhstan-was-buried-with-chinese-silk-2400-years-ago-centuries-before-the-silk-road-officially-opened/articleshow/136849537.cms",
-      "publishedAt": "2026-12-20T13:33:33.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.75
-    },
-    {
       "id": "15pw6q3",
       "feed": "stupid",
       "headline": "Ex-Singapore Airlines Stewardess Swaps Skies For Tattoos, Says Pay Is Now Higher",
@@ -1176,7 +1152,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/jensen-huang-apologises-nvidia-staff-alice-huang-affair-ntc-vhrw-dskc-2727728-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T22:15:03.000Z",
+      "publishedAt": "2026-12-21T23:06:03.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.5
@@ -1188,10 +1164,22 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/education/results/story/rpsc-ras-prelims-2026-result-declared-12744-qualified-for-mains-edmm-rpti-2727695-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T22:15:03.000Z",
+      "publishedAt": "2026-12-21T23:06:03.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.75
+    },
+    {
+      "id": "18d1slz",
+      "feed": "stupid",
+      "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T22:46:57.000Z",
+      "absurdity": 3,
+      "india": false,
+      "confidence": 0.6
     },
     {
       "id": "1sqgxkb",
@@ -1213,42 +1201,6 @@
       "source": "NDTV",
       "url": "https://www.ndtv.com/world-news/spacex-launches-16th-starship-aiming-for-1st-tower-catch-of-entire-vehicle-12496609#publisher=newsstand",
       "publishedAt": "2026-12-21T21:28:08.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.75
-    },
-    {
-      "id": "1x3lrz6",
-      "feed": "serious",
-      "headline": "SpaceX launches Starship Super Heavy, catches mega rocket falling from space",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/science/story/starship-super-heavy-launched-elon-musk-eyes-dual-rocket-and-ship-catch-3066320-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T21:15:16.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
-    },
-    {
-      "id": "1vxkfjs",
-      "feed": "serious",
-      "headline": "Egyptian music legend Mohamed Mounir dies at 72",
-      "summary": "",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
-      "publishedAt": "2026-12-21T20:50:13.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "1br46bc",
-      "feed": "serious",
-      "headline": "I let you down: Jensen Huang apologises to Nvidia staff, promises stronger oversight",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/us-news/story/nvidia-ceo-jensen-huang-apologises-to-staff-promises-stronger-nvidia-oversight-amid-china-chip-scrutiny-3066317-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T20:23:42.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.75
