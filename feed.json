@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T05:58:27.464Z",
+  "generatedAt": "2026-12-21T06:26:59.117Z",
   "stupid": [
     {
-      "id": "v8v0wa",
+      "id": "1la3o68",
       "feed": "stupid",
-      "headline": "Video of grooms crying at weddings goes viral, sparks online debate",
-      "summary": "A video showing grooms in tears at their weddings is going viral on social media. Viewers have reacted with curiosity and humour, with some asking whether the tears come from genuine love or from the effect of the camera. No further details about the video or the people in it are available.",
+      "headline": "Techie used AI to clone RailOne app, still caught by TTE",
+      "summary": "A techie reportedly used AI to clone the RailOne app and create fake train tickets, 65 of them according to the headline. The plan did not last, as a ticket examiner (TTE) caught him anyway. Further details were not available in the given text.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/trending/story/grooms-crying-at-wedding-viral-videos-men-emotions-social-media-tstf-dskc-2727166-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T05:48:03.000Z",
-      "absurdity": 2,
+      "url": "https://www.indiatoday.in/technology/news/story/techie-uses-ai-to-clone-railone-app-and-fake-65-train-tickets-still-gets-caught-by-tte-3065732-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T06:21:37.000Z",
+      "absurdity": 3,
       "india": true,
-      "emoji": "😢"
+      "emoji": "🚆"
     },
     {
       "id": "1cui0qj",
@@ -343,6 +343,66 @@
   ],
   "serious": [
     {
+      "id": "ar9lx3",
+      "feed": "serious",
+      "headline": "Telangana man who joined Russian Army dies in attack",
+      "summary": "A man from Telangana who had joined the Russian Army has died in an attack. His family reportedly learnt about his death through Snapchat. No further details about the incident or the circumstances of his joining were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/indians-abroad/story/telangana-man-russian-army-feared-dead-ukraine-drone-attack-3065713-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T06:22:12.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕊️"
+    },
+    {
+      "id": "1bihbaa",
+      "feed": "serious",
+      "headline": "Student assaulted after Christmas party; friend's boyfriend arrested",
+      "summary": "A student was allegedly sexually assaulted after a Christmas party. According to the headline, the accused, who is the boyfriend of her friend, offered to drop her home, made her sit in his car and then committed the crime. He has been arrested. No other details were given.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/crime/news/story/thiruvananthapuram-sudent-sexual-assault-car-christmas-celebration-accused-arrested-lcldm-smsr-2727195-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T06:15:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
+      "id": "corsgo",
+      "feed": "serious",
+      "headline": "Nirmala Sitharaman asks banks not to rush auctions on bad gold loans",
+      "summary": "Finance Minister Nirmala Sitharaman has told banks not to rush into auctioning gold pledged against bad loans. She asked them to give customers time instead. The text provided carries no further details on the scale of such loans or any specific measures announced.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/business/story/nirmala-sitharaman-asks-banks-to-give-borrowers-more-time-before-auctioning-pledged-gold-amid-price-crash-3065728-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T06:11:16.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
+      "id": "l4cau6",
+      "feed": "serious",
+      "headline": "Kerala MLA offers to give up JNU PhD if plagiarism proved",
+      "summary": "A Kerala MLA has offered to surrender his PhD from JNU and return the stipend he received over five years if plagiarism is proved. The offer comes in response to plagiarism allegations. The given text does not provide further details on the claims or who made them.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/education-today/news/story/kerala-mla-mathew-kuzhalnadan-offers-to-surrender-jnu-phd-if-plagiarism-proved-in-thesis-3065723-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T06:08:32.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎓"
+    },
+    {
+      "id": "1ddxaji",
+      "feed": "serious",
+      "headline": "IITs open MTech and PhD admission routes for NIT students without GATE",
+      "summary": "IITs have opened new routes for NIT students to enter MTech and PhD programmes without a GATE score. The report explains how these routes work. The given text does not detail eligibility criteria, the number of seats or the application process.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/education-today/news/story/iit-admission-without-gate-how-nit-students-can-get-mtech-phd-seats-3065670-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T06:05:19.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎓"
+    },
+    {
       "id": "r2ngg0",
       "feed": "serious",
       "headline": "Opposition seeks Winter Session discussion on tribal rights and SIR",
@@ -499,18 +559,6 @@
       "emoji": "🔥"
     },
     {
-      "id": "p4jd5",
-      "feed": "serious",
-      "headline": "Fire at Gurugram ILD Greens tower; residents jump, rescue under way",
-      "summary": "A fire broke out on the 16th floor of a residential tower in Sector 37, Gurugram, at ILD Greens Society. Residents were seen jumping from the high-rise to escape the flames. A woman who jumped was shifted to hospital. Several people are feared trapped, and firefighters have launched a rescue operation.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/haryana/gurugram-high-rise-building-ild-greens-society-fire-death-december-21-2026/article71840103.ece",
-      "publishedAt": "2026-12-21T05:21:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚒"
-    },
-    {
       "id": "obstz0",
       "feed": "serious",
       "headline": "Tennessee judge emotional as he overturns man's murder conviction after 16 years",
@@ -523,18 +571,6 @@
       "emoji": "⚖️"
     },
     {
-      "id": "1cg7d25",
-      "feed": "serious",
-      "headline": "Ecuador floods linked to El Nino kill 19",
-      "summary": "The death toll from floods in Ecuador, linked to El Nino, has risen to 19. Torrential rains in San Vicente have left one person missing, and homes have been buried under mud, rocks and debris.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-      "publishedAt": "2026-12-21T05:20:53.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌧️"
-    },
-    {
       "id": "hh5bu7",
       "feed": "serious",
       "headline": "Cashfree CEO says company is not for sale despite acquisition rumours",
@@ -545,42 +581,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏢"
-    },
-    {
-      "id": "19xgjf2",
-      "feed": "serious",
-      "headline": "Assam forest officials rescue endangered pangolin allegedly offered for sale at ₹50 lakh",
-      "summary": "Forest officials in Assam's Kamrup rescued an endangered pangolin that was allegedly being offered for sale at ₹50 lakh. Assam Forest Minister Jayanta Mallabaruah praised the officials for the rescue.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/assam-forest-officials-rescue-endangered-pangolin-allegedly-offered-for-sale-at-50-lakh-101797747027364.html",
-      "publishedAt": "2026-12-20T06:30:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🦔"
-    },
-    {
-      "id": "b6j5cj",
-      "feed": "serious",
-      "headline": "11,625 more acres of Idaho-Washington forest protected from development",
-      "summary": "A second phase of conservation along the Idaho-Washington border has added 11,625 acres of working forest to protected lands, taking the total to nearly 34,000 acres. An American paper company sold the development rights but keeps ownership, can continue timber operations and pays property taxes. The agreement keeps public access, and protects aquifers, wildlife corridors and forests managed to lower wildfire risk.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/nature/an-american-paper-company-has-sold-development-rights-on-another-11625-acres-along-the-idaho-washington-border-while-retaining-ownership-bringing-the-area-of-permanently-protected-working-forest-to-nearly-34000-acres/articleshow/136883575.cms",
-      "publishedAt": "2026-12-20T17:31:33.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌲"
-    },
-    {
-      "id": "yji3e0",
-      "feed": "serious",
-      "headline": "Michael Dell says AI is biggest change in computing since the mouse",
-      "summary": "Dell CEO Michael Dell has called AI the 'biggest change since the mouse' in how people use computers. He said AI tools such as OpenAI's Skydive and Claude Quick Write could change the way people interact with their computers. The text gives no further details on the products or on Dell's plans.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/dell-ceo-michael-dell-calls-ai-the-biggest-change-since-the-mouse-in-how-we-use-computers-101797754477160.html",
-      "publishedAt": "2026-12-20T08:57:01.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💻"
     }
   ],
   "drop": {
@@ -1239,18 +1239,6 @@
       "confidence": 0.6
     },
     {
-      "id": "rcfzj7",
-      "feed": "stupid",
-      "headline": "A Swedish auction buyer found a note inside a teapot linking it to the USS Arizona at Pearl Harbor",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/in-2023-a-swedish-auction-buyer-found-a-handwritten-note-inside-a-silver-plated-teapot-linking-it-to-the-uss-arizona-at-pearl-harbor-three-years-later-the-us-national-park-service-has-expressed-interest-in-its-history/articleshow/136843487.cms",
-      "publishedAt": "2026-12-19T10:23:00.000Z",
-      "absurdity": 2,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "pjyvjv",
       "feed": "serious",
       "headline": "Watch | Fresh snow drapes houses, trees and mountain slopes across Jammu and Kashmir’s Thanalla",
@@ -1269,31 +1257,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/business/utility/photo/cm-kamal-yojana-first-installment-of-10000-rupee-release-tomorrow-check-status-like-this-tutc-2727169-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T05:48:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "1p8jtul",
-      "feed": "serious",
-      "headline": "UP cop salutes late husband's photo, breaks down at passing-out parade",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/trending-news/story/up-cop-salutes-late-husband-photo-breaks-down-at-passing-out-parade-3065678-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T05:24:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "iy0xub",
-      "feed": "serious",
-      "headline": "Inside details of what happened when Samudrayaan dived into the ocean",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/science/samudrayaan/story/inside-details-of-what-happened-when-samudrayaan-matsya-6000-dived-into-maiden-ocean-trial-3065682-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T05:23:27.000Z",
+      "publishedAt": "2026-12-21T06:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
