@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T23:45:29.083Z",
+  "generatedAt": "2026-12-21T00:27:25.614Z",
   "stupid": [
     {
       "id": "117jz37",
@@ -27,14 +27,14 @@
       "emoji": "🚆"
     },
     {
-      "id": "conch7",
+      "id": "ssijm8",
       "feed": "stupid",
-      "headline": "Indian man's Rs 70,000 drone rescue in Switzerland goes viral",
-      "summary": "An Indian man's experience in Switzerland, where rescuing a drone reportedly cost Rs 70,000, has gone viral. He used the episode to compare living costs in Switzerland and India. He suggested that travelling abroad can sometimes make people appreciate how affordable everyday life is in India.",
+      "headline": "Indian CA in Switzerland quoted Rs 70,000 to rescue drone from tree",
+      "summary": "An Indian chartered accountant living in Switzerland was reportedly quoted Rs 70,000 to get a drone down from a tree, which has sparked debate online. He used the experience to compare living costs in Switzerland and India, suggesting that travelling abroad can make people appreciate how affordable everyday life is in India.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/indian-chartered-accountant-in-switzerland-quoted-rs-70-000-to-rescue-drone-from-tree-sparks-debate-12489675",
+      "url": "https://www.ndtv.com/offbeat/indian-chartered-accountant-in-switzerland-quoted-rs-70-000-to-rescue-drone-from-tree-sparks-debate-12489675#publisher=newsstand",
       "publishedAt": "2026-12-20T07:12:24.000Z",
-      "absurdity": 2,
+      "absurdity": 3,
       "india": true,
       "emoji": "🚁"
     },
@@ -354,28 +354,28 @@
       "emoji": "🗳️"
     },
     {
-      "id": "3zljhc",
+      "id": "kp6jfr",
       "feed": "serious",
-      "headline": "Wildlife scientist warns Mekedatu project could worsen human-elephant conflict",
-      "summary": "Wildlife scientist Dr. Sanjay Gubbi has warned that the proposed Mekedatu Balancing Reservoir Project could escalate human-elephant conflict if built at its present location. In a letter to the Minister, he compared the likely impact to Hassan. His warning follows the National Board for Wildlife granting approval for survey and investigation for the project.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
-      "publishedAt": "2026-12-20T19:22:05.000Z",
+      "headline": "PM Modi says new trade deals open 50% of world's economy to India",
+      "summary": "Speaking at the BJP's National Executive meeting, Prime Minister Narendra Modi said the recent trade agreements open up 50 per cent of the world's economy to India. He used the platform to highlight the scale of the deals and also took a sharp swipe at the Congress.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/india/indias-global-trade-push-pm-modi-says-new-trade-deals-open-50-of-worlds-economy-to-india-12491290",
+      "publishedAt": "2026-12-20T16:02:45.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🐘"
+      "emoji": "🤝"
     },
     {
-      "id": "1vsp0te",
+      "id": "and5wv",
       "feed": "serious",
-      "headline": "Karnataka special legislature session to adopt resolution against delimitation",
-      "summary": "Karnataka's Legislature is set to adopt a resolution against delimitation during a special session. The government is also expected to reiterate its support for women's reservation. It will articulate its concerns about the delimitation exercise and its possible impact on southern States.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
-      "publishedAt": "2026-12-20T18:55:38.000Z",
+      "headline": "Bank of Maharashtra hit by Rs 92.5 crore cyber heist",
+      "summary": "Bank of Maharashtra has been hit by a cyber heist worth Rs 92.5 crore. So far, it has not been revealed that the accounts or personal banking credentials of ordinary depositors were compromised in the incident. Customers are being advised on what they need to know about the safety of their accounts.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/bank-of-maharashtra-rs-92-5-crore-cyber-heist-is-your-account-safe-what-customers-should-know-12491028",
+      "publishedAt": "2026-12-20T16:01:43.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏛️"
+      "emoji": "🏦"
     },
     {
       "id": "l4d1ym",
@@ -384,10 +384,34 @@
       "summary": "The US Congress has put a brake on an important appointment by President Donald Trump, according to the report's title. It adds that the nominee had not given a direct answer to a question related to pregnant women. No further details were provided in the text.",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/us-senate-donald-trump-nominee-matt-zandi-pregnant-woman-eeoc-ntc-vhrw-dskc-2726891-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-20T23:39:02.000Z",
+      "publishedAt": "2026-12-21T00:15:05.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🏛️"
+    },
+    {
+      "id": "78vhy4",
+      "feed": "serious",
+      "headline": "Iran's Araghchi says Iranians will not kneel despite US sanctions",
+      "summary": "Iran's top diplomat Araghchi said Iranians will not kneel despite US sanctions. His comments came as Iranian forces said two more tankers had hit mines and caught fire in the Strait of Hormuz.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚢"
+    },
+    {
+      "id": "15vz4ph",
+      "feed": "serious",
+      "headline": "Students narrowly escape fire at university housing complex in Hama, Syria",
+      "summary": "Students narrowly escaped a fire at a university housing complex in Hama, Syria. Videos from the scene show the chaos as students fled the building. No further details on the cause or any casualties were given in the available text.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+      "publishedAt": "2026-12-20T23:46:22.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🔥"
     },
     {
       "id": "57a0pa",
@@ -424,18 +448,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🇧🇷"
-    },
-    {
-      "id": "1sim7dx",
-      "feed": "serious",
-      "headline": "UP seat-sharing talks between Congress and SP stall, leaving decision to Rahul, Akhilesh",
-      "summary": "Seat-sharing talks between the Congress and the Samajwadi Party in Uttar Pradesh have slowed, with the matter now resting between Rahul Gandhi and Akhilesh Yadav. The last formal round was held on November 24. The top leaders have remained diplomatic, even as middle-rung leaders exchange barbs and set deadlines.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/60-vs-85-its-between-rahul-gandhi-akhilesh-yadav-as-up-seat-talks-crawl-focus-now-on-2024-samajwadi-congress-lok-sabha-formula-12488341",
-      "publishedAt": "2026-12-20T11:20:12.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤝"
     },
     {
       "id": "1lpllq0",
@@ -520,30 +532,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🏛️"
-    },
-    {
-      "id": "56onhj",
-      "feed": "serious",
-      "headline": "One dead, several wounded in Beirut gunfire after Hezbollah rally",
-      "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters. One person was killed and many others were wounded. No further details were provided in the report about who fired the shots or what led to the violence.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-      "publishedAt": "2026-12-20T19:32:57.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚨"
-    },
-    {
-      "id": "19xgjf2",
-      "feed": "serious",
-      "headline": "Assam forest officials rescue endangered pangolin allegedly offered for sale at ₹50 lakh",
-      "summary": "Forest officials in Assam's Kamrup rescued an endangered pangolin that was allegedly being offered for sale at ₹50 lakh. Assam Forest Minister Jayanta Mallabaruah praised the officials for the rescue.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/assam-forest-officials-rescue-endangered-pangolin-allegedly-offered-for-sale-at-50-lakh-101797747027364.html",
-      "publishedAt": "2026-12-20T06:30:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🦔"
     }
   ],
   "drop": {
@@ -902,6 +890,18 @@
   },
   "held": [
     {
+      "id": "1kbu2qu",
+      "feed": "serious",
+      "headline": "Could Rome's prized silphium still exist? A giant fennel in Turkey revives an ancient mystery",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-plant-so-prized-by-the-romans-that-julius-caesar-reportedly-kept-it-in-the-treasury-and-nero-owned-the-last-stalk-may-not-be-extinct-after-all-as-a-giant-fennel-in-turkey-resembles-ancient-pictures-of-it/articleshow/136891460.cms",
+      "publishedAt": "2026-12-21T00:20:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.55
+    },
+    {
       "id": "10lkv2r",
       "feed": "serious",
       "headline": "Archaeology student finds 2,000-year-old Roman gold chain on first dig day",
@@ -960,6 +960,30 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
+    },
+    {
+      "id": "1qen46z",
+      "feed": "serious",
+      "headline": "Flydubai Hero Captain Smit Machchhar Visits Abu Dhabi Temple After Recovery",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/world/flydubai-hero-captain-smit-machchhar-visits-abu-dhabi-temple-after-recovery-seeks-prayers-for-fellow-pilots-12491587",
+      "publishedAt": "2026-12-20T17:56:28.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.5
+    },
+    {
+      "id": "14eilak",
+      "feed": "serious",
+      "headline": "'What's Your Problem?' Tamil Nadu Minister Slams Trolling Over Airport Attire",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/so-much-vendetta-tamil-nadu-minister-keerthana-slams-trolling-over-her-airport-attire-temple-visit-row-12490563",
+      "publishedAt": "2026-12-20T15:48:24.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.5
     },
     {
       "id": "1e0k7o8",
@@ -1070,6 +1094,18 @@
       "confidence": 0.6
     },
     {
+      "id": "17rf7xa",
+      "feed": "serious",
+      "headline": "Corporate Actions This Week: GAIL, Bosch, Bambino Agro Industries In Focus | Full List",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/corporate-actions-this-week-gail-bosch-bambino-agro-industries-in-focus-full-list-12488026",
+      "publishedAt": "2026-12-20T01:30:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "12og461",
       "feed": "stupid",
       "headline": "Metal detectorist finds 17th-century locket linked to Charles I's execution",
@@ -1176,18 +1212,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.55
-    },
-    {
-      "id": "8cfbao",
-      "feed": "stupid",
-      "headline": "Metal detectorist almost ignored a signal in a Shropshire field; dug up 3,000-year-old Bronze Age axehead",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/willenhall-metal-detectorist-paul-pritchard-49-almost-ignored-a-weak-signal-in-a-north-shropshire-field-and-dug-up-a-3000-year-old-bronze-age-axe-head-that-experts-say-has-no-known-equivalent-in-britain/articleshow/136844417.cms",
-      "publishedAt": "2026-12-19T02:31:00.000Z",
-      "absurdity": 1,
-      "india": false,
-      "confidence": 0.5
     },
     {
       "id": "phh5d0",
