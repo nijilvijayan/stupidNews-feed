@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T13:38:10.554Z",
+  "generatedAt": "2026-12-21T14:28:04.645Z",
   "stupid": [
     {
       "id": "1s40jjr",
@@ -49,6 +49,18 @@
       "absurdity": 2,
       "india": true,
       "emoji": "☕"
+    },
+    {
+      "id": "1cbbg7j",
+      "feed": "stupid",
+      "headline": "Chimpanzee escapes Washington sanctuary, walks across highway, then returns",
+      "summary": "A primate sanctuary in Washington has confirmed that one of its chimpanzees escaped from the facility. The animal walked across a highway before returning to the sanctuary. The report, which comes with a video, offers no further details on how the chimpanzee got out or whether anyone was hurt.",
+      "source": "UPI",
+      "url": "https://www.upi.com/Odd_News/2026/12/21/escaped-chimp-chimpanzee-sanctaury-northwest-washington/2581797862531/",
+      "publishedAt": "2026-12-21T14:19:49.000Z",
+      "absurdity": 3,
+      "india": false,
+      "emoji": "🐒"
     },
     {
       "id": "1rfh7mm",
@@ -265,31 +277,57 @@
       "publishedAt": "2026-12-18T14:31:36.000Z",
       "absurdity": 3,
       "india": false
-    },
-    {
-      "id": "47v1i5",
-      "feed": "stupid",
-      "headline": "One of two escaped capybaras found in Thailand, other still missing",
-      "summary": "A rescue organisation in Thailand said one of two capybaras that have been on the loose since Wednesday has been found. The other capybara remains missing. The text gives no further details on how the animals escaped or where the search is under way.",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/18/thailand-two-escaped-capybaras-one-still-missing/9241797602675/",
-      "publishedAt": "2026-12-18T14:08:23.000Z",
-      "absurdity": 3,
-      "india": false
-    },
-    {
-      "id": "5fe8i7",
-      "feed": "stupid",
-      "headline": "Sea lion wanders onto California highway, then rests on outdoor couch",
-      "summary": "A sea lion in California made its way onto a busy highway and was later found lounging on an outdoor couch in a yard in Brentwood. The animal was subsequently taken to a rescue facility.",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/18/sea-lion-california-brentwood/3011797601914/",
-      "publishedAt": "2026-12-18T13:57:43.000Z",
-      "absurdity": 4,
-      "india": false
     }
   ],
   "serious": [
+    {
+      "id": "9aa1gl",
+      "feed": "serious",
+      "headline": "Witness describes terrifying scene after Delhi bus accident",
+      "summary": "A witness to the Delhi bus accident has described a terrifying scene on the road. According to the account, there were blood spatters across the road, with many people lying dead and several others injured, waiting for help to arrive. The report carries the witness's graphic recollection of the aftermath.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/delhi-sangam-vihar-dtc-bus-accident-body-parts-stuck-to-tyres-organs-fell-off-eyewitness-on-delhi-bus-horror-12494314#publisher=newsstand",
+      "publishedAt": "2026-12-21T14:18:29.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
+    },
+    {
+      "id": "17gbe5r",
+      "feed": "serious",
+      "headline": "CLAT UG 2027: NLU consortium tells Delhi HC it will hold counselling",
+      "summary": "The Consortium of National Law Universities has told the Delhi High Court that it will hold off counselling for CLAT UG 2027 amid a row over the answer key. The statement was made before Justice Jasmeet Singh during hearing of petitions questioning the accuracy of answers in the final answer key released on December 18.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/education/clat-ug-2027-consortium-tells-delhi-hc-it-will-hold-off-counselling-amid-answer-key-row/article71840536.ece",
+      "publishedAt": "2026-12-21T14:16:29.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "gz7hl2",
+      "feed": "serious",
+      "headline": "Kodagu bandh over human-elephant conflict passes off peacefully",
+      "summary": "Kodagu in Karnataka observed a peaceful bandh over rising human-elephant conflict, called by the district BJP unit. Shops, commercial establishments and schools stayed shut, and roads looked deserted. Bandh supporters in Thithimathi and Gonikoppal were taken into preventive custody and released later.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-kodagu-observes-peaceful-bandh-over-rising-human-elephant-conflict/article71841196.ece",
+      "publishedAt": "2026-12-21T14:16:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🐘"
+    },
+    {
+      "id": "1cgquiq",
+      "feed": "serious",
+      "headline": "Rahul Gandhi questions Centre on trade deal, from farm produce to oil",
+      "summary": "Congress leader Rahul Gandhi has targeted the Centre over a trade deal, raising five questions that range from agricultural produce to oil. No further details of the questions were available in the provided text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/rahul-gandhi-asks-five-questions-india-us-trade-deal-to-modi-govt-ntc-drmt-dskc-2727623-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T14:15:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗣️"
+    },
     {
       "id": "9kcrx5",
       "feed": "serious",
@@ -297,154 +335,46 @@
       "summary": "CCTV footage of an accident in Delhi involving a Delhi Transport Corporation (DTC) bus has surfaced. The video reportedly shows vehicles waiting at a red light being hit from behind by an out-of-control bus, which then crashed into a wall. No further details were provided.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/delhi-dtc-electric-bus-accident-sangam-vihar-cctv-footage-dead-injured-ntc-drmt-rpti-2727615-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T13:30:07.000Z",
+      "publishedAt": "2026-12-21T14:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚌"
     },
     {
-      "id": "cmf982",
+      "id": "zcwdkl",
       "feed": "serious",
-      "headline": "Lok Sabha Speaker to meet floor leaders to curb disruptions in Parliament",
-      "summary": "The Lok Sabha Speaker will hold a meeting with floor leaders of parties in an effort to stop the ruckus in Parliament. No further details about the date, participants or agenda were available in the report.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/parliament-deadlock-speaker-floor-leaders-meeting-opposition-demand-ntc-mnrd-smsr-2727605-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T13:30:07.000Z",
+      "headline": "Raghav Chadha urges Rajya Sabha to make online subscription cancellations easy",
+      "summary": "In the Rajya Sabha, MP Raghav Chadha pushed for easier cancellation of online subscriptions. He also raised the issue of fake \"copyright strikes\" against Indian content creators. The report describes him as a BJP MP.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/technology/in-rajya-sabha-raghav-chadha-pushes-for-easy-cancellations-for-online-subscriptions/article71841553.ece",
+      "publishedAt": "2026-12-21T14:14:32.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "18forqy",
+      "id": "1so83rf",
       "feed": "serious",
-      "headline": "Calcutta HC asks SRFTI students seeking longer hostel stay for payment proof",
-      "summary": "The Calcutta High Court has asked SRFTI students seeking an extended stay at the hostel to produce payment documents. Justice Sinha directed the petitioner's lawyer to submit a supplementary affidavit disclosing the payment made towards hostel charges by December 23.",
+      "headline": "Hyderabad man arrested for killing mother in Gachibowli apartment",
+      "summary": "A man in Hyderabad has been arrested for allegedly killing his mother in an apartment in Gachibowli. No further details were available in the provided text.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-asks-srfti-students-seeking-extended-stay-at-hostel-to-produce-payment-documents/article71841147.ece",
-      "publishedAt": "2026-12-21T13:28:49.000Z",
+      "url": "https://www.thehindu.com/news/national/telangana/hyderabad-man-arrested-for-killing-mother-in-gachibowli-apartment/article71841205.ece",
+      "publishedAt": "2026-12-21T14:09:18.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏛️"
+      "emoji": "🚔"
     },
     {
-      "id": "e934nv",
+      "id": "i0ovc0",
       "feed": "serious",
-      "headline": "Jagga Reddy to launch political battle against BJP from Sangareddy",
-      "summary": "Jagga Reddy is set to begin a political campaign against the BJP from Sangareddy, according to the report. No further details were available about the nature or timing of the campaign.",
+      "headline": "Opposition slams Kerala government over Sabarimala crowd crisis",
+      "summary": "Leader of the Opposition Pinarayi Vijayan has alleged lapses in crowd management, pilgrim safety and interdepartmental coordination at Sabarimala, and the Opposition demanded urgent intervention. The BJP has demanded deployment of experienced Central security personnel to manage the rush at the Sannidhanam.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/jagga-reddy-to-launch-political-battle-against-bjp-from-sangareddy/article71840999.ece",
-      "publishedAt": "2026-12-21T13:28:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "qtp2t6",
-      "feed": "serious",
-      "headline": "DTC bus rams vehicles waiting at signal, crashes into Metro boundary wall",
-      "summary": "A video shows a Delhi Transport Corporation bus ramming into vehicles waiting at a traffic signal before crashing into a Metro boundary wall. No further details on casualties or the cause of the accident were provided in the report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-dtc-electric-bus-crash-cctv-sangam-vihar-seven-dead-36-injured-3066083-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T13:27:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "1my1oka",
-      "feed": "serious",
-      "headline": "Adani Group denies plans for new airline with Rakesh Gangwal",
-      "summary": "The Adani Group has denied plans to start a new airline with IndiGo co-founder Rakesh Gangwal. Earlier this year, the group had written to the government seeking a waiver of clauses in its airport concession agreements that restrict airport operators from holding more than a 10% stake in an airline.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Industry/adani-group-denies-plans-for-new-airline-with-indigo-co-founder-rakesh-gangwal/article71841332.ece",
-      "publishedAt": "2026-12-21T13:27:27.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "1su1mt1",
-      "feed": "serious",
-      "headline": "NLU consortium tells Delhi HC it will hold off CLAT UG 2027 counselling",
-      "summary": "The NLU consortium told the Delhi High Court that it will hold off counselling for CLAT UG 2027 amid a row over the answer key. The statement was made before Justice Jasmeet Singh during hearing of petitions on the accuracy of answers in the final answer key released on December 18.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/clat-ug-2027-consortium-tells-delhi-hc-it-will-hold-off-counselling-amid-answer-key-row/article71840536.ece",
-      "publishedAt": "2026-12-21T13:27:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "tno20z",
-      "feed": "serious",
-      "headline": "Mega-PTM likely to focus on SSC preparedness and student safety",
-      "summary": "A mega parent-teacher meeting is likely to focus on SSC preparedness and student safety. The initiative is significant because the three districts together account for 8,44,908 students and 8,269 schools, according to 2025-26 data.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/mega-ptm-likely-to-focus-on-ssc-preparedness-student-safety/article71840975.ece",
-      "publishedAt": "2026-12-21T13:26:25.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏫"
-    },
-    {
-      "id": "asd7eo",
-      "feed": "serious",
-      "headline": "Delhi's air quality 'very poor' at 359 AQI, may turn 'severe' by Wednesday",
-      "summary": "Delhi's air quality is in the 'very poor' category with an AQI of 359 and is likely to turn 'severe' by Wednesday. The concentration of particulate matter, including PM2.5 and PM10, is also forecast to increase over the next two days.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/delhis-air-quality-very-poor-with-359-aqi-likely-to-turn-severe-by-wednesday/article71841385.ece",
-      "publishedAt": "2026-12-21T13:26:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "😷"
-    },
-    {
-      "id": "1eu5eqn",
-      "feed": "serious",
-      "headline": "Human Rights Forum urges Telangana to release eligible life convicts on Republic Day",
-      "summary": "The Human Rights Forum has urged the Telangana government to release eligible life convicts on Republic Day. It seeks quick implementation of a 2025 government order, saying the October 2026 release exercise has been delayed and that families are still awaiting decisions.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/human-rights-forum-urges-telangana-government-to-release-eligible-life-convicts-on-republic-day/article71840922.ece",
-      "publishedAt": "2026-12-21T13:23:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕊️"
-    },
-    {
-      "id": "1vv2gpz",
-      "feed": "serious",
-      "headline": "BJP flags hardships faced by Sabarimala pilgrims",
-      "summary": "The BJP's Madhav has highlighted hardships faced by Sabarimala pilgrims, citing prolonged waiting periods, traffic congestion and a shortage of basic facilities. He urged the Keralam government to ensure safe darshan for devotees.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-flags-hardships-faced-by-sabarimala-pilgrims/article71841362.ece",
-      "publishedAt": "2026-12-21T13:22:35.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/opposition-slams-government-over-sabarimala-crisis-demands-urgent-intervention/article71841305.ece",
+      "publishedAt": "2026-12-21T14:07:04.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🛕"
-    },
-    {
-      "id": "1i60juo",
-      "feed": "serious",
-      "headline": "BJP questions four-day Assembly session, vows to protest public issues",
-      "summary": "The BJP has questioned the decision to hold a four-day Assembly session. The party has said it will stir over public issues. No further details were available in the given text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/bjp-questions-four-day-assembly-session-vows-stir-over-public-issues/article71840831.ece",
-      "publishedAt": "2026-12-21T13:20:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "zt4nek",
-      "feed": "serious",
-      "headline": "Chikkamagaluru protest over alleged attack on activist; 5,000 police deployed before Datta Jayanti",
-      "summary": "Pro-Hindutva groups and the BJP staged a protest in Chikkamagaluru over an alleged attack on an activist. About 5,000 police personnel have been deployed ahead of Datta Jayanti. Police officers told the media that a dispute over parking a car in front of a shop on Market Road was the cause of the alleged assault.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/in-chikkamagaluru-pro-hindutva-groups-and-the-bjp-stage-protest-over-alleged-attack-on-activist-5000-police-personnel-deployed-ahead-of-datta-jayanti/article71840848.ece",
-      "publishedAt": "2026-12-21T13:18:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚓"
     },
     {
       "id": "1jgub15",
@@ -453,22 +383,46 @@
       "summary": "A Tamil Nadu ministerial team inspected crop damage in Cuddalore and will file a detailed report to the Chief Minister. Official sources said the district has so far received only 292.92 mm of rainfall against the normal average of 698 mm, which they attributed to the El Niño impact.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-ministerial-team-inspects-crop-damage-in-cuddalore-to-file-detailed-report-to-cm/article71840228.ece",
-      "publishedAt": "2026-12-21T13:18:46.000Z",
+      "publishedAt": "2026-12-21T14:05:00.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🌦️"
     },
     {
-      "id": "2n86fb",
+      "id": "m6du0m",
       "feed": "serious",
-      "headline": "Forensic analysis confirms Gem Granites founder Veeramani's voice in abuse videos",
-      "summary": "Forensic analysis has confirmed the voice of Gem Granites founder Veeramani in sex abuse videos. A trial is set to begin on December 28 in one of the cases filed against the businessman under the POCSO Act.",
+      "headline": "Oil marketing companies lose ₹88,153 crore on petrol, diesel in eight months",
+      "summary": "Oil marketing companies lost ₹88,153 crore on petrol and diesel sales in eight months. Minister of State for Petroleum and Natural Gas Suresh Gopi emphasised that despite the significant losses, the state-owned companies raised retail prices of petrol and diesel only marginally.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/forensic-analysis-confirms-gem-granites-founder-veeramanis-voice-in-sex-abuse-videos/article71841143.ece",
-      "publishedAt": "2026-12-21T13:18:33.000Z",
+      "url": "https://www.thehindu.com/business/Economy/omcs-lose-88153-crore-on-petrol-diesel-sales-in-eight-months/article71841604.ece",
+      "publishedAt": "2026-12-21T14:01:24.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⚖️"
+      "emoji": "⛽"
+    },
+    {
+      "id": "m9oumg",
+      "feed": "serious",
+      "headline": "19-year-old biology student found dead in Kota hostel",
+      "summary": "A 19-year-old biology student was found dead in a hostel in Kota. According to the report, a note was found in which the student asked a roommate to stay happy. No other details were given in the available text. If you are struggling, please reach out to a helpline or a trusted person for support.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/kota-hostel-death-suresh-meda-note-says-no-one-responsible-3066113-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T13:59:58.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "s0vgic",
+      "feed": "serious",
+      "headline": "Centre tells Parliament Air India crash report will be made public",
+      "summary": "The Centre has told Parliament that the report on the Air India crash will be made public. This comes amid judicial scrutiny of the investigation. The Supreme Court has ordered submission of a sealed copy of the AAIB's final report and has fixed January 2027 as the deadline for completing the investigation.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/air-india-crash-report-to-be-made-public-centre-tells-parliament-12495189#publisher=newsstand",
+      "publishedAt": "2026-12-21T13:58:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
     },
     {
       "id": "3tp6v",
@@ -481,18 +435,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚗"
-    },
-    {
-      "id": "1rle16o",
-      "feed": "serious",
-      "headline": "Eyewitness describes horrific scene after Delhi bus accident",
-      "summary": "An eyewitness has described the scene after a bus accident in Delhi as terrifying. Blood was spattered across the road. Many people lay dead and several others were injured, waiting for help to arrive. The account also described the grim aftermath of the crash in graphic terms.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/delhi-sangam-vihar-dtc-bus-accident-body-parts-stuck-to-tyres-organs-fell-off-eyewitness-on-delhi-bus-horror-12494314",
-      "publishedAt": "2026-12-21T12:32:44.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
     },
     {
       "id": "nun8e2",
@@ -529,6 +471,42 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🪙"
+    },
+    {
+      "id": "f95na5",
+      "feed": "serious",
+      "headline": "Oracle employees report sleepless nights and war-room calls during AI push",
+      "summary": "Oracle employees have faced sleepless nights and war-room calls amid the company's push into artificial intelligence, according to the report. The available text gives no further details on the number of staff affected, the projects involved or the company's response.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/oracle-employee-says-being-tired-was-seen-as-weakness-amid-companys-ai-push-report-reveals-3066119-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T14:07:16.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💻"
+    },
+    {
+      "id": "hh5bu7",
+      "feed": "serious",
+      "headline": "Cashfree CEO says company is not for sale despite acquisition rumours",
+      "summary": "Cashfree CEO Akash Sinha has said the company is not for sale. He clarified that neither he nor co-founder Reeju Datta had any plans to sell the company or step down. He said acquisition rumours have left employees' families worried.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/cashfree-ceo-says-acquisition-rumours-leave-employees-families-worried-insists-company-is-not-for-sale-101797757421129.html",
+      "publishedAt": "2026-12-20T09:22:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏢"
+    },
+    {
+      "id": "19xgjf2",
+      "feed": "serious",
+      "headline": "Assam forest officials rescue endangered pangolin allegedly offered for sale at ₹50 lakh",
+      "summary": "Forest officials in Assam's Kamrup rescued an endangered pangolin that was allegedly being offered for sale at ₹50 lakh. Assam Forest Minister Jayanta Mallabaruah praised the officials for the rescue.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/assam-forest-officials-rescue-endangered-pangolin-allegedly-offered-for-sale-at-50-lakh-101797747027364.html",
+      "publishedAt": "2026-12-20T06:30:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🦔"
     }
   ],
   "drop": {
@@ -819,6 +797,18 @@
     ]
   },
   "held": [
+    {
+      "id": "1rs81b6",
+      "feed": "stupid",
+      "headline": "Swiggy’s most expensive order of 2026 came from this city, customer spent Rs 45,000 on this dish",
+      "summary": "",
+      "source": "India.com",
+      "url": "https://www.india.com/viral/swiggys-most-expensive-order-of-2026-came-from-this-city-customer-spent-rs-45000-on-this-dish-8555505/",
+      "publishedAt": "2026-12-21T13:48:21.000Z",
+      "absurdity": 2,
+      "india": true,
+      "confidence": 0.6
+    },
     {
       "id": "rgzemi",
       "feed": "stupid",
@@ -1168,18 +1158,6 @@
       "confidence": 0.5
     },
     {
-      "id": "1l2fpla",
-      "feed": "serious",
-      "headline": "A 26-foot tyrannosaur with horns above its eyes has been named after Smaug from The Hobbit",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/a-26-foot-tyrannosaur-with-horns-above-its-eyes-that-roamed-canada-77-million-years-ago-has-been-named-after-smaug-the-fire-breathing-dragon-from-the-hobbit-years-after-its-bones-were-found-in-2010/articleshow/136847358.cms",
-      "publishedAt": "2026-12-20T04:31:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "12og461",
       "feed": "stupid",
       "headline": "Metal detectorist finds 17th-century locket linked to Charles I's execution",
@@ -1204,76 +1182,40 @@
       "confidence": 0.6
     },
     {
-      "id": "pxuo46",
-      "feed": "serious",
-      "headline": "Telangana Legislature to meet in two spells till December 30",
+      "id": "129gkof",
+      "feed": "stupid",
+      "headline": "From Egyptian Sphinx to Hampi Chariot: Bengaluru’s 52nd cake show displays many artistic wonders",
       "summary": "",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/telangana-legislature-to-meet-in-two-spells-till-december-30/article71841347.ece",
-      "publishedAt": "2026-12-21T13:32:21.000Z",
-      "absurdity": 0,
+      "url": "https://www.thehindu.com/news/national/karnataka/from-egyptian-sphinx-to-hampi-chariot-bengalurus-52nd-cake-show-displays-many-artistic-wonders/article71841027.ece",
+      "publishedAt": "2026-12-21T14:09:18.000Z",
+      "absurdity": 1,
       "india": true,
-      "confidence": 0.7
+      "confidence": 0.6
     },
     {
-      "id": "qw5tu2",
+      "id": "1pgbsfc",
       "feed": "serious",
-      "headline": "WhatsApp may soon email when you miss a messages or calls",
+      "headline": "Google rolls out remote agents for all Antigravity users, mobile app coming soon",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/story/whatsapp-may-soon-email-when-you-miss-a-messages-or-calls-3066090-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T13:29:53.000Z",
+      "url": "https://www.indiatoday.in/technology/news/story/google-rolls-out-remote-agents-for-all-antigravity-users-mobile-app-coming-soon-3066102-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T14:04:30.000Z",
       "absurdity": 0,
       "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "1adcl02",
-      "feed": "serious",
-      "headline": "Vande Bharat passenger slams its 'ghastly breakfast', foul smell. Railways reacts",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/trending-news/story/vande-bharat-passenger-slams-its-ghastly-breakfast-foul-smell-railways-reacts-3066073-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T13:28:29.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.55
-    },
-    {
-      "id": "1l170it",
-      "feed": "serious",
-      "headline": "Power supply to be disrupted in parts of Hubballi tomorrow",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/power-supply-to-be-disrupted-in-parts-of-hubballi-tomorrow/article71841175.ece",
-      "publishedAt": "2026-12-21T13:26:18.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "6upuhw",
-      "feed": "serious",
-      "headline": "NWKRTC to operate 100 special buses on Thursday",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/nwkrtc-to-operate-100-special-buses-on-thursday/article71841069.ece",
-      "publishedAt": "2026-12-21T13:21:33.000Z",
-      "absurdity": 0,
-      "india": true,
       "confidence": 0.7
     },
     {
-      "id": "1wscohl",
+      "id": "b4d9ti",
       "feed": "serious",
-      "headline": "BRS questions police allowing Congress protest at Assembly, raises it in BAC",
+      "headline": "12 ft-tall bronze statue of Dr. B.R. Ambedkar unveiled in Karnataka’s Channarayapatna",
       "summary": "",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/brs-questions-police-allowing-congress-protest-at-assembly-raises-it-in-bac/article71840474.ece",
-      "publishedAt": "2026-12-21T13:17:21.000Z",
+      "url": "https://www.thehindu.com/news/national/karnataka/12-ft-tall-bronze-statue-of-dr-br-ambedkar-unveiled-in-karnatakas-channarayapatna/article71841643.ece",
+      "publishedAt": "2026-12-21T14:00:18.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.6
+      "confidence": 0.7
     }
   ]
 }
