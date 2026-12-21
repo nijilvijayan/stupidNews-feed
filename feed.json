@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T21:27:21.917Z",
+  "generatedAt": "2026-12-21T21:51:43.763Z",
   "stupid": [
     {
       "id": "f2xeaa",
@@ -207,18 +207,6 @@
       "emoji": "🕷️"
     },
     {
-      "id": "hputp7",
-      "feed": "stupid",
-      "headline": "Seattle zoo gorilla mothers swap newborns and raise each other's babies",
-      "summary": "Two gorilla mothers at a Seattle zoo have swapped their newborns and are raising each other's babies.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/two-female-gorillas-at-a-seattle-zoo-gave-birth-to-baby-boys-in-2026-the-mothers-ended-up-swapping-their-newborns-and-raising-each-others-babies/articleshow/136853961.cms",
-      "publishedAt": "2026-12-20T04:30:00.000Z",
-      "absurdity": 2,
-      "india": false,
-      "emoji": "🦍"
-    },
-    {
       "id": "1siqo0d",
       "feed": "stupid",
       "headline": "Bronx Zoo uses lifelike puppet to raise gull chick abandoned by parents",
@@ -232,6 +220,18 @@
     }
   ],
   "serious": [
+    {
+      "id": "8qp60z",
+      "feed": "serious",
+      "headline": "Gurugram building fire: boy, 12, saved by pigeon net; mother dies after fall",
+      "summary": "Videos from a building fire in Gurugram show a 12-year-old boy named Samad being saved after he was caught by a pigeon net. His mother, who was panicking, fell from the 16th floor and died. The available text is limited to a video, so further details on the fire are not provided.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/haryana/story/gurugram-ild-grand-society-fire-woman-dies-videos-ntc-vhrw-dskc-2727726-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-21T21:39:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔥"
+    },
     {
       "id": "4uac8",
       "feed": "serious",
@@ -255,18 +255,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "💧"
-    },
-    {
-      "id": "1jagpbz",
-      "feed": "serious",
-      "headline": "Over 2.79 crore women register for CM Kamal scheme",
-      "summary": "More than 2.79 crore women have registered so far for the CM Kamal scheme. Under the scheme, eligible women are to receive Rs 20,000 in two instalments. No other details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/uttar-pradesh/story/up-cm-kamal-yojana-registration-crosses-2-79-crore-women-to-get-rs-20000-ntc-vhrw-rptc-2727723-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T21:15:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "👩"
     },
     {
       "id": "1o8ty7c",
@@ -353,42 +341,6 @@
       "emoji": "🚌"
     },
     {
-      "id": "z3f626",
-      "feed": "serious",
-      "headline": "Karnataka Assembly passes bill giving statutory status to State flag and emblem",
-      "summary": "The Karnataka Assembly unanimously cleared the State Symbols Bill, giving statutory recognition to the official State flag and emblem. Misuse of the flag will attract a jail term. The legislation will come into force on a date to be notified by the State government in the Official Gazette.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gives-statutory-recognition-to-official-state-flag-and-emblem/article71841004.ece",
-      "publishedAt": "2026-12-21T19:14:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚩"
-    },
-    {
-      "id": "9ub1tg",
-      "feed": "serious",
-      "headline": "Annamalai criticises TVK-led government over hike in MLA salaries and allowances",
-      "summary": "Annamalai has criticised the TVK-led government for increasing the salaries and allowances of MLAs. He asked whether the continued enhancement of benefits for legislators can be justified at a time when people's basic needs and the State's development should be given priority.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/annamalai-slams-tvk-led-government-for-hiking-mla-salaries-and-allowances/article71841762.ece",
-      "publishedAt": "2026-12-21T19:05:45.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "luukfi",
-      "feed": "serious",
-      "headline": "NPS Swasthya offers health cover up to Rs 30 lakh with NPS",
-      "summary": "Aditya Birla Sun Life Pension Fund has introduced NPS Swasthya, which offers family health insurance cover of up to Rs 30 lakh. The product also allows partial withdrawals for eligible medical expenses.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/personal-finance/nps-with-health-insurance-what-the-new-rs-30-lakh-nps-swasthya-cover-offers-12496301",
-      "publishedAt": "2026-12-21T17:56:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏥"
-    },
-    {
       "id": "eqjvju",
       "feed": "serious",
       "headline": "Shubhanshu Shukla explains what it takes to keep the space station running",
@@ -399,18 +351,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚀"
-    },
-    {
-      "id": "1ulpg55",
-      "feed": "serious",
-      "headline": "Twelve killed, several of them Indians, as truck hits bus in UAE",
-      "summary": "Twelve people were killed after a truck collided with a bus in the UAE, and several of the dead were Indians. The accident occurred on Emirates Road near the Seventh Interchange, on the stretch heading towards Dubai, according to Sharjah Police.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/several-indians-among-12-killed-after-truck-collides-with-bus-in-uae-12495521",
-      "publishedAt": "2026-12-21T15:24:32.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
     },
     {
       "id": "1nqder2",
@@ -425,6 +365,18 @@
       "emoji": "🏔️"
     },
     {
+      "id": "1rn0kn",
+      "feed": "serious",
+      "headline": "Axis Bank expects 8th Pay Commission fitment factor of 1.83, payout after Oct 2027",
+      "summary": "Axis Bank sees a fitment factor of 1.83 under the 8th Pay Commission, with payout not before October 2027. It expects arrears to be paid in a 40:60 split across FY28 and FY29. The bank also assumes there will be no arrears on allowances such as house rent allowance.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-axis-bank-sees-fitment-factor-of-1-83-payout-not-before-oct-2027-12494670",
+      "publishedAt": "2026-12-21T12:20:51.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💰"
+    },
+    {
       "id": "nun8e2",
       "feed": "serious",
       "headline": "Bihar's Barabar and Nagarjuni caves added to UNESCO World Heritage Tentative List",
@@ -435,6 +387,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
+    },
+    {
+      "id": "4si463",
+      "feed": "serious",
+      "headline": "Israel orders Anata residents near Jerusalem to demolish their own homes",
+      "summary": "Israel has ordered Palestinians in Anata, near Jerusalem, to tear down their own homes and businesses. Residents have until January 7 to comply. They say the structures were built with permits issued by the Palestinian authorities.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+      "publishedAt": "2026-12-21T21:21:22.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏚️"
     },
     {
       "id": "14ut4b8",
@@ -471,6 +435,30 @@
       "absurdity": 0,
       "india": false,
       "emoji": "⚖️"
+    },
+    {
+      "id": "a2xegg",
+      "feed": "serious",
+      "headline": "Spain's traffic authority hit by cyberattack, services disrupted",
+      "summary": "Spain's traffic authority has been hit by a cyberattack that disrupted its services. The authority says citizens' information was protected. The incident comes just days after a cyberattack on Spain's rail operator.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+      "publishedAt": "2026-12-21T20:27:31.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💻"
+    },
+    {
+      "id": "ftb8dy",
+      "feed": "serious",
+      "headline": "210 Mumbai real estate and construction firms face insolvency or liquidation",
+      "summary": "As many as 210 real estate and construction companies face insolvency or liquidation proceedings before the NCLT in Mumbai. The development has raised concerns over delayed possession for homebuyers who have booked properties with such firms. The report frames it as a possible crisis for the city's property sector.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/mumbai-real-estate-crisis-210-construction-real-estate-firms-face-insolvency-liquidation-12493321",
+      "publishedAt": "2026-12-21T08:10:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏗️"
     }
   ],
   "drop": {
@@ -762,6 +750,18 @@
   },
   "held": [
     {
+      "id": "1f0nbxc",
+      "feed": "stupid",
+      "headline": "Owl Returns to Wild: 11 donor feathers restore silent flight; released after seven months",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/a-utah-owl-rescued-from-a-concrete-mixer-could-no-longer-fly-silently-seven-months-later-carers-fitted-11-donor-feathers-from-another-owl-that-had-died-and-watched-him-fly-back-into-the-wild/articleshow/136912113.cms",
+      "publishedAt": "2026-12-21T21:23:00.000Z",
+      "absurdity": 3,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
       "id": "vyvvkm",
       "feed": "stupid",
       "headline": "4,000-year-old Egyptian potter's handprint found on funerary object",
@@ -784,6 +784,18 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
+    },
+    {
+      "id": "ekjz2f",
+      "feed": "serious",
+      "headline": "Google Antigravity Mobile App Expected to Launch Soon",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.gadgets360.com/apps/news/google-antigravity-mobile-app-works-varun-mohan-12494975",
+      "publishedAt": "2026-12-21T13:49:04.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.55
     },
     {
       "id": "1oj0ckp",
@@ -832,6 +844,18 @@
       "absurdity": 2,
       "india": true,
       "confidence": 0.55
+    },
+    {
+      "id": "fswet8",
+      "feed": "serious",
+      "headline": "Goa Is Enemy Of Goa Tourism': Radhika Gupta Flags Rs 1,000 Fare For 700-Metre Cab Ride",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/india/goa-is-enemy-of-goa-tourism-radhika-gupta-says-relative-paid-rs-1-000-cab-fare-for-700-metre-distance-12493559",
+      "publishedAt": "2026-12-21T10:04:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.5
     },
     {
       "id": "1h1wka0",
@@ -1134,18 +1158,6 @@
       "confidence": 0.55
     },
     {
-      "id": "1aw9gk9",
-      "feed": "serious",
-      "headline": "Three Australian zoos bred 16 critically endangered grassland birds and released them",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/three-australian-zoos-bred-16-critically-endangered-grassland-birds-and-released-them-into-the-wild-in-victoria-most-carry-miniature-trackers-to-help-scientists-understand-how-the-elusive-species-survives/articleshow/136883405.cms",
-      "publishedAt": "2026-12-20T06:31:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.75
-    },
-    {
       "id": "1dbm75w",
       "feed": "stupid",
       "headline": "Bengaluru-Ernakulam Vande Bharat: Passenger finds rubber band in meal, IRCTC acts | Viral",
@@ -1158,15 +1170,15 @@
       "confidence": 0.6
     },
     {
-      "id": "1x3lrz6",
+      "id": "akt8al",
       "feed": "serious",
-      "headline": "Starship Super Heavy launched: Elon Musk eyes dual rocket and ship catch",
+      "headline": "VD सावरकर के परपोते सत्याकी ने कोर्ट में कहा- सोनिया गांधी की पूरी किताब पढ़े बिना वीडियो बनाया था",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/science/story/starship-super-heavy-launched-elon-musk-eyes-dual-rocket-and-ship-catch-3066320-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T21:15:16.000Z",
+      "url": "https://www.aajtak.in/india/news/story/vd-savarkar-grand-nephew-satyaki-savarkar-video-without-reading-sonia-gandhi-entire-book-belonging-ntc-vhrw-rptc-2727721-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-21T21:39:01.000Z",
       "absurdity": 0,
-      "india": false,
+      "india": true,
       "confidence": 0.7
     },
     {
@@ -1176,10 +1188,46 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/education/results/story/rpsc-ras-prelims-2026-result-declared-12744-qualified-for-mains-edmm-rpti-2727695-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T21:15:06.000Z",
+      "publishedAt": "2026-12-21T21:39:01.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.75
+    },
+    {
+      "id": "1sqgxkb",
+      "feed": "serious",
+      "headline": "Watch: SpaceX catches building-sized Super Heavy rocket falling from space",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/watch-spacex-catches-building-sized-super-heavy-rocket-falling-from-space-starship-3066321-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-21T21:36:01.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
+    },
+    {
+      "id": "1kimpxq",
+      "feed": "serious",
+      "headline": "SpaceX Launches 16th Starship Rocket Eying First Double-Catch",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/spacex-launches-16th-starship-aiming-for-1st-tower-catch-of-entire-vehicle-12496609#publisher=newsstand",
+      "publishedAt": "2026-12-21T21:28:08.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.75
+    },
+    {
+      "id": "1x3lrz6",
+      "feed": "serious",
+      "headline": "SpaceX launches Starship Super Heavy, catches mega rocket falling from space",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/starship-super-heavy-launched-elon-musk-eyes-dual-rocket-and-ship-catch-3066320-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-21T21:15:16.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
     },
     {
       "id": "1vxkfjs",
