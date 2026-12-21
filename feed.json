@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T05:27:00.730Z",
+  "generatedAt": "2026-12-21T05:58:27.464Z",
   "stupid": [
+    {
+      "id": "v8v0wa",
+      "feed": "stupid",
+      "headline": "Video of grooms crying at weddings goes viral, sparks online debate",
+      "summary": "A video showing grooms in tears at their weddings is going viral on social media. Viewers have reacted with curiosity and humour, with some asking whether the tears come from genuine love or from the effect of the camera. No further details about the video or the people in it are available.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/trending/story/grooms-crying-at-wedding-viral-videos-men-emotions-social-media-tstf-dskc-2727166-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T05:48:03.000Z",
+      "absurdity": 2,
+      "india": true,
+      "emoji": "😢"
+    },
+    {
+      "id": "1cui0qj",
+      "feed": "stupid",
+      "headline": "64-year-old BTS fan who went viral on a flight wears custom saree to Singapore concert",
+      "summary": "A 64-year-old Indian woman named Meena, who earlier went viral for chanting a BTS song on a flight, attended the K-pop group's concert in Singapore. She wore a specially designed saree for the occasion. The text gives no further details about the saree or the concert.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/meena-64-year-old-indian-woman-who-went-viral-for-bts-chant-on-flight-wears-custom-made-saree-to-singapore-concert-101797829414569.html",
+      "publishedAt": "2026-12-21T05:19:56.000Z",
+      "absurdity": 2,
+      "india": true,
+      "emoji": "🎤"
+    },
     {
       "id": "10ed02z",
       "feed": "stupid",
@@ -319,64 +343,160 @@
   ],
   "serious": [
     {
-      "id": "y6ysnf",
-      "feed": "serious",
-      "headline": "Major fire breaks out in ILD flats in Gurugram",
-      "summary": "A massive fire has broken out in the ILD flats in Gurugram. Fire brigade teams have reached the spot and are working to control the blaze. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/haryana/story/gurugram-sector-37-ild-flats-fire-news-haryana-ntc-dhrj-rpti-2727113-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T05:15:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔥"
-    },
-    {
-      "id": "19m4tun",
-      "feed": "serious",
-      "headline": "Stock market falls sharply at opening; IndiGo among 10 stocks hit",
-      "summary": "The share market fell sharply soon after opening. IndiGo was among 10 stocks that saw a big decline. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/business/news/story/stock-market-fall-sensex-nifty-bse-nse-indigo-to-tcs-these-10-stocks-losers-tutc-dskc-2727060-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T05:15:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📉"
-    },
-    {
-      "id": "1svzqel",
-      "feed": "serious",
-      "headline": "Delhi resident loses Rs 1.06 lakh to Facebook movie link fraud",
-      "summary": "A Delhi resident lost Rs 1.06 lakh in a cyber fraud involving a movie link shared on Facebook. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/delhi/story/facebook-movie-link-hack-rs-1-06-lakh-cyber-fraud-three-arrested-delhi-madhya-pradesh-3065668-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T05:13:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💻"
-    },
-    {
       "id": "r2ngg0",
       "feed": "serious",
       "headline": "Opposition seeks Winter Session discussion on tribal rights and SIR",
       "summary": "The Opposition has demanded a discussion on tribal rights and the SIR during the Parliament Winter Session. The government says the Opposition raised over 50 issues at an all-party meeting. It said accommodating all of them would be impossible because the session is short and legislative business has also been listed.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-narendra-modi-rahul-gandhi-bjp-congress-live-updates/article71839971.ece",
-      "publishedAt": "2026-12-21T05:11:23.000Z",
+      "publishedAt": "2026-12-21T05:45:34.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "sgmali",
+      "id": "lp274e",
       "feed": "serious",
-      "headline": "PM says Winter Session a chance to please 'naraz fufa', digs at Opposition",
-      "summary": "The Prime Minister took a dig at the Opposition, saying the Winter Session is a big opportunity to make the 'naraz fufa' happy. No further details were available in the given text.",
+      "headline": "India's TB deaths halve while Staphylococcus aureus deaths nearly double",
+      "summary": "India's deaths from tuberculosis have halved, while deaths linked to the bacterium Staphylococcus aureus have nearly doubled, according to the report. The available text gives no further details on the period covered, the source of the figures or the exact numbers.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/winter-session-big-oppurtunity-to-make-naraz-fufa-happy-pms-dig-at-opposition-as-parliament-gets-underway-3065679-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T05:10:59.000Z",
+      "url": "https://www.indiatoday.in/health/story/india-tb-deaths-fall-staphylococcus-aureus-deaths-rise-lancet-study-3065676-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T05:45:30.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🦠"
+    },
+    {
+      "id": "1s9a26x",
+      "feed": "serious",
+      "headline": "PM Modi calls Opposition 'Naraaz Fufas' in Winter Session address",
+      "summary": "Prime Minister Narendra Modi took a swipe at the Opposition, calling them 'Naraaz Fufas' in his address at the start of the Winter Session. He urged MPs to treat the session as both an opportunity and a responsibility, and to contribute constructively to parliamentary proceedings.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-pm-modi-press-conference/article71840180.ece",
+      "publishedAt": "2026-12-21T05:45:11.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
+    },
+    {
+      "id": "ez2s18",
+      "feed": "serious",
+      "headline": "Collector suspends Midthur Tahsildar over land mutation irregularities",
+      "summary": "Collector Rajakumari has suspended the Midthur Tahsildar over land mutation irregularities. An official press release said the suspension is part of disciplinary proceedings and will remain in effect until further inquiry is completed. Midthur had been ranked the worst-performing mandal in Andhra Pradesh in the 'Public Perception Assessment' of revenue services.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-collector-suspends-midthur-tahsildar-over-land-mutation-irregularities/article71837492.ece",
+      "publishedAt": "2026-12-21T05:42:56.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📄"
+    },
+    {
+      "id": "1zqzl1",
+      "feed": "serious",
+      "headline": "Kerala pharmacists seek ICMR research centre in the state",
+      "summary": "A pharmacists' forum in Kerala has called for an ICMR research centre to be set up to strengthen research. The forum said such a centre is essential for studying emerging diseases, developing drugs and advancing other areas of medical science.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/kppa-seeks-icmr-research-centre-in-keralam/article71838486.ece",
+      "publishedAt": "2026-12-21T05:39:50.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💊"
+    },
+    {
+      "id": "1qeqfo0",
+      "feed": "serious",
+      "headline": "Bengal drops Singur movement from Class 8 history book, adds Daribhita protest",
+      "summary": "West Bengal has removed the Singur movement from its Class 8 history textbook and added the Daribhita protest instead. The available text does not give further details on the reasons for the change or on the reactions to it.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/education-today/news/story/west-bengal-school-syllabus-change-singur-movement-removed-from-class-8-history-book-3065702-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T05:37:39.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📚"
+    },
+    {
+      "id": "1umexr9",
+      "feed": "serious",
+      "headline": "Lakshadweep administration denies restrictions on movement of urus",
+      "summary": "In an official communication issued in Kozhikode on Sunday, December 20, 2026, the Lakshadweep administration said there is no ban or blanket restriction on the movement of urus, the traditional boats, or on the transport of essential supplies to the islands. The communication was issued amid a row over cargo movement.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/lakshadweep-cargo-row-administration-denies-restrictions-on-uru-movement/article71838929.ece",
+      "publishedAt": "2026-12-21T05:35:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛵"
+    },
+    {
+      "id": "5t8yyq",
+      "feed": "serious",
+      "headline": "BJP National Executive adopts 10 resolutions on welfare outreach",
+      "summary": "The BJP National Executive has adopted 10 resolutions aimed at taking welfare to the last person. No further details about the resolutions or the meeting are available in the given text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-national-executive-adopts-10-resolutions-to-take-welfare-to-the-last-person/article71838573.ece",
+      "publishedAt": "2026-12-21T05:35:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📜"
+    },
+    {
+      "id": "u31up",
+      "feed": "serious",
+      "headline": "Kashmir braces for 40 days of harsh winter known as Chillai Kalan",
+      "summary": "Kashmir is preparing for Chillai Kalan, the 40-day period of harsh winter. The report sets out to explain what Chillai Kalan is, but the available text gives no further details on dates, temperatures or expected conditions.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/kashmir-braces-for-40-days-of-harsh-winter-heavy-snowfall-what-is-chillai-kalan-3065698-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T05:33:58.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "❄️"
+    },
+    {
+      "id": "futxg3",
+      "feed": "serious",
+      "headline": "Chennai faces another summer water crisis; government explores abandoned quarries",
+      "summary": "As Chennai faces the prospect of another summer water crisis, the government is exploring the use of abandoned quarries. The available text gives no further details on how many quarries are being considered or how much water they could provide.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/chennai/story/chennai-water-crisis-ground-report-abandoned-quarries-considered-reservoirs-fall-one-third-capacity-alternate-day-supply-3065691-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T05:32:56.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💧"
+    },
+    {
+      "id": "cinr9t",
+      "feed": "serious",
+      "headline": "All-party meeting held ahead of Parliament Winter Session; PM Modi mentions trade deals",
+      "summary": "Ahead of the Parliament Winter Session 2026, an all-party meeting was held at the Parliament House Annexe on Sunday. Defence Minister Rajnath Singh chaired the meeting, which was called by Rijiju to discuss issues related to the upcoming session. Prime Minister Narendra Modi also spoke about trade deals, using the phrase 'Naraz Fufas' in a remark aimed at the Opposition.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-pm-modi-rahul-gandhi-gst-bills-national-anti-doping-amendment-bill-12492119#publisher=newsstand",
+      "publishedAt": "2026-12-21T05:28:29.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "oymenp",
+      "feed": "serious",
+      "headline": "PM Modi calls Parliament session a big opportunity and responsibility for MPs",
+      "summary": "Speaking outside Parliament before proceedings began, Prime Minister Narendra Modi said the session offered MPs \"a very big opportunity and a very big responsibility\". He also made a jibe at the Opposition, saying members should work to make 'Naraz Fufa' happy. The remark was part of his comments to the media at the start of the session.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/lets-work-to-make-naraz-fufa-happy-pm-modi-ahead-of-winter-session-12492579#publisher=newsstand",
+      "publishedAt": "2026-12-21T05:28:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎙️"
+    },
+    {
+      "id": "1agzz9t",
+      "feed": "serious",
+      "headline": "Woman dies after falling from 16th floor during Gurugram building fire",
+      "summary": "A woman died after falling from the 16th floor of a building in Gurugram that was engulfed in fire. According to the report's headline, she had been dangling from the floor before she fell. No further details about the fire, its cause or other casualties were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/gurugram/story/gurugram-fire-woman-killed-ild-grand-residents-allege-safety-lapses-3065681-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T05:27:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔥"
     },
     {
       "id": "p4jd5",
@@ -385,166 +505,34 @@
       "summary": "A fire broke out on the 16th floor of a residential tower in Sector 37, Gurugram, at ILD Greens Society. Residents were seen jumping from the high-rise to escape the flames. A woman who jumped was shifted to hospital. Several people are feared trapped, and firefighters have launched a rescue operation.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/haryana/gurugram-high-rise-building-ild-greens-society-fire-death-december-21-2026/article71840103.ece",
-      "publishedAt": "2026-12-21T05:07:59.000Z",
+      "publishedAt": "2026-12-21T05:21:49.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚒"
     },
     {
-      "id": "15vj4x8",
+      "id": "obstz0",
       "feed": "serious",
-      "headline": "Marcellus founder warns India's middle class may face debt crisis",
-      "summary": "The founder of Marcellus has raised a warning over whether India's middle class is heading towards a debt crisis. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/indias-middle-class-debt-continues-to-balloon-says-marcellus-investments-founder-saurabh-mukherjea-3065665-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T04:58:32.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💳"
-    },
-    {
-      "id": "11kpmvh",
-      "feed": "serious",
-      "headline": "2026 brought a seismic shift in Tamil Nadu politics",
-      "summary": "The year 2026 saw a major change in Tamil Nadu politics. The biggest surprise was in electoral politics, where the TVK emerged as a giant killer. No further details were available in the given text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/2026-witnessed-a-seismic-change-in-tamil-nadu-politics/article71840068.ece",
-      "publishedAt": "2026-12-21T04:58:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "6jnsuz",
-      "feed": "serious",
-      "headline": "Demographic fears common to Hindu and Christian nationalists in India, US",
-      "summary": "At a Mumbai conference, Amit Shah called for three Ds: Detect, Delete, Deport. At the TPUSA Phoenix conference in the US, Secretary of War Pete Hegseth suggested a four-B prescription: Bible, Babies, Border, Bullet. The piece frames demographic fears as a shared priority of nationalists in both countries.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/demographic-fears-shared-priority-of-hindu-christian-nationalists-in-india-us/article71838911.ece",
-      "publishedAt": "2026-12-21T04:56:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌐"
-    },
-    {
-      "id": "zvg07b",
-      "feed": "serious",
-      "headline": "Two Nagapattinam fishermen go missing at sea",
-      "summary": "Two fishermen from Nagapattinam have gone missing at sea. They were thrown into turbulent waters due to rough sea conditions on Sunday night while returning to shore after fishing on their fibre boat.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/two-fishermen-from-nagapattinam-go-missing-mid-sea/article71839995.ece",
-      "publishedAt": "2026-12-21T04:54:22.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌊"
-    },
-    {
-      "id": "fvcqct",
-      "feed": "serious",
-      "headline": "TTD temples draw over 16 lakh devotees on Vaikuntha Ekadasi",
-      "summary": "TTD temples drew more than 16 lakh devotees on Vaikuntha Ekadasi. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/south/story/vaikuntha-ekadasi-over-sixteen-lakh-devotees-visit-ttd-temples-sacred-gateway-darshan-3065643-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T04:41:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛕"
-    },
-    {
-      "id": "1tzm4ve",
-      "feed": "serious",
-      "headline": "Coach derails on Konkan Railway route; no casualties reported",
-      "summary": "A coach of the Mangaluru Junction-CSMT Express derailed on the Konkan Railway route, and no casualties were reported. Porters helped around 300 passengers board the Madgaon Junction-Lokmanya Tilak Terminus Express (11100). They placed passengers in seats that had no occupants and transferred their luggage to the train.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Mangalore/coach-of-mangaluru-junction-csmt-express-derails-on-konkan-railway-route-no-casualties/article71837733.ece",
-      "publishedAt": "2026-12-21T04:37:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚆"
-    },
-    {
-      "id": "198a175",
-      "feed": "serious",
-      "headline": "Telangana woman and lover accused of killing husband for insurance money",
-      "summary": "Police in Telangana say a woman and her lover murdered her husband for insurance money. The case began to unravel when police found Srinivas's mobile phone near the car's windshield wiper. That clue helped crack the murder mystery.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/telangana-woman-lover-murder-husband-for-insurance-a-phone-stuck-in-car-cracks-case-12492437#publisher=newsstand",
-      "publishedAt": "2026-12-21T04:33:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📱"
-    },
-    {
-      "id": "etl4ew",
-      "feed": "serious",
-      "headline": "Person seen dangling from balcony after fire at Gurugram high-rise",
-      "summary": "A massive fire broke out at ILD Flats in Sector 37, Gurugram. Thick black smoke was seen billowing from the building. In a video of the incident, a person could be seen dangling from a balcony. The text provided gives no further details on rescue efforts or casualties.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/massive-fire-at-gurugram-high-rise-person-seen-dangling-from-balcony-12492381",
-      "publishedAt": "2026-12-21T04:31:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔥"
-    },
-    {
-      "id": "1sok9yq",
-      "feed": "serious",
-      "headline": "Thai police begin trafficking probe after 240 foreigners found on islands",
-      "summary": "Police in Thailand have launched a trafficking investigation after 240 foreigners were found on islands. According to police, the foreigners had paid smugglers to take them to Malaysia. Instead, they were taken to a camp in Thailand.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T04:56:57.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏝️"
-    },
-    {
-      "id": "7l57zz",
-      "feed": "serious",
-      "headline": "Bangladesh tense as plans for Hasina's return trigger deadly clashes",
-      "summary": "Bangladesh is on edge as plans for Sheikh Hasina's return have triggered deadly clashes, in which nine people have been killed. The text provided gives no further details about the clashes or the return plans.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-clashes-nine-killed-sheikh-hasina-return-awami-league-lockdown-3065651-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T04:50:23.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇧🇩"
-    },
-    {
-      "id": "12po8l0",
-      "feed": "serious",
-      "headline": "Israel suspected in killing of Iranian scientist near Tehran",
-      "summary": "Israel is suspected in the assassination of an Iranian scientist. Iranian officials are investigating what they describe as the targeted assassination of two people outside Tehran. No further details were provided in the text.",
+      "headline": "Tennessee judge emotional as he overturns man's murder conviction after 16 years",
+      "summary": "A judge in the US state of Tennessee delivered an emotional speech as he overturned Andrew Hayes's murder conviction. Hayes had been wrongly jailed for 16 years. The judge became emotional while freeing him.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
-      "publishedAt": "2026-12-21T04:47:03.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
+      "publishedAt": "2026-12-21T05:39:29.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇮🇷"
+      "emoji": "⚖️"
     },
     {
-      "id": "prpgdt",
+      "id": "1cg7d25",
       "feed": "serious",
-      "headline": "Meta flags shirtless photo of Amazon tribal leader as nudity, removes tribute",
-      "summary": "Meta flagged a shirtless photo of Raoni Metuktire as nudity and removed a tribute to him. Metuktire, leader of the Kayapo people, died on December 14 at the age of 94. He led a half-century battle to save the world's biggest rainforest from illegal miners and loggers.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/meta-flags-shirtless-photo-of-amazon-defender-chief-raoni-metuktire-as-nudity-removes-tribute-12492446#publisher=newsstand",
-      "publishedAt": "2026-12-21T04:34:56.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌳"
-    },
-    {
-      "id": "wqjs36",
-      "feed": "serious",
-      "headline": "Barisan Nasional withdraws support for Malaysian PM Anwar Ibrahim",
-      "summary": "The Barisan Nasional coalition has pulled its support for Malaysian Prime Minister Anwar Ibrahim. The coalition's leader says all its ministers will resign. The move may trigger an early election in Malaysia.",
+      "headline": "Ecuador floods linked to El Nino kill 19",
+      "summary": "The death toll from floods in Ecuador, linked to El Nino, has risen to 19. Torrential rains in San Vicente have left one person missing, and homes have been buried under mud, rocks and debris.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-      "publishedAt": "2026-12-21T04:34:18.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+      "publishedAt": "2026-12-21T05:20:53.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🗳️"
+      "emoji": "🌧️"
     },
     {
       "id": "hh5bu7",
@@ -557,6 +545,42 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏢"
+    },
+    {
+      "id": "19xgjf2",
+      "feed": "serious",
+      "headline": "Assam forest officials rescue endangered pangolin allegedly offered for sale at ₹50 lakh",
+      "summary": "Forest officials in Assam's Kamrup rescued an endangered pangolin that was allegedly being offered for sale at ₹50 lakh. Assam Forest Minister Jayanta Mallabaruah praised the officials for the rescue.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/assam-forest-officials-rescue-endangered-pangolin-allegedly-offered-for-sale-at-50-lakh-101797747027364.html",
+      "publishedAt": "2026-12-20T06:30:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🦔"
+    },
+    {
+      "id": "b6j5cj",
+      "feed": "serious",
+      "headline": "11,625 more acres of Idaho-Washington forest protected from development",
+      "summary": "A second phase of conservation along the Idaho-Washington border has added 11,625 acres of working forest to protected lands, taking the total to nearly 34,000 acres. An American paper company sold the development rights but keeps ownership, can continue timber operations and pays property taxes. The agreement keeps public access, and protects aquifers, wildlife corridors and forests managed to lower wildfire risk.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/nature/an-american-paper-company-has-sold-development-rights-on-another-11625-acres-along-the-idaho-washington-border-while-retaining-ownership-bringing-the-area-of-permanently-protected-working-forest-to-nearly-34000-acres/articleshow/136883575.cms",
+      "publishedAt": "2026-12-20T17:31:33.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌲"
+    },
+    {
+      "id": "yji3e0",
+      "feed": "serious",
+      "headline": "Michael Dell says AI is biggest change in computing since the mouse",
+      "summary": "Dell CEO Michael Dell has called AI the 'biggest change since the mouse' in how people use computers. He said AI tools such as OpenAI's Skydive and Claude Quick Write could change the way people interact with their computers. The text gives no further details on the products or on Dell's plans.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/dell-ceo-michael-dell-calls-ai-the-biggest-change-since-the-mouse-in-how-we-use-computers-101797754477160.html",
+      "publishedAt": "2026-12-20T08:57:01.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💻"
     }
   ],
   "drop": {
@@ -915,6 +939,18 @@
   },
   "held": [
     {
+      "id": "1ywv43p",
+      "feed": "serious",
+      "headline": "Divers leave ancient Caribbean turtle-shaped bowl untouched; Florida researchers help preserve it",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/two-divers-photographed-a-broken-clay-bowl-in-a-caribbean-cave-and-left-it-untouched-florida-researchers-have-now-helped-preserve-a-rare-turtle-shaped-vessel-possibly-brought-to-the-islands-1300-years-ago/articleshow/136889811.cms",
+      "publishedAt": "2026-12-21T05:29:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.55
+    },
+    {
       "id": "17997pt",
       "feed": "stupid",
       "headline": "14-Year-Old Indian Boy Finishes 852 Km Camel Trek Across UAE Desert",
@@ -936,6 +972,30 @@
       "publishedAt": "2026-12-21T03:31:00.000Z",
       "absurdity": 0,
       "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1dtpky8",
+      "feed": "serious",
+      "headline": "US Bars Senators From Having Sex With Staff. There Is An Exception",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/us-bars-senators-from-having-sexual-relations-with-staff-there-is-an-exception-12492130",
+      "publishedAt": "2026-12-21T03:01:22.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "7gyj6c",
+      "feed": "serious",
+      "headline": "Gold Rate Today In Maharashtra, December 21: Check 18K, 22K And 24K Gold Prices",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-december-21-check-18k-22k-and-24k-gold-prices-in-mumbai-pune-nagpur-and-other-cities-12492095",
+      "publishedAt": "2026-12-21T02:28:58.000Z",
+      "absurdity": 0,
+      "india": true,
       "confidence": 0.6
     },
     {
@@ -1045,18 +1105,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.75
-    },
-    {
-      "id": "7d772x",
-      "feed": "stupid",
-      "headline": "Lion Spotted Near Mount Datar In Gujarat's Junagadh, Video Goes Viral",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/lion-spotted-near-mount-datar-in-gujarats-junagadh-video-goes-viral-12490550",
-      "publishedAt": "2026-12-20T12:12:27.000Z",
-      "absurdity": 2,
-      "india": true,
-      "confidence": 0.6
     },
     {
       "id": "15pw6q3",
@@ -1203,18 +1251,6 @@
       "confidence": 0.6
     },
     {
-      "id": "xdf1r5",
-      "feed": "stupid",
-      "headline": "A mysterious bronze object found in a Dorset field in the 1980s has now fetched £35,810 at auction",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-mysterious-bronze-object-found-in-a-dorset-field-in-the-1980s-changed-hands-at-a-somerset-antiques-fair-in-2025-identified-as-a-rare-roman-artefact-with-12-faces-it-has-now-fetched-35810-at-auction/articleshow/136843343.cms",
-      "publishedAt": "2026-12-19T09:20:00.000Z",
-      "absurdity": 2,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "pjyvjv",
       "feed": "serious",
       "headline": "Watch | Fresh snow drapes houses, trees and mountain slopes across Jammu and Kashmir’s Thanalla",
@@ -1227,40 +1263,40 @@
       "confidence": 0.6
     },
     {
-      "id": "vi6smv",
+      "id": "1s9ylob",
       "feed": "serious",
-      "headline": "यूपी-बिहार की सड़कों पर कोहरे का राज तो कश्मीर में सफेद बर्फ का समंदर... 9 VIDEOs",
+      "headline": "CM Kamal Yojana: कल खाते में आएगी ₹10000 की पहली किस्त, CM-कमल योजना का स्टेटस फटाफट ऐसे करें चेक",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/science/story/north-india-dense-fog-up-bihar-kashmir-heavy-snowfall-christmas-weather-alert-dskc-2727057-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T05:15:05.000Z",
+      "url": "https://www.aajtak.in/business/utility/photo/cm-kamal-yojana-first-installment-of-10000-rupee-release-tomorrow-check-status-like-this-tutc-2727169-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T05:48:03.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.6
+      "confidence": 0.7
     },
     {
-      "id": "hhx56j",
+      "id": "1p8jtul",
       "feed": "serious",
-      "headline": "ट्रॉफी विवाद पर घिरे मोहसिन नकवी, पत्रकार ने पूछा सवाल तो बोलती बंद हो गई! VIDEO",
+      "headline": "UP cop salutes late husband's photo, breaks down at passing-out parade",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/sports/cricket/story/india-u19-women-team-refuses-trophy-from-pcb-chief-mohsin-naqvi-asia-cup-2026-final-asks-where-is-my-car-tspoa-dskc-2726949-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T05:15:05.000Z",
+      "url": "https://www.indiatoday.in/trending-news/story/up-cop-salutes-late-husband-photo-breaks-down-at-passing-out-parade-3065678-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T05:24:08.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.6
+      "confidence": 0.7
     },
     {
-      "id": "155em5h",
+      "id": "iy0xub",
       "feed": "serious",
-      "headline": "Time to declaude: Anthropic wants to limit AI research, developers are fighting back by boycotting Claude",
+      "headline": "Inside details of what happened when Samudrayaan dived into the ocean",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/time-to-declaude-anthropic-wants-to-limit-ai-research-developers-are-fighting-back-by-boycotting-claude-3065662-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T05:02:42.000Z",
+      "url": "https://www.indiatoday.in/science/samudrayaan/story/inside-details-of-what-happened-when-samudrayaan-matsya-6000-dived-into-maiden-ocean-trial-3065682-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T05:23:27.000Z",
       "absurdity": 0,
-      "india": false,
-      "confidence": 0.75
+      "india": true,
+      "confidence": 0.7
     }
   ]
 }
