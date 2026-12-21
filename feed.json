@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T16:26:42.800Z",
+  "generatedAt": "2026-12-21T17:27:42.597Z",
   "stupid": [
     {
       "id": "1s40jjr",
@@ -27,6 +27,18 @@
       "emoji": "🍬"
     },
     {
+      "id": "o5c9sn",
+      "feed": "stupid",
+      "headline": "Missouri neighbourhood's 'Magic Potty' Christmas tradition returns for 10th year",
+      "summary": "A neighbourhood in Missouri has brought back its unusual \"Magic Potty\" Christmas tradition for a tenth year. According to the report, the custom began after a portable toilet was left forgotten in the area. Details of what the tradition involves were not provided in the text, but residents have clearly kept it going for a decade.",
+      "source": "UPI",
+      "url": "https://www.upi.com/Odd_News/2026/12/21/lees-summit-missouri-magic-potty/6381797873163/",
+      "publishedAt": "2026-12-21T17:20:28.000Z",
+      "absurdity": 3,
+      "india": false,
+      "emoji": "🚽"
+    },
+    {
       "id": "1cui0qj",
       "feed": "stupid",
       "headline": "64-year-old BTS fan who went viral on a flight wears custom saree to Singapore concert",
@@ -37,6 +49,18 @@
       "absurdity": 2,
       "india": true,
       "emoji": "🎤"
+    },
+    {
+      "id": "1rq068e",
+      "feed": "stupid",
+      "headline": "Second escaped capybara found and brought home in Thailand",
+      "summary": "An animal rescue group in Thailand has said that the second of two capybaras that escaped last week has been located. The animal has been brought home. With this, both of the runaway capybaras are now back, ending the search that began when the pair got out.",
+      "source": "UPI",
+      "url": "https://www.upi.com/Odd_News/2026/12/21/thailand-escaped-capybaras-found/3431797872419/",
+      "publishedAt": "2026-12-21T17:03:01.000Z",
+      "absurdity": 2,
+      "india": false,
+      "emoji": "🦫"
     },
     {
       "id": "10ed02z",
@@ -135,18 +159,6 @@
       "emoji": "🚆"
     },
     {
-      "id": "ssijm8",
-      "feed": "stupid",
-      "headline": "Indian CA in Switzerland quoted Rs 70,000 to rescue drone from tree",
-      "summary": "An Indian chartered accountant living in Switzerland was reportedly quoted Rs 70,000 to get a drone down from a tree, which has sparked debate online. He used the experience to compare living costs in Switzerland and India, suggesting that travelling abroad can make people appreciate how affordable everyday life is in India.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/indian-chartered-accountant-in-switzerland-quoted-rs-70-000-to-rescue-drone-from-tree-sparks-debate-12489675#publisher=newsstand",
-      "publishedAt": "2026-12-20T07:12:24.000Z",
-      "absurdity": 3,
-      "india": true,
-      "emoji": "🚁"
-    },
-    {
       "id": "7fb50d",
       "feed": "stupid",
       "headline": "Amazon lists foldable two-storey tiny home with three bedrooms for Rs 38 lakh",
@@ -193,138 +205,56 @@
       "absurdity": 2,
       "india": false,
       "emoji": "🐦"
-    },
-    {
-      "id": "owkbjc",
-      "feed": "stupid",
-      "headline": "Pilots report unidentified 'rather large object' while preparing to land in Chicago",
-      "summary": "The flight crew of a plane preparing to land in Chicago reported seeing a mysterious object in the sky. They described it as \"rather large\" and said they could not identify it. The text does not say what the object turned out to be.",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/18/chicago-midway-airport-mysterious-object/1901797613937/",
-      "publishedAt": "2026-12-18T17:16:01.000Z",
-      "absurdity": 3,
-      "india": false
-    },
-    {
-      "id": "sfdulh",
-      "feed": "stupid",
-      "headline": "Ohio woman wins $100,000 on scratch-off ticket while Christmas shopping",
-      "summary": "An Ohio woman who was out doing her Christmas shopping felt a feeling in her hand that led her to buy a scratch-off lottery ticket. The ticket turned out to be worth $100,000, making for a very happy holiday shopping trip.",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/18/lotto-ohio-lottery-christmas-shopping/7911797613398/",
-      "publishedAt": "2026-12-18T17:04:45.000Z",
-      "absurdity": 2,
-      "india": false
     }
   ],
   "serious": [
     {
-      "id": "rqfsxw",
+      "id": "12rjb3g",
       "feed": "serious",
-      "headline": "Keralam's ruling front approves government's new excise policy",
-      "summary": "Keralam's ruling front has approved the government's excise policy. Under it, only four and five star hotels will be issued bar licences in future, and new three-star hotels will not get them. The front has reportedly decided not to scrap the 'dry day' observed on the first of every month.",
+      "headline": "Madras High Court: no alternative housing for encroachers who don't vacate voluntarily",
+      "summary": "The Madras High Court has directed that encroachers should not be given alternative accommodation unless they hand over public property voluntarily. A bench of Chief Justice Sushrut Arvind Dharmadhikari and Justice G. Arul Murugan issued the direction while ordering the removal of 2,550 encroachments at the TNUHDB tenements in VOC Nagar, Tondiarpet.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/keralams-ruling-front-approves-governments-excise-policy/article71842403.ece",
-      "publishedAt": "2026-12-21T16:20:25.000Z",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/encroachers-must-not-be-provided-with-alternative-accommodation-unless-they-hand-over-public-property-voluntarily-madras-high-court/article71842141.ece",
+      "publishedAt": "2026-12-21T17:19:05.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🍺"
+      "emoji": "⚖️"
     },
     {
-      "id": "93j3wq",
+      "id": "xno4y0",
       "feed": "serious",
-      "headline": "Congress demands immediate withdrawal of cargo curbs in Lakshadweep",
-      "summary": "Congress leader K.C. Venugopal has accused the Centre of imposing cargo restrictions in Lakshadweep without consulting the islanders. He said the curbs are disrupting the supply of food and essential commodities, and demanded that they be withdrawn immediately.",
+      "headline": "NCP(SP) questions Congress move to push it out of MVA",
+      "summary": "The NCP(SP) has asked how the Congress can throw it out of the Maha Vikas Aghadi, an alliance that Sharad Pawar helped build. The remark points to a widening rift within the Opposition alliance in Maharashtra. No further details were available in the text provided.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/congress-demands-immediate-withdrawal-of-cargo-curbs-in-lakshadweep/article71842285.ece",
-      "publishedAt": "2026-12-21T16:18:48.000Z",
+      "url": "https://www.thehindu.com/news/national/maharashtra/not-out-of-maha-vikas-aghadi-but-wont-tolerate-insult-ncp-sp/article71841551.ece",
+      "publishedAt": "2026-12-21T17:18:33.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚢"
+      "emoji": "🏛️"
     },
     {
-      "id": "6wwvor",
+      "id": "p4jd5",
       "feed": "serious",
-      "headline": "Kerala HC asks TDB to end Sabarimala spot booking from December 25",
-      "summary": "The Kerala High Court has asked the Travancore Devaswom Board to discontinue spot booking for Sabarimala from December 25. The court said the safety of pilgrims must be the overriding consideration in all arrangements.",
+      "headline": "Fire at Gurugram ILD Greens tower; residents jump, rescue under way",
+      "summary": "A fire broke out on the 16th floor of a residential tower in Sector 37, Gurugram, at ILD Greens Society. Residents were seen jumping from the high-rise to escape the flames. A woman who jumped was shifted to hospital. Several people are feared trapped, and firefighters have launched a rescue operation.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/the-court-said-that-the-rush-was-due-to-the-virtual-q-booking-system-not-being-foolproof-and-people-being-allowed-to-enter-the-shrine-for-darshan-despite-having-no-virtual-q-or-spot-passes/article71840599.ece",
-      "publishedAt": "2026-12-21T16:17:36.000Z",
+      "url": "https://www.thehindu.com/news/national/haryana/gurugram-high-rise-building-ild-greens-society-fire-death-december-21-2026/article71840103.ece",
+      "publishedAt": "2026-12-21T17:15:43.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛕"
+      "emoji": "🚒"
     },
     {
-      "id": "1ve9vvb",
+      "id": "1h3reej",
       "feed": "serious",
-      "headline": "After Gurugram fire, Noida high-rises face scrutiny; 100 societies found with lapses",
-      "summary": "Following a fire in Gurugram, high-rise buildings in Noida are under scrutiny. About 100 housing societies have reportedly been found with lapses.",
+      "headline": "12 killed in bus-truck collision in Sharjah, several Indians among dead",
+      "summary": "A bus and a truck collided violently in Sharjah, killing 12 people. According to the report's headline, several of the dead were Indians. No further details on the cause of the crash or the victims were available in the text provided.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/noida/story/noida-fire-safety-100-housing-societies-deficient-after-gurugram-blaze-3066222-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T16:16:13.000Z",
+      "url": "https://www.aajtak.in/world/story/uae-sharjah-bus-truck-accident-indians-dead-injured-treatment-ntc-drmt-dskc-2727680-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T17:15:03.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🔥"
-    },
-    {
-      "id": "1c9vu5s",
-      "feed": "serious",
-      "headline": "MCX launches Natural Gas Lite futures",
-      "summary": "MCX has launched Natural Gas Lite futures. The new contract completes the exchange's three-tier natural gas futures offering.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/mcx-launches-natural-gas-lite-futures/article71842492.ece",
-      "publishedAt": "2026-12-21T16:15:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📈"
-    },
-    {
-      "id": "mgrc5y",
-      "feed": "serious",
-      "headline": "Telangana Congress women protest over oocyte racket, target BRS leaders",
-      "summary": "Women members of the Telangana Congress held a protest over an oocyte racket and hit out at leaders of the BRS.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/telangana-congress-women-protest-against-oocyte-racket-hit-out-at-brs-leaders/article71842445.ece",
-      "publishedAt": "2026-12-21T16:15:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📢"
-    },
-    {
-      "id": "zqksks",
-      "feed": "serious",
-      "headline": "Mumbai: Murder of 13-year-old solved, six arrested including four minors",
-      "summary": "Mumbai police have solved the murder of a 13-year-old boy, reportedly linked to an old rivalry. Six people have been arrested, four of whom are minors.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/mumbai-13-year-old-boy-murder-case-4-minors-6-accused-detained-ntc-pvzs-rpti-2727673-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T16:15:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
-    },
-    {
-      "id": "16lyhw8",
-      "feed": "serious",
-      "headline": "Asansol mine accident: IMPPL director Naveen Tulsiyan arrested from Gujarat by STF",
-      "summary": "Naveen Tulsiyan, a director of IMPPL, has been arrested in connection with the Asansol mine accident. The STF caught him in Gujarat.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/west-bengal/story/asansol-coal-mine-accident-imppl-director-naveen-tulsian-arrested-ntc-drmt-strc-2727670-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T16:15:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
-    },
-    {
-      "id": "8cg9g2",
-      "feed": "serious",
-      "headline": "Clicking a film link on Facebook costs man ₹1.06 lakh from two bank accounts",
-      "summary": "A person who clicked on a film link on Facebook lost ₹1.06 lakh from two bank accounts.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/technology/tech-news/story/facebook-movie-link-phone-hacked-delhi-man-loses-1-lakh-cyber-fraud-dskc-2727668-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T16:15:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚠️"
+      "emoji": "🚌"
     },
     {
       "id": "8jot5r",
@@ -333,70 +263,58 @@
       "summary": "Amid a global fall in gold and silver prices, gold became cheaper in the Delhi market and is priced at ₹1.28 lakh. Silver prices crashed on the MCX.",
       "source": "India Today",
       "url": "https://www.aajtak.in/business/utility/story/gold-rate-fall-21st-december-delhi-jewellery-market-silver-price-crash-on-mcx-check-latest-update-tutc-dskc-2727665-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T16:15:03.000Z",
+      "publishedAt": "2026-12-21T17:15:03.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🪙"
     },
     {
-      "id": "127itol",
+      "id": "fo4hub",
       "feed": "serious",
-      "headline": "Kerala teachers want daily-wage staff to cover Census duty absences",
-      "summary": "The All Kerala School Teachers' Association has asked that teachers be posted on daily wages to prevent academic disruption while regular teachers are on Census duty. The association says that if replacements cannot be appointed, the Census operations should be rescheduled to fall during the school vacations.",
+      "headline": "Nine Visakhapatnam Cooperative Bank directors resign to comply with 10-year tenure cap",
+      "summary": "Nine directors of the Visakhapatnam Cooperative Bank have resigned in line with the 10-year tenure cap. Chairman J.V. Satyanarayana Murthy said the 10-year limit risks weakening urban cooperative banks. No other details of the resignations were given in the text provided.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/post-teachers-on-daily-wages-to-prevent-academic-disruption-due-to-census-duty-teachers-forums/article71842401.ece",
-      "publishedAt": "2026-12-21T16:14:28.000Z",
+      "url": "https://www.thehindu.com/news/cities/Visakhapatnam/nine-visakhapatnam-cooperative-bank-directors-resign-in-line-with-10-year-tenure-cap/article71840448.ece",
+      "publishedAt": "2026-12-21T17:14:56.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📋"
+      "emoji": "🏦"
     },
     {
-      "id": "1jhuntr",
+      "id": "hf2t0c",
       "feed": "serious",
-      "headline": "No interim safety recommendations yet in AI crash probe, says Govt",
-      "summary": "The government has said that no interim safety recommendations have been issued so far in the investigation into the AI crash. The final report of the probe is still awaited. No further details were given in the text available.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/air-india-ai-171-crash-probe-no-interim-safety-recommendations-final-report-awaited-3066226-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T16:11:56.000Z",
+      "headline": "Bombay High Court bars AI platforms from using Shreya Ghoshal's voice",
+      "summary": "The Bombay High Court has restrained AI platforms from using singer Shreya Ghoshal's voice. The order states that such content reduces a performer to an object and takes away control over her face, voice and body. It also says it exposes her to ridicule and humiliation for things she has never said, sung or done.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/bombay-high-court-restrains-ai-platforms-from-using-shreya-ghoshals-voice/article71841885.ece",
+      "publishedAt": "2026-12-21T17:11:18.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "✈️"
+      "emoji": "🎤"
     },
     {
-      "id": "84uvo0",
+      "id": "3lauox",
       "feed": "serious",
-      "headline": "India and Egypt explore joint defence production and supply chain integration",
-      "summary": "Defence Minister Rajnath Singh held bilateral talks with his Egyptian counterpart, Lieutenant General Ashraf Salem Zaher, in New Delhi on Monday. The two sides explored joint defence production and the integration of their supply chains.",
+      "headline": "Three more arrested in Keralam's Chirayinkeezhu rape case",
+      "summary": "Police have arrested three more persons in the Chirayinkeezhu rape case in Keralam. Police say the incident was premeditated and that all four accused acted with shared intent. No further details on the case were provided in the text.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/india-egypt-explore-joint-defence-production-and-supply-chain-integration/article71842230.ece",
-      "publishedAt": "2026-12-21T16:10:44.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/police-arrest-three-more-persons-in-keralams-chirayinkeezhu-rape-case/article71841953.ece",
+      "publishedAt": "2026-12-21T17:04:06.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🤝"
+      "emoji": "🚓"
     },
     {
-      "id": "rjn9ub",
+      "id": "1suulec",
       "feed": "serious",
-      "headline": "Stalin welcomes government's all-party meeting, cancels DMK's own meeting",
-      "summary": "Stalin has welcomed the government's all-party meeting and cancelled the meeting that the DMK had planned. He alleges that Vijay announced the government's meeting because he feared that his allies would take part in the one the DMK was to convene.",
+      "headline": "Menaka Guruswamy asks Law Minister for independent review of CLAT 2027 paper",
+      "summary": "Rajya Sabha MP Menaka Guruswamy has written to Law Minister Arjun Ram Meghwal seeking an independent review of the CLAT 2027 question paper and the disputed answer key. Her letter highlights various concerns raised by candidates. She urges the Minister to look into them in his capacity as Law Minister.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-welcomes-governments-all-party-meeting-cancels-dmk-meeting/article71842476.ece",
-      "publishedAt": "2026-12-21T16:09:38.000Z",
+      "url": "https://www.thehindu.com/news/national/menaka-guruswamy-writes-to-law-minister-for-independent-review-of-clat-2027-question-paper-disputed-answer-key/article71841692.ece",
+      "publishedAt": "2026-12-21T17:03:59.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "llwl6q",
-      "feed": "serious",
-      "headline": "Families of missing Chinakuri miners clash with police, break barricades",
-      "summary": "Family members of missing mine workers clashed with police in Chinakuri and broke barricades. One more body has been recovered from the coal mine, taking the number of dead miners found to 36. ECL says water inside the mine cavity is hampering the operations.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/family-members-of-missing-mine-workers-clash-with-police-in-chinakuri-break-barricades/article71841739.ece",
-      "publishedAt": "2026-12-21T16:06:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
+      "emoji": "⚖️"
     },
     {
       "id": "182a5j3",
@@ -405,46 +323,70 @@
       "summary": "DIET staff have received their salary but fear further delays. According to the staff, such delays have become a regular occurrence for a while now, affecting both teaching and non-teaching employees.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/kerala/diet-staff-receive-salary-but-fear-further-delays/article71842004.ece",
-      "publishedAt": "2026-12-21T16:03:56.000Z",
+      "publishedAt": "2026-12-21T17:01:10.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "💰"
     },
     {
-      "id": "1pkcvvh",
+      "id": "s51fzi",
       "feed": "serious",
-      "headline": "Governor tells High Court V-C vacancies are hurting education quality in Tamil Nadu",
-      "summary": "The Governor has expressed concern over declining education quality due to delays in appointing Vice-Chancellors. He told the High Court that all 20 State-run universities in Tamil Nadu face serious administrative uncertainty, as their V-C posts remain vacant.",
+      "headline": "Six detained in ₹92 crore Bank of Maharashtra fraud case",
+      "summary": "Six people have been detained in a ₹92 crore fraud case linked to BoM. Police say about ₹14 crore has been frozen. They declined to clarify whether an insider played a role or if there are foreign links. The priority is to trace and freeze the 10,000-plus bank accounts into which money was diverted.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/governor-expresses-concern-over-declining-education-quality-due-to-delay-in-v-c-appointments/article71842000.ece",
-      "publishedAt": "2026-12-21T16:02:10.000Z",
+      "url": "https://www.thehindu.com/news/national/maharashtra/six-detained-in-92-crore-bom-fraud-case/article71842385.ece",
+      "publishedAt": "2026-12-21T16:59:08.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🎓"
+      "emoji": "🏦"
     },
     {
-      "id": "y7a95x",
+      "id": "3rv306",
       "feed": "serious",
-      "headline": "Kerala University to bring stricter measures for exam conduct",
-      "summary": "Kerala University will introduce stricter measures to improve the conduct of examinations. CCTV surveillance will be ensured during the printing of question papers, in order to strengthen security and prevent irregularities.",
+      "headline": "SpiceJet employees stage protest over six months of unpaid salaries",
+      "summary": "Employees of SpiceJet have staged a protest over salaries that they say have not been paid for six months. No further details were given in the report.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/kerala-university-to-introduce-stricter-measures-to-improve-exam-conduct/article71842229.ece",
-      "publishedAt": "2026-12-21T16:02:10.000Z",
+      "url": "https://www.thehindu.com/news/national/spicejet-employees-stage-stir-over-unpaid-salaries-for-six-months/article71841466.ece",
+      "publishedAt": "2026-12-21T16:55:50.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📝"
+      "emoji": "✈️"
     },
     {
-      "id": "1rn0kn",
+      "id": "ofuv3o",
       "feed": "serious",
-      "headline": "Axis Bank expects 8th Pay Commission fitment factor of 1.83, payout after Oct 2027",
-      "summary": "Axis Bank sees a fitment factor of 1.83 under the 8th Pay Commission, with payout not before October 2027. It expects arrears to be paid in a 40:60 split across FY28 and FY29. The bank also assumes there will be no arrears on allowances such as house rent allowance.",
+      "headline": "President appoints Justices J. Mishra and Nataraj to Supreme Court",
+      "summary": "The President has appointed J. Mishra and Nataraj as Supreme Court judges. Chief Justice of India Surya Kant is scheduled to swear them in at a ceremony in the Supreme Court. With the two appointments, the court will reach its full sanctioned judicial strength of 38 judges.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/president-appoints-j-mishra-nataraj-as-supreme-court-judges/article71841296.ece",
+      "publishedAt": "2026-12-21T16:52:25.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "jnttjs",
+      "feed": "serious",
+      "headline": "Kharge and Akhilesh Yadav hold 'positive' meeting on U.P. seat-sharing",
+      "summary": "Congress president Mallikarjun Kharge and Samajwadi Party chief Akhilesh Yadav met to break the impasse in seat-sharing talks in Uttar Pradesh. The SP chief described the meeting as \"P for positive and P for progressive\" and said alliances are needed so that anti-BJP votes do not split. Congress general secretary Priyanka Gandhi Vadra echoed the sentiment.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/kharge-akhilesh-hold-positive-meet-to-break-impasse-in-up-seat-sharing-talks/article71841186.ece",
+      "publishedAt": "2026-12-21T16:50:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🤝"
+    },
+    {
+      "id": "eqjvju",
+      "feed": "serious",
+      "headline": "Shubhanshu Shukla explains what it takes to keep the space station running",
+      "summary": "Astronaut Shubhanshu Shukla has spoken about the work needed to keep the space station running. He described astronauts as generalists who must be ready to take on many roles. According to him, they may have to work as pilots, electricians, plumbers, scientists and medical helpers, depending on what the situation demands.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-axis-bank-sees-fitment-factor-of-1-83-payout-not-before-oct-2027-12494670",
-      "publishedAt": "2026-12-21T12:20:51.000Z",
+      "url": "https://www.ndtv.com/offbeat/astronaut-shubhanshu-shukla-explains-what-it-takes-to-keep-the-space-station-running-12495465#publisher=newsstand",
+      "publishedAt": "2026-12-21T16:09:43.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💰"
+      "emoji": "🚀"
     },
     {
       "id": "nun8e2",
@@ -457,6 +399,54 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
+    },
+    {
+      "id": "yt2gt4",
+      "feed": "serious",
+      "headline": "Russia accused of involvement in deadly Serbia factory blasts",
+      "summary": "Russia has been accused of involvement in deadly blasts at factories in Serbia. US intelligence has reportedly linked Russia's military intelligence agency to the explosions. The report does not give further details in the available text.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+      "publishedAt": "2026-12-21T17:08:05.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💥"
+    },
+    {
+      "id": "ym5872",
+      "feed": "serious",
+      "headline": "Israeli teens chant 'Death to Arabs' outside pharmacy amid pro-Netanyahu protests",
+      "summary": "Israeli teenagers were reported chanting 'Death to Arabs' outside a pharmacy, according to a Jerusalem Daily report. The report says pro-Netanyahu protests are targeting Palestinian citizens of Israel. It also notes that Israeli forces are continuing their raids in the West Bank.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+      "publishedAt": "2026-12-21T16:51:09.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇮🇱"
+    },
+    {
+      "id": "ivkwim",
+      "feed": "serious",
+      "headline": "UK man jailed for secretly advertising ex-wife on dating and swinging websites",
+      "summary": "A 50-year-old father of three, Philip Young, has been jailed for abuse after he secretly advertised his ex-wife Joanne, 49, on dating and swinging websites. The woman said she will never be the same again following the ordeal.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/chemical-rapist-uk-court-jails-man-who-raped-wife-invited-others-to-abuse-her-12495559",
+      "publishedAt": "2026-12-21T15:09:29.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "umhljs",
+      "feed": "serious",
+      "headline": "China's new stealth jet takes to the skies in Christmas surprise",
+      "summary": "China's new stealth jet has taken to the skies in what came as a Christmas surprise. Analysts have linked the new aircraft to AVIC, the Aviation Industry Corporation of China, a state-owned aerospace and defence company.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/chinas-mystery-jet-beijings-4th-new-stealth-fighter-in-two-years-12492238",
+      "publishedAt": "2026-12-21T08:20:13.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "✈️"
     }
   ],
   "drop": {
@@ -832,6 +822,18 @@
       "confidence": 0.6
     },
     {
+      "id": "auvh3c",
+      "feed": "serious",
+      "headline": "Crypto Billionaire Nate Allman Dies Suddenly: Who Was He And What Happens To His Fortune?",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/crypto-billionaire-nate-allman-dies-suddenly-who-was-he-and-what-happens-to-his-fortune-12493742",
+      "publishedAt": "2026-12-21T09:55:55.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
+    },
+    {
       "id": "v6mst7",
       "feed": "serious",
       "headline": "Cisco's Jeetu Patel responds to Neel Nanda's resignation from Google, raises concerns over AI safety",
@@ -1142,6 +1144,42 @@
       "absurdity": 2,
       "india": true,
       "confidence": 0.6
+    },
+    {
+      "id": "sks46u",
+      "feed": "serious",
+      "headline": "KPSC scam: SIT arrests three more",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/bangalore/kpsc-scam-sit-arrests-three-more/article71842636.ece",
+      "publishedAt": "2026-12-21T17:17:58.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "qpli6o",
+      "feed": "serious",
+      "headline": "HC relegates illegal oocyte racket plea to single judge bench",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/hc-relegates-illegal-oocyte-racket-plea-to-single-judge-bench/article71842619.ece",
+      "publishedAt": "2026-12-21T17:04:46.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "19qtvgr",
+      "feed": "serious",
+      "headline": "Two skeletons, three millennia and a story buried beneath Tamil Nadu",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/two-skeletons-three-millennia-and-a-story-buried-beneath-tamil-nadu-3066260-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T16:54:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     }
   ]
 }
