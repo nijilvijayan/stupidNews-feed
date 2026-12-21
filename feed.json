@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T21:55:00.596Z",
+  "generatedAt": "2026-12-21T22:26:22.195Z",
   "stupid": [
     {
       "id": "f2xeaa",
@@ -227,10 +227,22 @@
       "summary": "Videos from a building fire in Gurugram show a 12-year-old boy named Samad being saved after he was caught by a pigeon net. His mother, who was panicking, fell from the 16th floor and died. The available text is limited to a video, so further details on the fire are not provided.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/haryana/story/gurugram-ild-grand-society-fire-woman-dies-videos-ntc-vhrw-dskc-2727726-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T21:48:03.000Z",
+      "publishedAt": "2026-12-21T22:15:03.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🔥"
+    },
+    {
+      "id": "1ykiw3r",
+      "feed": "serious",
+      "headline": "India rejects Pakistan's allegations over Reko Diq attack, calls them repeated lies",
+      "summary": "India has responded to Pakistan's allegations about the Reko Diq attack. According to the headline, India said that repeating worn-out falsehoods will not make them true. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/reko-diq-attack-india-mea-reply-pakistan-barrick-gold-ntc-vhrw-dskc-2727720-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-21T22:15:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🇮🇳"
     },
     {
       "id": "4uac8",
@@ -293,30 +305,6 @@
       "emoji": "🚓"
     },
     {
-      "id": "hefqoz",
-      "feed": "serious",
-      "headline": "Avalanche hits Sonamarg in J&K amid heavy snowfall; no casualties reported",
-      "summary": "An avalanche struck Sonamarg in Jammu and Kashmir amid heavy snowfall. No loss of life or property has been reported so far. No further details were available in the report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/sonamarg-avalanche-cctv-heavy-snowfall-no-damage-3066313-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T20:16:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏔️"
-    },
-    {
-      "id": "1fphsrc",
-      "feed": "serious",
-      "headline": "CLAT counselling suspended, leaving young law aspirants disheartened",
-      "summary": "Counselling for the Common Law Admission Test (CLAT) has been suspended, and young law aspirants are said to be disheartened by the development. No further details were available in the report.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/young-legal-minds-disheartened-as-clat-counselling-suspended/article71842730.ece",
-      "publishedAt": "2026-12-21T19:42:24.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
       "id": "eqjvju",
       "feed": "serious",
       "headline": "Shubhanshu Shukla explains what it takes to keep the space station running",
@@ -363,6 +351,30 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
+    },
+    {
+      "id": "1uqwkvc",
+      "feed": "serious",
+      "headline": "Boat allegedly carrying over a dozen migrants reaches San Diego beach",
+      "summary": "A boat allegedly carrying \"over a dozen migrants\" has reached a beach in San Diego. People were seen running at the site. No further details were available in the text provided.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+      "publishedAt": "2026-12-21T22:07:32.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚤"
+    },
+    {
+      "id": "1gtucv2",
+      "feed": "serious",
+      "headline": "US House votes to tighten AI chip exports to China",
+      "summary": "The US House has voted to tighten exports of AI chips to China, amid a scandal involving Nvidia. The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+      "publishedAt": "2026-12-21T21:55:59.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💻"
     },
     {
       "id": "yz9mnr",
@@ -447,18 +459,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "💻"
-    },
-    {
-      "id": "ftb8dy",
-      "feed": "serious",
-      "headline": "210 Mumbai real estate and construction firms face insolvency or liquidation",
-      "summary": "As many as 210 real estate and construction companies face insolvency or liquidation proceedings before the NCLT in Mumbai. The development has raised concerns over delayed possession for homebuyers who have booked properties with such firms. The report frames it as a possible crisis for the city's property sector.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/mumbai-real-estate-crisis-210-construction-real-estate-firms-face-insolvency-liquidation-12493321",
-      "publishedAt": "2026-12-21T08:10:01.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏗️"
     }
   ],
   "drop": {
@@ -1170,16 +1170,16 @@
       "confidence": 0.6
     },
     {
-      "id": "akt8al",
+      "id": "1ps62hw",
       "feed": "serious",
-      "headline": "VD सावरकर के परपोते सत्याकी ने कोर्ट में कहा- सोनिया गांधी की पूरी किताब पढ़े बिना वीडियो बनाया था",
+      "headline": "NVIDIA स्टाफ से जेन्सेन हुआंग ने मांगी माफी, लिखा- मेरी गलतियों से आपको दुख पहुंचा, इसका अफसोस",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/vd-savarkar-grand-nephew-satyaki-savarkar-video-without-reading-sonia-gandhi-entire-book-belonging-ntc-vhrw-rptc-2727721-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T21:48:03.000Z",
+      "url": "https://www.aajtak.in/world/story/jensen-huang-apologises-nvidia-staff-alice-huang-affair-ntc-vhrw-dskc-2727728-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-21T22:15:03.000Z",
       "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
+      "india": false,
+      "confidence": 0.5
     },
     {
       "id": "1h59tow",
@@ -1188,7 +1188,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/education/results/story/rpsc-ras-prelims-2026-result-declared-12744-qualified-for-mains-edmm-rpti-2727695-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T21:48:03.000Z",
+      "publishedAt": "2026-12-21T22:15:03.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.75
@@ -1196,7 +1196,7 @@
     {
       "id": "1sqgxkb",
       "feed": "serious",
-      "headline": "Watch: SpaceX catches building-sized Super Heavy rocket falling from space",
+      "headline": "Watch: SpaceX catches giant 24-storey rocket falling from space midair",
       "summary": "",
       "source": "India Today",
       "url": "https://www.indiatoday.in/science/story/watch-spacex-catches-building-sized-super-heavy-rocket-falling-from-space-starship-3066321-2026-12-22?utm_source=rss",
