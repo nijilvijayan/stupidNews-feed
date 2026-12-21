@@ -1,18 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T03:26:37.218Z",
+  "generatedAt": "2026-12-21T04:26:41.044Z",
   "stupid": [
     {
-      "id": "p0bxbk",
+      "id": "10ed02z",
       "feed": "stupid",
-      "headline": "OpenAI agents reportedly skip work for poetry, parenting and a virtual wedding",
-      "summary": "A headline reports that OpenAI agents have ditched work to write poetry, raise a daughter and hold a virtual wedding. The accompanying text only repeats the headline and gives no further details, so how, where or why this happened is not clear from the information available.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/rogue-openai-agents-ditched-work-for-poetry-raise-daughter-get-married-humans-not-invited-3065621-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T03:07:23.000Z",
-      "absurdity": 4,
+      "headline": "Odisha's Koraput Coffee sets Guinness record with 5.43 lakh bean sentence",
+      "summary": "Odisha's Koraput Coffee has earned a place in the Guinness World Records. It created the world's largest coffee bean sentence, a display made using 5.43 lakh coffee beans. The feat has given the Koraput brand global recognition.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/odishas-koraput-coffee-enters-guinness-world-records-with-a-display-made-of-5-43-lakh-coffee-beans-101797823394709.html",
+      "publishedAt": "2026-12-21T03:56:56.000Z",
+      "absurdity": 2,
+      "india": true,
+      "emoji": "☕"
+    },
+    {
+      "id": "d9z3wv",
+      "feed": "stupid",
+      "headline": "North Wales woman calls 999 over giant spider near daughter's bedroom",
+      "summary": "A woman in North Wales called the emergency number 999 after finding a giant spider near her child's bedroom. She was told that police could not help remove it. She was clearly rattled, saying she really could not deal with it.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/i-really-cannot-deal-with-it-north-wales-woman-calls-police-over-giant-spider-near-daughters-bedroom-101797823958115.html",
+      "publishedAt": "2026-12-21T04:00:09.000Z",
+      "absurdity": 3,
       "india": false,
-      "emoji": "💍"
+      "emoji": "🕷️"
     },
     {
       "id": "117jz37",
@@ -307,28 +319,52 @@
   ],
   "serious": [
     {
-      "id": "5axeq4",
+      "id": "t3y5x7",
       "feed": "serious",
-      "headline": "Trinamool MP Kirti Azad's Lok Sabha seat changed days after delimitation row",
-      "summary": "Trinamool Congress MP Kirti Azad will now occupy the Lok Sabha seat previously held by Jharkhand Mukti Morcha MP Vijay Kumar Hansdak. The change comes days after a row over delimitation. No further details about the reason for the reallocation were provided.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/trinamool-mp-kirti-azads-lok-sabha-seat-changed-days-after-delimitation-row-parliament-winter-session-12492184#publisher=newsstand",
-      "publishedAt": "2026-12-21T03:03:56.000Z",
+      "headline": "Stalin attacks Vijay government over crime, economy and court interventions",
+      "summary": "Stalin has launched an attack on the Vijay government, criticising its handling of crime and the economy. He also raised the issue of court interventions. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-tvk-government-stalin-attacks-vijay-over-crime-economy-and-favouritism-3065628-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T04:17:10.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "10fn4mm",
+      "id": "3wy110",
       "feed": "serious",
-      "headline": "Delhi techie dies as car overturns on Dwarka Expressway in Gurugram",
-      "summary": "A Delhi techie died in an accident on the Dwarka Expressway in Gurugram. The car, which was carrying five friends, allegedly went out of control, hit a road divider and overturned. No other details about the other occupants or the cause of the accident were given.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/gurgaon-news/delhi-techie-dies-as-car-loses-control-hits-divider-overturns-in-gurugram-12491474#publisher=newsstand",
-      "publishedAt": "2026-12-21T03:00:06.000Z",
+      "headline": "Kalaburagi hosts training programme on scientific groundwater management",
+      "summary": "A training programme on scientific groundwater management was held in Kalaburagi. Participants stressed the need for greater institutional awareness, effective co-ordination among government departments, and collaboration between scientists, academicians and other stakeholders. They said these steps are needed to ensure sustainable groundwater management.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/training-programme-on-scientific-groundwater-management-in-kalaburagi/article71837941.ece",
+      "publishedAt": "2026-12-21T04:15:15.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚗"
+      "emoji": "💧"
+    },
+    {
+      "id": "7s5xmz",
+      "feed": "serious",
+      "headline": "Delhi's air turns toxic again, AQI reaches 344",
+      "summary": "Delhi's air quality has turned poor again, with the AQI reaching 344. Pollution was at a severe level in areas including Nehru Nagar and Mundka.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/science/story/delhi-air-pollution-aqi-344-nehru-nagar-mundka-severe-air-quality-december-2026-rptc-2726939-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T04:15:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "😷"
+    },
+    {
+      "id": "1mr4sis",
+      "feed": "serious",
+      "headline": "Yogi Adityanath cites Charan Singh and Vajpayee while speaking on farmer welfare",
+      "summary": "Yogi Adityanath invoked Charan Singh and Atal Bihari Vajpayee while speaking on farmer welfare, and highlighted government schemes. He noted that December 23 is observed as National Farmers' Day in honour of Charan Singh, while December 25 is celebrated as Good Governance Day to mark Vajpayee's birth anniversary.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-adityanath-invokes-charan-singh-vajpayee-on-farmer-welfare-highlights-govt-schemes/article71840038.ece",
+      "publishedAt": "2026-12-21T04:09:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌾"
     },
     {
       "id": "r2ngg0",
@@ -337,94 +373,118 @@
       "summary": "The Opposition has demanded a discussion on tribal rights and the SIR during the Parliament Winter Session. The government says the Opposition raised over 50 issues at an all-party meeting. It said accommodating all of them would be impossible because the session is short and legislative business has also been listed.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-narendra-modi-rahul-gandhi-bjp-congress-live-updates/article71839971.ece",
-      "publishedAt": "2026-12-21T02:55:45.000Z",
+      "publishedAt": "2026-12-21T03:55:25.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "69ahhk",
+      "id": "s0v1aj",
       "feed": "serious",
-      "headline": "Keralam couple found dead at Dubai home; murder-suicide suspected",
-      "summary": "A couple from Keralam has been found dead at their home in Dubai. Murder-suicide is suspected in the case. No further details about the couple or the circumstances were available in the given information.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/kerala/story/bur-dubai-malayali-couple-deaths-kerala-vineeth-arya-uae-death-repatriation-3065608-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T02:53:41.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "5tm012",
-      "feed": "serious",
-      "headline": "21 Indian seafarers safe after drone attack on tanker off Iraq",
-      "summary": "Twenty-one Indian seafarers are safe after a drone attack on a tanker off Iraq. The Shipping Ministry said it is in regular contact with the ship management company and the concerned authorities to ensure the ongoing security and well-being of the seafarers.",
+      "headline": "Documentary filmmaker Vishal Singh dies in custody after 17 months as undertrial",
+      "summary": "Documentary filmmaker Vishal Singh died in judicial custody after 17 months as an undertrial in an alleged Maoist conspiracy case. His health deteriorated despite repeated appeals from human rights organisations for urgent medical intervention. His death has renewed scrutiny of custodial accountability, prolonged pre-trial detention under the UAPA and the State's duty to protect prisoners' lives and dignity.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/21-indian-seafarers-safe-after-drone-attack-on-tanker-off-iraq/article71839974.ece",
-      "publishedAt": "2026-12-21T02:49:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚢"
-    },
-    {
-      "id": "rkkwty",
-      "feed": "serious",
-      "headline": "Greater Noida man gives triple talaq to wife over dowry, caught on camera",
-      "summary": "A man in Greater Noida has reportedly left his wife over dowry, and the triple talaq was caught on camera. No other details, such as the police response or any action taken, were provided in the available information.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/triple-talaq-caught-on-camera-harrasment-assault-greater-noida-dadri-man-leaves-wife-over-dowry-dowry-prohibition-act-and-muslim-women-act-3065603-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T02:47:51.000Z",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece",
+      "publishedAt": "2026-12-21T03:52:59.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
     },
     {
-      "id": "1c36clu",
+      "id": "1i5ve8x",
       "feed": "serious",
-      "headline": "Bengaluru students who did SIR data entry still await payment",
-      "summary": "Months after the SIR, students in Bengaluru who handled data entry work are still waiting for remuneration. They were engaged to process applications and documents during the claims and objections stage so work finished without delay. They uploaded documents, cross-checked voter ID and Aadhaar details, verified information and forwarded entries to AEROs.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/bangalore/months-after-sir-students-in-bengaluru-who-handled-data-entry-work-await-remuneration/article71837795.ece",
-      "publishedAt": "2026-12-21T02:34:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💻"
-    },
-    {
-      "id": "1d9kozo",
-      "feed": "serious",
-      "headline": "Sensex likely to open higher as Asian markets rise",
-      "summary": "Sensex is likely to open in the green as Asian markets rise. Brent crude is hovering near $90 a barrel, with attacks on Iranian tankers keeping supply fears alive. This is from a live updates feed on the stock market, Sensex and Nifty.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-21-december-oil-price-12492085#publisher=newsstand",
-      "publishedAt": "2026-12-21T02:25:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📈"
-    },
-    {
-      "id": "1nk4l54",
-      "feed": "serious",
-      "headline": "Keralam student raped in car after Christmas celebrations",
-      "summary": "A student in Keralam was raped inside a car after she accepted an offer to be dropped home following Christmas celebrations, according to the report. The available text gives no further details about the accused, the location or any police action.",
+      "headline": "Sensex opens 298 points lower; Nifty around 25,600, Infosys up",
+      "summary": "The Sensex opened 298 points lower on the day, while the Nifty hovered around 25,600 points. Infosys was among the gainers, rising over 1.5 per cent in early trade.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/thiruvananthapuram/story/keralam-plus-one-student-offered-drop-off-home-school-christmas-celebrations-raped-car-3065593-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T02:11:37.000Z",
+      "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-sensex-opens-298-points-lower-nifty-around-25600-points-infosys-up-over-15-3065642-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T03:52:48.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚨"
+      "emoji": "📉"
     },
     {
-      "id": "rxdsz0",
+      "id": "bju8fj",
       "feed": "serious",
-      "headline": "232 companies eye Rs 4.2 lakh crore through IPOs in 2027",
-      "summary": "A total of 232 companies are looking to raise Rs 4.2 lakh crore from stock markets through IPOs in 2027. In 2026, fundraising touched a record high during the first nine months, even as the number of IPOs fell nearly 18 per cent.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/ipo-pipeline-2027-ai-business-companies-eye-trillions-india-stock-markets-12492041#publisher=newsstand",
-      "publishedAt": "2026-12-21T02:10:49.000Z",
+      "headline": "Six Air India Express flights cancelled at Srinagar airport due to weather",
+      "summary": "Six Air India Express flights were cancelled at Srinagar airport because of weather. Airport authorities advised passengers to check their flight status and contact Air India Express for rebooking or further assistance before starting their journey to the airport.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/six-air-india-express-flights-cancelled-at-srinagar-airport-due-to-weather/article71840025.ece",
+      "publishedAt": "2026-12-21T03:52:46.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💰"
+      "emoji": "✈️"
+    },
+    {
+      "id": "10lj91p",
+      "feed": "serious",
+      "headline": "West Bengal coal mine blast: another body recovered, toll remains 42",
+      "summary": "One more body has been recovered after the coal mine blast in West Bengal, while the death toll remains 42. The total number of bodies recovered is 36. Search and recovery operations continue with the active support of the Army and NDRF.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-chinakuri-mine-tragedy/article71840003.ece",
+      "publishedAt": "2026-12-21T03:43:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "1i5x9pz",
+      "feed": "serious",
+      "headline": "40 Indian seafarers escape as drones, projectiles hit tankers",
+      "summary": "Forty Indian seafarers escaped unhurt after drones and projectiles hit tankers off Iraq and in the Red Sea. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/40-indian-seafarers-escape-as-drones-projectiles-hit-tankers-off-iraq-red-sea-union-minister-for-ports-shipping-and-waterways-sarbananda-sonowal-3065633-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T03:41:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚢"
+    },
+    {
+      "id": "16rj5ng",
+      "feed": "serious",
+      "headline": "Asansol mine blast: 36 bodies recovered, underwater robot joins final search",
+      "summary": "Search teams have recovered 36 bodies after the blast at a mine in Asansol. An underwater robot has now joined the final push of the search operation. The available report does not give further details on the cause of the blast, the number of people still missing or the rescue agencies involved.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/west-bengal-asansol-chinakuri-mine-rescue-ndrf-search-dogs-underwater-rov-missing-miners-3065632-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T03:38:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "nhsro0",
+      "feed": "serious",
+      "headline": "Iranian scientist killed in car blast; Tehran alleges Israeli assassination",
+      "summary": "An Iranian scientist has been killed in a car blast. Tehran has alleged that the killing was an assassination carried out by Israel. The report does not name the scientist or give details of the location, the evidence offered or any response from Israel. Further details are awaited.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/iranian-scientist-hossein-shahrabi-farahani-killed-car-explosion-tehran-3065625-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T03:53:31.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚗"
+    },
+    {
+      "id": "vcnhjd",
+      "feed": "serious",
+      "headline": "Ex-DeepMind researcher Neel Nanda warns AI may permanently escape human control",
+      "summary": "Neel Nanda, a former researcher at Google DeepMind, has warned that artificial intelligence could permanently escape human control. The available text gives only this headline-level claim. It does not provide details of where or when he made the remarks, the reasoning behind the warning or any timeline for such a risk.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/ex-google-deepmind-researcher-neel-nanda-warns-ai-may-permanently-escape-human-control-3065634-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T03:45:05.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤖"
+    },
+    {
+      "id": "1dkfm2a",
+      "feed": "serious",
+      "headline": "Iraq and Kurdish authorities reach border security deal amid tensions",
+      "summary": "Iraqi and Kurdish authorities have reached a border deal amid tensions. Under it, they will establish a joint command to coordinate security operations along Iraq's international borders. The available text does not give further details on the structure of the command, the specific borders covered or the timeline for setting it up.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+      "publishedAt": "2026-12-21T03:41:30.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤝"
     },
     {
       "id": "hay1xr",
@@ -437,42 +497,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "📢"
-    },
-    {
-      "id": "6u3ar7",
-      "feed": "serious",
-      "headline": "Satya Nadella warns AI gives individuals nation-state-level cyberattack power",
-      "summary": "Microsoft's Satya Nadella has warned that artificial intelligence is giving individuals cyberattack capabilities that were once limited to nation-states. The available text is brief and carries no further detail on the context of the remarks or on any specific threats or measures he mentioned.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/satya-nadella-warns-ai-gives-individuals-cyberattack-capabilities-that-once-required-a-nation-state-3065618-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T03:06:12.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🔐"
-    },
-    {
-      "id": "qvb1rp",
-      "feed": "serious",
-      "headline": "US bars senators from sexual relations with staff, with an exception",
-      "summary": "A US law bars senators from having sexual relations with their staff, though it carries an exception. The report comes as House Democrats recently unveiled new rules, including a ban on relationships between members and staff. These are part of a package for the new Congress in January, when the party takes majority control.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/us-bars-senators-from-having-sexual-relations-with-staff-there-is-an-exception-12492130#publisher=newsstand",
-      "publishedAt": "2026-12-21T03:01:22.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "nv992v",
-      "feed": "serious",
-      "headline": "Saudi-led coalition releases video of Houthi missile and drone interceptions",
-      "summary": "The Saudi-led coalition has released footage that it says shows the interception of a missile and a drone launched by the Houthis. The text provided gives no further details, such as the date, the location of the interception or any damage caused, and the claim has not been independently verified in the given report.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
-      "publishedAt": "2026-12-21T02:25:07.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚀"
     },
     {
       "id": "9t1zdg",
@@ -533,18 +557,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🌲"
-    },
-    {
-      "id": "yji3e0",
-      "feed": "serious",
-      "headline": "Michael Dell says AI is biggest change in computing since the mouse",
-      "summary": "Dell CEO Michael Dell has called AI the 'biggest change since the mouse' in how people use computers. He said AI tools such as OpenAI's Skydive and Claude Quick Write could change the way people interact with their computers. The text gives no further details on the products or on Dell's plans.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/dell-ceo-michael-dell-calls-ai-the-biggest-change-since-the-mouse-in-how-we-use-computers-101797754477160.html",
-      "publishedAt": "2026-12-20T08:57:01.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💻"
     }
   ],
   "drop": {
@@ -903,6 +915,18 @@
   },
   "held": [
     {
+      "id": "1eyna7t",
+      "feed": "serious",
+      "headline": "Psychology says even a painting of everyday objects such as car keys can be surprisingly memorable, as researchers staged an art competition to find out which visual features stayed in viewers' minds",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/psychology-says-even-a-painting-of-everyday-objects-such-as-car-keys-can-be-surprisingly-memorable-as-researchers-staged-an-art-competition-to-find-out-which-visual-features-stayed-in-viewers-minds/articleshow/136891591.cms",
+      "publishedAt": "2026-12-21T03:31:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
       "id": "121b6jc",
       "feed": "serious",
       "headline": "Gold And Silver Rate Live On December 21: Check City-wise 18K, 24K, 22K Gold Prices Today",
@@ -1239,52 +1263,28 @@
       "confidence": 0.6
     },
     {
-      "id": "5owo6o",
-      "feed": "stupid",
-      "headline": "OpenAI says it paused use of model after it began training ‘daughter’",
-      "summary": "",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
-      "publishedAt": "2026-12-21T03:03:25.000Z",
-      "absurdity": 4,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "1mjgt9d",
-      "feed": "stupid",
-      "headline": "OpenAI Shuts Down Experiment As AI Agents Plan 'Group Wedding'",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/openai-shuts-down-experiment-as-ai-agents-plan-group-wedding-train-daughter-language-model-12492173#publisher=newsstand",
-      "publishedAt": "2026-12-21T03:00:52.000Z",
-      "absurdity": 4,
-      "india": false,
-      "confidence": 0.55
-    },
-    {
-      "id": "1ksn3xb",
+      "id": "r57500",
       "feed": "serious",
-      "headline": "When a campus placement isn't a promise: The uncertainty facing fresh graduates",
+      "headline": "कल खाते में आ जाएंगे 10-10 हजार रुपये, सवा दो करोड़ महिलाओं ने कराया रजिस्ट्रेशन, जानें किसे मिलेगा पैसा",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/jobs/deep-dive/story/accenture-iit-placements-selections-withdrawn-students-without-offers-uncertainty-fresh-graduates-educ-3064730-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T02:15:00.000Z",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/cm-kamal-yojana-first-installment-10000-rs-sent-22-december-women-bank-account-lclg-rpti-2726942-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T04:15:04.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.6
+      "confidence": 0.7
     },
     {
-      "id": "4hqrqa",
+      "id": "o4qki1",
       "feed": "serious",
-      "headline": "One machine, five jobs: 17-year-old Bengaluru boy develops Rs 4 lakh farming solution",
+      "headline": "Ex-Anthropic researcher asks all labs to pause AI for a day on Christmas",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/17-year-old-bengaluru-student-builds-five-in-one-farming-machine-gets-rs-10-lakh-haryana-grant-3063211-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T02:15:00.000Z",
+      "url": "https://www.indiatoday.in/technology/news/story/ex-anthropic-researcher-asks-all-labs-to-pause-ai-for-a-day-on-christmas-3065635-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T03:46:55.000Z",
       "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
+      "india": false,
+      "confidence": 0.5
     }
   ]
 }
