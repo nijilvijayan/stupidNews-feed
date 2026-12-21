@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T20:26:44.090Z",
+  "generatedAt": "2026-12-21T21:27:21.917Z",
   "stupid": [
     {
-      "id": "1s40jjr",
+      "id": "f2xeaa",
       "feed": "stupid",
-      "headline": "CA complains of no vegetarian meal on Rs 3 lakh flight; Lufthansa rule cited",
-      "summary": "An Indian chartered accountant complained that he was not served a vegetarian meal on a Business Class flight costing about Rs 3 lakh. He clarified that he had bought the ticket just 10 hours before departure. Users pointed out that Lufthansa requires passengers to reserve special meals at least 24 hours before the flight.",
+      "headline": "Man complains of no vegetarian meal on Rs 3 lakh Lufthansa flight",
+      "summary": "An Indian passenger complained that he did not get a vegetarian meal on a Business Class flight that cost about Rs 3 lakh. He said he had bought the ticket only 10 hours before departure. Lufthansa responded that it requires passengers to reserve special meals at least 24 hours before their flight.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/indian-chartered-accountant-complains-of-no-veg-meal-on-rs-3-lakh-flight-users-point-to-lufthansa-rule-12494579#publisher=newsstand",
+      "url": "https://www.ndtv.com/offbeat/indian-chartered-accountant-complains-of-no-veg-meal-on-rs-3-lakh-flight-users-point-to-lufthansa-rule-12494579",
       "publishedAt": "2026-12-21T12:34:27.000Z",
       "absurdity": 2,
       "india": true,
@@ -233,6 +233,78 @@
   ],
   "serious": [
     {
+      "id": "4uac8",
+      "feed": "serious",
+      "headline": "Maharashtra FDA suspends licences of Bikaner Sweet and three other outlets",
+      "summary": "The Maharashtra Food and Drug Administration has suspended the licences of Bikaner Sweet and three other outlets as part of a crackdown. No further details were given in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/maharashtra-fda-crackdown-bikaner-sweet-four-outlets-licences-suspended-tukaram-mundhe-3066319-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-21T21:16:23.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🍬"
+    },
+    {
+      "id": "1o9uqcg",
+      "feed": "serious",
+      "headline": "Union Home Secretary to meet five States on Mahanadi water dispute",
+      "summary": "The Union Home Secretary will hold a meeting of five States on the Mahanadi River water dispute. Odisha and Chhattisgarh have been asked to submit affidavits through their Chief Secretaries by December 28.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/union-home-secretary-to-take-meeting-of-five-states-on-mahanadi-river-water-dispute/article71842045.ece",
+      "publishedAt": "2026-12-21T21:15:39.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💧"
+    },
+    {
+      "id": "1jagpbz",
+      "feed": "serious",
+      "headline": "Over 2.79 crore women register for CM Kamal scheme",
+      "summary": "More than 2.79 crore women have registered so far for the CM Kamal scheme. Under the scheme, eligible women are to receive Rs 20,000 in two instalments. No other details were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/up-cm-kamal-yojana-registration-crosses-2-79-crore-women-to-get-rs-20000-ntc-vhrw-rptc-2727723-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-21T21:15:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "👩"
+    },
+    {
+      "id": "1o8ty7c",
+      "feed": "serious",
+      "headline": "Assam begins fresh review of 28 COVID compensation cases",
+      "summary": "Assam has started a fresh review of 28 COVID compensation cases. The move follows a social media appeal by the daughter of a deceased government employee.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/assam/assam-initiates-fresh-review-of-28-covid-compensation-cases/article71841767.ece",
+      "publishedAt": "2026-12-21T21:01:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📋"
+    },
+    {
+      "id": "dstqvq",
+      "feed": "serious",
+      "headline": "Delhi Jan Adalat 'impeaches' CEC Gyanesh Kumar, passes 10 resolutions against SIR",
+      "summary": "A Jan Adalat in Delhi publicly impeached Chief Election Commissioner Gyanesh Kumar and adopted 10 resolutions against the SIR. Several citizens alleged their names were removed before the exercise began, without notice or due process. Others said they were wrongly placed in the ASDD list or asked to submit Form 6 despite being on the roll earlier.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/jan-adalat-in-delhi-publicly-impeaches-cec-gyanesh-kumar-adopts-10-resolutions-against-sir/article71842518.ece",
+      "publishedAt": "2026-12-21T20:30:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "1ot2tkx",
+      "feed": "serious",
+      "headline": "17-year-old stabbed outside Pune college; police search for accused",
+      "summary": "A 17-year-old boy was stabbed outside a college in Pune around 10 am. Police have launched a hunt for the accused, who is also a minor and a former student of the college. He allegedly arrived on a two-wheeler and attacked the victim with a knife.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/pune-news/17-year-old-boy-stabbed-outside-pune-college-police-launch-hunt-12496527#publisher=newsstand",
+      "publishedAt": "2026-12-21T20:21:57.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚓"
+    },
+    {
       "id": "hefqoz",
       "feed": "serious",
       "headline": "Avalanche hits Sonamarg in J&K amid heavy snowfall; no casualties reported",
@@ -305,136 +377,16 @@
       "emoji": "🏛️"
     },
     {
-      "id": "1ho0tkv",
+      "id": "luukfi",
       "feed": "serious",
-      "headline": "India rejects Pakistan's blame over Reko Diq mine site attack",
-      "summary": "Pakistan blamed India and Afghanistan for the attack on the Reko Diq mine site, even though Baloch rebels had claimed responsibility. India has rejected Pakistan's allegations, according to the report.",
+      "headline": "NPS Swasthya offers health cover up to Rs 30 lakh with NPS",
+      "summary": "Aditya Birla Sun Life Pension Fund has introduced NPS Swasthya, which offers family health insurance cover of up to Rs 30 lakh. The product also allows partial withdrawals for eligible medical expenses.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/pakistan-tries-to-shift-blame-over-reko-diq-mine-attack-india-shreds-its-propaganda-12496442#publisher=newsstand",
-      "publishedAt": "2026-12-21T19:04:28.000Z",
+      "url": "https://www.ndtvprofit.com/personal-finance/nps-with-health-insurance-what-the-new-rs-30-lakh-nps-swasthya-cover-offers-12496301",
+      "publishedAt": "2026-12-21T17:56:10.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⛏️"
-    },
-    {
-      "id": "s0v1aj",
-      "feed": "serious",
-      "headline": "Documentary filmmaker Vishal Singh dies in custody after 17 months as undertrial",
-      "summary": "Documentary filmmaker Vishal Singh died in judicial custody after 17 months as an undertrial in an alleged Maoist conspiracy case. His health deteriorated despite repeated appeals from human rights organisations for urgent medical intervention. His death has renewed scrutiny of custodial accountability, prolonged pre-trial detention under the UAPA and the State's duty to protect prisoners' lives and dignity.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece",
-      "publishedAt": "2026-12-21T19:03:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "1j83lm3",
-      "feed": "serious",
-      "headline": "Madras HC judge says Tamil Thai Vazhthu must be played first at university convocations",
-      "summary": "Justice N. Anand Venkatesh of the Madras High Court said Tamil Thai Vazhthu must be played first during convocations of State-run universities. He also said the Centre's circular on playing Vande Mataram may not apply to such convocations, where the Governor takes part in his capacity as Chancellor of the universities.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-thai-vazhthu-must-be-played-first-during-convocations-of-state-run-universities-justice-n-anand-venkatesh-of-madras-hc/article71841478.ece",
-      "publishedAt": "2026-12-21T19:03:25.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "18nt81z",
-      "feed": "serious",
-      "headline": "A defining week for India's global trade ambitions",
-      "summary": "India saw major trade developments over five days, which signal a new approach to its global trade ambitions. The piece notes, however, that the real work begins now. The text provided gives no further details on the specific agreements or developments involved.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/op-ed/a-defining-week-for-indias-global-trade-ambitions/article71842217.ece",
-      "publishedAt": "2026-12-21T19:02:09.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌐"
-    },
-    {
-      "id": "1utyxsa",
-      "feed": "serious",
-      "headline": "Home Ministry bars foreigners and OCIs from anti-government protests",
-      "summary": "The Home Ministry has barred foreigners and Overseas Citizens of India from taking part in anti-government protests. It has also introduced stringent provisions that prohibit individuals from knowingly employing illegal migrants or providing them with accommodation.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/home-ministry-bars-foreignersocis-from-taking-part-in-anti-government-protests/article71842785.ece",
-      "publishedAt": "2026-12-21T19:01:54.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📜"
-    },
-    {
-      "id": "dr855z",
-      "feed": "serious",
-      "headline": "RSS-backed student body returns to Hyderabad for meet after 20 years",
-      "summary": "An RSS-backed student body is returning to Hyderabad after 20 years for a four-day conference. Union Defence Minister Rajnath Singh will inaugurate the meet on December 25.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/after-20-years-rss-backed-student-body-returns-to-hyderabad-for-meet-12496435#publisher=newsstand",
-      "publishedAt": "2026-12-21T18:53:58.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎓"
-    },
-    {
-      "id": "3uky4c",
-      "feed": "serious",
-      "headline": "Class 12 student killed after DTC bus hits auto-rickshaw in Delhi",
-      "summary": "A Class 12 student named Jay was killed in Delhi when an out-of-control DTC bus rammed into the auto-rickshaw he was travelling in, according to his family. He was reportedly on his way home after an exam.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/class-12-student-killed-in-delhi-bus-tragedy-he-was-on-way-home-after-exam-12496355#publisher=newsstand",
-      "publishedAt": "2026-12-21T18:53:24.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
-      "id": "1uhkhp8",
-      "feed": "serious",
-      "headline": "K.T. Jaleel says IUML and Jamaat-e-Islami cannot dodge criticism by citing Islamophobia",
-      "summary": "CPI(M) leader K.T. Jaleel has said the IUML and Jamaat-e-Islami cannot escape criticism by invoking Islamophobia. He said fear of being labelled Islamophobic has discouraged many people from speaking out against the two organisations.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/iuml-jamaat-e-islami-cannot-escape-criticism-by-invoking-islamophobia-says-kt-jaleel/article71840941.ece",
-      "publishedAt": "2026-12-21T18:47:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗣️"
-    },
-    {
-      "id": "6scve2",
-      "feed": "serious",
-      "headline": "Curbs tightened on heavy vehicles on Thamarassery ghat road",
-      "summary": "Curbs on heavy vehicles have been tightened on the Thamarassery ghat road. Round-the-clock inspections will continue at Adivaram and Lakkidi until January 20, 2027. Additional police personnel will be deployed, and emergency response arrangements are being strengthened.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/strict-enforcement-of-heavy-vehicle-ban-sought-ahead-of-christmas-new-year-rush-on-thamarassery-ghat-road/article71840778.ece",
-      "publishedAt": "2026-12-21T18:47:17.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚛"
-    },
-    {
-      "id": "17wpgun",
-      "feed": "serious",
-      "headline": "Hiring H-1B workers could cost US firms up to $55,000",
-      "summary": "Hiring H-1B workers could cost US firms up to $55,000, according to the headline. The story looks at what this means for Indians. The text provided is thin and gives no further details on the rule or its impact.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/us-news/story/h1b-visa-news-indian-us-workers-cost-american-companies-50000-dollars-donald-trump-administration-itspc-3065748-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T18:46:54.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💼"
-    },
-    {
-      "id": "181p6jm",
-      "feed": "serious",
-      "headline": "Woman's post reaches Assam CM, may open way to father's compensation",
-      "summary": "A woman's post has reached Assam Chief Minister Himanta Sarma and may open the door to compensation for her father. On March 23, 2020, at the height of the pandemic, the Assam government announced a one-time compensation of Rs 50 lakh for families of frontline government employees who died serving the public.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/assam-womans-post-reaches-himanta-sarma-opens-door-to-fathers-covid-compensation-12496413",
-      "publishedAt": "2026-12-21T18:45:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📱"
+      "emoji": "🏥"
     },
     {
       "id": "eqjvju",
@@ -461,16 +413,64 @@
       "emoji": "🚨"
     },
     {
-      "id": "1ut4o7r",
+      "id": "1nqder2",
       "feed": "serious",
-      "headline": "FIIs sell Rs 9,430 crore in a day as markets hit one-month low",
-      "summary": "Foreign institutional investors dumped Rs 9,430 crore in a single day as markets fell to a one-month low. The Nifty 50 has been trading in a range of roughly 700 points. It had logged its biggest monthly gain in over six years in November, when global investors sought cover from AI-stock volatility.",
+      "headline": "Qazi opens up about growing up amid violence in Kashmir",
+      "summary": "In a conversation with PTI, Qazi said he has seen bullets being fired while growing up in Kashmir. He said this was the first time he was speaking openly about growing up in an atmosphere of violence.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/fiis-dump-rs-9-430-crore-in-a-day-as-markets-hit-one-month-low-whats-driving-the-exit-12495385",
-      "publishedAt": "2026-12-21T14:38:29.000Z",
+      "url": "https://www.ndtv.com/entertainment/i-have-seen-bullets-being-fired-qazi-touqeer-on-growing-up-in-violence-hit-kashmir-12495397",
+      "publishedAt": "2026-12-21T14:32:33.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📉"
+      "emoji": "🏔️"
+    },
+    {
+      "id": "nun8e2",
+      "feed": "serious",
+      "headline": "Bihar's Barabar and Nagarjuni caves added to UNESCO World Heritage Tentative List",
+      "summary": "Two ancient cave complexes in Bihar, Barabar and Nagarjuni, have been added to India's UNESCO World Heritage Tentative List. The listing is an initial step towards possible full World Heritage status.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/bihars-barabar-and-nagarjuni-caves-added-to-unesco-world-heritage-tentative-list-101797848470537.html",
+      "publishedAt": "2026-12-21T10:58:13.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "14ut4b8",
+      "feed": "serious",
+      "headline": "Four killed in drone attack on Iraq highway",
+      "summary": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq. The incident has been described as a drone attack.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+      "publishedAt": "2026-12-21T21:05:29.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚨"
+    },
+    {
+      "id": "8k8dxg",
+      "feed": "serious",
+      "headline": "British court gives man life sentence for raping ex-wife in case like Pelicot's",
+      "summary": "A British court has sentenced a man to life in prison for raping his ex-wife in a case compared to the Pelicot case. The victim, Joanne Young, chose to waive her anonymity. She said she hoped the case would encourage other victims to come forward.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+      "publishedAt": "2026-12-21T20:59:07.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "oveuh9",
+      "feed": "serious",
+      "headline": "Buffalo supermarket shooter Payton Gendron convicted of federal hate crimes",
+      "summary": "Payton Gendron, a US white supremacist who killed 10 Black people, has been convicted of hate crimes. The US Justice Department took him to trial on federal charges. He is already serving a life sentence after pleading guilty in state court to murder over the 2022 massacre at Tops Friendly Market in Buffalo.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/us-white-supremacist-payton-gendron-who-killed-10-black-people-in-new-york-convicted-of-hate-crimes-12496568#publisher=newsstand",
+      "publishedAt": "2026-12-21T20:45:12.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚖️"
     }
   ],
   "drop": {
@@ -1158,15 +1158,15 @@
       "confidence": 0.6
     },
     {
-      "id": "akt8al",
+      "id": "1x3lrz6",
       "feed": "serious",
-      "headline": "VD सावरकर के परपोते सत्याकी ने कोर्ट में कहा- सोनिया गांधी की पूरी किताब पढ़े बिना वीडियो बनाया था",
+      "headline": "Starship Super Heavy launched: Elon Musk eyes dual rocket and ship catch",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/vd-savarkar-grand-nephew-satyaki-savarkar-video-without-reading-sonia-gandhi-entire-book-belonging-ntc-vhrw-rptc-2727721-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T20:15:03.000Z",
+      "url": "https://www.indiatoday.in/science/story/starship-super-heavy-launched-elon-musk-eyes-dual-rocket-and-ship-catch-3066320-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-21T21:15:16.000Z",
       "absurdity": 0,
-      "india": true,
+      "india": false,
       "confidence": 0.7
     },
     {
@@ -1176,9 +1176,33 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/education/results/story/rpsc-ras-prelims-2026-result-declared-12744-qualified-for-mains-edmm-rpti-2727695-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T20:15:03.000Z",
+      "publishedAt": "2026-12-21T21:15:06.000Z",
       "absurdity": 0,
       "india": true,
+      "confidence": 0.75
+    },
+    {
+      "id": "1vxkfjs",
+      "feed": "serious",
+      "headline": "Egyptian music legend Mohamed Mounir dies at 72",
+      "summary": "",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+      "publishedAt": "2026-12-21T20:50:13.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1br46bc",
+      "feed": "serious",
+      "headline": "I let you down: Jensen Huang apologises to Nvidia staff, promises stronger oversight",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/us-news/story/nvidia-ceo-jensen-huang-apologises-to-staff-promises-stronger-nvidia-oversight-amid-china-chip-scrutiny-3066317-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-21T20:23:42.000Z",
+      "absurdity": 0,
+      "india": false,
       "confidence": 0.75
     }
   ]
