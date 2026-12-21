@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T21:51:43.763Z",
+  "generatedAt": "2026-12-21T21:55:00.596Z",
   "stupid": [
     {
       "id": "f2xeaa",
@@ -227,7 +227,7 @@
       "summary": "Videos from a building fire in Gurugram show a 12-year-old boy named Samad being saved after he was caught by a pigeon net. His mother, who was panicking, fell from the 16th floor and died. The available text is limited to a video, so further details on the fire are not provided.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/haryana/story/gurugram-ild-grand-society-fire-woman-dies-videos-ntc-vhrw-dskc-2727726-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T21:39:01.000Z",
+      "publishedAt": "2026-12-21T21:48:03.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🔥"
@@ -317,30 +317,6 @@
       "emoji": "⚖️"
     },
     {
-      "id": "17s7g5e",
-      "feed": "serious",
-      "headline": "India is ChatGPT's largest market by weekly users, says OpenAI",
-      "summary": "India is the largest market for ChatGPT by weekly users, according to OpenAI. Its products had more than 1.2 billion weekly active users as of October 2026, spread across 180 countries and territories and nearly 150 languages. More than nine in 10 users accessed them for free, the 34-page report said.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/india-chatgpts-largest-market-by-weekly-users-openai-12496469#publisher=newsstand",
-      "publishedAt": "2026-12-21T19:21:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤖"
-    },
-    {
-      "id": "ismzkt",
-      "feed": "serious",
-      "headline": "Eyewitnesses recount DTC bus crash into vehicles and pedestrians in Delhi",
-      "summary": "Eyewitnesses have described the moments after a DTC bus ploughed into vehicles and pedestrians in Delhi. An advocate who saw the crash from his scooter joined locals in rescuing victims. Schoolchildren travelling in the bus were thrown against one another as it rammed into a wall near the Hamdard red light.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece",
-      "publishedAt": "2026-12-21T19:21:42.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
       "id": "eqjvju",
       "feed": "serious",
       "headline": "Shubhanshu Shukla explains what it takes to keep the space station running",
@@ -387,6 +363,30 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
+    },
+    {
+      "id": "yz9mnr",
+      "feed": "serious",
+      "headline": "UN-backed panel warns of possible famine in South Sudan by March 2027",
+      "summary": "A UN-backed panel has warned that famine could hit parts of South Sudan by March 2027. Millions of people in the country are already facing severe hunger, and the panel says the situation is worsening. The warning points to a growing risk for communities across the country if conditions do not improve.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+      "publishedAt": "2026-12-21T21:41:29.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌾"
+    },
+    {
+      "id": "1tnyiwx",
+      "feed": "serious",
+      "headline": "Venezuelan families mark Christmas with empty chairs for jailed political prisoners",
+      "summary": "Families in Venezuela marked Christmas with empty chairs set aside for political prisoners who remain behind bars. The absence of jailed dissidents from the celebrations has been a visible sign of their relatives' longing for them to return home. The families continue to wait for the release of their loved ones.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+      "publishedAt": "2026-12-21T21:37:11.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🪑"
     },
     {
       "id": "4si463",
@@ -1176,7 +1176,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/vd-savarkar-grand-nephew-satyaki-savarkar-video-without-reading-sonia-gandhi-entire-book-belonging-ntc-vhrw-rptc-2727721-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T21:39:01.000Z",
+      "publishedAt": "2026-12-21T21:48:03.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
@@ -1188,7 +1188,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/education/results/story/rpsc-ras-prelims-2026-result-declared-12744-qualified-for-mains-edmm-rpti-2727695-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T21:39:01.000Z",
+      "publishedAt": "2026-12-21T21:48:03.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.75
