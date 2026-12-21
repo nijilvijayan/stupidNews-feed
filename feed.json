@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:51:30.296Z",
+  "generatedAt": "2026-12-21T16:26:42.800Z",
   "stupid": [
     {
       "id": "1s40jjr",
@@ -215,103 +215,188 @@
       "publishedAt": "2026-12-18T17:04:45.000Z",
       "absurdity": 2,
       "india": false
-    },
-    {
-      "id": "166tm3b",
-      "feed": "stupid",
-      "headline": "Taiwan hospital's Christmas tree made from over 3,000 gallstones goes viral",
-      "summary": "An unusual Christmas tree at a hospital in Taiwan is going viral because of what it is made from. The tree uses more than 3,000 gallstones that were surgically removed from patients. The materials used have drawn wide attention to the festive display.",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/18/taiwan-paochien-hospital-gallstone-pyramid-christmas-tree/2961797609032/",
-      "publishedAt": "2026-12-18T15:56:46.000Z",
-      "absurdity": 4,
-      "india": false
     }
   ],
   "serious": [
     {
-      "id": "3rv306",
+      "id": "rqfsxw",
       "feed": "serious",
-      "headline": "SpiceJet employees stage protest over six months of unpaid salaries",
-      "summary": "Employees of SpiceJet have staged a protest over salaries that they say have not been paid for six months. No further details were given in the report.",
+      "headline": "Keralam's ruling front approves government's new excise policy",
+      "summary": "Keralam's ruling front has approved the government's excise policy. Under it, only four and five star hotels will be issued bar licences in future, and new three-star hotels will not get them. The front has reportedly decided not to scrap the 'dry day' observed on the first of every month.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/spicejet-employees-stage-stir-over-unpaid-salaries-for-six-months/article71841466.ece",
-      "publishedAt": "2026-12-21T15:42:14.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/keralams-ruling-front-approves-governments-excise-policy/article71842403.ece",
+      "publishedAt": "2026-12-21T16:20:25.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "✈️"
+      "emoji": "🍺"
     },
     {
-      "id": "12u01en",
+      "id": "93j3wq",
       "feed": "serious",
-      "headline": "Private firms shy away from ₹400 crore Vizianagaram-Palakonda six-lane road project",
-      "summary": "Private firms are staying away from the proposed ₹400 crore six-lane road project between Vizianagaram and Palakonda. The 72-km stretch, which passes through Cheepurupalli and Rajam, currently takes at least three hours to cover.",
+      "headline": "Congress demands immediate withdrawal of cargo curbs in Lakshadweep",
+      "summary": "Congress leader K.C. Venugopal has accused the Centre of imposing cargo restrictions in Lakshadweep without consulting the islanders. He said the curbs are disrupting the supply of food and essential commodities, and demanded that they be withdrawn immediately.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/private-firms-shy-away-from-400-crore-six-lane-vizianagaram-palakonda-road-project/article71840264.ece",
-      "publishedAt": "2026-12-21T15:41:28.000Z",
+      "url": "https://www.thehindu.com/news/national/congress-demands-immediate-withdrawal-of-cargo-curbs-in-lakshadweep/article71842285.ece",
+      "publishedAt": "2026-12-21T16:18:48.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛣️"
+      "emoji": "🚢"
     },
     {
-      "id": "t9653j",
+      "id": "6wwvor",
       "feed": "serious",
-      "headline": "Gurugram residents blame builder and fire department after tower blaze",
-      "summary": "Residents in Gurugram have blamed the builder and the fire department after a fire broke out in a residential tower. No further details on the cause or damage were available in the report.",
+      "headline": "Kerala HC asks TDB to end Sabarimala spot booking from December 25",
+      "summary": "The Kerala High Court has asked the Travancore Devaswom Board to discontinue spot booking for Sabarimala from December 25. The court said the safety of pilgrims must be the overriding consideration in all arrangements.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/the-court-said-that-the-rush-was-due-to-the-virtual-q-booking-system-not-being-foolproof-and-people-being-allowed-to-enter-the-shrine-for-darshan-despite-having-no-virtual-q-or-spot-passes/article71840599.ece",
+      "publishedAt": "2026-12-21T16:17:36.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛕"
+    },
+    {
+      "id": "1ve9vvb",
+      "feed": "serious",
+      "headline": "After Gurugram fire, Noida high-rises face scrutiny; 100 societies found with lapses",
+      "summary": "Following a fire in Gurugram, high-rise buildings in Noida are under scrutiny. About 100 housing societies have reportedly been found with lapses.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/newsmo/short-videos/residents-blame-builder-fire-dept-after-gurugram-tower-blaze-3066206-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T15:41:24.000Z",
+      "url": "https://www.indiatoday.in/cities/noida/story/noida-fire-safety-100-housing-societies-deficient-after-gurugram-blaze-3066222-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T16:16:13.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🔥"
     },
     {
-      "id": "1uhkhp8",
+      "id": "1c9vu5s",
       "feed": "serious",
-      "headline": "K.T. Jaleel says IUML and Jamaat-e-Islami cannot dodge criticism by citing Islamophobia",
-      "summary": "CPI(M) leader K.T. Jaleel has said the IUML and Jamaat-e-Islami cannot escape criticism by invoking Islamophobia. He said fear of being labelled Islamophobic has discouraged many people from speaking out against the two organisations.",
+      "headline": "MCX launches Natural Gas Lite futures",
+      "summary": "MCX has launched Natural Gas Lite futures. The new contract completes the exchange's three-tier natural gas futures offering.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/iuml-jamaat-e-islami-cannot-escape-criticism-by-invoking-islamophobia-says-kt-jaleel/article71840941.ece",
-      "publishedAt": "2026-12-21T15:41:16.000Z",
+      "url": "https://www.thehindu.com/business/mcx-launches-natural-gas-lite-futures/article71842492.ece",
+      "publishedAt": "2026-12-21T16:15:50.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗣️"
+      "emoji": "📈"
     },
     {
-      "id": "1w0a2c9",
+      "id": "mgrc5y",
       "feed": "serious",
-      "headline": "Quarry strike threatens to derail Bengaluru's ongoing road projects",
-      "summary": "A quarry strike threatens to derail road projects under way in Bengaluru. Several developments, including the West Asia crisis, the closure of several quarries across the city and the Tamil Nadu government's ban on export of construction aggregates, have triggered a spike in aggregate prices.",
+      "headline": "Telangana Congress women protest over oocyte racket, target BRS leaders",
+      "summary": "Women members of the Telangana Congress held a protest over an oocyte racket and hit out at leaders of the BRS.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/bangalore/quarry-strike-threatens-to-derail-bengalurus-ongoing-road-projects/article71841816.ece",
-      "publishedAt": "2026-12-21T15:39:04.000Z",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-congress-women-protest-against-oocyte-racket-hit-out-at-brs-leaders/article71842445.ece",
+      "publishedAt": "2026-12-21T16:15:34.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚧"
+      "emoji": "📢"
     },
     {
-      "id": "1cojixa",
+      "id": "zqksks",
       "feed": "serious",
-      "headline": "Tarique Rahman's India visit on cards, Dhaka says talks with Delhi underway",
-      "summary": "A visit to India by Tarique Rahman is on the cards, according to Dhaka. Bangladesh has said that talks with New Delhi on the visit are under way. No dates or other details were given.",
+      "headline": "Mumbai: Murder of 13-year-old solved, six arrested including four minors",
+      "summary": "Mumbai police have solved the murder of a 13-year-old boy, reportedly linked to an old rivalry. Six people have been arrested, four of whom are minors.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/tarique-rahman-india-visit-bangladesh-delhi-talks-sheikh-hasina-ptag-3066044-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T15:37:58.000Z",
+      "url": "https://www.aajtak.in/india/news/story/mumbai-13-year-old-boy-murder-case-4-minors-6-accused-detained-ntc-pvzs-rpti-2727673-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T16:15:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
+      "id": "16lyhw8",
+      "feed": "serious",
+      "headline": "Asansol mine accident: IMPPL director Naveen Tulsiyan arrested from Gujarat by STF",
+      "summary": "Naveen Tulsiyan, a director of IMPPL, has been arrested in connection with the Asansol mine accident. The STF caught him in Gujarat.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/west-bengal/story/asansol-coal-mine-accident-imppl-director-naveen-tulsian-arrested-ntc-drmt-strc-2727670-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T16:15:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "8cg9g2",
+      "feed": "serious",
+      "headline": "Clicking a film link on Facebook costs man ₹1.06 lakh from two bank accounts",
+      "summary": "A person who clicked on a film link on Facebook lost ₹1.06 lakh from two bank accounts.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/technology/tech-news/story/facebook-movie-link-phone-hacked-delhi-man-loses-1-lakh-cyber-fraud-dskc-2727668-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T16:15:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚠️"
+    },
+    {
+      "id": "8jot5r",
+      "feed": "serious",
+      "headline": "Gold gets cheaper in Delhi at ₹1.28 lakh; silver falls sharply on MCX",
+      "summary": "Amid a global fall in gold and silver prices, gold became cheaper in the Delhi market and is priced at ₹1.28 lakh. Silver prices crashed on the MCX.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/business/utility/story/gold-rate-fall-21st-december-delhi-jewellery-market-silver-price-crash-on-mcx-check-latest-update-tutc-dskc-2727665-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T16:15:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🪙"
+    },
+    {
+      "id": "127itol",
+      "feed": "serious",
+      "headline": "Kerala teachers want daily-wage staff to cover Census duty absences",
+      "summary": "The All Kerala School Teachers' Association has asked that teachers be posted on daily wages to prevent academic disruption while regular teachers are on Census duty. The association says that if replacements cannot be appointed, the Census operations should be rescheduled to fall during the school vacations.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/post-teachers-on-daily-wages-to-prevent-academic-disruption-due-to-census-duty-teachers-forums/article71842401.ece",
+      "publishedAt": "2026-12-21T16:14:28.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📋"
+    },
+    {
+      "id": "1jhuntr",
+      "feed": "serious",
+      "headline": "No interim safety recommendations yet in AI crash probe, says Govt",
+      "summary": "The government has said that no interim safety recommendations have been issued so far in the investigation into the AI crash. The final report of the probe is still awaited. No further details were given in the text available.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/air-india-ai-171-crash-probe-no-interim-safety-recommendations-final-report-awaited-3066226-2026-12-21?utm_source=rss",
+      "publishedAt": "2026-12-21T16:11:56.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "84uvo0",
+      "feed": "serious",
+      "headline": "India and Egypt explore joint defence production and supply chain integration",
+      "summary": "Defence Minister Rajnath Singh held bilateral talks with his Egyptian counterpart, Lieutenant General Ashraf Salem Zaher, in New Delhi on Monday. The two sides explored joint defence production and the integration of their supply chains.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/india-egypt-explore-joint-defence-production-and-supply-chain-integration/article71842230.ece",
+      "publishedAt": "2026-12-21T16:10:44.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🤝"
     },
     {
-      "id": "nhw4ou",
+      "id": "rjn9ub",
       "feed": "serious",
-      "headline": "Amaravati Quantum Computing Centre signs 24 MoUs to advance research",
-      "summary": "The Amaravati Quantum Computing Centre has signed 24 memoranda of understanding to advance research. No further details on the partners or terms were provided.",
+      "headline": "Stalin welcomes government's all-party meeting, cancels DMK's own meeting",
+      "summary": "Stalin has welcomed the government's all-party meeting and cancelled the meeting that the DMK had planned. He alleges that Vijay announced the government's meeting because he feared that his allies would take part in the one the DMK was to convene.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-computing-centre-signs-24-mous-to-advance-research/article71842120.ece",
-      "publishedAt": "2026-12-21T15:34:57.000Z",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-welcomes-governments-all-party-meeting-cancels-dmk-meeting/article71842476.ece",
+      "publishedAt": "2026-12-21T16:09:38.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💻"
+      "emoji": "🏛️"
+    },
+    {
+      "id": "llwl6q",
+      "feed": "serious",
+      "headline": "Families of missing Chinakuri miners clash with police, break barricades",
+      "summary": "Family members of missing mine workers clashed with police in Chinakuri and broke barricades. One more body has been recovered from the coal mine, taking the number of dead miners found to 36. ECL says water inside the mine cavity is hampering the operations.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/family-members-of-missing-mine-workers-clash-with-police-in-chinakuri-break-barricades/article71841739.ece",
+      "publishedAt": "2026-12-21T16:06:23.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
     },
     {
       "id": "182a5j3",
@@ -320,130 +405,46 @@
       "summary": "DIET staff have received their salary but fear further delays. According to the staff, such delays have become a regular occurrence for a while now, affecting both teaching and non-teaching employees.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/kerala/diet-staff-receive-salary-but-fear-further-delays/article71842004.ece",
-      "publishedAt": "2026-12-21T15:34:42.000Z",
+      "publishedAt": "2026-12-21T16:03:56.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "💰"
     },
     {
-      "id": "euqhmp",
+      "id": "1pkcvvh",
       "feed": "serious",
-      "headline": "Supreme Court declines to interfere with short tunnel near Bengaluru's Hebbal lake",
-      "summary": "The Supreme Court has refused to interfere with the construction of a short tunnel near Hebbal lake in Bengaluru. After perusing a sketch of the project produced by the applicants, the Bench noted that only a portion of the tunnel passes through an area construed as the buffer zone.",
+      "headline": "Governor tells High Court V-C vacancies are hurting education quality in Tamil Nadu",
+      "summary": "The Governor has expressed concern over declining education quality due to delays in appointing Vice-Chancellors. He told the High Court that all 20 State-run universities in Tamil Nadu face serious administrative uncertainty, as their V-C posts remain vacant.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/supreme-court-refuses-to-interfere-with-construction-of-short-tunnel-near-hebbal-lake-in-bengaluru/article71841539.ece",
-      "publishedAt": "2026-12-21T15:31:50.000Z",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/governor-expresses-concern-over-declining-education-quality-due-to-delay-in-v-c-appointments/article71842000.ece",
+      "publishedAt": "2026-12-21T16:02:10.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⚖️"
+      "emoji": "🎓"
     },
     {
-      "id": "1rroh7c",
+      "id": "y7a95x",
       "feed": "serious",
-      "headline": "Two more arrested over attack on ABN Telugu office; total now six",
-      "summary": "Two more people have been arrested over the attack on the ABN Telugu office, taking the total number of arrests in the case to six. No further details were provided.",
+      "headline": "Kerala University to bring stricter measures for exam conduct",
+      "summary": "Kerala University will introduce stricter measures to improve the conduct of examinations. CCTV surveillance will be ensured during the printing of question papers, in order to strengthen security and prevent irregularities.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/two-more-arrested-over-attack-on-abn-telugu-office-total-arrests-rise-to-six/article71842083.ece",
-      "publishedAt": "2026-12-21T15:30:14.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/kerala-university-to-introduce-stricter-measures-to-improve-exam-conduct/article71842229.ece",
+      "publishedAt": "2026-12-21T16:02:10.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚔"
+      "emoji": "📝"
     },
     {
-      "id": "1xsd7zg",
+      "id": "1rn0kn",
       "feed": "serious",
-      "headline": "Andhra Pradesh wants Quantum Valley to repeat Silicon Valley success: Naidu",
-      "summary": "Chief Minister Chandrababu Naidu said Andhra Pradesh aims to replicate the success of Silicon Valley with a Quantum Valley. He said the State's quantum research initiatives have advanced to the stage of exporting devices to other countries. Two 20-storey towers are planned in Amaravati to strengthen research and development in quantum technologies.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-aims-to-replicate-silicon-valley-success-with-quantum-valley-naidu/article71842116.ece",
-      "publishedAt": "2026-12-21T15:30:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚛️"
-    },
-    {
-      "id": "gyjngk",
-      "feed": "serious",
-      "headline": "Former Aland MLA alleges irregularities in ₹20.66 crore works",
-      "summary": "Former Aland MLA Subhash Guttedar has alleged irregularities and diversion of funds in works worth ₹20.66 crore in Aland. He has demanded an inquiry into the misuse of funds. He also warned that he will approach the Lokayukta seeking action in the matter.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/irregularities-funds-diversion-seen-in-2066-crore-works-in-aland/article71841439.ece",
-      "publishedAt": "2026-12-21T15:29:46.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏗️"
-    },
-    {
-      "id": "1srxhbx",
-      "feed": "serious",
-      "headline": "Justice Nagarathna says Krishna Iyer's constitutional thought will stay relevant",
-      "summary": "Delivering the 12th Justice V.R. Krishna Iyer Memorial Law lecture, Supreme Court judge Justice B.V. Nagarathna said his constitutional imagination will remain relevant for all time. She said his constitutional philosophy can ultimately be understood through his consistent human concern, which runs beneath the considerable variety of his constitutional writing.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/krishna-iyers-constitutional-imagination-to-remain-relevant-for-all-time-to-come-says-justice-nagarathna/article71841923.ece",
-      "publishedAt": "2026-12-21T15:28:43.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "17a3jg0",
-      "feed": "serious",
-      "headline": "PMUY LPG refills rise 6.5% to 49.21 crore in FY26",
-      "summary": "LPG refills under the Pradhan Mantri Ujjwala Yojana (PMUY) rose 6.5% to 49.21 crore in FY26. The scheme presently has a total of 10.57 crore beneficiaries.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/Economy/pmuy-lpg-refills-rise-65-to-4921-crore-in-fy26/article71841919.ece",
-      "publishedAt": "2026-12-21T15:28:40.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔥"
-    },
-    {
-      "id": "su4z0n",
-      "feed": "serious",
-      "headline": "Supreme Court denies 32-week abortion plea citing 99% live birth chance",
-      "summary": "The Supreme Court has denied a plea seeking termination of a pregnancy at 32 weeks. The headline reports that the court cited a 99% chance of live birth in refusing permission for the abortion.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-denies-32-week-abortion-plea-over-foetal-survival-chance-ptag-3066023-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T15:26:43.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "ws7w8y",
-      "feed": "serious",
-      "headline": "Revanth directs officials to identify land for Christian burial grounds",
-      "summary": "Telangana Chief Minister A. Revanth Reddy directed officials to identify land for Christian burial grounds in the State. He praised Christian institutions for their contribution to education, healthcare and social welfare. He also described December as a 'miracle month'.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/revanth-directs-officials-to-identify-land-for-christian-burial-grounds-in-telangana/article71842108.ece",
-      "publishedAt": "2026-12-21T15:26:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛪"
-    },
-    {
-      "id": "e6ss97",
-      "feed": "serious",
-      "headline": "Adilabad SHE team rescues five children 'forced into begging'",
-      "summary": "The SHE team in Adilabad has rescued five children who were reportedly forced into begging. No further details were available.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/adilabad-she-team-rescues-five-children-forced-into-begging/article71842051.ece",
-      "publishedAt": "2026-12-21T15:25:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🧒"
-    },
-    {
-      "id": "xqno07",
-      "feed": "serious",
-      "headline": "8th Pay Commission: what a ₹30,000 pension could become",
-      "summary": "The article looks at what a ₹30,000 pension could become under the 8th Pay Commission. It recalls that when the 7th Pay Commission was implemented, the government settled on a fitment factor of 2.57 for revising the basic pay and pensions of central government employees.",
+      "headline": "Axis Bank expects 8th Pay Commission fitment factor of 1.83, payout after Oct 2027",
+      "summary": "Axis Bank sees a fitment factor of 1.83 under the 8th Pay Commission, with payout not before October 2027. It expects arrears to be paid in a 40:60 split across FY28 and FY29. The bank also assumes there will be no arrears on allowances such as house rent allowance.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-8th-pay-commission-pension-calculator-what-could-a-rs-30-000-pension-become-12493746",
-      "publishedAt": "2026-12-21T11:11:33.000Z",
+      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-axis-bank-sees-fitment-factor-of-1-83-payout-not-before-oct-2027-12494670",
+      "publishedAt": "2026-12-21T12:20:51.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🧮"
+      "emoji": "💰"
     },
     {
       "id": "nun8e2",
@@ -456,18 +457,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
-    },
-    {
-      "id": "1xtlcn0",
-      "feed": "serious",
-      "headline": "UK politician Philip Young gets life term for drugging and raping ex-wife",
-      "summary": "UK politician Philip Young has been given a life sentence for drugging and raping his ex-wife. He was also found to have sold her for sex online for 13 years.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/uk-news/story/uk-politician-philip-young-gets-life-term-for-drugging-raping-ex-wife-selling-her-for-sex-online-for-13-yrs-3066210-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T15:45:44.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⚖️"
     }
   ],
   "drop": {
@@ -831,18 +820,6 @@
       "confidence": 0.55
     },
     {
-      "id": "fswet8",
-      "feed": "serious",
-      "headline": "Goa Is Enemy Of Goa Tourism': Radhika Gupta Flags Rs 1,000 Fare For 700-Metre Cab Ride",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/goa-is-enemy-of-goa-tourism-radhika-gupta-says-relative-paid-rs-1-000-cab-fare-for-700-metre-distance-12493559",
-      "publishedAt": "2026-12-21T10:04:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.5
-    },
-    {
       "id": "1h1wka0",
       "feed": "serious",
       "headline": "When The \"Sun Stands Still\": All About Winter Solstice 2026",
@@ -877,18 +854,6 @@
       "absurdity": 2,
       "india": true,
       "confidence": 0.55
-    },
-    {
-      "id": "848ioc",
-      "feed": "serious",
-      "headline": "Gold Rates Today, December 21: Coin Vs Bar Vs Jewellery Prices In Seven Cities",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rates-today-coin-vs-gold-bar-vs-jewellery-prices-in-bengaluru-chennai-mumbai-pune-delhi-hyderabad-and-kochi-12493224",
-      "publishedAt": "2026-12-21T07:57:57.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
     },
     {
       "id": "8ue789",
@@ -997,18 +962,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "1ff4p6s",
-      "feed": "serious",
-      "headline": "Dr Reddy's Abatacept Setback: Nomura Sees 30% Earnings Upside, Others Flag Delay Risks",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/dr-reddys-abatacept-delay-splits-brokerages-nomura-sees-over-30-earnings-upside-morgan-stanley-cuts-target-price-12492143",
-      "publishedAt": "2026-12-21T02:38:13.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "1rbi0dp",
@@ -1189,30 +1142,6 @@
       "absurdity": 2,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "1tadnsr",
-      "feed": "serious",
-      "headline": "गुरुग्राम में आग बुझाने नहीं पहुंची दमकल की सीढ़ी, चीन 150 मीटर ऊपर AI ड्रोन से बुझा रहा आग",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/technology/tech-news/story/china-ai-firefighting-drone-high-rise-building-fire-gurugram-ttecm-dskc-2727655-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T15:39:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.75
-    },
-    {
-      "id": "1dtlwcr",
-      "feed": "serious",
-      "headline": "Special train services during Christmas-New Year season",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/special-train-services-during-christmas-new-year-season/article71841700.ece",
-      "publishedAt": "2026-12-21T15:34:38.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.75
     }
   ]
 }
