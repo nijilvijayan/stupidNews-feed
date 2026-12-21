@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T23:09:53.159Z",
+  "generatedAt": "2026-12-21T23:26:49.905Z",
   "stupid": [
     {
       "id": "1s40jjr",
@@ -227,7 +227,7 @@
       "summary": "Prime Minister Narendra Modi will transfer the first instalment of the CM Kamal scheme today. According to the headline, women beneficiaries will receive ₹10,000 each in their bank accounts. No further details about the scheme were provided in the text available.",
       "source": "India Today",
       "url": "https://www.aajtak.in/uttar-pradesh/story/cm-kalyan-yojana-ki-pahli-kist-pm-modi-varanasi-cm-yogi-ntc-vhrw-dskc-2727729-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T23:06:03.000Z",
+      "publishedAt": "2026-12-21T23:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "💰"
@@ -239,7 +239,7 @@
       "summary": "Videos from a building fire in Gurugram show a 12-year-old boy named Samad being saved after he was caught by a pigeon net. His mother, who was panicking, fell from the 16th floor and died. The available text is limited to a video, so further details on the fire are not provided.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/haryana/story/gurugram-ild-grand-society-fire-woman-dies-videos-ntc-vhrw-dskc-2727726-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T23:06:03.000Z",
+      "publishedAt": "2026-12-21T23:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🔥"
@@ -251,10 +251,22 @@
       "summary": "India has responded to Pakistan's allegations about the Reko Diq attack. According to the headline, India said that repeating worn-out falsehoods will not make them true. No further details were provided in the available text.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/reko-diq-attack-india-mea-reply-pakistan-barrick-gold-ntc-vhrw-dskc-2727720-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T23:06:03.000Z",
+      "publishedAt": "2026-12-21T23:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🇮🇳"
+    },
+    {
+      "id": "1twlzhy",
+      "feed": "serious",
+      "headline": "Hydropower project raises concern over Western Ghats forests and communities",
+      "summary": "A hydropower project being pushed as part of the drive for clean energy is raising concerns about the future of forests and communities in the Western Ghats. The region is regarded as one of India's richest biodiversity hotspots. The debate highlights the tension between expanding renewable power and protecting fragile ecosystems and the people who live in them.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T23:06:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌳"
     },
     {
       "id": "1jzuclr",
@@ -279,30 +291,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚔"
-    },
-    {
-      "id": "4uac8",
-      "feed": "serious",
-      "headline": "Maharashtra FDA suspends licences of Bikaner Sweet and three other outlets",
-      "summary": "The Maharashtra Food and Drug Administration has suspended the licences of Bikaner Sweet and three other outlets as part of a crackdown. No further details were given in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/maharashtra-fda-crackdown-bikaner-sweet-four-outlets-licences-suspended-tukaram-mundhe-3066319-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T21:16:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🍬"
-    },
-    {
-      "id": "1o9uqcg",
-      "feed": "serious",
-      "headline": "Union Home Secretary to meet five States on Mahanadi water dispute",
-      "summary": "The Union Home Secretary will hold a meeting of five States on the Mahanadi River water dispute. Odisha and Chhattisgarh have been asked to submit affidavits through their Chief Secretaries by December 28.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/union-home-secretary-to-take-meeting-of-five-states-on-mahanadi-river-water-dispute/article71842045.ece",
-      "publishedAt": "2026-12-21T21:15:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💧"
     },
     {
       "id": "1btso62",
@@ -375,6 +363,18 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🇬🇱"
+    },
+    {
+      "id": "800dzy",
+      "feed": "serious",
+      "headline": "Canada's new cyber-attack guidelines ask citizens to keep cash on hand",
+      "summary": "Canada has issued new cyber-attack preparedness guidelines that ask citizens to keep cash on hand. The advice has sparked a wider conversation on how best to prepare for possible AI-enabled attacks. The discussion centres on what practical steps people and institutions can take to stay ready if digital systems are disrupted.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T23:02:47.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💵"
     },
     {
       "id": "nun8e2",
@@ -1152,7 +1152,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/jensen-huang-apologises-nvidia-staff-alice-huang-affair-ntc-vhrw-dskc-2727728-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T23:06:03.000Z",
+      "publishedAt": "2026-12-21T23:15:04.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.5
@@ -1164,7 +1164,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/education/results/story/rpsc-ras-prelims-2026-result-declared-12744-qualified-for-mains-edmm-rpti-2727695-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T23:06:03.000Z",
+      "publishedAt": "2026-12-21T23:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.75
