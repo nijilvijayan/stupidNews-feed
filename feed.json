@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T16:26:19.071Z",
+  "generatedAt": "2026-12-22T17:26:40.813Z",
   "stupid": [
+    {
+      "id": "1y1ar44",
+      "feed": "stupid",
+      "headline": "Comedian Pravit Arora explains why he walked into Bharatanatyam show",
+      "summary": "Comedian Pravit Arora has given his account of walking into a Bharatanatyam programme. He claimed the performance had been allotted a two-hour slot but ran for three hours and 10 minutes.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/why-comedian-pravit-arora-walked-into-bharatanatyam-show-his-account-12499624",
+      "publishedAt": "2026-12-22T12:35:25.000Z",
+      "absurdity": 3,
+      "india": true,
+      "emoji": "🎭"
+    },
     {
       "id": "a2514a",
       "feed": "stupid",
@@ -109,18 +121,6 @@
       "absurdity": 2,
       "india": false,
       "emoji": "🫓"
-    },
-    {
-      "id": "1s40jjr",
-      "feed": "stupid",
-      "headline": "CA complains of no vegetarian meal on Rs 3 lakh flight; Lufthansa rule cited",
-      "summary": "An Indian chartered accountant complained that he was not served a vegetarian meal on a Business Class flight costing about Rs 3 lakh. He clarified that he had bought the ticket just 10 hours before departure. Users pointed out that Lufthansa requires passengers to reserve special meals at least 24 hours before the flight.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/indian-chartered-accountant-complains-of-no-veg-meal-on-rs-3-lakh-flight-users-point-to-lufthansa-rule-12494579#publisher=newsstand",
-      "publishedAt": "2026-12-21T12:34:27.000Z",
-      "absurdity": 2,
-      "india": true,
-      "emoji": "✈️"
     },
     {
       "id": "5o4d2r",
@@ -269,76 +269,52 @@
   ],
   "serious": [
     {
-      "id": "ddzb8h",
+      "id": "p5ujjg",
       "feed": "serious",
-      "headline": "Rajya Sabha clears Bill extending protection for unauthorised constructions in Delhi",
-      "summary": "The Rajya Sabha has cleared a Bill that extends the amnesty for unauthorised constructions in Delhi. The Bill states that there is a need to continue the protection from punitive action granted to certain forms of unauthorised developments in the National Capital Territory of Delhi.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-bill-that-extends-amnesty-for-unauthorised-delhi-constructions/article71846035.ece",
-      "publishedAt": "2026-12-22T16:21:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "d0demm",
-      "feed": "serious",
-      "headline": "Government summons Meta over takedowns and blocking of posts",
-      "summary": "The Ministry of Electronics and IT has summoned Meta over the takedown and blocking of posts on Instagram and Facebook. The ministry said it has taken cognizance of these actions by the company on its platforms. No further details are given in the available text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/government-summons-meta-over-takedowns-blockings-of-posts-on-instagram-facebook/article71844840.ece",
-      "publishedAt": "2026-12-22T16:18:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📵"
-    },
-    {
-      "id": "1habre6",
-      "feed": "serious",
-      "headline": "Delhi's 'know your road' QR codes: what works and what's missing",
-      "summary": "A report looks at Delhi's 'know your road' QR codes, examining what is working well with the initiative and what is still missing. No further details are available in the given text.",
+      "headline": "BJP blames Omar Abdullah for Qazi Touqeer's defeat; CM responds to allegations",
+      "summary": "The BJP has held Jammu and Kashmir Chief Minister Omar Abdullah responsible for the defeat of Qazi Touqeer. According to the report, Abdullah has now broken his silence on the allegations. No further details were provided in the text.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/newsmo/short-videos/delhis-know-your-road-qr-codes-what-works-and-whats-missing-3066977-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T16:18:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📱"
-    },
-    {
-      "id": "o1npuk",
-      "feed": "serious",
-      "headline": "Rajasthan rural polls: BJP surprises in Karauli, Congress wins two, BSP one",
-      "summary": "In the Rajasthan rural polls, the BJP sprang a surprise in Karauli, according to the report. The Congress won two of the seats and the BSP won one. No further details are available in the given text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/rajasthan-zila-parishad-elections-congress-wins-kota-sri-ganganagar-bjp-takes-karauli-ptag-3066944-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T16:17:45.000Z",
+      "url": "https://www.aajtak.in/entertainment/television/story/omar-abdullah-on-qazi-touqeer-bigg-boss-20-loss-reacts-bjp-voting-religious-allegations-tmovj-dskc-2728448-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T17:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🗳️"
     },
     {
-      "id": "1bx3va0",
+      "id": "1jxnv3d",
       "feed": "serious",
-      "headline": "Delhi Assembly clears Bill reserving 25% private university seats for locals",
-      "summary": "The Delhi Assembly has cleared a Bill that reserves 25% of seats in private universities for local students. No further details are available in the given text.",
+      "headline": "NIA raids 13 locations in Tamil Nadu linked to banned organisations",
+      "summary": "The National Investigation Agency has carried out searches at 13 locations in Tamil Nadu. The raids targeted premises linked to banned organisations, according to the report. No further details were available.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/education-today/news/story/delhi-private-universities-bill-2026-25-percent-quota-fee-waivers-ptag-3066852-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T16:15:01.000Z",
+      "url": "https://www.aajtak.in/india/news/story/nia-raids-13-locations-tamil-nadu-tnla-ltte-revival-case-ntc-dhrj-dskc-2728447-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T17:15:04.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🎓"
+      "emoji": "🚨"
     },
     {
-      "id": "17gyy5o",
+      "id": "1m1f509",
       "feed": "serious",
-      "headline": "Parliament Winter Session: Opposition protests as Lok Sabha takes up Corporate Laws Bill",
-      "summary": "The Lok Sabha is set to take up the Corporate Laws Bill, and Union minister Goyal is to make a statement on trade agreements. Opposition MPs protested loudly, demanding a discussion on their notices over issues such as the rights of Scheduled Tribes communities, in light of recent protests in Chhattisgarh.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
-      "publishedAt": "2026-12-22T16:13:36.000Z",
+      "headline": "Delhi's temperature reaches 27.1 degrees; rain likely on 26-27",
+      "summary": "Delhi continues to see a warm spell, with the mercury reaching 27.1 degrees Celsius. The report notes that November has been warm and the city is still waiting for winter chill in December. Rain is expected on the 26th and 27th.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/delhi-ncr-weather-december-heat-27-1-degree-rain-forecast-26-27-december-lcln-rptc-2728443-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T17:15:04.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏛️"
+      "emoji": "🌦️"
+    },
+    {
+      "id": "15ezsgf",
+      "feed": "serious",
+      "headline": "Chinakuri mine rescue continues as six bodies handed to families",
+      "summary": "Rescue operations continue at the Chinakuri mine, and six bodies have been handed over to their families. Nearly two metres of water has accumulated in the lower passages of the 3.2 km mine, emerging as a major obstacle. Efforts are being made to pump the water out.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-mine-rescue-continues-six-bodies-handed-over-to-families/article71846112.ece",
+      "publishedAt": "2026-12-22T17:13:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
     },
     {
       "id": "g84zr0",
@@ -347,94 +323,130 @@
       "summary": "Anbumani has said the Tamil Nadu government has succumbed to pressure from the Governor. He demands that the state government withdraw its decision to include a UGC representative in the vice-chancellor search committees for State universities.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-has-succumbed-to-pressure-from-governor-says-anbumani/article71845502.ece",
-      "publishedAt": "2026-12-22T16:03:43.000Z",
+      "publishedAt": "2026-12-22T17:09:47.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏫"
     },
     {
-      "id": "svz1nt",
+      "id": "90c32e",
       "feed": "serious",
-      "headline": "Final voter list published in Telangana after SIR",
-      "summary": "The final voter list has been published in Telangana following the Special Intensive Revision (SIR) of electoral rolls. No further details were available in the given text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/telangana-sir-final-voter-list-published/article71845087.ece",
-      "publishedAt": "2026-12-22T16:02:16.000Z",
+      "headline": "AAP holds protests across Punjab over Gujarat gurdwara demolition, targets BJP",
+      "summary": "The Aam Aadmi Party has taken on the BJP over the demolition of a gurdwara in Gujarat. The party held protests across Punjab on the issue. No further details were given in the text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/punjab-aap-protests-gujarat-gurdwara-demolition-bjp-denies-ahmedabad-notice-ptag-3067006-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T17:09:41.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗳️"
+      "emoji": "📢"
     },
     {
-      "id": "gtiec7",
+      "id": "10xffa2",
       "feed": "serious",
-      "headline": "CCTV shows DTC bus driver running over dozens, then blaming brakes",
-      "summary": "CCTV footage from inside a Delhi Transport Corporation bus shows how the driver ran over dozens of people. According to Delhi police sources, the driver, identified as Sanjay, claimed he mistakenly pressed the accelerator instead of the brake of the electric bus.",
+      "headline": "Bombay High Court sets aside Maharashtra law linking pharmacology certificate to allopathy",
+      "summary": "The Bombay High Court has set aside a Maharashtra law that linked a pharmacology certificate to the practice of allopathy. The Bench ordered the State and the Maharashtra Medical Council to stop implementing the Certificate Course in Modern Pharmacology registration scheme, and to record that the CCMP gives no authority to practise allopathy.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-sets-aside-maharashtra-law-linking-pharmacology-certificate-to-the-practice-of-allopathy/article71845886.ece",
+      "publishedAt": "2026-12-22T17:09:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "17gyy5o",
+      "feed": "serious",
+      "headline": "Parliament Winter Session: Opposition protests as Lok Sabha takes up Corporate Laws Bill",
+      "summary": "The Lok Sabha is set to take up the Corporate Laws Bill, and Union minister Goyal is to make a statement on trade agreements. Opposition MPs protested loudly, demanding a discussion on their notices over issues such as the rights of Scheduled Tribes communities, in light of recent protests in Chhattisgarh.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
+      "publishedAt": "2026-12-22T17:08:59.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "gkv0ht",
+      "feed": "serious",
+      "headline": "Madras High Court strikes down BC reservation for Christian converts",
+      "summary": "A Division Bench of the Madras High Court, comprising Justices G.R. Swaminathan and M.D. Sumathi, struck down a 2016 Tamil Nadu provision as unconstitutional. The provision had granted Christian converts the benefit of reservation in State government services under the Backward Classes category.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Madurai/madras-high-court-strikes-down-bc-reservation-for-christian-converts/article71846230.ece",
+      "publishedAt": "2026-12-22T17:08:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "gdftka",
+      "feed": "serious",
+      "headline": "Six arrested for attack on Telugu TV channel's Hyderabad office",
+      "summary": "Six persons have been arrested in connection with an attack on the office of a Telugu television channel in Hyderabad. No further details were available in the report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/six-persons-arrested-for-attack-on-telugu-tv-channels-office-in-hyderabad/article71846351.ece",
+      "publishedAt": "2026-12-22T17:01:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📺"
+    },
+    {
+      "id": "6cwudg",
+      "feed": "serious",
+      "headline": "Pakistan PM Shehbaz Sharif says India's economy surged while Pakistan watched",
+      "summary": "Speaking to expatriates, Pakistan Prime Minister Shehbaz Sharif made a rare admission that Pakistan kept watching as India's economy boomed. The report says he also repeated claims Pakistan has made for years, which it describes as lies. No further details were provided.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/cctv-shows-moment-dtc-bus-ran-over-dozens-in-delhi-passengers-fleeing-12499342#publisher=newsstand",
-      "publishedAt": "2026-12-22T16:02:00.000Z",
+      "url": "https://www.ndtv.com/world-news/indias-economy-got-ahead-we-kept-watching-pakistan-pm-shehbaz-sharif-to-expatriates-12500869#publisher=newsstand",
+      "publishedAt": "2026-12-22T16:56:30.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚌"
+      "emoji": "📈"
     },
     {
-      "id": "1uq2a9c",
+      "id": "j3sk7v",
       "feed": "serious",
-      "headline": "Punjab BJP releases 'chargesheet' on AAP government's failures",
-      "summary": "Punjab BJP president Kewal Singh Dhillon and Sunil Jakhar released the first part of a 'chargesheet' against the AAP government. It alleges failures on drugs, law and order and power cuts. Jakhar called Chief Minister Bhagwant Mann a 'puppet'.",
+      "headline": "Maharashtra plans yellow number plates for Zomato, Swiggy, Blinkit delivery bikes",
+      "summary": "Maharashtra is planning to introduce yellow number plates for delivery bikes used by platforms such as Zomato, Swiggy and Blinkit. No further details were available in the report.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/maharashtra-delivery-bike-rules-yellow-plates-zomato-swiggy-blinkit-3066996-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T16:55:44.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛵"
+    },
+    {
+      "id": "1unj1tn",
+      "feed": "serious",
+      "headline": "JSW to invest ₹25,000 crore in EV plant at Singur, West Bengal",
+      "summary": "JSW will invest ₹25,000 crore in an electric vehicle plant at Singur, putting the West Bengal town back on the state's industrial map. The announcement carries major political significance, coming almost two decades after Tata Motors moved its proposed Nano small car factory away from Singur following protests over forcible land acquisition.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/punjab/punjab-elections-bjp-releases-chargesheet-on-aap-governments-failures/article71845437.ece",
-      "publishedAt": "2026-12-22T15:59:59.000Z",
+      "url": "https://www.thehindu.com/news/national/west-bengal/singur-back-on-west-bengal-industrial-map-jsw-to-invest-25000-crore-in-ev-plant/article71844705.ece",
+      "publishedAt": "2026-12-22T16:53:54.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📄"
+      "emoji": "🏭"
     },
     {
-      "id": "1jv3s26",
+      "id": "r22rht",
       "feed": "serious",
-      "headline": "Cancer care centre at Thengilakkadavu in Kozhikode lies neglected",
-      "summary": "A cancer care centre at Thengilakkadavu in Kozhikode is in a state of neglect. The Kozhikode district panchayat is planning to take over the property under its Cancer Care Society.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/cancer-care-centre-at-thengilakkadavu-in-kozhikode-in-a-state-of-neglect/article71845647.ece",
-      "publishedAt": "2026-12-22T15:58:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏥"
-    },
-    {
-      "id": "1fyoxqb",
-      "feed": "serious",
-      "headline": "Farmer's death in Thanjavur district raises concern over withering delta crops",
-      "summary": "A farmer named Shanmugam died in Thanjavur district after his crop wilted. His death has triggered concern among farmers and in political circles over the deepening crisis in the Cauvery delta. Samba and thaladi paddy crops are withering owing to scanty Northeast monsoon rainfall and lack of water from Mettur's Stanley Reservoir.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/crop-failure-pushes-farmer-to-end-life-in-thanjavur-district/article71844036.ece",
-      "publishedAt": "2026-12-22T15:58:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌾"
-    },
-    {
-      "id": "33rs6j",
-      "feed": "serious",
-      "headline": "FM Sitharaman defends Rs 1.58 lakh crore supplementary demands, denies budget miscalculation",
-      "summary": "Finance Minister Nirmala Sitharaman has said the supplementary demands do not indicate poor budget planning. She defended the Centre's additional spending requirements of Rs 1.58 lakh crore, saying there is no sign of a budget miscalculation.",
+      "headline": "Mumbai's new iconic building policy sets ₹5,000-crore turnover threshold for developers",
+      "summary": "Mumbai's new iconic building policy sets eligibility conditions for developers. They must have an annual turnover of Rs 5,000 crore or a construction track record of 1 million sq m. The policy also lays down strict norms on plot eligibility.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/economy/no-sign-of-budget-miscalculation-sitharaman-defends-rs-1-58-lakh-crore-supplementary-demands-12500506",
-      "publishedAt": "2026-12-22T15:56:23.000Z",
+      "url": "https://www.ndtvprofit.com/business/mumbais-new-iconic-building-policy-only-developers-with-rs-5-000-crore-turnover-need-apply-12500761",
+      "publishedAt": "2026-12-22T16:46:10.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💰"
+      "emoji": "🏙️"
     },
     {
-      "id": "1efes7u",
+      "id": "oxmrx2",
       "feed": "serious",
-      "headline": "Families clash with government over delays after India coal mine explosion",
-      "summary": "Families of those affected by a coal mine explosion in India have clashed with the government over delays. The government has confirmed that 58 people are missing and 36 bodies have been recovered. The explosion has renewed calls to end private-sector involvement in coal mining.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
-      "publishedAt": "2026-12-22T15:55:13.000Z",
+      "headline": "SEBI cuts minimum retail bid in SME IPOs to ₹1 lakh",
+      "summary": "SEBI has changed rules for SME IPOs. The minimum application amount for retail investors has been reduced to Rs 1 lakh from Rs 2 lakh. The minimum number of allottees in an issue has been raised to 500 from 200. The headline also mentions that underwriting is no longer mandatory.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/sebi-approves-revised-sme-ipo-framework-minimum-retail-application-halved-to-rs-1-lakh-12499578",
+      "publishedAt": "2026-12-22T13:20:48.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⛏️"
+      "emoji": "📈"
     },
     {
       "id": "rbf9wl",
@@ -461,52 +473,40 @@
       "emoji": "🔬"
     },
     {
-      "id": "60e86g",
+      "id": "etu6zl",
       "feed": "serious",
-      "headline": "Sensex falls nearly 1,000 points, Nifty slips below 25,300 in intraday trade",
-      "summary": "Indian equity markets fell sharply during the day. The BSE Sensex dropped as much as 1.17 per cent, or 980.43 points, to an intraday low of 82,297.39. The NSE Nifty 50 fell 1.08 per cent, or 277.05 points, to 25,285.50.",
+      "headline": "Budget 2027: Could parents get a bigger tax break on school fees?",
+      "summary": "With school fees continuing to rise, attention is turning to Budget 2027 and whether parents may get more relief. A revision of the current tax provisions could give parents greater scope to claim relief on school expenses.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/why-markets-are-falling-sensex-down-1-000-points-nifty-below-25-300-three-reasons-bond-yields-realty-stocks-financial-nifty-bank-valuations-sensex-tod-12497947",
-      "publishedAt": "2026-12-22T08:02:35.000Z",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-school-fees-keep-climbing-will-parents-finally-get-bigger-tax-break-for-tuition-12499232",
+      "publishedAt": "2026-12-22T12:33:24.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📉"
+      "emoji": "🎒"
     },
     {
-      "id": "15k16bx",
+      "id": "vhhb29",
       "feed": "serious",
-      "headline": "Hyderabad engineer, 23, accused of killing mother with pliers after argument",
-      "summary": "A 23-year-old engineer in Hyderabad has been accused of killing his mother with pliers following an argument. The case was registered after a complaint lodged by the victim's husband. No further details were available in the given report.",
+      "headline": "Bombay HC stays IIFL Finance's ₹9,292-crore tax penalty for now",
+      "summary": "The Bombay High Court has directed the Income Tax Department to hold off on a Rs 9,292-crore penalty notice against IIFL Finance. The stay applies pending adjudication of the company's appeal against the quantum assessment. The order gives the company temporary relief.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/hyderabad-news/hyderabad-engineer-23-kills-mother-with-cutting-pliers-over-argument-12497592",
-      "publishedAt": "2026-12-22T05:57:52.000Z",
+      "url": "https://www.ndtvprofit.com/markets/iifl-finance-gets-relief-bombay-hc-stays-rs-9-292-crore-tax-penalty-for-now-pending-appeal-12499314",
+      "publishedAt": "2026-12-22T11:43:37.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "yo872z",
-      "feed": "serious",
-      "headline": "Court finds six members of Maradona's medical team guilty over his death",
-      "summary": "A court has found six members of Diego Maradona's medical team criminally responsible for his death in 2020.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T16:22:21.000Z",
-      "absurdity": 0,
-      "india": false,
       "emoji": "⚖️"
     },
     {
-      "id": "92e7bd",
+      "id": "17zq1p5",
       "feed": "serious",
-      "headline": "Two unusual atmospheric waves kept parts of US above 100°F in March 2026",
-      "summary": "Two unusual atmospheric waves kept parts of the United States above 100°F in March 2026, according to the headline. No further details were provided.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/earth/scientists-reveal-why-temperatures-crossed-100f-in-parts-of-the-us-in-march-2026-two-unusual-atmospheric-wave-patterns-helped-keep-summer-like-heat-in-place-for-more-than-10-days/articleshow/136947590.cms",
-      "publishedAt": "2026-12-22T14:20:07.000Z",
+      "headline": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+      "summary": "Democrats in the US have vowed to block the sale of the American Red Cross headquarters to the Trump library foundation. The price is reportedly a quarter of the property's value. A US government agency says \"all applicable laws\" were followed in the sale.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T17:17:06.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🌡️"
+      "emoji": "🏛️"
     }
   ],
   "drop": {
@@ -759,6 +759,30 @@
   },
   "held": [
     {
+      "id": "1j7yqpl",
+      "feed": "serious",
+      "headline": "DNA from a 1931 specimen solves the century-old mystery of Africa’s spotted lion",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/dna-from-a-spotted-big-cat-collected-in-1931-solves-a-century-old-african-mystery-the-elusive-marozi-was-neither-a-hybrid-nor-a-new-big-cat/articleshow/136943937.cms",
+      "publishedAt": "2026-12-22T16:35:27.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
+    },
+    {
+      "id": "11c2gnm",
+      "feed": "serious",
+      "headline": "Singapore jails Indian man for punching co-passenger over seat reclining dispute on Scoot flight",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/singapore-jails-indian-man-for-punching-co-passenger-over-seat-reclining-dispute-on-scoot-flight-101797955123113.html",
+      "publishedAt": "2026-12-22T16:03:07.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "1y66l63",
       "feed": "serious",
       "headline": "Duolingo Gives Employees 2-Week Winter Break, CEO Says It's Worth It",
@@ -853,18 +877,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "1emtz9j",
-      "feed": "serious",
-      "headline": "'Send 95% H1B Workers Home': Why Bobby Patel is Facing Ire of Indian-Americans",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/world/send-95-h1b-workers-home-why-bobby-patel-is-facing-ire-of-indian-americans-12499149",
-      "publishedAt": "2026-12-22T11:16:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "khmgfo",
@@ -1047,16 +1059,16 @@
       "confidence": 0.6
     },
     {
-      "id": "70qrdu",
+      "id": "1ykfzxc",
       "feed": "serious",
-      "headline": "Endangered butterfly returns to Ontario park after 34 years, reaching 208 adults",
+      "headline": "Stock Picks Today: Azad Engineering, Laurus Labs, Sona BLW, And More On Brokerages' Radar",
       "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/scientists-reintroduced-an-endangered-butterfly-missing-from-an-ontario-park-since-1990-four-years-later-its-population-reached-208-adults-at-one-site-matching-canadas-largest-surviving-populations/articleshow/136921005.cms",
-      "publishedAt": "2026-12-22T01:00:00.000Z",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/stock-picks-today-azad-engineering-laurus-labs-amagi-media-labs-sona-blw-precision-narayana-hrudayalaya-and-more-on-brokerages-radar-12496857",
+      "publishedAt": "2026-12-22T01:29:56.000Z",
       "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
+      "india": true,
+      "confidence": 0.75
     },
     {
       "id": "189jr3",
@@ -1227,40 +1239,28 @@
       "confidence": 0.55
     },
     {
-      "id": "128xbl3",
+      "id": "zt6zff",
       "feed": "serious",
-      "headline": "शादी हुई हो या बच्चा... खुशी में नेग लेने के लिए किन्नर नहीं बना सकेंगे दबाव, कमिश्नर दीपक रावत का फरमान",
+      "headline": "Gen Z’s sense of justice should not become devoid of roots, says Binoy Viswam",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/gen-zs-sense-of-justice-should-not-become-devoid-of-roots-says-binoy-viswam/article71845503.ece",
+      "publishedAt": "2026-12-22T17:11:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "8hv23p",
+      "feed": "stupid",
+      "headline": "Kalyan Banerjee, Yusuf Pathan share light-hearted moment in parliament",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/uttarakhand/story/kinnar-neg-vasooli-commissioner-ias-deepak-rawat-warning-hijda-charge-for-a-newborn-baby-marriage-lclg-strc-2728423-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T16:15:04.000Z",
-      "absurdity": 0,
+      "url": "https://www.indiatoday.in/newsmo/short-videos/kalyan-banerjee-yusuf-pathan-share-light-hearted-moment-in-parliament-3067015-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T17:09:03.000Z",
+      "absurdity": 1,
       "india": true,
-      "confidence": 0.75
-    },
-    {
-      "id": "1dkqcal",
-      "feed": "serious",
-      "headline": "Video: UAE Military Desert Drill Shows How VIPs Are Evacuated Under Threat",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/video-uae-military-desert-drill-shows-how-vips-are-evacuated-under-threat-12500630#publisher=newsstand",
-      "publishedAt": "2026-12-22T15:59:46.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.55
-    },
-    {
-      "id": "1t2lmtk",
-      "feed": "serious",
-      "headline": "Rs 76 Lakh, 3 Kg Gold: Death Of Elderly UP Woman Leads Cops To Secret Treasure",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/rs-76-lakh-3-kg-gold-death-of-elderly-up-woman-leads-cops-to-secret-treasure-12500637#publisher=newsstand",
-      "publishedAt": "2026-12-22T15:59:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
+      "confidence": 0.6
     }
   ]
 }
