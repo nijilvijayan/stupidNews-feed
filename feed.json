@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T20:05:29.861Z",
+  "generatedAt": "2026-12-22T20:26:20.863Z",
   "stupid": [
     {
       "id": "a2514a",
@@ -245,6 +245,18 @@
   ],
   "serious": [
     {
+      "id": "kz2nc0",
+      "feed": "serious",
+      "headline": "Noorpur prepares for PM Modi's visit as Jayant Chaudhary balances politics",
+      "summary": "Ahead of the Prime Minister's visit to Noorpur, locals say Jayant Chaudhary, grandson of Chaudhary Charan Singh, is balancing his grandfather's peasant-politics legacy with his alliance with the NDA. This comes as the footprint of that politics shrinks. The balancing act is expected to be tested in 2027.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/modi-on-the-banner-charan-singh-in-the-heart-noorpur-readies-for-pms-visit/article71846651.ece",
+      "publishedAt": "2026-12-22T20:00:19.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌾"
+    },
+    {
       "id": "iu4i15",
       "feed": "serious",
       "headline": "Kerala High Court seeks report on car's sun film in Mangalapuram case",
@@ -317,76 +329,16 @@
       "emoji": "⚡"
     },
     {
-      "id": "1bp8yb",
+      "id": "ovq13o",
       "feed": "serious",
-      "headline": "Delhi bus rams motorcycle from behind, leaving a family shattered",
-      "summary": "A family was travelling on a motorcycle from Nand Nagri to Sangam Vihar to attend the birthday party of Joginder's nephew on Monday. They were waiting at a traffic signal when a DTC bus rammed into the vehicle from behind. The crash has left the family shattered.",
+      "headline": "Satellite images show major rebuilding at Lashkar-e-Taiba's Muridke base",
+      "summary": "New satellite imagery of Markaz Taiba in Muridke, Pakistan, shows extensive construction at the site. The images come 19 months after the complex was hit by Indian strikes on May 7, 2025.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/will-be-both-mother-father-to-the-girls-delhi-crash-leaves-family-shattered-12501327#publisher=newsstand",
-      "publishedAt": "2026-12-22T19:12:49.000Z",
+      "url": "https://www.ndtv.com/world-news/terror-hqs-rise-from-rubble-satellite-images-expose-massive-rebuild-at-lashkars-muridke-base-12498298",
+      "publishedAt": "2026-12-22T17:37:19.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚌"
-    },
-    {
-      "id": "39ibcf",
-      "feed": "serious",
-      "headline": "Health Minister asks Centre for AYUSH units at wellness centres in Vijayawada, Guntur",
-      "summary": "Andhra Pradesh Health Minister Satya Kumar Yadav met Union Minister of State Prataprao Jadhav and urged the Centre to set up AYUSH units at wellness centres in Vijayawada and Guntur. He said ayurveda and homeopathy services need to be made available to Central government employees, retired employees and their family members living in the area.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/health-minister-urges-centre-to-set-up-ayush-units-at-wellness-centres-in-vijayawada-guntur/article71845912.ece",
-      "publishedAt": "2026-12-22T19:09:58.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌿"
-    },
-    {
-      "id": "4w184b",
-      "feed": "serious",
-      "headline": "Custodian cannot take over 'enemy' land bought by another person in good faith",
-      "summary": "A Division Bench of Justices A.K. Jayasankaran Nambiar and A.K. Preeta held that the Custodian cannot take over 'enemy' land bought by another person in good faith. The bench said the government must first identify a specific property as owned by an 'enemy' before the Custodian could take it over.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/custodian-cannot-take-over-enemy-land-bought-by-another-person-in-good-faith/article71846174.ece",
-      "publishedAt": "2026-12-22T19:09:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "e17yo3",
-      "feed": "serious",
-      "headline": "Woman found dead in Delhi; police begin investigation",
-      "summary": "A woman identified as Rekha was found dead in Delhi, police said. A PCR call about the matter was received at Gazipur police station on Tuesday. Police have begun a probe into the death.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/delhi-news/woman-found-dead-in-east-delhi-probe-on-cops-12501321#publisher=newsstand",
-      "publishedAt": "2026-12-22T19:08:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚓"
-    },
-    {
-      "id": "1n9e4ky",
-      "feed": "serious",
-      "headline": "Delhi DTC bus driver says he pressed accelerator instead of brake",
-      "summary": "CCTV footage from inside a DTC bus reportedly shows how the driver ran over dozens of people. According to Delhi police sources, the driver, identified as Sanjay, claimed he mistakenly pressed the accelerator instead of the brake of the electric bus. The report's headline says he then blamed the brakes.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/cctv-shows-moment-dtc-bus-ran-over-dozens-in-delhi-passengers-fleeing-12499342",
-      "publishedAt": "2026-12-22T16:02:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
-      "id": "1hetnhx",
-      "feed": "serious",
-      "headline": "Harsh Goenka offers five-point plan to revive Goa tourism",
-      "summary": "Industrialist Harsh Goenka has put forward a five-point rescue plan for Goa tourism. Comparing Goa with destinations such as Bali, Thailand and Sri Lanka, he says the sector must be built on trust, value and hospitality.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/trending/harsh-goenkas-five-point-rescue-plan-for-goa-tourism-from-ending-taxi-monopoly-to-curbing-overcharging-12499976",
-      "publishedAt": "2026-12-22T13:48:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏖️"
+      "emoji": "🛰️"
     },
     {
       "id": "rbf9wl",
@@ -413,16 +365,40 @@
       "emoji": "🔬"
     },
     {
-      "id": "c4vqtf",
+      "id": "x2ji0",
       "feed": "serious",
-      "headline": "Vedanta Aluminium announces Rs 3,400-crore buyback at 23% premium",
-      "summary": "Vedanta Aluminium has announced a share buyback worth Rs 3,400 crore at a 23 per cent premium. The company's board has set December 29 as the record date, which will be used to determine which shareholders are eligible to take part in the buyback.",
+      "headline": "Suvendu Adhikari says Rahul Gandhi is neither Army nor NDRF, on mine site entry",
+      "summary": "Suvendu Adhikari commented on Rahul Gandhi being denied entry to a mine site. He asked who was responsible for the work there and said it was ECL, the NDRF or the Army. Adhikari said Gandhi is neither an Army personnel nor an NDRF member.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/vedanta-aluminium-announces-rs-3-400-crore-buyback-at-23-premium-check-record-date-12499113",
-      "publishedAt": "2026-12-22T11:34:08.000Z",
+      "url": "https://www.ndtv.com/india-news/rahul-gandhi-neither-army-nor-ndrf-suvendu-adhikari-on-mine-site-no-entry-12499022",
+      "publishedAt": "2026-12-22T12:51:23.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📈"
+      "emoji": "⛏️"
+    },
+    {
+      "id": "1h18tfr",
+      "feed": "serious",
+      "headline": "Bessent mocks Iran as energy crisis forces third shutdown this month",
+      "summary": "Bessent offered a mocking holiday greeting to Iran as an energy crisis there forced the third shutdown this month, according to the headline. The accompanying text offers no further details on the shutdowns, their causes or their scale.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/iran-energy-crisis-scott-bessent-mocks-tehran-over-third-fuel-conservation-holiday-3067083-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T20:13:56.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚡"
+    },
+    {
+      "id": "eebexv",
+      "feed": "serious",
+      "headline": "Israel's Eisenkot to meet Trump in Florida on first foreign trip as PM",
+      "summary": "Eisenkot will meet Trump at his Florida home on his first visit to the US as Prime Minister. The meeting bypasses the White House and Washington.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+      "publishedAt": "2026-12-22T20:01:27.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤝"
     },
     {
       "id": "19twdc7",
@@ -435,6 +411,18 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🔓"
+    },
+    {
+      "id": "lrp3lb",
+      "feed": "serious",
+      "headline": "At least 23 killed in Peru landslide that swept vehicles into river",
+      "summary": "At least 23 people have been killed after a landslide in Peru swept vehicles into a river. It is the second major landslide to hit the country in two weeks, following heavy rains linked to El Nino.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+      "publishedAt": "2026-12-22T19:57:51.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌧️"
     },
     {
       "id": "17zq1p5",
@@ -459,6 +447,18 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🚀"
+    },
+    {
+      "id": "1vt46vo",
+      "feed": "serious",
+      "headline": "French foreign minister visits Gaza crossing, says blockade is lifted",
+      "summary": "France's foreign minister visited a Gaza crossing and said the blockade of Gaza has been lifted. The report adds that five babies have died from the cold this winter.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+      "publishedAt": "2026-12-22T19:39:23.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇫🇷"
     },
     {
       "id": "3zwe0j",
@@ -1221,7 +1221,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/elections/assembly-chunav/story/varanasi-sir-enumeration-form-disposable-plates-four-officials-notice-ntc-vhrw-dskc-2728478-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T19:57:02.000Z",
+      "publishedAt": "2026-12-22T20:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
