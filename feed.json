@@ -1,19 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T18:26:05.317Z",
+  "generatedAt": "2026-12-22T19:26:41.639Z",
   "stupid": [
-    {
-      "id": "1y1ar44",
-      "feed": "stupid",
-      "headline": "Comedian Pravit Arora explains why he walked into Bharatanatyam show",
-      "summary": "Comedian Pravit Arora has given his account of walking into a Bharatanatyam programme. He claimed the performance had been allotted a two-hour slot but ran for three hours and 10 minutes.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/why-comedian-pravit-arora-walked-into-bharatanatyam-show-his-account-12499624",
-      "publishedAt": "2026-12-22T12:35:25.000Z",
-      "absurdity": 3,
-      "india": true,
-      "emoji": "🎭"
-    },
     {
       "id": "a2514a",
       "feed": "stupid",
@@ -257,88 +245,88 @@
   ],
   "serious": [
     {
-      "id": "gpbu3u",
+      "id": "3osbqe",
       "feed": "serious",
-      "headline": "Arindam Bagchi named next High Commissioner to Sri Lanka",
-      "summary": "Arindam Bagchi, a former Ministry of External Affairs spokesperson and India's UN envoy in Geneva, has been named the next High Commissioner to Sri Lanka. The appointment follows a pattern of sending senior-level officers to neighbouring capitals, including Dhaka and Nepal.",
+      "headline": "Centre and Wildlife Board clear 2,000 MW Sharavathi Pumped Storage Project",
+      "summary": "The Centre and the Wildlife Board have given the green signal to the 2,000 MW Sharavathi Pumped Storage Project. Officials in the department said the project is expected to play a crucial role in meeting the State's growing demand for electricity and the Centre's target for renewable energy sources.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/former-mea-spokesperson-un-envoy-to-geneva-arindam-bagchi-named-next-high-commissioner-to-sri-lanka/article71846584.ece",
-      "publishedAt": "2026-12-22T18:16:46.000Z",
+      "url": "https://www.thehindu.com/news/national/karnataka/centre-and-wildlife-board-gives-green-signal-to-2000-mw-sharavathi-pumped-storage-project/article71846191.ece",
+      "publishedAt": "2026-12-22T19:15:58.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🇱🇰"
+      "emoji": "⚡"
     },
     {
-      "id": "1m1f509",
+      "id": "146b0i1",
       "feed": "serious",
-      "headline": "Delhi's temperature reaches 27.1 degrees; rain likely on 26-27",
-      "summary": "Delhi continues to see a warm spell, with the mercury reaching 27.1 degrees Celsius. The report notes that November has been warm and the city is still waiting for winter chill in December. Rain is expected on the 26th and 27th.",
+      "headline": "Blast in Dhanbad mine leaves over 15 workers injured",
+      "summary": "An explosion in a mine in Dhanbad has left more than 15 workers injured, according to the report headline. No further details were available in the text provided.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/delhi-ncr-weather-december-heat-27-1-degree-rain-forecast-26-27-december-lcln-rptc-2728443-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T18:15:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌦️"
-    },
-    {
-      "id": "1wfj6gk",
-      "feed": "serious",
-      "headline": "Farooq Abdullah accuses Centre of delaying statehood for Jammu and Kashmir",
-      "summary": "Farooq Abdullah has accused the Centre of delaying the restoration of statehood to Jammu and Kashmir. He said the delay is fuelling alienation. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/jammu-kashmir-statehood-delay-farooq-abdullah-centre-alienation-ptag-3066992-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T18:14:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏔️"
-    },
-    {
-      "id": "e7p9w4",
-      "feed": "serious",
-      "headline": "BPCL sends first organic manure consignment from Brahmapuram plant to FACT",
-      "summary": "BPCL has flagged off the first consignment of organic manure produced at the Brahmapuram compressed biogas (CBG) plant. The manure is packed in 50 kg bags and will be marketed through the distribution network of FACT.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/bpcl-flags-off-first-consignment-of-organic-manure-from-brahmapuram-plant-to-fact/article71846383.ece",
-      "publishedAt": "2026-12-22T18:09:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌱"
-    },
-    {
-      "id": "1hsqim2",
-      "feed": "serious",
-      "headline": "CBI registers bribery case against SEBI General Manager and two others",
-      "summary": "The Central Bureau of Investigation has registered a case against a General Manager of SEBI and two others in a bribery probe. The title links the case to C2C. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/cbi-books-sebi-general-manager-c2c-advanced-systems-bribery-case-3067048-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T18:08:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "8vx285",
-      "feed": "serious",
-      "headline": "Chinakuri mine workers fear for livelihoods after Bengal blast",
-      "summary": "Surviving workers at Chinakuri in Bengal, after a mine blast, face another crisis. They are worried about how they will provide for their families if the company's operations cease or if mining under this project does not resume.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/in-bengal-mine-blast-workers-who-survive-face-another-existential-threat-12501096#publisher=newsstand",
-      "publishedAt": "2026-12-22T18:05:28.000Z",
+      "url": "https://www.aajtak.in/india/news/story/dhanbad-bharat-cooking-coal-limited-mine-blast-ntc-vhrw-rpti-2728474-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T19:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⛏️"
     },
     {
-      "id": "l3iqwr",
+      "id": "39ibcf",
       "feed": "serious",
-      "headline": "Accused in death of Odisha native remanded in 10 days' police custody",
-      "summary": "The accused in the death of a native of Odisha has been remanded in police custody for 10 days. No further details were available in the text provided.",
+      "headline": "Health Minister asks Centre for AYUSH units at wellness centres in Vijayawada, Guntur",
+      "summary": "Andhra Pradesh Health Minister Satya Kumar Yadav met Union Minister of State Prataprao Jadhav and urged the Centre to set up AYUSH units at wellness centres in Vijayawada and Guntur. He said ayurveda and homeopathy services need to be made available to Central government employees, retired employees and their family members living in the area.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/death-of-odisha-native-accused-remanded-in-10-days-police-custody/article71846421.ece",
-      "publishedAt": "2026-12-22T18:04:45.000Z",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/health-minister-urges-centre-to-set-up-ayush-units-at-wellness-centres-in-vijayawada-guntur/article71845912.ece",
+      "publishedAt": "2026-12-22T19:09:58.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚔"
+      "emoji": "🌿"
+    },
+    {
+      "id": "4w184b",
+      "feed": "serious",
+      "headline": "Custodian cannot take over 'enemy' land bought by another person in good faith",
+      "summary": "A Division Bench of Justices A.K. Jayasankaran Nambiar and A.K. Preeta held that the Custodian cannot take over 'enemy' land bought by another person in good faith. The bench said the government must first identify a specific property as owned by an 'enemy' before the Custodian could take it over.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/custodian-cannot-take-over-enemy-land-bought-by-another-person-in-good-faith/article71846174.ece",
+      "publishedAt": "2026-12-22T19:09:16.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "92td62",
+      "feed": "serious",
+      "headline": "Fifth Sikh Takht added to Delhi's gurdwara rules after 27 years",
+      "summary": "The Delhi Assembly passed a Bill in January 2022 to include Takht Sri Damdama Sahib in the capital's gurdwara management framework. The move came weeks before elections in Punjab. The headline describes it as the fifth Sikh Takht to find a place in Delhi's gurdwara rules, 27 years on.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/27-years-on-5th-sikh-takht-finally-gets-a-place-in-delhis-gurdwara-rules-12501313#publisher=newsstand",
+      "publishedAt": "2026-12-22T19:04:36.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "1nh5jb1",
+      "feed": "serious",
+      "headline": "Allahabad High Court: NSA cannot be invoked over traffic jam from peaceful protest",
+      "summary": "The Allahabad High Court said the National Security Act cannot be invoked if a peaceful protest causes a traffic jam. The court said peacefully taking out a procession is an exercise of the fundamental right to collectively demonstrate, and a temporary inconvenience to the public does not by itself justify invoking the NSA.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/allahabad-high-court-says-cant-invoke-national-security-act-if-peaceful-protest-causes-traffic-jam-12501310#publisher=newsstand",
+      "publishedAt": "2026-12-22T19:01:44.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "132aeh3",
+      "feed": "serious",
+      "headline": "Ladakh Police seeks Income Tax probe into Wangchuk's HIAL over donations",
+      "summary": "Ladakh Police has sought an Income Tax probe against Sonam Wangchuk's HIAL and a linked firm over donations. Wangchuk's wife Gitanjali Angmo called the allegations \"absolutely baseless and fabricated narratives\". She accused the Union Territory administration of misusing government machinery for political vendetta.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/ladakh/ladakh-police-seeks-i-t-probe-against-wangchuks-hial-linked-firm-over-donations/article71846579.ece",
+      "publishedAt": "2026-12-22T18:56:50.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏔️"
     },
     {
       "id": "9w0bno",
@@ -347,118 +335,70 @@
       "summary": "The Directorate of Vigilance and Anti-Corruption (DVAC) conducted searches at the residence of former DMK Minister Sakkarapani. DVAC, Dindigul, has registered a case against the former Food and Civil Supplies Minister and his wife, Rajalakshmi, for allegedly amassing assets worth ₹10.19 crore, disproportionate to their known sources of income.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/dvac-conducts-searches-at-former-minister-sakkarapanis-residence-in-disproportionate-assets-case/article71844181.ece",
-      "publishedAt": "2026-12-22T18:03:55.000Z",
+      "publishedAt": "2026-12-22T18:54:47.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🔍"
     },
     {
-      "id": "1vwpd4q",
+      "id": "114lsuw",
       "feed": "serious",
-      "headline": "Report warns 'forever chemicals' are harming India",
-      "summary": "A report titled 'These forever chemicals are slowly killing India' raises concern about the threat of so-called forever chemicals. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/newsmo/short-videos/these-forever-chemicals-are-slowly-killing-india-3067051-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T18:03:27.000Z",
+      "headline": "Woman dies by suicide in Faridabad after harassment over Rs 5,000 loan instalment",
+      "summary": "A woman in Faridabad died by suicide after being harassed over a Rs 5,000 loan instalment, according to the report. The Government Railway Police handed her body to the family after a postmortem examination on Tuesday and is investigating the case.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/online-loan-recovery-threats-over-rs-5-000-drive-woman-to-suicide-in-faridabad-12500559#publisher=newsstand",
+      "publishedAt": "2026-12-22T18:52:35.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🧪"
+      "emoji": "🕯️"
     },
     {
-      "id": "1wz6rcp",
+      "id": "1p907zm",
       "feed": "serious",
-      "headline": "NIA searches multiple Tamil Nadu locations in alleged LTTE-linked radicalisation case",
-      "summary": "The National Investigation Agency has searched multiple locations across Tamil Nadu over alleged LTTE-linked radicalisation. Police sources said the individuals being probed had allegedly used multiple Instagram accounts and a Facebook page to influence and radicalise young people to engage in secessionist activities.",
+      "headline": "Parliament Winter Session: Goyal to make statement on trade agreements in Lok Sabha",
+      "summary": "On the agenda in Parliament's Winter Session 2026, Union Minister Piyush Goyal will make a statement in the Lok Sabha regarding trade agreements. The House will also take up the Supplementary Demands for Grants (First Batch for 2026-2027) for discussion and voting.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-updates-gst-bills-banking-reforms-lok-sabha-rajya-sabha-from-trade-deals-to-pm-modis-foreign-visits-parliaments-agenda-12496887#publisher=newsstand",
+      "publishedAt": "2026-12-22T18:50:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "19pu323",
+      "feed": "serious",
+      "headline": "Scaler takes Wipro's 20-acre E-City campus on 30-year lease for ₹1,700 crore",
+      "summary": "Scaler has taken Wipro's 20-acre campus at E-City on a 30-year lease for ₹1,700 crore, according to the report headline. No further details were available in the text provided.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/nia-searches-multiple-locations-in-tamil-nadu-in-probe-into-alleged-ltte-links/article71844275.ece",
-      "publishedAt": "2026-12-22T18:01:17.000Z",
+      "url": "https://www.thehindu.com/news/national/karnataka/scaler-takes-wipros-20-acre-campus-at-e-city-on-a-30-year-lease-for-1700-crore/article71846134.ece",
+      "publishedAt": "2026-12-22T18:46:02.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🔍"
+      "emoji": "🏢"
     },
     {
-      "id": "1j2oiep",
+      "id": "1n9e4ky",
       "feed": "serious",
-      "headline": "Jyotiraditya Scindia accuses Congress of single-minded pursuit of power",
-      "summary": "Jyotiraditya Scindia criticised the Congress, saying the party always feels it is on a principled path. He said it is certainly on a principled path, but that its principle is single-minded and is the pursuit of power.",
+      "headline": "Delhi DTC bus driver says he pressed accelerator instead of brake",
+      "summary": "CCTV footage from inside a DTC bus reportedly shows how the driver ran over dozens of people. According to Delhi police sources, the driver, identified as Sanjay, claimed he mistakenly pressed the accelerator instead of the brake of the electric bus. The report's headline says he then blamed the brakes.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/single-minded-pursuit-of-power-jyotiraditya-scindia-slams-congress-12501062#publisher=newsstand",
-      "publishedAt": "2026-12-22T17:54:37.000Z",
+      "url": "https://www.ndtv.com/india-news/cctv-shows-moment-dtc-bus-ran-over-dozens-in-delhi-passengers-fleeing-12499342",
+      "publishedAt": "2026-12-22T16:02:00.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗣️"
+      "emoji": "🚌"
     },
     {
-      "id": "148kbvc",
+      "id": "1hetnhx",
       "feed": "serious",
-      "headline": "Air India employee kills wife with hammer in Delhi, then calls police",
-      "summary": "A 33-year-old man who works as a Senior Associate Manager with Air India in Gurugram has been accused of killing his 29-year-old wife with a hammer in Delhi. He then reportedly dialled the police.",
+      "headline": "Harsh Goenka offers five-point plan to revive Goa tourism",
+      "summary": "Industrialist Harsh Goenka has put forward a five-point rescue plan for Goa tourism. Comparing Goa with destinations such as Bali, Thailand and Sri Lanka, he says the sector must be built on trust, value and hospitality.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/air-india-employee-kills-wife-with-hammer-in-delhi-then-dials-police-12499816#publisher=newsstand",
-      "publishedAt": "2026-12-22T17:52:35.000Z",
+      "url": "https://www.ndtvprofit.com/trending/harsh-goenkas-five-point-rescue-plan-for-goa-tourism-from-ending-taxi-monopoly-to-curbing-overcharging-12499976",
+      "publishedAt": "2026-12-22T13:48:16.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "6cwudg",
-      "feed": "serious",
-      "headline": "Pakistan PM Shehbaz Sharif says India's economy surged while Pakistan watched",
-      "summary": "Speaking to expatriates, Pakistan Prime Minister Shehbaz Sharif made a rare admission that Pakistan kept watching as India's economy boomed. The report says he also repeated claims Pakistan has made for years, which it describes as lies. No further details were provided.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/indias-economy-got-ahead-we-kept-watching-pakistan-pm-shehbaz-sharif-to-expatriates-12500869#publisher=newsstand",
-      "publishedAt": "2026-12-22T17:47:20.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📈"
-    },
-    {
-      "id": "19mw3am",
-      "feed": "serious",
-      "headline": "Parliamentary body pulls up government over delayed China border roads",
-      "summary": "A parliamentary body has pulled up the government after only 36% of the China border road target was met on time. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/only-thirty-six-percent-china-border-road-target-met-time-public-accounts-committee-parliament-pulls-up-govt-3067008-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T17:46:53.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛣️"
-    },
-    {
-      "id": "5y9oef",
-      "feed": "serious",
-      "headline": "93 new excise officers pass out after training in Thrissur",
-      "summary": "Ninety-three new officers have joined the excise force after training in Thrissur. They include 90 Civil Excise Officers of the 37th batch and three women officers of the 18th batch. The Excise Commissioner highlighted an intensified anti-narcotics drive.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/93-new-excise-officers-join-the-force-after-training-in-thrissur/article71845104.ece",
-      "publishedAt": "2026-12-22T17:45:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎓"
-    },
-    {
-      "id": "r22rht",
-      "feed": "serious",
-      "headline": "Mumbai's new iconic building policy sets ₹5,000-crore turnover threshold for developers",
-      "summary": "Mumbai's new iconic building policy sets eligibility conditions for developers. They must have an annual turnover of Rs 5,000 crore or a construction track record of 1 million sq m. The policy also lays down strict norms on plot eligibility.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/mumbais-new-iconic-building-policy-only-developers-with-rs-5-000-crore-turnover-need-apply-12500761",
-      "publishedAt": "2026-12-22T16:46:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏙️"
-    },
-    {
-      "id": "oxmrx2",
-      "feed": "serious",
-      "headline": "SEBI cuts minimum retail bid in SME IPOs to ₹1 lakh",
-      "summary": "SEBI has changed rules for SME IPOs. The minimum application amount for retail investors has been reduced to Rs 1 lakh from Rs 2 lakh. The minimum number of allottees in an issue has been raised to 500 from 200. The headline also mentions that underwriting is no longer mandatory.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/sebi-approves-revised-sme-ipo-framework-minimum-retail-application-halved-to-rs-1-lakh-12499578",
-      "publishedAt": "2026-12-22T13:20:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📈"
+      "emoji": "🏖️"
     },
     {
       "id": "rbf9wl",
@@ -485,16 +425,52 @@
       "emoji": "🔬"
     },
     {
-      "id": "etu6zl",
+      "id": "c4vqtf",
       "feed": "serious",
-      "headline": "Budget 2027: Could parents get a bigger tax break on school fees?",
-      "summary": "With school fees continuing to rise, attention is turning to Budget 2027 and whether parents may get more relief. A revision of the current tax provisions could give parents greater scope to claim relief on school expenses.",
+      "headline": "Vedanta Aluminium announces Rs 3,400-crore buyback at 23% premium",
+      "summary": "Vedanta Aluminium has announced a share buyback worth Rs 3,400 crore at a 23 per cent premium. The company's board has set December 29 as the record date, which will be used to determine which shareholders are eligible to take part in the buyback.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-school-fees-keep-climbing-will-parents-finally-get-bigger-tax-break-for-tuition-12499232",
-      "publishedAt": "2026-12-22T12:33:24.000Z",
+      "url": "https://www.ndtvprofit.com/markets/vedanta-aluminium-announces-rs-3-400-crore-buyback-at-23-premium-check-record-date-12499113",
+      "publishedAt": "2026-12-22T11:34:08.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🎒"
+      "emoji": "📈"
+    },
+    {
+      "id": "17zq1p5",
+      "feed": "serious",
+      "headline": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+      "summary": "Democrats in the US have vowed to block the sale of the American Red Cross headquarters to the Trump library foundation. The price is reportedly a quarter of the property's value. A US government agency says \"all applicable laws\" were followed in the sale.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T18:59:35.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "40l9yh",
+      "feed": "serious",
+      "headline": "Sixth man jailed over sexual abuse of British woman in Pelicot-like case",
+      "summary": "A sixth man has been jailed for the sexual abuse of a British woman in a case compared to the Pelicot case. Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
+      "publishedAt": "2026-12-22T18:47:59.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "ycxlqb",
+      "feed": "serious",
+      "headline": "Dhaka arrests lawyers and actors ahead of Sheikh Hasina's possible return",
+      "summary": "Bangladesh has been filling its jails with people ranging from lawyers to actors ahead of Sheikh Hasina's possible return. The arrests are seen as a wider crackdown on dissent and on any support voiced for the banned Awami League. The country has also seen a spike in violence as Hasina's return is anticipated.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/lawyers-to-actors-dhaka-fills-jails-ahead-of-sheikh-hasinas-possible-return-12498006#publisher=newsstand",
+      "publishedAt": "2026-12-22T18:46:41.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇧🇩"
     }
   ],
   "drop": {
@@ -746,6 +722,18 @@
     ]
   },
   "held": [
+    {
+      "id": "17cihic",
+      "feed": "serious",
+      "headline": "How eight years of megadrought reshaped the movements of Arizona's rattlesnakes",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/44-radio-tagged-rattlesnakes-monitored-for-eight-years-during-arizonas-prolonged-megadrought-the-unusual-patterns-in-their-movements-revealed-a-little-known-side-of-how-desert-predators-respond-when-familiar-seasonal-conditions-begin-to-change/articleshow/136946317.cms",
+      "publishedAt": "2026-12-22T18:30:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
     {
       "id": "iizwxt",
       "feed": "serious",
@@ -1047,18 +1035,6 @@
       "confidence": 0.6
     },
     {
-      "id": "71aaes",
-      "feed": "serious",
-      "headline": "Gold Rate Today, December 22: Check Gold Prices In Bengaluru, Vizag; City-Wise Rates",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-22-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-and-other-indian-cities-12497003",
-      "publishedAt": "2026-12-22T02:54:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
       "id": "8r6wik",
       "feed": "serious",
       "headline": "Left behind in auto, returned in an hour: Dehradun Police reunites student with iPhone 18 Pro",
@@ -1083,18 +1059,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1ykfzxc",
-      "feed": "serious",
-      "headline": "Stock Picks Today: Azad Engineering, Laurus Labs, Sona BLW, And More On Brokerages' Radar",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/stock-picks-today-azad-engineering-laurus-labs-amagi-media-labs-sona-blw-precision-narayana-hrudayalaya-and-more-on-brokerages-radar-12496857",
-      "publishedAt": "2026-12-22T01:29:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.75
-    },
-    {
       "id": "189jr3",
       "feed": "stupid",
       "headline": "Tool-using monkeys caught abducting babies of another species on island",
@@ -1117,18 +1081,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.5
-    },
-    {
-      "id": "1f0nbxc",
-      "feed": "stupid",
-      "headline": "Owl Returns to Wild: 11 donor feathers restore silent flight; released after seven months",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/a-utah-owl-rescued-from-a-concrete-mixer-could-no-longer-fly-silently-seven-months-later-carers-fitted-11-donor-feathers-from-another-owl-that-had-died-and-watched-him-fly-back-into-the-wild/articleshow/136912113.cms",
-      "publishedAt": "2026-12-21T21:23:00.000Z",
-      "absurdity": 3,
-      "india": false,
-      "confidence": 0.6
     },
     {
       "id": "1clwhfu",
@@ -1251,28 +1203,16 @@
       "confidence": 0.55
     },
     {
-      "id": "vwe7pu",
+      "id": "1q35be1",
       "feed": "serious",
-      "headline": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "headline": "I'm 100% back: Jensen Huang confronts fallout from scandal and Capitol Hill grilling",
       "summary": "",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T18:05:19.000Z",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/jensen-huang-confronts-fallout-from-nvidia-scandal-and-capitol-hill-grilling-says-he-is-100-percent-back-3067065-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T18:52:54.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "1t2lmtk",
-      "feed": "serious",
-      "headline": "Rs 76 Lakh, 3 kg Gold, Cartridges: Death Of UP Woman Leads To Shocking Find",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/rs-76-lakh-3-kg-gold-death-of-elderly-up-woman-leads-cops-to-secret-treasure-12500637#publisher=newsstand",
-      "publishedAt": "2026-12-22T17:54:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     }
   ]
 }
