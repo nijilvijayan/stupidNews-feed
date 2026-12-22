@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T11:28:02.836Z",
+  "generatedAt": "2026-12-22T11:51:46.705Z",
   "stupid": [
     {
       "id": "a2514a",
@@ -221,6 +221,90 @@
   ],
   "serious": [
     {
+      "id": "o7k900",
+      "feed": "serious",
+      "headline": "Government plans to extend Digi Yatra to international travel from 2027",
+      "summary": "The government plans to extend Digi Yatra, the facial-recognition-based travel facility, to international travel. According to the report, the rollout will be phased and is expected to begin in 2027. No further details on airports, timelines for each phase or the systems involved were given in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/govt-plans-to-extend-digi-yatra-to-international-travel-phased-rollout-coming-in-2027-3066727-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T11:41:40.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "e3ny10",
+      "feed": "serious",
+      "headline": "Kochi water utility KWA prepares for summer demand",
+      "summary": "The Kerala Water Authority (KWA) is gearing up for summer in Kochi. The water utility expects drinking water consumption to rise by 10 to 15 per cent during the summer months. No further details on the specific preparations were available in the given text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/kwa-gears-up-for-summer-preparedness-in-kochi/article71844376.ece",
+      "publishedAt": "2026-12-22T11:41:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💧"
+    },
+    {
+      "id": "1ozmdn5",
+      "feed": "serious",
+      "headline": "Ravi Kishan attacks Congress in Lok Sabha, accuses it of looting Adivasis",
+      "summary": "Ravi Kishan launched a fiery attack on the Congress in the Lok Sabha. According to the headline, he accused the party of having looted Adivasis, asking in Hindi, \"Kya bol rahe ho?\" during the exchange. The available text gives no further details on the context, the debate or the Congress response.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/ravi-kishan-slams-congress-tribal-rights-protest-lok-sabha-3066728-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T11:40:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "1ty2qyq",
+      "feed": "serious",
+      "headline": "Can women-vote formula from Bihar and Assam help win UP in 2027?",
+      "summary": "A Hindi report asks whether the strategy of focusing on women voters, which the headline describes as the winning formula in Bihar and Assam, could also deliver victory in Uttar Pradesh in 2027. The available text offers no further details on the parties, schemes or figures involved.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/elections/assembly-chunav/story/cm-kamal-yojana-up-election-2027-bihar-assam-women-cash-scheme-political-trend-ntcpkb-dskc-2728165-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T11:39:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "16ox3t1",
+      "feed": "serious",
+      "headline": "CM Kamal Yojana: first instalment released, second being prepared",
+      "summary": "The first instalment under the CM Kamal Yojana has been released, and preparations for the second are under way, according to a Hindi report. The headline says beneficiaries can apply to receive Rs 10,000. The available text does not give details on eligibility, the application process or the dates.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/business/utility/story/cm-kamal-yojana-10000-rupee-first-installment-release-pm-modi-yogi-adityanath-know-about-second-phase-tutc-dskc-2728141-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T11:39:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💰"
+    },
+    {
+      "id": "1ir7283",
+      "feed": "serious",
+      "headline": "Karnataka minister says he never claimed Kodagu elephant was shot with pellets",
+      "summary": "Karnataka Forest Minister Ramalinga Reddy told the Legislative Council that he did not say the elephant was shot with pellets. He said an investigation is under way into the Kodagu elephant attack that claimed four lives. Compensation of ₹5 lakh has been given to each victim's family.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/i-did-not-say-elephant-was-shot-with-pellets-karnataka-forest-minister-ramalinga-reddy/article71844599.ece",
+      "publishedAt": "2026-12-22T11:34:47.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🐘"
+    },
+    {
+      "id": "1wz6rcp",
+      "feed": "serious",
+      "headline": "NIA searches multiple Tamil Nadu locations in alleged LTTE-linked radicalisation case",
+      "summary": "The National Investigation Agency has searched multiple locations across Tamil Nadu over alleged LTTE-linked radicalisation. Police sources said the individuals being probed had allegedly used multiple Instagram accounts and a Facebook page to influence and radicalise young people to engage in secessionist activities.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/nia-searches-multiple-locations-in-tamil-nadu-in-probe-into-alleged-ltte-links/article71844275.ece",
+      "publishedAt": "2026-12-22T11:23:16.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔍"
+    },
+    {
       "id": "ge6rd1",
       "feed": "serious",
       "headline": "Mehbooba Mufti invites Geelani's granddaughter and separatists' daughters to join PDP",
@@ -233,16 +317,28 @@
       "emoji": "🗳️"
     },
     {
-      "id": "76vws6",
+      "id": "17gyy5o",
       "feed": "serious",
-      "headline": "Raghav Chadha raises in Parliament extortion threats against Indian content creators",
-      "summary": "The report says Indian content creators are being threatened with the shutdown of their YouTube and Instagram channels and asked to pay Rs 7 lakh. Raghav Chadha has raised the issue in Parliament and made a demand on it. The available text does not specify what he asked for.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/technology/tech-news/story/fake-youtube-copyright-strike-scam-raghav-chadha-creators-7-lakh-ttecm-dskc-2728126-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T11:15:04.000Z",
+      "headline": "Parliament Winter Session: Opposition protests as Lok Sabha takes up Corporate Laws Bill",
+      "summary": "The Lok Sabha is set to take up the Corporate Laws Bill, and Union minister Goyal is to make a statement on trade agreements. Opposition MPs protested loudly, demanding a discussion on their notices over issues such as the rights of Scheduled Tribes communities, in light of recent protests in Chhattisgarh.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
+      "publishedAt": "2026-12-22T11:22:38.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📱"
+      "emoji": "🏛️"
+    },
+    {
+      "id": "wjpaut",
+      "feed": "serious",
+      "headline": "Singur to get Rs 45,000-crore JSW EV hub and industrial park",
+      "summary": "Suvendu Adhikari has said Singur will get a JSW electric vehicle hub and an industrial park, with a reported investment of Rs 45,000 crore. The available text does not give further details on the timeline, the scale of jobs or the nature of the projects.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/west-bengal-news-cm-suvendu-adhikari-jsw-group-new-car-brand-singur-land-movement-factory-itspc-3066662-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T11:19:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏭"
     },
     {
       "id": "1hed0gj",
@@ -251,7 +347,7 @@
       "summary": "Karnataka's legislature passed a resolution welcoming 33% reservation for women in the Lok Sabha and State Assemblies. It rejected the 132nd Constitution Amendment Bill, 2026, saying women's reservation should not be linked to delimitation, which disproportionately affects states that have effectively implemented population control measures. The BJP protested during the proceedings.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
-      "publishedAt": "2026-12-22T11:13:00.000Z",
+      "publishedAt": "2026-12-22T11:18:33.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
@@ -267,90 +363,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🎤"
-    },
-    {
-      "id": "1hqcwvj",
-      "feed": "serious",
-      "headline": "APSRTC starts daily buses from Bhogapuram airport to Srikakulam and Vizianagaram",
-      "summary": "The Andhra Pradesh State Road Transport Corporation has started daily bus services from Bhogapuram airport to Srikakulam and Vizianagaram. Each route will have two round trips a day. The buses will operate from the Aero Express bus bay at the airport.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-starts-daily-buses-from-bhogapuram-airport-to-srikakulam-and-vizianagaram/article71844461.ece",
-      "publishedAt": "2026-12-22T11:07:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
-      "id": "17gyy5o",
-      "feed": "serious",
-      "headline": "Parliament Winter Session: Opposition protests as Lok Sabha takes up Corporate Laws Bill",
-      "summary": "The Lok Sabha is set to take up the Corporate Laws Bill, and Union minister Goyal is to make a statement on trade agreements. Opposition MPs protested loudly, demanding a discussion on their notices over issues such as the rights of Scheduled Tribes communities, in light of recent protests in Chhattisgarh.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
-      "publishedAt": "2026-12-22T11:01:20.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "15v362f",
-      "feed": "serious",
-      "headline": "Seven big changes proposed in GST laws, including fewer arrests and faster refunds",
-      "summary": "Seven major changes have been proposed in the GST laws. These include no arrests in certain cases, lower penalties and faster refunds. The available text does not provide further details on the proposals or the conditions attached to them.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/from-no-arrests-lower-penalties-to-faster-refunds-7-big-changes-proposed-in-gst-laws-by-finance-minister-nirmala-sitharaman-3066602-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T10:55:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🧾"
-    },
-    {
-      "id": "6bmv4d",
-      "feed": "serious",
-      "headline": "Environment group flags Tamil Nadu's silence at NBWL meeting on Mekedatu",
-      "summary": "An environmental organisation has pointed to Tamil Nadu's silence at a National Board for Wildlife meeting on the Mekedatu project. Separately, Chief Wildlife Warden Rakesh Kumar Dogra told The Hindu that he is not a member of the SC-NBWL's Standing Committee and had no role in taking the decision.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/environmental-organisation-flags-tamil-nadus-silence-at-nbwl-meeting-on-mekedatu/article71844593.ece",
-      "publishedAt": "2026-12-22T10:50:43.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌳"
-    },
-    {
-      "id": "yd5vp6",
-      "feed": "serious",
-      "headline": "Wildlife panel clears survey for Karnataka's Mekedatu project",
-      "summary": "A wildlife panel has given its approval for a survey for Karnataka's Mekedatu project. The decision comes amid strong opposition from Tamil Nadu to the project over the Cauvery river.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/wildlife-panel-gives-nod-to-karnatakas-mekedatu-project-survey/article71835626.ece",
-      "publishedAt": "2026-12-22T10:49:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💧"
-    },
-    {
-      "id": "1aqzvxe",
-      "feed": "serious",
-      "headline": "Centre summons Meta officials over blocking of posts on Facebook and Instagram",
-      "summary": "The Centre has summoned officials of Meta over the blocking of posts on Facebook and Instagram. No further details were provided in the available text.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/centre-summons-meta-officials-for-blocking-posts-on-facebook-instagram-12498998#publisher=newsstand",
-      "publishedAt": "2026-12-22T10:48:26.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📵"
-    },
-    {
-      "id": "1we7vw8",
-      "feed": "serious",
-      "headline": "Azim Premji gets Indira Gandhi Prize for Peace 2026",
-      "summary": "Azim Premji has been named the recipient of the Indira Gandhi Prize for Peace for 2026. The award recognises his extraordinary contribution to business, philanthropy and nation-building. It notes that his work reflects a deep commitment to social responsibility, equity and human development.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/business/azim-premji-gets-indira-gandhi-prize-for-peace-2026/article71844665.ece",
-      "publishedAt": "2026-12-22T10:47:36.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏅"
     },
     {
       "id": "1ign88t",
@@ -413,52 +425,40 @@
       "emoji": "📜"
     },
     {
-      "id": "16n0lwp",
+      "id": "5vc9kk",
       "feed": "serious",
-      "headline": "Bangladesh warns ministers against remarks on foreign policy",
-      "summary": "Bangladesh has reportedly given a strict warning to its ministers, cautioning those who make public statements on foreign policy. Only the headline was available, so further details on the instruction and what prompted it are not known.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/bangladesh-bars-unapproved-foreign-policy-remarks-tarique-rahman-ntc-mnrd-smsr-2728154-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T11:15:04.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇧🇩"
-    },
-    {
-      "id": "1n1yk0o",
-      "feed": "serious",
-      "headline": "Iran blames US for Iraq strike that killed four",
-      "summary": "Iran has blamed the United States for a strike on a vehicle in Iraq's Dhi Qar region that killed three Iranians and an Iraqi. Tehran accuses the US of carrying out the attack. Iraq's prime minister has ordered an investigation into the incident.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-      "publishedAt": "2026-12-22T10:54:11.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚗"
-    },
-    {
-      "id": "1xvdofs",
-      "feed": "serious",
-      "headline": "Intel reportedly seeks big Chinese chip orders as Nvidia halts shipments",
-      "summary": "Intel is reportedly seeking to supply more than two million Crescent Island chips to Chinese firms ByteDance, Alibaba and Tencent. The potential orders could be worth up to $22 billion. The report notes that Nvidia has halted its shipments, which could open the door for Intel.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/nvidia-s-china-trouble-is-intel-s-20-bn-opportunity-bytedance-alibaba-tencent-line-up-for-ai-chips-12498739",
-      "publishedAt": "2026-12-22T10:24:32.000Z",
+      "headline": "US Congress passes AI chip export restrictions after Nvidia scandal",
+      "summary": "The US Congress has passed restrictions on exports of AI chips, following a scandal involving Nvidia. Lawmakers have been increasingly concerned in recent weeks about the United States maintaining its edge over China in the battle for chip technology.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T11:42:30.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "💻"
     },
     {
-      "id": "jlqqjm",
+      "id": "1kb419o",
       "feed": "serious",
-      "headline": "New short-armed dinosaur species with 'killing claw' identified from Mongolia",
-      "summary": "Scientists have identified a new dinosaur species with short arms and a remarkably well-preserved 'killing claw' from a fossil found in Mongolia. The fossil has shed new light on the evolution of modern birds. The available text does not give further details on the species' name, age or the research team.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/scientists-identify-new-dinosaur-species-with-short-arms-and-remarkably-well-preserved-killing-claw-from-mongolia-101797916378844.html",
-      "publishedAt": "2026-12-22T05:31:53.000Z",
+      "headline": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "summary": "Nigeria has shut border crossings after an influx of Arabs expelled from Niger. Authorities say Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants. No further details on the closures or the timeline for the talks were given in the available text.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T11:40:09.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🦖"
+      "emoji": "🛂"
+    },
+    {
+      "id": "12xe3jw",
+      "feed": "serious",
+      "headline": "Space Station cooling pump fails, several onboard equipment shut down",
+      "summary": "A cooling pump on the International Space Station has failed, leading to multiple pieces of equipment onboard being shut down, according to the report. The available text does not say what equipment was affected, whether the crew is at risk or when repairs might be carried out.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/space-stations-cooling-pump-fails-multiple-equipments-shut-nasa-looking-at-fix-3066717-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T11:23:54.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛰️"
     }
   ],
   "drop": {
@@ -749,6 +749,30 @@
     ]
   },
   "held": [
+    {
+      "id": "pjg74d",
+      "feed": "stupid",
+      "headline": "Retired teacher walking dog on Scottish beach finds human jawbone with 5 teeth; Viking connection possible",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-66-year-old-retired-teacher-walking-his-dog-on-a-scottish-beach-found-a-human-jawbone-with-5-teeth-at-the-tide-line-and-he-believes-it-may-belong-to-a-young-viking-from-a-settlement-nearby/articleshow/136920742.cms",
+      "publishedAt": "2026-12-22T11:27:00.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1x4iu4o",
+      "feed": "serious",
+      "headline": "Fossil Collection Display: Ichthyosaur fossil holds pterosaur remains; may include Mary Anning finds",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-200-million-year-old-marine-reptile-fossil-preserves-the-remains-of-a-flying-pterosaur-inside-its-stomach-scientists-say-it-is-the-only-known-evidence-that-an-ichthyosaur-ate-or-scavenged-a-flying-reptile/articleshow/136929130.cms",
+      "publishedAt": "2026-12-22T11:25:36.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
     {
       "id": "1elatop",
       "feed": "serious",
@@ -1218,18 +1242,6 @@
       "confidence": 0.55
     },
     {
-      "id": "10lkv2r",
-      "feed": "serious",
-      "headline": "Archaeology student finds 2,000-year-old Roman gold chain on first dig day",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-first-year-archaeology-student-found-a-7-cm-roman-gold-chain-on-her-very-first-day-of-excavation-in-england-the-nearly-2000-year-old-jewellery-was-remarkably-well-preserved/articleshow/136842129.cms",
-      "publishedAt": "2026-12-20T21:00:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.55
-    },
-    {
       "id": "1e0k7o8",
       "feed": "stupid",
       "headline": "Singapore Airlines flight attendant leaves flying after 4 years, now earns more as tattoo artist",
@@ -1254,16 +1266,52 @@
       "confidence": 0.6
     },
     {
-      "id": "12o9yka",
+      "id": "vpno57",
       "feed": "serious",
-      "headline": "Raghav Chadha's new battle: After OTT auto-debit it's save Indian content creators",
+      "headline": "Lambasingi gets 15 geodesic dome retreats for overnight tourists in Andhra Pradesh",
       "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/raghav-chadha-flags-fake-copyright-strikes-targeting-indian-content-creators-itspc-3066615-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T10:53:50.000Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/lambasingi-gets-15-geodesic-dome-retreats-for-overnight-tourists-in-andhra-pradesh/article71844578.ece",
+      "publishedAt": "2026-12-22T11:43:20.000Z",
       "absurdity": 0,
       "india": true,
+      "confidence": 0.7
+    },
+    {
+      "id": "12cv1li",
+      "feed": "stupid",
+      "headline": "पत्नी सरपंच बनी तो पति ने पूरी की मन्नत, 3 किमी तक पेट के बल की दंडवत यात्रा; भंडारा भी कराया",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/rajasthan/story/wife-becomes-sarpanch-husband-3-km-dandvat-yatra-rajohta-jhunjhunu-lcln-strc-2728167-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T11:39:02.000Z",
+      "absurdity": 2,
+      "india": true,
       "confidence": 0.6
+    },
+    {
+      "id": "vdskt5",
+      "feed": "serious",
+      "headline": "Software jobs dead? Techie quits Rs 1 Cr Intuit role, applies to 100 jobs, gets 0 call backs",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/jobs/story/software-jobs-dead-techie-quits-rs-1-cr-intuit-role-applies-to-100-jobs-gets-0-call-backs-tchc-3066720-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T11:33:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.75
+    },
+    {
+      "id": "bzy1qv",
+      "feed": "serious",
+      "headline": "Content creator gifts new phone to Rapido rider seen searching waterlogged pothole",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/trending-news/story/mumbai-content-creator-gifts-new-phone-to-rapido-rider-seen-searching-waterlogged-pothole-3066716-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T11:25:18.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.55
     }
   ]
 }
