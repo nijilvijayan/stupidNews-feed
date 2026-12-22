@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T11:51:46.705Z",
+  "generatedAt": "2026-12-22T12:27:01.410Z",
   "stupid": [
+    {
+      "id": "1284njm",
+      "feed": "stupid",
+      "headline": "Delhi gig worker jumps back into pothole to look for phone",
+      "summary": "A gig worker in Delhi reportedly jumped back into a pothole to look for his phone. The available details are limited to the headline, so nothing more is known about the circumstances, the location or whether the phone was found.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/delhi-gig-worker-jumped-back-into-pothole-to-find-his-phone-3066757-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T12:15:51.000Z",
+      "absurdity": 2,
+      "india": true,
+      "emoji": "📱"
+    },
     {
       "id": "a2514a",
       "feed": "stupid",
@@ -13,6 +25,18 @@
       "absurdity": 2,
       "india": true,
       "emoji": "✈️"
+    },
+    {
+      "id": "2w90t",
+      "feed": "stupid",
+      "headline": "Delhi man jumps into water-filled pit to find Rs 35,000 phone",
+      "summary": "A man in Delhi jumped into a water-filled pit after his phone, worth Rs 35,000, fell in. The pit was so deep that the water reached his chest. He kept scooping the water out in an effort to find the phone.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/delivery-executives-phone-falls-in-water-filled-pit-in-delhi-he-jumps-in-to-find-it-12498645",
+      "publishedAt": "2026-12-22T09:50:33.000Z",
+      "absurdity": 2,
+      "india": true,
+      "emoji": "💧"
     },
     {
       "id": "6jt30n",
@@ -221,6 +245,126 @@
   ],
   "serious": [
     {
+      "id": "1tktciu",
+      "feed": "serious",
+      "headline": "Out-of-control DTC bus runs over people; CCTV from inside emerges",
+      "summary": "A DTC bus that went out of control ran over several people, and CCTV footage from inside the bus has now come to light. Only the headline and a brief reference to the footage are available, so details on casualties and the cause are not given here.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/delhi/story/delhi-sangam-vihar-dtc-bus-accident-inside-cctv-footage-emerges-ntc-dhrj-rpti-2728196-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T12:15:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
+    },
+    {
+      "id": "1yok4n8",
+      "feed": "serious",
+      "headline": "PM Modi distributes 2,550 scooters to female students",
+      "summary": "Prime Minister Narendra Modi handed out 2,550 scooters to female students. According to the report, the students said that the scooters would help their dreams come true. No further details on the venue, the scheme or the date are given in the available text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/business/utility/photo/pm-modi-distribute-scooty-to-girls-under-rani-laxmibai-yojana-tutd-2728190-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T12:15:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛵"
+    },
+    {
+      "id": "oc9wxl",
+      "feed": "serious",
+      "headline": "Bengaluru rural wheelie stunt crash kills one, injures another seriously",
+      "summary": "A crash during a wheelie stunt in Bengaluru rural has left one person dead and another seriously injured. The available text gives no further details, such as the identities of those involved, the exact location or the vehicles concerned.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/bengaluru-rural-wheelie-stunt-crash-leaves-1-dead-another-seriously-injured-3066755-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T12:14:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏍️"
+    },
+    {
+      "id": "d1ni54",
+      "feed": "serious",
+      "headline": "Woman who saved 3-year-old in DTC bus crash fights for life",
+      "summary": "A woman who saved a three-year-old child during a DTC bus crash is battling for her life at a hospital in Delhi. The available text does not provide further details about her condition, the treatment she is receiving or the circumstances of the accident.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-dtc-bus-crash-gudiya-saves-three-year-old-eight-killed-husband-james-best-treatment-3066705-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T12:02:16.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏥"
+    },
+    {
+      "id": "1dds17h",
+      "feed": "serious",
+      "headline": "Rekha Gupta announces 10-point bus safety plan after DTC bus accident",
+      "summary": "Following the DTC bus accident, Rekha Gupta announced a 10-point safety plan. It proposes speed governors and driver checks. The government will also ensure automated emergency braking systems are installed in buses, and make periodic technical fitness tests mandatory.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/dtc-bus-accident-rekha-gupta-announces-10-point-safety-plan-proposes-speed-governors-driver-checks/article71844585.ece",
+      "publishedAt": "2026-12-22T11:57:59.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
+    },
+    {
+      "id": "1x90rd9",
+      "feed": "serious",
+      "headline": "Kochi Metro extends timings for New Year celebrations",
+      "summary": "Kochi Metro has extended its service timings for New Year. After 11 pm, trains will run at 20-minute intervals. Services will continue until 2 am on January 1, giving late-night travellers a way to get home after the celebrations.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/kochi-metro-timings-extended-for-new-year/article71844761.ece",
+      "publishedAt": "2026-12-22T11:57:56.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚇"
+    },
+    {
+      "id": "d0demm",
+      "feed": "serious",
+      "headline": "Government summons Meta over takedowns and blocking of posts",
+      "summary": "The Ministry of Electronics and IT has summoned Meta over the takedown and blocking of posts on Instagram and Facebook. The ministry said it has taken cognizance of these actions by the company on its platforms. No further details are given in the available text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/government-summons-meta-over-takedowns-blockings-of-posts-on-instagram-facebook/article71844840.ece",
+      "publishedAt": "2026-12-22T11:56:32.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📵"
+    },
+    {
+      "id": "1xzgorp",
+      "feed": "serious",
+      "headline": "CCTV shows DTC driver with leg on seat before fatal crash",
+      "summary": "CCTV footage reportedly shows a DTC bus driver sitting with one leg on the seat before losing control of the bus. The crash killed eight people. The available text offers no more details on the cause, the location or any action taken.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/delhi/story/dtc-bus-crash-cctv-footage-eight-killed-36-injured-delhi-3066744-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T11:55:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "1wz6rcp",
+      "feed": "serious",
+      "headline": "NIA searches multiple Tamil Nadu locations in alleged LTTE-linked radicalisation case",
+      "summary": "The National Investigation Agency has searched multiple locations across Tamil Nadu over alleged LTTE-linked radicalisation. Police sources said the individuals being probed had allegedly used multiple Instagram accounts and a Facebook page to influence and radicalise young people to engage in secessionist activities.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/nia-searches-multiple-locations-in-tamil-nadu-in-probe-into-alleged-ltte-links/article71844275.ece",
+      "publishedAt": "2026-12-22T11:55:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔍"
+    },
+    {
+      "id": "12024tp",
+      "feed": "serious",
+      "headline": "India bars OCI cardholders and foreigners from antigovernment protests",
+      "summary": "India has barred people holding Overseas Citizen of India cards, as well as foreign nationals, from taking part in strikes and protests against the government. The available text does not specify when the restriction takes effect or how it will be enforced.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
+      "publishedAt": "2026-12-22T11:52:13.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📜"
+    },
+    {
       "id": "o7k900",
       "feed": "serious",
       "headline": "Government plans to extend Digi Yatra to international travel from 2027",
@@ -233,196 +377,64 @@
       "emoji": "✈️"
     },
     {
-      "id": "e3ny10",
+      "id": "1nhqp6g",
       "feed": "serious",
-      "headline": "Kochi water utility KWA prepares for summer demand",
-      "summary": "The Kerala Water Authority (KWA) is gearing up for summer in Kochi. The water utility expects drinking water consumption to rise by 10 to 15 per cent during the summer months. No further details on the specific preparations were available in the given text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/kwa-gears-up-for-summer-preparedness-in-kochi/article71844376.ece",
-      "publishedAt": "2026-12-22T11:41:11.000Z",
+      "headline": "Migrant rescued from Thai island describes kidnap, beatings and ransom demands",
+      "summary": "A migrant rescued from an uninhabited island in Thailand has described being kidnapped, beaten and held for ransom. The person made the claims in an account given to Al Jazeera, recounting the ordeal at a detention camp run by traffickers on the island. No further details were provided in the report.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
+      "publishedAt": "2026-12-22T12:15:54.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "💧"
+      "india": false,
+      "emoji": "🏝️"
     },
     {
-      "id": "1ozmdn5",
+      "id": "15778q1",
       "feed": "serious",
-      "headline": "Ravi Kishan attacks Congress in Lok Sabha, accuses it of looting Adivasis",
-      "summary": "Ravi Kishan launched a fiery attack on the Congress in the Lok Sabha. According to the headline, he accused the party of having looted Adivasis, asking in Hindi, \"Kya bol rahe ho?\" during the exchange. The available text gives no further details on the context, the debate or the Congress response.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/ravi-kishan-slams-congress-tribal-rights-protest-lok-sabha-3066728-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T11:40:38.000Z",
+      "headline": "Two Yemeni brothers on opposing sides of war stay close by phone",
+      "summary": "Two brothers in Yemen are fighting on opposite sides of the country's war, yet they continue to keep their family ties alive. Despite being enemies on the battlefield, they stay in touch across the lines and speak to each other with affection over the phone.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
+      "publishedAt": "2026-12-22T12:13:59.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
+      "india": false,
+      "emoji": "📞"
     },
     {
-      "id": "1ty2qyq",
+      "id": "kpud73",
       "feed": "serious",
-      "headline": "Can women-vote formula from Bihar and Assam help win UP in 2027?",
-      "summary": "A Hindi report asks whether the strategy of focusing on women voters, which the headline describes as the winning formula in Bihar and Assam, could also deliver victory in Uttar Pradesh in 2027. The available text offers no further details on the parties, schemes or figures involved.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/elections/assembly-chunav/story/cm-kamal-yojana-up-election-2027-bihar-assam-women-cash-scheme-political-trend-ntcpkb-dskc-2728165-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T11:39:02.000Z",
+      "headline": "Israeli forces besiege Balata camp and arrest dozens in West Bank raids",
+      "summary": "Israeli forces have besieged the Balata camp in the occupied West Bank and arrested dozens of people in raids. Soldiers have also seized homes. Residents of the camp say they fear mass displacement as the operation continues.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
+      "publishedAt": "2026-12-22T12:12:37.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
+      "india": false,
+      "emoji": "🚧"
     },
     {
-      "id": "16ox3t1",
+      "id": "18jd9xm",
       "feed": "serious",
-      "headline": "CM Kamal Yojana: first instalment released, second being prepared",
-      "summary": "The first instalment under the CM Kamal Yojana has been released, and preparations for the second are under way, according to a Hindi report. The headline says beneficiaries can apply to receive Rs 10,000. The available text does not give details on eligibility, the application process or the dates.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/business/utility/story/cm-kamal-yojana-10000-rupee-first-installment-release-pm-modi-yogi-adityanath-know-about-second-phase-tutc-dskc-2728141-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T11:39:02.000Z",
+      "headline": "Bodies of three Iranians killed in Iraq drone strike reach Iran",
+      "summary": "The bodies of three Iranian nationals who were killed in a drone strike in southern Iraq have arrived in Iran. No other details about the strike or the circumstances of their deaths were given in the report.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+      "publishedAt": "2026-12-22T12:12:33.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "💰"
+      "india": false,
+      "emoji": "🕊️"
     },
     {
-      "id": "1ir7283",
+      "id": "1kp7c35",
       "feed": "serious",
-      "headline": "Karnataka minister says he never claimed Kodagu elephant was shot with pellets",
-      "summary": "Karnataka Forest Minister Ramalinga Reddy told the Legislative Council that he did not say the elephant was shot with pellets. He said an investigation is under way into the Kodagu elephant attack that claimed four lives. Compensation of ₹5 lakh has been given to each victim's family.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/i-did-not-say-elephant-was-shot-with-pellets-karnataka-forest-minister-ramalinga-reddy/article71844599.ece",
-      "publishedAt": "2026-12-22T11:34:47.000Z",
+      "headline": "China criticises US over visa curbs on nine Latin Americans",
+      "summary": "China has criticised the United States for disrupting its ties with Latin America after Washington revoked visas. The US imposed visa restrictions on nine individuals across Latin America, alleging they had links to Chinese influence campaigns. Beijing says the move interferes with its relations with countries in the region.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
+      "publishedAt": "2026-12-22T11:45:55.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🐘"
-    },
-    {
-      "id": "1wz6rcp",
-      "feed": "serious",
-      "headline": "NIA searches multiple Tamil Nadu locations in alleged LTTE-linked radicalisation case",
-      "summary": "The National Investigation Agency has searched multiple locations across Tamil Nadu over alleged LTTE-linked radicalisation. Police sources said the individuals being probed had allegedly used multiple Instagram accounts and a Facebook page to influence and radicalise young people to engage in secessionist activities.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/nia-searches-multiple-locations-in-tamil-nadu-in-probe-into-alleged-ltte-links/article71844275.ece",
-      "publishedAt": "2026-12-22T11:23:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔍"
-    },
-    {
-      "id": "ge6rd1",
-      "feed": "serious",
-      "headline": "Mehbooba Mufti invites Geelani's granddaughter and separatists' daughters to join PDP",
-      "summary": "PDP leader Mehbooba Mufti has invited Syed Ali Shah Geelani's granddaughter and the daughters of separatist leaders to join her party. The available text gives no further details about the invitation, its context or any response from those named.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/mehbooba-mufti-invites-syed-ali-geelani-hardliner-granddaughter-separatists-daughters-join-pdp-3066714-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T11:22:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "17gyy5o",
-      "feed": "serious",
-      "headline": "Parliament Winter Session: Opposition protests as Lok Sabha takes up Corporate Laws Bill",
-      "summary": "The Lok Sabha is set to take up the Corporate Laws Bill, and Union minister Goyal is to make a statement on trade agreements. Opposition MPs protested loudly, demanding a discussion on their notices over issues such as the rights of Scheduled Tribes communities, in light of recent protests in Chhattisgarh.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
-      "publishedAt": "2026-12-22T11:22:38.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "wjpaut",
-      "feed": "serious",
-      "headline": "Singur to get Rs 45,000-crore JSW EV hub and industrial park",
-      "summary": "Suvendu Adhikari has said Singur will get a JSW electric vehicle hub and an industrial park, with a reported investment of Rs 45,000 crore. The available text does not give further details on the timeline, the scale of jobs or the nature of the projects.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/west-bengal-news-cm-suvendu-adhikari-jsw-group-new-car-brand-singur-land-movement-factory-itspc-3066662-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T11:19:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏭"
-    },
-    {
-      "id": "1hed0gj",
-      "feed": "serious",
-      "headline": "Karnataka legislature rejects delimitation-linked Constitution amendment amid BJP protests",
-      "summary": "Karnataka's legislature passed a resolution welcoming 33% reservation for women in the Lok Sabha and State Assemblies. It rejected the 132nd Constitution Amendment Bill, 2026, saying women's reservation should not be linked to delimitation, which disproportionately affects states that have effectively implemented population control measures. The BJP protested during the proceedings.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
-      "publishedAt": "2026-12-22T11:18:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "m9yknm",
-      "feed": "serious",
-      "headline": "PM says SP and Congress oppose quota as poor women threaten dynasty politics",
-      "summary": "Prime Minister Narendra Modi has said the Samajwadi Party and the Congress oppose the women's quota because women from poor families threaten dynasty politics. The available text carries only the headline claim and gives no further details on where or when the remarks were made.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/elections/assembly/story/womens-reservation-modi-congress-samajwadi-party-dynastic-politics-ptag-3066682-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T11:08:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎤"
-    },
-    {
-      "id": "1ign88t",
-      "feed": "serious",
-      "headline": "Angel One promoter eyes Rs 1,000-1,400 crore stake sale",
-      "summary": "The promoter of Angel One is looking to sell a 3-4% stake through block deals, aiming to raise Rs 1,000-1,400 crore to fund personal commitments. According to sources quoted by NDTV Profit, multiple investment bankers have been approached to assess investor demand for the shares.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/angel-one-promoter-eyes-rs-1-000-1-400-crore-stake-sale-to-fund-personal-commitments-sources-12498692",
-      "publishedAt": "2026-12-22T09:56:18.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📈"
-    },
-    {
-      "id": "du2fv4",
-      "feed": "serious",
-      "headline": "Government says no PSU bank merger or disinvestment proposal under consideration",
-      "summary": "The government has said it is not considering any proposal for merging or disinvesting public sector banks. The last major consolidation took effect in April 2020, when 10 lenders were merged into four. That reduced the number of state-owned banks from 18 to 12.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/no-psu-bank-merger-or-disinvestment-proposal-under-consideration-government-says-12498428",
-      "publishedAt": "2026-12-22T09:00:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
-    },
-    {
-      "id": "1rj1ucp",
-      "feed": "serious",
-      "headline": "GST evasion cases against companies hit five-year high in FY26",
-      "summary": "The government told the Rajya Sabha that 5,266 GST evasion cases involving corporate companies were booked in FY26, with Rs 40,449 crore at stake. The number is a five-year high. Infosys and the parent company of Dream11 are among 10 entities named.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/economy/gst-cases-hit-five-year-high-infosys-dream11-parent-among-10-entities-named-in-irregularities-list-12498359",
-      "publishedAt": "2026-12-22T08:41:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💰"
-    },
-    {
-      "id": "15k16bx",
-      "feed": "serious",
-      "headline": "Hyderabad engineer, 23, accused of killing mother with pliers after argument",
-      "summary": "A 23-year-old engineer in Hyderabad has been accused of killing his mother with pliers following an argument. The case was registered after a complaint lodged by the victim's husband. No further details were available in the given report.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/hyderabad-news/hyderabad-engineer-23-kills-mother-with-cutting-pliers-over-argument-12497592",
-      "publishedAt": "2026-12-22T05:57:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "sy8hsi",
-      "feed": "serious",
-      "headline": "Foreigners barred from protesting against government and its projects under new order",
-      "summary": "The Home Ministry's Immigration and Foreigners (Second Amendment) Order, 2026, was published in the Gazette on Monday. It bars foreigners from protesting against the government and its projects. The order also prohibits foreigners from engaging in activities outside the scope of their visas.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/immigration-rules-amended-foreigners-banned-from-protesting-against-government-its-projects-12495968",
-      "publishedAt": "2026-12-22T03:24:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📜"
+      "india": false,
+      "emoji": "🛂"
     },
     {
       "id": "5vc9kk",
@@ -437,28 +449,40 @@
       "emoji": "💻"
     },
     {
-      "id": "1kb419o",
+      "id": "1xvdofs",
       "feed": "serious",
-      "headline": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "summary": "Nigeria has shut border crossings after an influx of Arabs expelled from Niger. Authorities say Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants. No further details on the closures or the timeline for the talks were given in the available text.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T11:40:09.000Z",
+      "headline": "Intel reportedly seeks big Chinese chip orders as Nvidia halts shipments",
+      "summary": "Intel is reportedly seeking to supply more than two million Crescent Island chips to Chinese firms ByteDance, Alibaba and Tencent. The potential orders could be worth up to $22 billion. The report notes that Nvidia has halted its shipments, which could open the door for Intel.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/nvidia-s-china-trouble-is-intel-s-20-bn-opportunity-bytedance-alibaba-tencent-line-up-for-ai-chips-12498739",
+      "publishedAt": "2026-12-22T10:24:32.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🛂"
+      "emoji": "💻"
     },
     {
-      "id": "12xe3jw",
+      "id": "10hgk1q",
       "feed": "serious",
-      "headline": "Space Station cooling pump fails, several onboard equipment shut down",
-      "summary": "A cooling pump on the International Space Station has failed, leading to multiple pieces of equipment onboard being shut down, according to the report. The available text does not say what equipment was affected, whether the crew is at risk or when repairs might be carried out.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/science/story/space-stations-cooling-pump-fails-multiple-equipments-shut-nasa-looking-at-fix-3066717-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T11:23:54.000Z",
+      "headline": "Sheikh Hasina specifies window for Bangladesh return; Dhaka responds",
+      "summary": "Sheikh Hasina, 79, has narrowed down the timing of her possible return to Bangladesh, and Dhaka has replied. She has been sentenced to death in absentia for ordering a crackdown. The prospect of her return has raised fears of further turmoil in the South Asian nation.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/sheikh-hasina-narrows-exacts-window-of-her-bangladesh-return-dhaka-replies-12496896",
+      "publishedAt": "2026-12-22T05:54:30.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🛰️"
+      "emoji": "🇧🇩"
+    },
+    {
+      "id": "jlqqjm",
+      "feed": "serious",
+      "headline": "New short-armed dinosaur species with 'killing claw' identified from Mongolia",
+      "summary": "Scientists have identified a new dinosaur species with short arms and a remarkably well-preserved 'killing claw' from a fossil found in Mongolia. The fossil has shed new light on the evolution of modern birds. The available text does not give further details on the species' name, age or the research team.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/scientists-identify-new-dinosaur-species-with-short-arms-and-remarkably-well-preserved-killing-claw-from-mongolia-101797916378844.html",
+      "publishedAt": "2026-12-22T05:31:53.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🦖"
     }
   ],
   "drop": {
@@ -750,6 +774,30 @@
   },
   "held": [
     {
+      "id": "luuein",
+      "feed": "stupid",
+      "headline": "Video: UP Family Holds Prayer Ceremony For Pet Dog, Cat Refuses To Leave Its Photo",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/video-up-family-holds-prayer-ceremony-for-pet-dog-cat-refuses-to-leave-its-photo-12499313#publisher=newsstand",
+      "publishedAt": "2026-12-22T12:00:47.000Z",
+      "absurdity": 2,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "1h3hamc",
+      "feed": "serious",
+      "headline": "Japan to raise Emperor Naruhito’s family allowance for first time in 30 years",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/japan-to-raise-emperor-naruhito-s-family-allowance-for-first-time-in-30-years-101797940312451.html",
+      "publishedAt": "2026-12-22T11:55:28.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
+    },
+    {
       "id": "pjg74d",
       "feed": "stupid",
       "headline": "Retired teacher walking dog on Scottish beach finds human jawbone with 5 teeth; Viking connection possible",
@@ -771,6 +819,30 @@
       "publishedAt": "2026-12-22T11:25:36.000Z",
       "absurdity": 0,
       "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1emtz9j",
+      "feed": "serious",
+      "headline": "'Send 95% H1B Workers Home': Why Bobby Patel is Facing Ire of Indian-Americans",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/world/send-95-h1b-workers-home-why-bobby-patel-is-facing-ire-of-indian-americans-12499149",
+      "publishedAt": "2026-12-22T11:16:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
+      "id": "khmgfo",
+      "feed": "serious",
+      "headline": "Woman Says Rs 2 Lakh Salary May Still Not Be Enough To Buy A House In Bengaluru",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/woman-says-rs-2-lakh-salary-may-still-not-be-enough-to-buy-a-house-in-bengaluru-12498946#publisher=newsstand",
+      "publishedAt": "2026-12-22T11:09:07.000Z",
+      "absurdity": 0,
+      "india": true,
       "confidence": 0.6
     },
     {
@@ -882,6 +954,18 @@
       "confidence": 0.6
     },
     {
+      "id": "vmo7bs",
+      "feed": "serious",
+      "headline": "What Happens If You Increase Your SIP By Rs 500 Every Year For 20 Years?",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/personal-finance/what-happens-if-you-increase-your-sip-by-rs-500-every-year-for-20-years-12494228",
+      "publishedAt": "2026-12-22T04:17:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "1sd839p",
       "feed": "stupid",
       "headline": "Russian Woman Spots Cab Driver Watching Reels While Driving, Internet Says 'Stop Him'",
@@ -906,18 +990,6 @@
       "confidence": 0.6
     },
     {
-      "id": "71aaes",
-      "feed": "serious",
-      "headline": "Gold Rate Today, December 22: Check Gold Prices In Bengaluru, Vizag; City-Wise Rates",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-22-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-and-other-indian-cities-12497003",
-      "publishedAt": "2026-12-22T02:54:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
       "id": "8r6wik",
       "feed": "serious",
       "headline": "Left behind in auto, returned in an hour: Dehradun Police reunites student with iPhone 18 Pro",
@@ -940,18 +1012,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "1ykfzxc",
-      "feed": "serious",
-      "headline": "Stock Picks Today: Azad Engineering, Laurus Labs, Sona BLW, And More On Brokerages' Radar",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/stock-picks-today-azad-engineering-laurus-labs-amagi-media-labs-sona-blw-precision-narayana-hrudayalaya-and-more-on-brokerages-radar-12496857",
-      "publishedAt": "2026-12-22T01:29:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.75
     },
     {
       "id": "70qrdu",
@@ -1170,18 +1230,6 @@
       "confidence": 0.5
     },
     {
-      "id": "1khkh3p",
-      "feed": "stupid",
-      "headline": "Hyderabad Fresher Offers First 2 Months' Salary To Anyone Who Gets Him A Tech Job",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/hyderabad-fresher-offers-first-2-months-salary-to-anyone-who-gets-him-a-tech-job-12492788#publisher=newsstand",
-      "publishedAt": "2026-12-21T06:35:39.000Z",
-      "absurdity": 2,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
       "id": "1ywv43p",
       "feed": "serious",
       "headline": "Divers leave ancient Caribbean turtle-shaped bowl untouched; Florida researchers help preserve it",
@@ -1192,18 +1240,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.55
-    },
-    {
-      "id": "17997pt",
-      "feed": "stupid",
-      "headline": "14-Year-Old Indian Boy Finishes 852 Km Camel Trek Across UAE Desert",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/14-year-old-indian-boy-finishes-852-km-camel-trek-across-uae-desert-12492360#publisher=newsstand",
-      "publishedAt": "2026-12-21T04:12:37.000Z",
-      "absurdity": 2,
-      "india": true,
-      "confidence": 0.6
     },
     {
       "id": "1eyna7t",
@@ -1266,6 +1302,18 @@
       "confidence": 0.6
     },
     {
+      "id": "v0l4qk",
+      "feed": "stupid",
+      "headline": "एक गुलाब जामुन ने पलट दी पूरी शादी: दरवाजे पर कांपकर गिरा दूल्हा, दुल्हन ने रातभर पंचायत के बाद लौटाई बारात",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/groom-started-trembling-after-eating-gulab-jamun-bride-sent-baraat-back-lclam-strc-2728215-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T12:15:04.000Z",
+      "absurdity": 3,
+      "india": true,
+      "confidence": 0.55
+    },
+    {
       "id": "vpno57",
       "feed": "serious",
       "headline": "Lambasingi gets 15 geodesic dome retreats for overnight tourists in Andhra Pradesh",
@@ -1276,42 +1324,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
-    },
-    {
-      "id": "12cv1li",
-      "feed": "stupid",
-      "headline": "पत्नी सरपंच बनी तो पति ने पूरी की मन्नत, 3 किमी तक पेट के बल की दंडवत यात्रा; भंडारा भी कराया",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/rajasthan/story/wife-becomes-sarpanch-husband-3-km-dandvat-yatra-rajohta-jhunjhunu-lcln-strc-2728167-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T11:39:02.000Z",
-      "absurdity": 2,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "vdskt5",
-      "feed": "serious",
-      "headline": "Software jobs dead? Techie quits Rs 1 Cr Intuit role, applies to 100 jobs, gets 0 call backs",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/jobs/story/software-jobs-dead-techie-quits-rs-1-cr-intuit-role-applies-to-100-jobs-gets-0-call-backs-tchc-3066720-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T11:33:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.75
-    },
-    {
-      "id": "bzy1qv",
-      "feed": "serious",
-      "headline": "Content creator gifts new phone to Rapido rider seen searching waterlogged pothole",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/trending-news/story/mumbai-content-creator-gifts-new-phone-to-rapido-rider-seen-searching-waterlogged-pothole-3066716-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T11:25:18.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.55
     }
   ]
 }
