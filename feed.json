@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T23:26:49.905Z",
+  "generatedAt": "2026-12-22T00:27:24.484Z",
   "stupid": [
     {
       "id": "1s40jjr",
@@ -123,12 +123,12 @@
       "emoji": "🐒"
     },
     {
-      "id": "17y0su1",
+      "id": "1rfh7mm",
       "feed": "stupid",
-      "headline": "Man picks up bag from burning SUV and walks away calmly",
-      "summary": "A man whose SUV caught fire did not rush away from the vehicle. According to the report, he opened the rear door, picked up a bag from the back seat and then walked away while the SUV continued to burn. The calm way he went about it has earned him the label \"calmest man in America\".",
+      "headline": "Man picks up his bag from burning SUV on US highway",
+      "summary": "A video shows a man staying remarkably calm as an SUV burns on a highway. Instead of moving away from the vehicle at once, he opened the rear door, picked up a bag from the back seat and then walked away while the SUV continued to burn. Viewers online have called him the calmest man in America.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/video-us-man-casually-walks-away-with-his-bag-as-car-catches-fire-calmest-man-in-america-12494878",
+      "url": "https://www.ndtv.com/offbeat/video-us-man-casually-walks-away-with-his-bag-as-car-catches-fire-calmest-man-in-america-12494878#publisher=newsstand",
       "publishedAt": "2026-12-21T13:06:15.000Z",
       "absurdity": 3,
       "india": false,
@@ -221,13 +221,25 @@
   ],
   "serious": [
     {
+      "id": "hm3eta",
+      "feed": "serious",
+      "headline": "Jhansi medical college suspends 69 students over ragging, imposes Rs 1.65 lakh fine",
+      "summary": "Action has been taken over ragging at a medical college in Jhansi, Uttar Pradesh. According to the headline, 69 students have been suspended and a total fine of Rs 1.65 lakh has been imposed. No further details were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/education/news/story/jhansi-maharani-laxmibai-medical-college-ragging-juniors-69-suspended-fined-ntc-vhrw-dskc-2727734-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T00:15:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏥"
+    },
+    {
       "id": "76w4px",
       "feed": "serious",
       "headline": "PM Modi to transfer first instalment of CM Kamal scheme today",
       "summary": "Prime Minister Narendra Modi will transfer the first instalment of the CM Kamal scheme today. According to the headline, women beneficiaries will receive ₹10,000 each in their bank accounts. No further details about the scheme were provided in the text available.",
       "source": "India Today",
       "url": "https://www.aajtak.in/uttar-pradesh/story/cm-kalyan-yojana-ki-pahli-kist-pm-modi-varanasi-cm-yogi-ntc-vhrw-dskc-2727729-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T23:15:04.000Z",
+      "publishedAt": "2026-12-22T00:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "💰"
@@ -239,22 +251,46 @@
       "summary": "Videos from a building fire in Gurugram show a 12-year-old boy named Samad being saved after he was caught by a pigeon net. His mother, who was panicking, fell from the 16th floor and died. The available text is limited to a video, so further details on the fire are not provided.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/haryana/story/gurugram-ild-grand-society-fire-woman-dies-videos-ntc-vhrw-dskc-2727726-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T23:15:04.000Z",
+      "publishedAt": "2026-12-22T00:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🔥"
     },
     {
-      "id": "1ykiw3r",
+      "id": "wtf1b8",
       "feed": "serious",
-      "headline": "India rejects Pakistan's allegations over Reko Diq attack, calls them repeated lies",
-      "summary": "India has responded to Pakistan's allegations about the Reko Diq attack. According to the headline, India said that repeating worn-out falsehoods will not make them true. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/reko-diq-attack-india-mea-reply-pakistan-barrick-gold-ntc-vhrw-dskc-2727720-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T23:15:04.000Z",
+      "headline": "Congress criticises Rajasthan Class XI textbook for reducing Mahatma Gandhi's coverage",
+      "summary": "The Congress has criticised what it calls attempts to diminish Mahatma Gandhi's stature in Rajasthan school textbooks. The new Class XI history textbook, published by the Rajasthan Board of Secondary Education, reportedly confines Gandhi to a few references in different sections.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/rajasthan/congress-flays-attempts-to-diminish-mahatma-gandhis-stature-in-rajasthan-school-textbooks/article71841884.ece",
+      "publishedAt": "2026-12-21T23:27:24.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🇮🇳"
+      "emoji": "📚"
+    },
+    {
+      "id": "9amwsi",
+      "feed": "serious",
+      "headline": "Ladakh hotelier among six arrested in Himalayan ibex poaching case",
+      "summary": "Six people, including a hotelier from Ladakh, have been arrested in a Himalayan ibex poaching case. Police said a Special Investigation Team continues to probe the matter, including whether the accused were involved in earlier wildlife poaching incidents and whether an organised poaching syndicate exists in Ladakh.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/ladakh-hotelier-among-6-arrested-in-himalayan-ibex-poaching-case-12496746#publisher=newsstand",
+      "publishedAt": "2026-12-21T23:24:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🐐"
+    },
+    {
+      "id": "1w47a0v",
+      "feed": "serious",
+      "headline": "Assam announces Rs 500-crore investment plan for dairy sector",
+      "summary": "Assam has announced a Rs 500-crore investment plan for its dairy sector. The initiative aims to scale up organised milk production to 10 lakh litres per day by 2029. It also seeks to lay the groundwork for a homegrown dairy brand modelled on national names like Amul and Nandini.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/assam-announces-rs-500-crore-investment-plan-for-dairy-sector-12496742#publisher=newsstand",
+      "publishedAt": "2026-12-21T23:10:35.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🥛"
     },
     {
       "id": "1twlzhy",
@@ -281,28 +317,28 @@
       "emoji": "🔍"
     },
     {
-      "id": "cawtul",
+      "id": "1parhik",
       "feed": "serious",
-      "headline": "Mumbai Police freeze assets worth ₹4.51 crore in drug trafficking case",
-      "summary": "Mumbai Police have frozen assets worth ₹4.51 crore in a drug trafficking case. The assets include 20 flats across Mumbai, Virar and Gujarat, along with bank deposits and seized cash. The two accused have 30 previous cases registered against them.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/mumbai-police-freeze-assets-worth-451-crore-in-drug-trafficking-case/article71842981.ece",
-      "publishedAt": "2026-12-21T22:40:39.000Z",
+      "headline": "Nifty falls 173 points; 25,400 support in focus for next session",
+      "summary": "The Nifty slipped into weakness and closed 173 points lower on the first session of Christmas week. The NSE 50-index is now nearing a crucial support level of 25,400 again. The trade setup for December 22 flags the risk of a further slide if that support is breached.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-22-nifty-tests-crucial-25-400-support-on-one-month-low-will-bulls-power-up-12495987",
+      "publishedAt": "2026-12-21T17:47:07.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚔"
+      "emoji": "📉"
     },
     {
-      "id": "1btso62",
+      "id": "1gknzwo",
       "feed": "serious",
-      "headline": "India amends immigration rules, bars foreigners from protests and strikes",
-      "summary": "India has amended its immigration rules to bar foreigners from taking part in protests and strikes. The order also prohibits foreigners from undertaking activities outside their visa permissions. Employers are now required to verify passports and valid work authorisations of foreign nationals they engage.",
+      "headline": "Two Assam officers suspended over misconduct in securing official accommodation",
+      "summary": "Two Assam officers have been suspended over misconduct in securing official accommodation. They had worked together in Udalguri district in 2023, when Sadnek Singh served as District Commissioner (Deputy Commissioner) and Pankhi Hazarika was posted directly under him as Assistant Commissioner.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/india-amends-immigration-rules-bars-foreigners-from-participating-in-protests-and-strikes-12496308",
-      "publishedAt": "2026-12-21T17:58:11.000Z",
+      "url": "https://www.ndtv.com/india-news/2-assam-officers-suspended-over-misconduct-in-securing-official-accommodation-12496193",
+      "publishedAt": "2026-12-21T17:36:53.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛂"
+      "emoji": "🏠"
     },
     {
       "id": "eqjvju",
@@ -317,148 +353,100 @@
       "emoji": "🚀"
     },
     {
-      "id": "ikadtt",
+      "id": "1rle16o",
       "feed": "serious",
-      "headline": "SEBI official accused of taking bribes and faking order in IPO probe",
-      "summary": "A SEBI official is accused of taking bribes and faking an order to influence an IPO probe. It is alleged that the officer was pledged 2.50 lakh shares of a company at a steep discount as a \"secure payment plan\" for a multi-crore bribe, meant to influence a regulatory investigation.",
+      "headline": "Eyewitness describes horrific scene after Delhi bus accident",
+      "summary": "An eyewitness has described the scene after a bus accident in Delhi as terrifying. Blood was spattered across the road. Many people lay dead and several others were injured, waiting for help to arrive. The account also described the grim aftermath of the crash in graphic terms.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/sebi-official-accused-of-taking-bribes-and-faking-an-order-to-influence-an-ipo-probe-cbi-books-three-12495194",
-      "publishedAt": "2026-12-21T13:56:55.000Z",
+      "url": "https://www.ndtv.com/india-news/delhi-sangam-vihar-dtc-bus-accident-body-parts-stuck-to-tyres-organs-fell-off-eyewitness-on-delhi-bus-horror-12494314",
+      "publishedAt": "2026-12-21T15:41:01.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⚖️"
+      "emoji": "🚌"
     },
     {
-      "id": "1fb4g87",
+      "id": "9hlcmd",
       "feed": "serious",
-      "headline": "HDFC Bank to announce Q3 FY27 results on January 16",
-      "summary": "HDFC Bank Ltd. is scheduled to declare its financial results for the third quarter of the financial year 2026-27 on Saturday, January 16, 2027. The announcement is the main event for investors tracking the lender, with attention also on dividend news and the earnings call.",
+      "headline": "Israel's Gadi Eisenkot to meet Trump at Mar-a-Lago, Iran top agenda",
+      "summary": "Gadi Eisenkot of Israel will make a lightning visit to Trump's Mar-a-Lago estate for talks today. He said before his departure that Iran will be \"the main issue on the agenda\". Gaza is also among the key issues expected to come up in the discussions.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/hdfc-bank-q3-results-date-dividend-news-earnings-call-share-price-history-and-more-12494455",
-      "publishedAt": "2026-12-21T12:24:52.000Z",
+      "url": "https://www.ndtv.com/world-news/israel-pm-gadi-eisenkot-to-meet-trump-today-iran-gaza-among-key-issues-on-agenda-12496780#publisher=newsstand",
+      "publishedAt": "2026-12-22T00:11:26.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
+      "india": false,
+      "emoji": "🤝"
     },
     {
-      "id": "xqno07",
+      "id": "1vhewp1",
       "feed": "serious",
-      "headline": "8th Pay Commission: what a ₹30,000 pension could become",
-      "summary": "The article looks at what a ₹30,000 pension could become under the 8th Pay Commission. It recalls that when the 7th Pay Commission was implemented, the government settled on a fitment factor of 2.57 for revising the basic pay and pensions of central government employees.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-8th-pay-commission-pension-calculator-what-could-a-rs-30-000-pension-become-12493746",
-      "publishedAt": "2026-12-21T11:11:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🧮"
-    },
-    {
-      "id": "svh7kg",
-      "feed": "serious",
-      "headline": "Greenland PM feared Maduro-style US raid after Venezuelan leader's capture",
-      "summary": "Greenland's Prime Minister said he feared a US raid similar to the one involving Venezuelan leader Maduro, following the capture of the Venezuelan leader. The available text gives no further details on the remarks or their context.",
+      "headline": "Iran claims strike on US missile defence site at Kuwait's Ali Al Salem base",
+      "summary": "Iran has claimed that it struck a US missile defence site at Kuwait's Ali Al Salem base. The claim comes in a brief report, and no further details were provided in the given text.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/greenland-pm-feared-us-capture-after-maduro-raid-trump-threats-jens-frederik-nielsen-3066326-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T23:03:15.000Z",
+      "url": "https://www.indiatoday.in/world/story/irans-irgc-claims-it-struck-a-us-patriot-missile-defence-system-at-a-military-base-in-kuwait-3066330-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T00:11:09.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇬🇱"
+      "emoji": "🚀"
     },
     {
-      "id": "800dzy",
+      "id": "1uxem8s",
       "feed": "serious",
-      "headline": "Canada's new cyber-attack guidelines ask citizens to keep cash on hand",
-      "summary": "Canada has issued new cyber-attack preparedness guidelines that ask citizens to keep cash on hand. The advice has sparked a wider conversation on how best to prepare for possible AI-enabled attacks. The discussion centres on what practical steps people and institutions can take to stay ready if digital systems are disrupted.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T23:02:47.000Z",
+      "headline": "IRGC claims Kuwait air base attack; three Iranians killed in Iraq drone strike",
+      "summary": "Iran's IRGC says it targeted Patriot missiles at an air base in Kuwait. Separately, Iraq has condemned a deadly drone strike in its south, in which three Iranians were reported killed, according to the live updates on the Iran war.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "💵"
+      "emoji": "🛰️"
     },
     {
-      "id": "nun8e2",
+      "id": "80wa00",
       "feed": "serious",
-      "headline": "Bihar's Barabar and Nagarjuni caves added to UNESCO World Heritage Tentative List",
-      "summary": "Two ancient cave complexes in Bihar, Barabar and Nagarjuni, have been added to India's UNESCO World Heritage Tentative List. The listing is an initial step towards possible full World Heritage status.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/bihars-barabar-and-nagarjuni-caves-added-to-unesco-world-heritage-tentative-list-101797848470537.html",
-      "publishedAt": "2026-12-21T10:58:13.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "5vc9kk",
-      "feed": "serious",
-      "headline": "US Congress passes AI chip export restrictions after Nvidia scandal",
-      "summary": "The US Congress has passed restrictions on exports of AI chips, following a scandal involving Nvidia. Lawmakers have been increasingly concerned in recent weeks about the United States maintaining its edge over China in the battle for chip technology.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T22:52:24.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💻"
-    },
-    {
-      "id": "1v01x9g",
-      "feed": "serious",
-      "headline": "Kim Jong Un vows to bolster North Korea's nuclear forces",
-      "summary": "North Korean leader Kim Jong Un has vowed to bolster the country's nuclear forces. North Korea has accelerated its nuclear programmes in recent years, particularly since a second summit between Washington and Pyongyang collapsed without an agreement in early 2019.",
+      "headline": "Jensen Huang expresses regret over conduct in holiday note to Nvidia staff",
+      "summary": "Nvidia CEO Jensen Huang, in a holiday note to employees on Monday, expressed regret over his conduct. He said he has learned hard lessons. He also said the company would introduce new oversight measures. The given text did not specify the conduct in question.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/north-koreas-kim-jong-un-vows-to-bolster-nuclear-forces-12496718#publisher=newsstand",
-      "publishedAt": "2026-12-21T22:47:58.000Z",
+      "url": "https://www.ndtv.com/world-news/jensen-huangs-holiday-note-to-nvidia-staff-12496766#publisher=newsstand",
+      "publishedAt": "2026-12-21T23:52:06.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💼"
+    },
+    {
+      "id": "ppr2jy",
+      "feed": "serious",
+      "headline": "North Korea adopts new measures to strengthen its nuclear arsenal",
+      "summary": "North Korea has adopted new measures to strengthen its nuclear arsenal. Leader Kim Jong Un reaffirmed the country's stance that its nuclear status is irreversible. The provided report gives no further details on the specific measures adopted.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+      "publishedAt": "2026-12-21T23:43:42.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "☢️"
     },
     {
-      "id": "yjtoop",
+      "id": "14uevb9",
       "feed": "serious",
-      "headline": "Israeli strikes in Gaza kill seven, say health officials",
-      "summary": "Israeli strikes in Gaza killed seven people, health officials said, after Eisenkot met the Board of Peace. Israel's military says it was targeting Hamas fighters in the strikes. One of the strikes killed a child who was sheltering in a closed UN office building.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T22:44:35.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕊️"
-    },
-    {
-      "id": "18y5ga0",
-      "feed": "serious",
-      "headline": "Netanyahu accuses Eisenkot of scrapping planned Iran strike after taking office",
-      "summary": "Israeli Prime Minister Benjamin Netanyahu has accused Eisenkot of cancelling a planned strike on Iran after he took office. The available text gives no further details, such as when the strike was planned, what response Eisenkot has made, or what evidence supports the accusation.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/israel-iran-strike-row-netanyahu-eisenkot-liberman-gaza-us-commitments-3066324-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T22:23:44.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇮🇷"
-    },
-    {
-      "id": "czl06w",
-      "feed": "serious",
-      "headline": "UN Security Council picks senior official Pollard as interim chief",
-      "summary": "The UN Security Council has picked a top official as interim chief. Pollard, born in 1960, is a trained accountant. He currently serves as UN under-secretary-general for management strategy, policy and compliance. The text provided does not say what the interim role is, how long it will last, or why the appointment was made.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/un-security-council-picks-top-official-catherine-pollard-as-interim-chief-12496686#publisher=newsstand",
-      "publishedAt": "2026-12-21T22:20:55.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇺🇳"
-    },
-    {
-      "id": "1uqwkvc",
-      "feed": "serious",
-      "headline": "Boat allegedly carrying over a dozen migrants reaches San Diego beach",
-      "summary": "A boat allegedly carrying \"over a dozen migrants\" has reached a beach in San Diego. People were seen running at the site. No further details were available in the text provided.",
+      "headline": "Who is Saddam Haftar, new military commander of eastern Libya?",
+      "summary": "Saddam Haftar is the new military commander in eastern Libya. He is the son of the powerful commander of the country's eastern military forces. He is reported to be eyeing the presidency, at a time when efforts are under way to reunify the divided country.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
-      "publishedAt": "2026-12-21T22:07:32.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+      "publishedAt": "2026-12-21T23:42:12.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🚤"
+      "emoji": "🇱🇾"
+    },
+    {
+      "id": "1w07uay",
+      "feed": "serious",
+      "headline": "Iraq condemns drone strike on vehicle amid suspicion of assassination",
+      "summary": "Iraq has condemned a drone strike on a vehicle in the south of the country, amid suspicion that it was an assassination. Kataib Hezbollah has blamed the \"Zionist-American enemy\" for the attack. The report does not give further details on who was targeted or who carried out the strike.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+      "publishedAt": "2026-12-21T23:38:01.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚁"
     }
   ],
   "drop": {
@@ -1152,22 +1140,10 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/jensen-huang-apologises-nvidia-staff-alice-huang-affair-ntc-vhrw-dskc-2727728-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T23:15:04.000Z",
+      "publishedAt": "2026-12-22T00:15:04.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.5
-    },
-    {
-      "id": "1h59tow",
-      "feed": "serious",
-      "headline": "RPSC RAS Prelims Result 2026: प्रीलिम्स में 12744 अभ्यर्थी पास, 849 अयोग्य घोषित, जानिए कब होगी मेन्स परीक्षा",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/education/results/story/rpsc-ras-prelims-2026-result-declared-12744-qualified-for-mains-edmm-rpti-2727695-2026-12-21?utm_source=rss",
-      "publishedAt": "2026-12-21T23:15:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.75
     },
     {
       "id": "18d1slz",
@@ -1180,30 +1156,6 @@
       "absurdity": 3,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "1sqgxkb",
-      "feed": "serious",
-      "headline": "Watch: SpaceX catches giant 24-storey rocket falling from space midair",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/science/story/watch-spacex-catches-building-sized-super-heavy-rocket-falling-from-space-starship-3066321-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-21T21:36:01.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
-    },
-    {
-      "id": "1kimpxq",
-      "feed": "serious",
-      "headline": "SpaceX Launches 16th Starship Rocket Eying First Double-Catch",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/spacex-launches-16th-starship-aiming-for-1st-tower-catch-of-entire-vehicle-12496609#publisher=newsstand",
-      "publishedAt": "2026-12-21T21:28:08.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.75
     }
   ]
 }
