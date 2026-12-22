@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T04:01:26.426Z",
+  "generatedAt": "2026-12-22T04:26:18.486Z",
   "stupid": [
     {
       "id": "wagff3",
@@ -205,32 +205,116 @@
       "absurdity": 2,
       "india": false,
       "emoji": "🏠"
-    },
-    {
-      "id": "1ypjpc0",
-      "feed": "stupid",
-      "headline": "Woman calls emergency number because she couldn't deal with giant spider",
-      "summary": "A woman dialled the emergency number because she reportedly could not deal with a giant spider. North Wales Police shared the video on Instagram as part of its Make the Right Call campaign, which is about when and how to use emergency calls.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/woman-dials-emergency-number-because-she-couldnt-deal-with-giant-spider-12490043#publisher=newsstand",
-      "publishedAt": "2026-12-20T09:15:29.000Z",
-      "absurdity": 3,
-      "india": false,
-      "emoji": "🕷️"
     }
   ],
   "serious": [
     {
-      "id": "ctl0bd",
+      "id": "1fawdbj",
       "feed": "serious",
-      "headline": "CM Kamal Yojna: first ₹10,000 instalment to be paid to women today",
-      "summary": "The first ₹10,000 payment under the CM Kamal Yojna is due to be released today, according to the report, which says 2.80 crore women will receive it. The report also carries a guide on how beneficiaries can check which bank account will get the money. No other details are given in the available text.",
+      "headline": "Ola in crisis: once valued at ₹54,000 crore, now struggling to repay debt",
+      "summary": "Ola was a company valued at about ₹54,000 crore in 2021, but it is now reportedly unable to repay its debt. The report asks why the crisis has deepened for the company. No further details were provided in the text available.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/business/utility/story/cm-kamal-yojna-first-rs-10000-release-today-pm-modi-cm-yogi-varanasi-deposit-in-aadhaar-seeding-account-tutc-dskc-2727794-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T03:57:02.000Z",
+      "url": "https://www.aajtak.in/business/news/story/bhavish-aggarwal-ola-cabs-debt-default-ani-technologies-credit-rating-downgrade-valuation-dip-dpmx-smsr-2727786-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T04:15:04.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💰"
+      "emoji": "📉"
+    },
+    {
+      "id": "1bj85fj",
+      "feed": "serious",
+      "headline": "4.0 magnitude earthquake causes tremors in Karnataka, no damage reported",
+      "summary": "An earthquake of 4.0 magnitude struck Karnataka, and residents felt tremors for about four to five seconds. No damage or casualties have been reported so far.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/karnataka-news/karnataka-earthquake-tremors-felt-for-4-5-seconds-in-karnataka-after-4-0-magnitude-earthquake-12497056#publisher=newsstand",
+      "publishedAt": "2026-12-22T04:11:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌍"
+    },
+    {
+      "id": "1a9tzyt",
+      "feed": "serious",
+      "headline": "Barabar and Nagarjuni Hills Caves added to India's tentative UNESCO list",
+      "summary": "The Barabar and Nagarjuni Hills Caves have been added to India's tentative list for UNESCO World Heritage status. A site must first find a place in a country's tentative list before it can be considered for nomination to the UNESCO World Heritage List.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/barabar-nagarjuni-hills-caves-added-to-indias-tentative-unesco-heritage-list-12497213#publisher=newsstand",
+      "publishedAt": "2026-12-22T04:09:16.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "1n6fzt2",
+      "feed": "serious",
+      "headline": "Mehbooba Mufti says Kashmir needs reconciliation, PDP open to Geelani's granddaughter joining",
+      "summary": "PDP leader Mehbooba Mufti said Kashmir needs reconciliation and that her party is open to people like the granddaughter of Geelani joining the mainstream. She said the PDP is for multi-pronged reconciliations in Kashmir.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/kashmir-needs-reconciliation-pdp-open-for-people-like-granddaughter-of-geelani-to-join-mainstream-mehbooba-mufti/article71842126.ece",
+      "publishedAt": "2026-12-22T04:05:59.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗣️"
+    },
+    {
+      "id": "xkycsh",
+      "feed": "serious",
+      "headline": "Home appliance prices may rise in January and again in March 2027",
+      "summary": "Consumers planning to buy home appliances may face price hikes, with an increase planned for January. Another round of price increases may follow in March 2027, according to the report.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/business-news/planning-to-buy-home-appliances-january-may-bring-price-shock-heres-why-12497225#publisher=newsstand",
+      "publishedAt": "2026-12-22T04:05:17.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🧺"
+    },
+    {
+      "id": "1nzx6a6",
+      "feed": "serious",
+      "headline": "AAP's Tarn Taran MLA Sandhu joins Congress ahead of Punjab polls",
+      "summary": "Tarn Taran MLA Sandhu has joined the Congress ahead of the Punjab Assembly elections. Elected MLA four times, he is the tenth legislator since November to leave the Aam Aadmi Party, which is Punjab's ruling party.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/punjab/punjab-assembly-polls-aaps-tarn-taran-mla-sandhu-joins-congress-10th-legislator-to-quit-since-november/article71841711.ece",
+      "publishedAt": "2026-12-22T04:03:40.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "14xva9u",
+      "feed": "serious",
+      "headline": "Asansol mine blast death toll rises to 42 on Day 6",
+      "summary": "The death toll from the methane explosion at the Chinakuri No. 3 coal mine in Asansol has climbed to 42 on the sixth day. Rescue efforts are continuing, with teams from multiple agencies involved. Distress among the families of those affected is also growing as the operation goes on.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
+      "publishedAt": "2026-12-22T03:57:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "1mkws8b",
+      "feed": "serious",
+      "headline": "Arnold Dix explains why the Asansol mine rescue is so complex",
+      "summary": "Arnold Dix has asked for more time as he explains why the rescue operation at the Asansol mine is so complex. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/west-bengal-asansol-chinakuri-mine-rescue-arnold-dix-delays-36-bodies-recovered-3066382-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T03:57:26.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "17gyy5o",
+      "feed": "serious",
+      "headline": "Parliament Winter Session: Opposition protests as Lok Sabha takes up Corporate Laws Bill",
+      "summary": "The Lok Sabha is set to take up the Corporate Laws Bill, and Union minister Goyal is to make a statement on trade agreements. Opposition MPs protested loudly, demanding a discussion on their notices over issues such as the rights of Scheduled Tribes communities, in light of recent protests in Chhattisgarh.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
+      "publishedAt": "2026-12-22T03:55:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
     },
     {
       "id": "bnkn4t",
@@ -269,88 +353,16 @@
       "emoji": "🧮"
     },
     {
-      "id": "8i0vba",
+      "id": "pi2eo",
       "feed": "serious",
-      "headline": "Magnitude 4 earthquake jolts Karnataka; tremors felt in several districts",
-      "summary": "A magnitude 4 earthquake jolted Karnataka, and tremors were felt in multiple districts. The available report does not give the epicentre, the time of the quake, or any information on damage or injuries.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/karnataka/story/karnataka-earthquake-dakshina-kannada-magnitude-tremor-chikkamagaluru-3066378-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T03:45:00.000Z",
+      "headline": "Sensex and Nifty trade flat amid mixed global cues",
+      "summary": "Sensex and Nifty traded flat on mixed global cues. Brent crude held steady near $82 a barrel. Market attention remained on ship attacks in the Middle East and a meeting between Trump and Eisenkot.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-22-december-oil-price-12496893#publisher=newsstand",
+      "publishedAt": "2026-12-22T03:46:39.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🌍"
-    },
-    {
-      "id": "14xva9u",
-      "feed": "serious",
-      "headline": "Asansol mine blast death toll rises to 42 on Day 6",
-      "summary": "The death toll from the methane explosion at the Chinakuri No. 3 coal mine in Asansol has climbed to 42 on the sixth day. Rescue efforts are continuing, with teams from multiple agencies involved. Distress among the families of those affected is also growing as the operation goes on.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
-      "publishedAt": "2026-12-22T03:43:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
-    },
-    {
-      "id": "17gyy5o",
-      "feed": "serious",
-      "headline": "Parliament Winter Session: Opposition protests as Lok Sabha takes up Corporate Laws Bill",
-      "summary": "The Lok Sabha is set to take up the Corporate Laws Bill, and Union minister Goyal is to make a statement on trade agreements. Opposition MPs protested loudly, demanding a discussion on their notices over issues such as the rights of Scheduled Tribes communities, in light of recent protests in Chhattisgarh.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
-      "publishedAt": "2026-12-22T03:42:19.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1rthwt9",
-      "feed": "serious",
-      "headline": "ECL agrees to give permanent jobs to kin of six Chinakuri mine blast victims",
-      "summary": "Eastern Coalfields Limited has agreed to offer permanent jobs to relatives of the six workers who died in the Chinakuri mine blast. The jobs, on compassionate grounds within ECL, were decided after several rounds of negotiations with the families. The families had refused to accept the bodies even after DNA profiling confirmed the identities.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-mine-blast-ecl-agrees-to-offer-permanent-jobs-to-kin-of-6-deceased-workers/article71843755.ece",
-      "publishedAt": "2026-12-22T03:39:57.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
-    },
-    {
-      "id": "1ownff2",
-      "feed": "serious",
-      "headline": "Farooq Abdullah says Delimitation Bill aims to rule India for 100 years",
-      "summary": "Dr. Farooq Abdullah said the Delimitation Bill has been passed to rule India for 100 years. He accused the Centre of changing the Constitution, dismantling the federal structure and playing communal politics. The available text does not carry any response from the government.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-bill-passed-to-rule-india-for-100-years-dr-farooq-abdullah/article71841872.ece",
-      "publishedAt": "2026-12-22T03:32:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "18nt81z",
-      "feed": "serious",
-      "headline": "A defining week for India's global trade ambitions",
-      "summary": "India saw major trade developments over five days, which signal a new approach to its global trade ambitions. The piece notes, however, that the real work begins now. The text provided gives no further details on the specific agreements or developments involved.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/opinion/op-ed/a-defining-week-for-indias-global-trade-ambitions/article71842217.ece",
-      "publishedAt": "2026-12-22T03:28:26.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌐"
-    },
-    {
-      "id": "1dfpc56",
-      "feed": "serious",
-      "headline": "Tremors felt in Sakleshpur and Mudigere",
-      "summary": "Tremors were felt in Sakleshpur and Mudigere. Residents who were busy with morning chores or working in agricultural fields felt the tremors for a couple of seconds.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/tremors-earthquake-in-sakleshpur-mudigere-karnataka-december-22/article71843702.ece",
-      "publishedAt": "2026-12-22T03:16:09.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌍"
+      "emoji": "📊"
     },
     {
       "id": "1gknzwo",
@@ -365,6 +377,54 @@
       "emoji": "🏠"
     },
     {
+      "id": "16l2jlx",
+      "feed": "serious",
+      "headline": "FDA suspends licences of Bikaner Sweet & Namkeen, Bar Tales in Mumbai",
+      "summary": "The Food and Drug Administration has suspended the licences of Bikaner Sweet & Namkeen and Bar Tales in Mumbai over hygiene issues. Commissioner Tukaram Mundhe reiterated the department's firm stance against food safety violations and warned that stringent action would continue across the state.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/india/tukaram-mundhe-led-maharashtra-fda-suspends-licences-of-bikaner-sweet-namkeen-bar-tales-in-mumbai-over-hygiene-issues-12496075",
+      "publishedAt": "2026-12-21T17:15:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🍽️"
+    },
+    {
+      "id": "1m9kvxu",
+      "feed": "serious",
+      "headline": "18-year-old who left college for an AI startup raises $11 million",
+      "summary": "An 18-year-old who left college to build an AI startup has raised USD 11 million. No other details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/education-today/news/story/tarun-batchu-indian-origin-teen-left-college-founder-of-usd-11-million-ai-startup-forbes-30-under-30-3066380-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T04:13:51.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💡"
+    },
+    {
+      "id": "8txyng",
+      "feed": "serious",
+      "headline": "China's new mystery stealth jet spotted, raising questions about pilotless use",
+      "summary": "A new stealth jet from China has been spotted, and its nature remains unclear. The report asks whether the pilotless fighter could also function as a drone. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/china-mystery-jet-guizhou-pilotless-ldmf-fighter-ldmf-pilotless-fighter-aircraft-uav-drone-itspc-3066019-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T04:10:28.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "✈️"
+    },
+    {
+      "id": "11l3ab",
+      "feed": "serious",
+      "headline": "FDA approves clinical trial to inject cancer patients with industrial bleach",
+      "summary": "The US Food and Drug Administration has approved a clinical trial that would involve injecting cancer patients with industrial bleach, according to the headline. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/health/story/fda-approves-clinical-trial-to-inject-cancer-patients-with-industrial-bleach-3066391-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T04:10:02.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🧪"
+    },
+    {
       "id": "eqjvju",
       "feed": "serious",
       "headline": "Shubhanshu Shukla explains what it takes to keep the space station running",
@@ -377,88 +437,16 @@
       "emoji": "🚀"
     },
     {
-      "id": "f6mfpg",
+      "id": "1xrduli",
       "feed": "serious",
-      "headline": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "summary": "Thousands of people in the northwest United States are without power as a winter storm hits the region. More rain, snow and powerful winds are expected across the country this week, as millions of people travel for Christmas.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T03:36:05.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌨️"
-    },
-    {
-      "id": "1nbcktd",
-      "feed": "serious",
-      "headline": "Anthropic updates Claude 'constitution' to curb AI misuse",
-      "summary": "Anthropic has updated the Claude 'constitution', a document meant to curb misuse of AI. The revised version sets out rules for how Claude should behave when working with other AI systems. The available text gives no further details on the specific changes.",
+      "headline": "Palestinian man rescues puppy trapped under rubble of demolished West Bank home",
+      "summary": "A Palestinian man rescued a puppy that was trapped under the rubble of a home demolished by Israel in the Occupied West Bank. The available report gives no further details on the location of the demolition, the man's identity, the condition of the puppy or the reason for the demolition.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-      "publishedAt": "2026-12-22T03:24:09.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+      "publishedAt": "2026-12-22T03:58:42.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🤖"
-    },
-    {
-      "id": "2tltw6",
-      "feed": "serious",
-      "headline": "Three MERS cases in China's Urumqi need probe but no alarm, experts say",
-      "summary": "Experts say three MERS coronavirus cases in China need further probe but are no cause for alarm. The cases, including one death of an elderly woman, were reported last week in Urumqi, capital of Xinjiang, where MERS has not been detected before.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/chinas-3-mers-coronavirus-cases-need-further-probe-but-no-cause-for-alarm-experts-12496955#publisher=newsstand",
-      "publishedAt": "2026-12-22T03:06:02.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🦠"
-    },
-    {
-      "id": "q51fvo",
-      "feed": "serious",
-      "headline": "UN Security Council recommends Catherine Pollard as interim chief",
-      "summary": "The UN Security Council has recommended Catherine Pollard as interim chief. The move comes as deep divisions have stalled the Council's search for a successor to outgoing Secretary-General Antonio Guterres.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-      "publishedAt": "2026-12-22T03:03:14.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇺🇳"
-    },
-    {
-      "id": "svz6tr",
-      "feed": "serious",
-      "headline": "Budget 2027: What retirees want from the Finance Minister on pension income",
-      "summary": "Ahead of Budget 2027, retirees are looking to the Finance Minister for relief as pension income comes under pressure. The report notes that meeting the demands of pensioners could have significant cost implications for the government. The given text does not list the specific demands.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-pension-income-under-pressure-what-retirees-want-from-the-finance-minister-12494195",
-      "publishedAt": "2026-12-21T12:04:19.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "👴"
-    },
-    {
-      "id": "nun8e2",
-      "feed": "serious",
-      "headline": "Bihar's Barabar and Nagarjuni caves added to UNESCO World Heritage Tentative List",
-      "summary": "Two ancient cave complexes in Bihar, Barabar and Nagarjuni, have been added to India's UNESCO World Heritage Tentative List. The listing is an initial step towards possible full World Heritage status.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/bihars-barabar-and-nagarjuni-caves-added-to-unesco-world-heritage-tentative-list-101797848470537.html",
-      "publishedAt": "2026-12-21T10:58:13.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "hh5bu7",
-      "feed": "serious",
-      "headline": "Cashfree CEO says company is not for sale despite acquisition rumours",
-      "summary": "Cashfree CEO Akash Sinha has said the company is not for sale. He clarified that neither he nor co-founder Reeju Datta had any plans to sell the company or step down. He said acquisition rumours have left employees' families worried.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/cashfree-ceo-says-acquisition-rumours-leave-employees-families-worried-insists-company-is-not-for-sale-101797757421129.html",
-      "publishedAt": "2026-12-20T09:22:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏢"
+      "emoji": "🐶"
     }
   ],
   "drop": {
@@ -750,6 +738,18 @@
   },
   "held": [
     {
+      "id": "1sd839p",
+      "feed": "stupid",
+      "headline": "Russian Woman Spots Cab Driver Watching Reels While Driving, Internet Says 'Stop Him'",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/russian-woman-spots-cab-driver-watching-reels-while-driving-internet-says-stop-him-12497219#publisher=newsstand",
+      "publishedAt": "2026-12-22T04:10:17.000Z",
+      "absurdity": 2,
+      "india": true,
+      "confidence": 0.5
+    },
+    {
       "id": "14nd78p",
       "feed": "stupid",
       "headline": "Executive at $12.5 billion AI startup works as private chef after office hours: ‘Food is my first and last passion’",
@@ -894,6 +894,18 @@
       "confidence": 0.6
     },
     {
+      "id": "1jk90pf",
+      "feed": "serious",
+      "headline": "Mohammed Shami May Join NDA Ally RLD, Contest 2027 Uttar Pradesh Elections: Report",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/india/cricketer-mohammed-shami-may-join-nda-ally-rld-contest-2027-uttar-pradesh-elections-report-12494275",
+      "publishedAt": "2026-12-21T11:35:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
       "id": "1vkcg4t",
       "feed": "stupid",
       "headline": "Lufthansa responds to Indian CA who went hungry on 8-hour flight due to lack of vegetarian options",
@@ -949,6 +961,18 @@
       "source": "Hindustan Times",
       "url": "https://www.hindustantimes.com/trending/flydubai-pilot-smit-machchhar-visits-abu-dhabi-temple-in-first-appearance-after-recovery-101797838333855.html",
       "publishedAt": "2026-12-21T07:54:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
+      "id": "1v1lclk",
+      "feed": "serious",
+      "headline": "Mohammed Shami Likely To Join NDA Ally, May Contest UP 2027 Election: Sources",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/mohammed-shami-likely-to-join-nda-ally-may-contest-up-2027-election-sources-12493090",
+      "publishedAt": "2026-12-21T07:21:30.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
@@ -1170,28 +1194,40 @@
       "confidence": 0.6
     },
     {
-      "id": "tchxwa",
+      "id": "1e7d125",
       "feed": "serious",
-      "headline": "करोड़ों की मालकिन, घर में नोटों के बंडल... अकेले जिंदगी गुजार रहीं संतोष की मौत ने खड़े किए सवाल",
+      "headline": "जूता चुराई की नेग पर बवाल, वर-वधु पक्ष में जमकर मारपीट... दूल्हे को बनाया बंधक",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/uttar-pradesh/story/shahjahanpur-77-year-old-woman-santosh-living-alone-cash-gold-silver-recovered-crores-rs-lclg-strc-2727809-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T03:57:02.000Z",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/hapur-wedding-clash-joota-churai-ceremony-saali-jija-news-groom-hostage-up-news-lcly-strc-2727792-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T04:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
     },
     {
-      "id": "96e4w5",
-      "feed": "serious",
-      "headline": "रोजी-रोटी का सहारा था मोबाइल, गड्ढे में गिरा तो सीने तक गंदे पानी में उतर गया शख्स, VIDEO",
+      "id": "2p7nl9",
+      "feed": "stupid",
+      "headline": "Farting Comet: 'फार्टिंग' धूमकेतु ने अंतरिक्ष में पलट दी अपनी घूमने की दिशा, वैज्ञानिक भी हैरान",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/trending/story/sangam-vihar-delhi-waterlogged-pothole-mobile-search-video-viral-tstf-dskc-2727795-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T03:57:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
+      "url": "https://www.aajtak.in/science/story/farting-comet-41p-spin-reversal-hubble-discovery-dskc-2727790-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T04:15:04.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.55
+    },
+    {
+      "id": "kidt33",
+      "feed": "stupid",
+      "headline": "Sam Altman spends $30M on fortified ranch with massive backup power",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/ai-doomsday-bunker-sam-altman-spends-30m-on-fortified-ranch-with-massive-backup-power-3066390-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T04:04:04.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.55
     },
     {
       "id": "1lj4i7s",
