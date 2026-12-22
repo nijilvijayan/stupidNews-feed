@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T01:26:45.428Z",
+  "generatedAt": "2026-12-22T02:27:23.480Z",
   "stupid": [
+    {
+      "id": "wagff3",
+      "feed": "stupid",
+      "headline": "Kenyan man and friends make 204-kg roti, break record held by Indian group",
+      "summary": "Raymond Kahuma, along with his friends in Nairobi, Kenya, has made what is being described as the world's largest roti. The giant flatbread weighs 204 kg. It breaks a world record that was previously held by a group from India. No further details were given about how the roti was made.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/african-man-makes-204-kg-roti-in-kenya-breaks-world-record-previously-held-by-an-indian-group-101797904167848.html",
+      "publishedAt": "2026-12-22T01:56:44.000Z",
+      "absurdity": 2,
+      "india": false,
+      "emoji": "🫓"
+    },
     {
       "id": "1s40jjr",
       "feed": "stupid",
@@ -221,28 +233,52 @@
   ],
   "serious": [
     {
+      "id": "1jky8bi",
+      "feed": "serious",
+      "headline": "Vijay writes to PM Modi: Karnataka can't build Mekedatu dam without consent",
+      "summary": "Vijay has written to Prime Minister Narendra Modi on the Mekedatu dam issue. In the letter, he says Karnataka cannot build the Mekedatu dam without the consent of his side. No other details of the letter were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/vijay-tamil-nadu-mekedatu-project-karnataka-pm-modi-letter-wildlife-clearance-3066340-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T02:19:36.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💧"
+    },
+    {
+      "id": "11j1ial",
+      "feed": "serious",
+      "headline": "Ladakh reopens past hunting cases; hotel owner named 'mastermind' in ibex poaching",
+      "summary": "The Ladakh administration has reopened past hunting cases, and police have identified a hotel owner as the 'mastermind' in an ibex poaching case. The Lieutenant Governor asked the Director General of Police and the Principal Chief Conservator of Forests to maintain zero tolerance against any wildlife-related crime in the Union Territory.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/ladakh/ladakh-admin-reopens-past-hunting-cases-as-police-identify-hotel-owner-as-mastermindin-ibex-poaching-case/article71842552.ece",
+      "publishedAt": "2026-12-22T02:17:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🐐"
+    },
+    {
+      "id": "1utyxsa",
+      "feed": "serious",
+      "headline": "Home Ministry bars foreigners and OCIs from anti-government protests",
+      "summary": "The Home Ministry has barred foreigners and Overseas Citizens of India from taking part in anti-government protests. It has also introduced stringent provisions that prohibit individuals from knowingly employing illegal migrants or providing them with accommodation.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/home-ministry-bars-foreignersocis-from-taking-part-in-anti-government-protests/article71842785.ece",
+      "publishedAt": "2026-12-22T02:15:46.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📜"
+    },
+    {
       "id": "qcndvv",
       "feed": "serious",
       "headline": "US court orders Zoho co-founder Sridhar Vembu to post ₹15,709 crore bond in divorce case",
       "summary": "A US court has reportedly handed Zoho co-founder Sridhar Vembu a setback in his divorce case. He has been asked to deposit a bond of ₹15,709 crore, according to the headline. No further details of the case or the court's order were provided in the text available.",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/shridhar-vembu-divorce-case-us-court-upholds-15000-crore-bond-pramila-srinivasan-ntc-vhrw-dskc-2727737-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T01:15:02.000Z",
+      "publishedAt": "2026-12-22T02:15:05.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
-    },
-    {
-      "id": "hm3eta",
-      "feed": "serious",
-      "headline": "Jhansi medical college suspends 69 students over ragging, imposes Rs 1.65 lakh fine",
-      "summary": "Action has been taken over ragging at a medical college in Jhansi, Uttar Pradesh. According to the headline, 69 students have been suspended and a total fine of Rs 1.65 lakh has been imposed. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/education/news/story/jhansi-maharani-laxmibai-medical-college-ragging-juniors-69-suspended-fined-ntc-vhrw-dskc-2727734-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T01:15:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏥"
     },
     {
       "id": "76w4px",
@@ -251,94 +287,70 @@
       "summary": "Prime Minister Narendra Modi will transfer the first instalment of the CM Kamal scheme today. According to the headline, women beneficiaries will receive ₹10,000 each in their bank accounts. No further details about the scheme were provided in the text available.",
       "source": "India Today",
       "url": "https://www.aajtak.in/uttar-pradesh/story/cm-kalyan-yojana-ki-pahli-kist-pm-modi-varanasi-cm-yogi-ntc-vhrw-dskc-2727729-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T01:15:02.000Z",
+      "publishedAt": "2026-12-22T02:15:05.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "💰"
     },
     {
-      "id": "8qp60z",
+      "id": "16zprtw",
       "feed": "serious",
-      "headline": "Gurugram building fire: boy, 12, saved by pigeon net; mother dies after fall",
-      "summary": "Videos from a building fire in Gurugram show a 12-year-old boy named Samad being saved after he was caught by a pigeon net. His mother, who was panicking, fell from the 16th floor and died. The available text is limited to a video, so further details on the fire are not provided.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/haryana/story/gurugram-ild-grand-society-fire-woman-dies-videos-ntc-vhrw-dskc-2727726-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T01:15:02.000Z",
+      "headline": "Electric buses in most DTC accidents in 2025-26, data shows",
+      "summary": "Data on accidents involving Delhi Transport Corporation buses shows that 65 of the 73 accidents in 2025-26 involved electric buses. A year earlier, 54 of 97 accidents involved electric buses. The figures come after a Delhi crash that killed eight people.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/delhi-news/after-delhi-crash-that-killed-8-what-data-says-about-electric-bus-accidents-12496928#publisher=newsstand",
+      "publishedAt": "2026-12-22T02:10:49.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🔥"
+      "emoji": "🚌"
     },
     {
-      "id": "bbh5hp",
+      "id": "hchu9o",
       "feed": "serious",
-      "headline": "India's solar boom: 100 GW took 15 years, next 100 may take two",
-      "summary": "A report looks at India's rapid growth in solar power capacity. It points to 100 GW being added over 15 years and asks whether another 100 GW could come in just two years. The text available does not give further figures or details on how this might happen.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/india-solar-enerygy-boom-capacity-200-gw-2027-100-gw-15-years-itspc-3065879-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T01:00:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "☀️"
-    },
-    {
-      "id": "wgmkqq",
-      "feed": "serious",
-      "headline": "Fog persists across North India as fresh western disturbance approaches",
-      "summary": "Fog continues to affect parts of North India while a fresh western disturbance approaches the region. The available text gives no further details on the areas affected, visibility levels or the expected impact of the weather system.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/science/story/india-weather-fog-persists-as-western-disturbance-brings-christmas-rain-and-snow-3066325-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T01:00:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌫️"
-    },
-    {
-      "id": "wtf1b8",
-      "feed": "serious",
-      "headline": "Congress criticises Rajasthan Class XI textbook for reducing Mahatma Gandhi's coverage",
-      "summary": "The Congress has criticised what it calls attempts to diminish Mahatma Gandhi's stature in Rajasthan school textbooks. The new Class XI history textbook, published by the Rajasthan Board of Secondary Education, reportedly confines Gandhi to a few references in different sections.",
+      "headline": "Waqf Board seeks judicial probe into fund transactions by former leadership",
+      "summary": "The Waqf board has alleged that former chairperson T.K. Hamsa and ex-CEO V.S. Sakeer Hussain caused it a loss of ₹7.43 crore. The board says the loss followed their decision to withdraw ₹25.71 crore from SBI Mutual Fund and redeposit it in Federal Bank. It has sought a judicial probe.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/rajasthan/congress-flays-attempts-to-diminish-mahatma-gandhis-stature-in-rajasthan-school-textbooks/article71841884.ece",
-      "publishedAt": "2026-12-21T23:27:24.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala//article71841890.ece",
+      "publishedAt": "2026-12-22T02:09:59.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📚"
+      "emoji": "⚖️"
     },
     {
-      "id": "9amwsi",
+      "id": "1awaxu4",
       "feed": "serious",
-      "headline": "Ladakh hotelier among six arrested in Himalayan ibex poaching case",
-      "summary": "Six people, including a hotelier from Ladakh, have been arrested in a Himalayan ibex poaching case. Police said a Special Investigation Team continues to probe the matter, including whether the accused were involved in earlier wildlife poaching incidents and whether an organised poaching syndicate exists in Ladakh.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/ladakh-hotelier-among-6-arrested-in-himalayan-ibex-poaching-case-12496746#publisher=newsstand",
-      "publishedAt": "2026-12-21T23:24:20.000Z",
+      "headline": "Tribal protesters march in Bhopal; police use water cannons",
+      "summary": "Tribal protesters took to the streets of Bhopal under the slogan 'Jal, jungle, zameen' (water, forest, land). Police used water cannons on the protesters. No further details about the demands or any injuries were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/madhya-pradesh/story/bhopal-tribal-protest-water-cannons-vikrant-bhuria-detained-3066344-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T02:05:07.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🐐"
+      "emoji": "✊"
     },
     {
-      "id": "1w47a0v",
+      "id": "13wxpbv",
       "feed": "serious",
-      "headline": "Assam announces Rs 500-crore investment plan for dairy sector",
-      "summary": "Assam has announced a Rs 500-crore investment plan for its dairy sector. The initiative aims to scale up organised milk production to 10 lakh litres per day by 2029. It also seeks to lay the groundwork for a homegrown dairy brand modelled on national names like Amul and Nandini.",
+      "headline": "AI adoption rising in India, but productivity gains vary by sector",
+      "summary": "AI adoption in India's IT sector has reached 60%, with productivity rising by 15%. In the BFSI sector, adoption has reached 40%, but productivity has declined by more than 3%. The figures raise the question of whether companies are getting good returns on their AI spending.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/assam-announces-rs-500-crore-investment-plan-for-dairy-sector-12496742#publisher=newsstand",
-      "publishedAt": "2026-12-21T23:10:35.000Z",
+      "url": "https://www.ndtv.com/business-news/ai-adoption-rising-in-india-but-are-companies-getting-bang-for-their-buck-12496856#publisher=newsstand",
+      "publishedAt": "2026-12-22T01:56:19.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🥛"
+      "emoji": "🤖"
     },
     {
-      "id": "1parhik",
+      "id": "1p907zm",
       "feed": "serious",
-      "headline": "Nifty falls 173 points; 25,400 support in focus for next session",
-      "summary": "The Nifty slipped into weakness and closed 173 points lower on the first session of Christmas week. The NSE 50-index is now nearing a crucial support level of 25,400 again. The trade setup for December 22 flags the risk of a further slide if that support is breached.",
+      "headline": "Parliament Winter Session: Goyal to make statement on trade agreements in Lok Sabha",
+      "summary": "On the agenda in Parliament's Winter Session 2026, Union Minister Piyush Goyal will make a statement in the Lok Sabha regarding trade agreements. The House will also take up the Supplementary Demands for Grants (First Batch for 2026-2027) for discussion and voting.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-22-nifty-tests-crucial-25-400-support-on-one-month-low-will-bulls-power-up-12495987",
-      "publishedAt": "2026-12-21T17:47:07.000Z",
+      "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-updates-gst-bills-banking-reforms-lok-sabha-rajya-sabha-from-trade-deals-to-pm-modis-foreign-visits-parliaments-agenda-12496887#publisher=newsstand",
+      "publishedAt": "2026-12-22T01:52:27.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📉"
+      "emoji": "🏛️"
     },
     {
       "id": "1gknzwo",
@@ -353,6 +365,18 @@
       "emoji": "🏠"
     },
     {
+      "id": "1ibpv2d",
+      "feed": "serious",
+      "headline": "Indian Bank suspends internet banking for 'urgent maintenance'",
+      "summary": "Indian Bank's retail and corporate internet banking services are temporarily unavailable due to what the bank calls urgent maintenance. The lender's technical team is working to restore access. The suspension comes amid a rising cyber incident, according to the report.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/indian-bank-suspends-internet-banking-for-urgent-maintenance-amid-rising-cyber-incidents-12495025",
+      "publishedAt": "2026-12-21T17:31:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
       "id": "eqjvju",
       "feed": "serious",
       "headline": "Shubhanshu Shukla explains what it takes to keep the space station running",
@@ -365,100 +389,88 @@
       "emoji": "🚀"
     },
     {
-      "id": "1rle16o",
+      "id": "1eopde9",
       "feed": "serious",
-      "headline": "Eyewitness describes horrific scene after Delhi bus accident",
-      "summary": "An eyewitness has described the scene after a bus accident in Delhi as terrifying. Blood was spattered across the road. Many people lay dead and several others were injured, waiting for help to arrive. The account also described the grim aftermath of the crash in graphic terms.",
+      "headline": "Anthropic launches Claude 5.6 models with tighter safeguards",
+      "summary": "Anthropic has launched Claude 5.6 models and paired the upgrade with tighter safeguards. The launch comes as AI developers race to sell powerful tools to businesses, even as scrutiny over AI safety grows.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/delhi-sangam-vihar-dtc-bus-accident-body-parts-stuck-to-tyres-organs-fell-off-eyewitness-on-delhi-bus-horror-12494314",
-      "publishedAt": "2026-12-21T15:41:01.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
-      "id": "1nvtapc",
-      "feed": "serious",
-      "headline": "US clears $12 billion defence deal for Saudi Arabia amid Houthi attacks",
-      "summary": "The United States has cleared a defence deal worth $12 billion for Saudi Arabia. The move comes amid ongoing attacks by Houthi forces. The available text does not specify what equipment the deal covers or give other details of the agreement.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/saudi-arabia-missile-defence-us-approves-usd-12-billion-satellite-system-sale-3066332-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T00:47:42.000Z",
+      "url": "https://www.ndtv.com/world-news/anthropic-launches-claude-5-6-models-with-tighter-safeguards-12496948#publisher=newsstand",
+      "publishedAt": "2026-12-22T02:17:36.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🛡️"
+      "emoji": "🧠"
     },
     {
-      "id": "15243s8",
+      "id": "ahk5w2",
       "feed": "serious",
-      "headline": "Study finds diabetes risk higher in women aged 18–30 than men",
-      "summary": "A study has found that the risk of diabetes is higher in women aged 18 to 30 than in men of the same age. The text available does not provide details on the study's size, methods, location or the reasons behind the finding.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/health/story/diabetes-risk-young-working-women-medibuddy-corporate-health-study-3066107-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T00:30:00.000Z",
+      "headline": "Divided UN Security Council turns to an interim leader",
+      "summary": "The UN is turning to an interim leader as the Security Council remains divided. New Delhi, which is running for an elected, non-permanent two-year term on the Council in June 2027, is watching developments closely, officials said. The Ministry of External Affairs has made no comment so far.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/a-divided-security-council-leaves-the-un-turning-to-an-interim-leader/article71837780.ece",
+      "publishedAt": "2026-12-22T02:16:43.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🩺"
+      "emoji": "🇺🇳"
     },
     {
-      "id": "14juwbp",
+      "id": "1x1y6ka",
       "feed": "serious",
-      "headline": "Sirens sound in Kuwait City as Iranian attack threatens country",
-      "summary": "Sirens sounded across Kuwait City as the military responded to missile and drone threats. Kuwait is reported to be under Iranian attack. The available text gives no further details on casualties, damage or the scale of the attack.",
+      "headline": "Greenland PM says he feared US could seize him like Maduro",
+      "summary": "Greenland's Prime Minister Nielsen has said he feared the US might capture him, as it did Venezuela's Maduro. He told a broadcaster that if the US took extreme measures to gain control of the island, he would be fine with them coming for him and leaving everyone else alone.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/greenland-pm-says-he-feared-us-would-capture-him-like-venezuelas-maduro-12496927#publisher=newsstand",
+      "publishedAt": "2026-12-22T02:04:53.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇬🇱"
+    },
+    {
+      "id": "k2f5tm",
+      "feed": "serious",
+      "headline": "Jailed Azerbaijani journalist dies in custody; prosecutors open probe",
+      "summary": "A jailed journalist in Azerbaijan has died in custody, and prosecutors have launched an investigation. The country's justice ministry has listed acute cardiovascular failure as the preliminary cause of death. No other details were provided in the available report.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-      "publishedAt": "2026-12-22T00:20:07.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+      "publishedAt": "2026-12-22T02:00:14.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🚨"
+      "emoji": "📰"
     },
     {
-      "id": "9hlcmd",
+      "id": "wpooe2",
       "feed": "serious",
-      "headline": "Israel's Gadi Eisenkot to meet Trump at Mar-a-Lago, Iran top agenda",
-      "summary": "Gadi Eisenkot of Israel will make a lightning visit to Trump's Mar-a-Lago estate for talks today. He said before his departure that Iran will be \"the main issue on the agenda\". Gaza is also among the key issues expected to come up in the discussions.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/israel-pm-gadi-eisenkot-to-meet-trump-today-iran-gaza-among-key-issues-on-agenda-12496780#publisher=newsstand",
-      "publishedAt": "2026-12-22T00:11:26.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🤝"
-    },
-    {
-      "id": "1vhewp1",
-      "feed": "serious",
-      "headline": "Iran claims strike on US missile defence site at Kuwait's Ali Al Salem base",
-      "summary": "Iran has claimed that it struck a US missile defence site at Kuwait's Ali Al Salem base. The claim comes in a brief report, and no further details were provided in the given text.",
+      "headline": "Report says Bangladesh's BNP government is jailing actors, singers and doctors",
+      "summary": "A report claims the BNP government in Bangladesh is filling up jails, with actors, singers and even doctors not spared. The headline links this to the government being spooked by Sheikh Hasina. No further details were available in the text provided.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/irans-irgc-claims-it-struck-a-us-patriot-missile-defence-system-at-a-military-base-in-kuwait-3066330-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T00:11:09.000Z",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-awami-league-sheikh-hasina-return-jail-arrests-doctors-actors-singers-lawyers-bnp-itspc-3066100-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T02:00:00.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🚀"
+      "emoji": "⚖️"
     },
     {
-      "id": "1uxem8s",
+      "id": "jwns9v",
       "feed": "serious",
-      "headline": "IRGC claims Kuwait air base attack; three Iranians killed in Iraq drone strike",
-      "summary": "Iran's IRGC says it targeted Patriot missiles at an air base in Kuwait. Separately, Iraq has condemned a deadly drone strike in its south, in which three Iranians were reported killed, according to the live updates on the Iran war.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛰️"
-    },
-    {
-      "id": "80wa00",
-      "feed": "serious",
-      "headline": "Jensen Huang expresses regret over conduct in holiday note to Nvidia staff",
-      "summary": "Nvidia CEO Jensen Huang, in a holiday note to employees on Monday, expressed regret over his conduct. He said he has learned hard lessons. He also said the company would introduce new oversight measures. The given text did not specify the conduct in question.",
+      "headline": "Sheikh Hasina narrows window for Bangladesh return; Dhaka responds",
+      "summary": "Sheikh Hasina has reportedly narrowed down the window for her return to Bangladesh, and Dhaka has replied. The 79-year-old has been sentenced to death in absentia for ordering the crackdown. The prospect of her return has raised fears of further turmoil in the South Asian nation.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/jensen-huangs-holiday-note-to-nvidia-staff-12496766#publisher=newsstand",
-      "publishedAt": "2026-12-21T23:52:06.000Z",
+      "url": "https://www.ndtv.com/world-news/sheikh-hasina-narrows-exacts-window-of-her-bangladesh-return-dhaka-replies-12496896#publisher=newsstand",
+      "publishedAt": "2026-12-22T01:51:04.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "💼"
+      "emoji": "🇧🇩"
+    },
+    {
+      "id": "1pb6gg9",
+      "feed": "serious",
+      "headline": "S&P 500 posts best four-day rally since 2025 on tech gains",
+      "summary": "The S&P 500 notched its best four-day rally since 2025, helped by gains in technology stocks, while the Nasdaq also ended higher. Nvidia rose as much as 3.3% during the session before closing just 0.2% higher.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/wall-street-highlights-sandp-500-notches-best-four-day-rally-since-2025-on-tech-gains-nasdaq-ends-higher-12496826",
+      "publishedAt": "2026-12-22T01:09:04.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "📈"
     }
   ],
   "drop": {
@@ -1156,18 +1168,6 @@
       "absurdity": 2,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "1ps62hw",
-      "feed": "serious",
-      "headline": "NVIDIA स्टाफ से जेन्सेन हुआंग ने मांगी माफी, लिखा- मेरी गलतियों से आपको दुख पहुंचा, इसका अफसोस",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/jensen-huang-apologises-nvidia-staff-alice-huang-affair-ntc-vhrw-dskc-2727728-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T01:15:02.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.5
     }
   ]
 }
