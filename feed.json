@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T17:26:40.813Z",
+  "generatedAt": "2026-12-22T18:26:05.317Z",
   "stupid": [
     {
       "id": "1y1ar44",
@@ -207,18 +207,6 @@
       "emoji": "☕"
     },
     {
-      "id": "fh80q4",
-      "feed": "stupid",
-      "headline": "7,000 glow-in-the-dark snails return to French Polynesian islands after 30 years",
-      "summary": "About 7,000 glow-in-the-dark snails have returned to the islands of French Polynesia after an absence of 30 years. The report gives no further details on how they were brought back or where exactly they were released.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/conservationists-released-around-7000-zoo-bred-glow-in-the-dark-snails-across-4-french-polynesian-islands-after-decades-of-breeding-work-one-reintroduced-species-has-now-produced-a-wild-born-snail-for-the-first-time-in-over-30-years/articleshow/136924926.cms",
-      "publishedAt": "2026-12-21T15:15:00.000Z",
-      "absurdity": 2,
-      "india": false,
-      "emoji": "🐌"
-    },
-    {
       "id": "1cbbg7j",
       "feed": "stupid",
       "headline": "Chimpanzee escapes Washington sanctuary, walks across highway, then returns",
@@ -269,28 +257,16 @@
   ],
   "serious": [
     {
-      "id": "p5ujjg",
+      "id": "gpbu3u",
       "feed": "serious",
-      "headline": "BJP blames Omar Abdullah for Qazi Touqeer's defeat; CM responds to allegations",
-      "summary": "The BJP has held Jammu and Kashmir Chief Minister Omar Abdullah responsible for the defeat of Qazi Touqeer. According to the report, Abdullah has now broken his silence on the allegations. No further details were provided in the text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/entertainment/television/story/omar-abdullah-on-qazi-touqeer-bigg-boss-20-loss-reacts-bjp-voting-religious-allegations-tmovj-dskc-2728448-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T17:15:04.000Z",
+      "headline": "Arindam Bagchi named next High Commissioner to Sri Lanka",
+      "summary": "Arindam Bagchi, a former Ministry of External Affairs spokesperson and India's UN envoy in Geneva, has been named the next High Commissioner to Sri Lanka. The appointment follows a pattern of sending senior-level officers to neighbouring capitals, including Dhaka and Nepal.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/former-mea-spokesperson-un-envoy-to-geneva-arindam-bagchi-named-next-high-commissioner-to-sri-lanka/article71846584.ece",
+      "publishedAt": "2026-12-22T18:16:46.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1jxnv3d",
-      "feed": "serious",
-      "headline": "NIA raids 13 locations in Tamil Nadu linked to banned organisations",
-      "summary": "The National Investigation Agency has carried out searches at 13 locations in Tamil Nadu. The raids targeted premises linked to banned organisations, according to the report. No further details were available.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/nia-raids-13-locations-tamil-nadu-tnla-ltte-revival-case-ntc-dhrj-dskc-2728447-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T17:15:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
+      "emoji": "🇱🇰"
     },
     {
       "id": "1m1f509",
@@ -299,94 +275,130 @@
       "summary": "Delhi continues to see a warm spell, with the mercury reaching 27.1 degrees Celsius. The report notes that November has been warm and the city is still waiting for winter chill in December. Rain is expected on the 26th and 27th.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/delhi-ncr-weather-december-heat-27-1-degree-rain-forecast-26-27-december-lcln-rptc-2728443-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T17:15:04.000Z",
+      "publishedAt": "2026-12-22T18:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🌦️"
     },
     {
-      "id": "15ezsgf",
+      "id": "1wfj6gk",
       "feed": "serious",
-      "headline": "Chinakuri mine rescue continues as six bodies handed to families",
-      "summary": "Rescue operations continue at the Chinakuri mine, and six bodies have been handed over to their families. Nearly two metres of water has accumulated in the lower passages of the 3.2 km mine, emerging as a major obstacle. Efforts are being made to pump the water out.",
+      "headline": "Farooq Abdullah accuses Centre of delaying statehood for Jammu and Kashmir",
+      "summary": "Farooq Abdullah has accused the Centre of delaying the restoration of statehood to Jammu and Kashmir. He said the delay is fuelling alienation. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/jammu-kashmir-statehood-delay-farooq-abdullah-centre-alienation-ptag-3066992-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T18:14:28.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏔️"
+    },
+    {
+      "id": "e7p9w4",
+      "feed": "serious",
+      "headline": "BPCL sends first organic manure consignment from Brahmapuram plant to FACT",
+      "summary": "BPCL has flagged off the first consignment of organic manure produced at the Brahmapuram compressed biogas (CBG) plant. The manure is packed in 50 kg bags and will be marketed through the distribution network of FACT.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-mine-rescue-continues-six-bodies-handed-over-to-families/article71846112.ece",
-      "publishedAt": "2026-12-22T17:13:49.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/bpcl-flags-off-first-consignment-of-organic-manure-from-brahmapuram-plant-to-fact/article71846383.ece",
+      "publishedAt": "2026-12-22T18:09:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌱"
+    },
+    {
+      "id": "1hsqim2",
+      "feed": "serious",
+      "headline": "CBI registers bribery case against SEBI General Manager and two others",
+      "summary": "The Central Bureau of Investigation has registered a case against a General Manager of SEBI and two others in a bribery probe. The title links the case to C2C. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/cbi-books-sebi-general-manager-c2c-advanced-systems-bribery-case-3067048-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T18:08:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "8vx285",
+      "feed": "serious",
+      "headline": "Chinakuri mine workers fear for livelihoods after Bengal blast",
+      "summary": "Surviving workers at Chinakuri in Bengal, after a mine blast, face another crisis. They are worried about how they will provide for their families if the company's operations cease or if mining under this project does not resume.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/in-bengal-mine-blast-workers-who-survive-face-another-existential-threat-12501096#publisher=newsstand",
+      "publishedAt": "2026-12-22T18:05:28.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⛏️"
     },
     {
-      "id": "g84zr0",
+      "id": "l3iqwr",
       "feed": "serious",
-      "headline": "Anbumani says Tamil Nadu yielded to Governor's pressure on V-C search panels",
-      "summary": "Anbumani has said the Tamil Nadu government has succumbed to pressure from the Governor. He demands that the state government withdraw its decision to include a UGC representative in the vice-chancellor search committees for State universities.",
+      "headline": "Accused in death of Odisha native remanded in 10 days' police custody",
+      "summary": "The accused in the death of a native of Odisha has been remanded in police custody for 10 days. No further details were available in the text provided.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-has-succumbed-to-pressure-from-governor-says-anbumani/article71845502.ece",
-      "publishedAt": "2026-12-22T17:09:47.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/death-of-odisha-native-accused-remanded-in-10-days-police-custody/article71846421.ece",
+      "publishedAt": "2026-12-22T18:04:45.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏫"
+      "emoji": "🚔"
     },
     {
-      "id": "90c32e",
+      "id": "9w0bno",
       "feed": "serious",
-      "headline": "AAP holds protests across Punjab over Gujarat gurdwara demolition, targets BJP",
-      "summary": "The Aam Aadmi Party has taken on the BJP over the demolition of a gurdwara in Gujarat. The party held protests across Punjab on the issue. No further details were given in the text.",
+      "headline": "DVAC searches former DMK Minister Sakkarapani's residence in disproportionate assets case",
+      "summary": "The Directorate of Vigilance and Anti-Corruption (DVAC) conducted searches at the residence of former DMK Minister Sakkarapani. DVAC, Dindigul, has registered a case against the former Food and Civil Supplies Minister and his wife, Rajalakshmi, for allegedly amassing assets worth ₹10.19 crore, disproportionate to their known sources of income.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/dvac-conducts-searches-at-former-minister-sakkarapanis-residence-in-disproportionate-assets-case/article71844181.ece",
+      "publishedAt": "2026-12-22T18:03:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔍"
+    },
+    {
+      "id": "1vwpd4q",
+      "feed": "serious",
+      "headline": "Report warns 'forever chemicals' are harming India",
+      "summary": "A report titled 'These forever chemicals are slowly killing India' raises concern about the threat of so-called forever chemicals. No further details were available in the text provided.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/punjab-aap-protests-gujarat-gurdwara-demolition-bjp-denies-ahmedabad-notice-ptag-3067006-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T17:09:41.000Z",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/these-forever-chemicals-are-slowly-killing-india-3067051-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T18:03:27.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📢"
+      "emoji": "🧪"
     },
     {
-      "id": "10xffa2",
+      "id": "1wz6rcp",
       "feed": "serious",
-      "headline": "Bombay High Court sets aside Maharashtra law linking pharmacology certificate to allopathy",
-      "summary": "The Bombay High Court has set aside a Maharashtra law that linked a pharmacology certificate to the practice of allopathy. The Bench ordered the State and the Maharashtra Medical Council to stop implementing the Certificate Course in Modern Pharmacology registration scheme, and to record that the CCMP gives no authority to practise allopathy.",
+      "headline": "NIA searches multiple Tamil Nadu locations in alleged LTTE-linked radicalisation case",
+      "summary": "The National Investigation Agency has searched multiple locations across Tamil Nadu over alleged LTTE-linked radicalisation. Police sources said the individuals being probed had allegedly used multiple Instagram accounts and a Facebook page to influence and radicalise young people to engage in secessionist activities.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-sets-aside-maharashtra-law-linking-pharmacology-certificate-to-the-practice-of-allopathy/article71845886.ece",
-      "publishedAt": "2026-12-22T17:09:09.000Z",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/nia-searches-multiple-locations-in-tamil-nadu-in-probe-into-alleged-ltte-links/article71844275.ece",
+      "publishedAt": "2026-12-22T18:01:17.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⚖️"
+      "emoji": "🔍"
     },
     {
-      "id": "17gyy5o",
+      "id": "1j2oiep",
       "feed": "serious",
-      "headline": "Parliament Winter Session: Opposition protests as Lok Sabha takes up Corporate Laws Bill",
-      "summary": "The Lok Sabha is set to take up the Corporate Laws Bill, and Union minister Goyal is to make a statement on trade agreements. Opposition MPs protested loudly, demanding a discussion on their notices over issues such as the rights of Scheduled Tribes communities, in light of recent protests in Chhattisgarh.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
-      "publishedAt": "2026-12-22T17:08:59.000Z",
+      "headline": "Jyotiraditya Scindia accuses Congress of single-minded pursuit of power",
+      "summary": "Jyotiraditya Scindia criticised the Congress, saying the party always feels it is on a principled path. He said it is certainly on a principled path, but that its principle is single-minded and is the pursuit of power.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/single-minded-pursuit-of-power-jyotiraditya-scindia-slams-congress-12501062#publisher=newsstand",
+      "publishedAt": "2026-12-22T17:54:37.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏛️"
+      "emoji": "🗣️"
     },
     {
-      "id": "gkv0ht",
+      "id": "148kbvc",
       "feed": "serious",
-      "headline": "Madras High Court strikes down BC reservation for Christian converts",
-      "summary": "A Division Bench of the Madras High Court, comprising Justices G.R. Swaminathan and M.D. Sumathi, struck down a 2016 Tamil Nadu provision as unconstitutional. The provision had granted Christian converts the benefit of reservation in State government services under the Backward Classes category.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Madurai/madras-high-court-strikes-down-bc-reservation-for-christian-converts/article71846230.ece",
-      "publishedAt": "2026-12-22T17:08:33.000Z",
+      "headline": "Air India employee kills wife with hammer in Delhi, then calls police",
+      "summary": "A 33-year-old man who works as a Senior Associate Manager with Air India in Gurugram has been accused of killing his 29-year-old wife with a hammer in Delhi. He then reportedly dialled the police.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/air-india-employee-kills-wife-with-hammer-in-delhi-then-dials-police-12499816#publisher=newsstand",
+      "publishedAt": "2026-12-22T17:52:35.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "gdftka",
-      "feed": "serious",
-      "headline": "Six arrested for attack on Telugu TV channel's Hyderabad office",
-      "summary": "Six persons have been arrested in connection with an attack on the office of a Telugu television channel in Hyderabad. No further details were available in the report.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/six-persons-arrested-for-attack-on-telugu-tv-channels-office-in-hyderabad/article71846351.ece",
-      "publishedAt": "2026-12-22T17:01:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📺"
+      "emoji": "🚨"
     },
     {
       "id": "6cwudg",
@@ -395,34 +407,34 @@
       "summary": "Speaking to expatriates, Pakistan Prime Minister Shehbaz Sharif made a rare admission that Pakistan kept watching as India's economy boomed. The report says he also repeated claims Pakistan has made for years, which it describes as lies. No further details were provided.",
       "source": "NDTV",
       "url": "https://www.ndtv.com/world-news/indias-economy-got-ahead-we-kept-watching-pakistan-pm-shehbaz-sharif-to-expatriates-12500869#publisher=newsstand",
-      "publishedAt": "2026-12-22T16:56:30.000Z",
+      "publishedAt": "2026-12-22T17:47:20.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "📈"
     },
     {
-      "id": "j3sk7v",
+      "id": "19mw3am",
       "feed": "serious",
-      "headline": "Maharashtra plans yellow number plates for Zomato, Swiggy, Blinkit delivery bikes",
-      "summary": "Maharashtra is planning to introduce yellow number plates for delivery bikes used by platforms such as Zomato, Swiggy and Blinkit. No further details were available in the report.",
+      "headline": "Parliamentary body pulls up government over delayed China border roads",
+      "summary": "A parliamentary body has pulled up the government after only 36% of the China border road target was met on time. No further details were available in the text provided.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/maharashtra-delivery-bike-rules-yellow-plates-zomato-swiggy-blinkit-3066996-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T16:55:44.000Z",
+      "url": "https://www.indiatoday.in/india/story/only-thirty-six-percent-china-border-road-target-met-time-public-accounts-committee-parliament-pulls-up-govt-3067008-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T17:46:53.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛵"
+      "emoji": "🛣️"
     },
     {
-      "id": "1unj1tn",
+      "id": "5y9oef",
       "feed": "serious",
-      "headline": "JSW to invest ₹25,000 crore in EV plant at Singur, West Bengal",
-      "summary": "JSW will invest ₹25,000 crore in an electric vehicle plant at Singur, putting the West Bengal town back on the state's industrial map. The announcement carries major political significance, coming almost two decades after Tata Motors moved its proposed Nano small car factory away from Singur following protests over forcible land acquisition.",
+      "headline": "93 new excise officers pass out after training in Thrissur",
+      "summary": "Ninety-three new officers have joined the excise force after training in Thrissur. They include 90 Civil Excise Officers of the 37th batch and three women officers of the 18th batch. The Excise Commissioner highlighted an intensified anti-narcotics drive.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/singur-back-on-west-bengal-industrial-map-jsw-to-invest-25000-crore-in-ev-plant/article71844705.ece",
-      "publishedAt": "2026-12-22T16:53:54.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/93-new-excise-officers-join-the-force-after-training-in-thrissur/article71845104.ece",
+      "publishedAt": "2026-12-22T17:45:21.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏭"
+      "emoji": "🎓"
     },
     {
       "id": "r22rht",
@@ -483,30 +495,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🎒"
-    },
-    {
-      "id": "vhhb29",
-      "feed": "serious",
-      "headline": "Bombay HC stays IIFL Finance's ₹9,292-crore tax penalty for now",
-      "summary": "The Bombay High Court has directed the Income Tax Department to hold off on a Rs 9,292-crore penalty notice against IIFL Finance. The stay applies pending adjudication of the company's appeal against the quantum assessment. The order gives the company temporary relief.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/iifl-finance-gets-relief-bombay-hc-stays-rs-9-292-crore-tax-penalty-for-now-pending-appeal-12499314",
-      "publishedAt": "2026-12-22T11:43:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "17zq1p5",
-      "feed": "serious",
-      "headline": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
-      "summary": "Democrats in the US have vowed to block the sale of the American Red Cross headquarters to the Trump library foundation. The price is reportedly a quarter of the property's value. A US government agency says \"all applicable laws\" were followed in the sale.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T17:17:06.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏛️"
     }
   ],
   "drop": {
@@ -758,6 +746,42 @@
     ]
   },
   "held": [
+    {
+      "id": "iizwxt",
+      "feed": "serious",
+      "headline": "Sea turtle hatchlings navigate despite a 400 km shift in Earth's magnetic field",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/baby-sea-turtles-tested-16-years-apart-showed-similar-navigation-responses-despite-earths-magnetic-field-shifting-400-km-researchers-reveal-how-florida-hatchlings-respond-to-a-changing-magnetic-map-of-the-atlantic/articleshow/136948402.cms",
+      "publishedAt": "2026-12-22T17:52:52.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "brdato",
+      "feed": "stupid",
+      "headline": "Australian researchers find just one rare native mouse after 10,500 trap attempts",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/australian-researchers-made-over-10500-trapping-attempts-across-queensland-but-found-just-one-rare-native-mouse-raising-concerns-over-its-future/articleshow/136947201.cms",
+      "publishedAt": "2026-12-22T17:52:46.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1l5cj7a",
+      "feed": "serious",
+      "headline": "Mountain guide discovers cave filled with Ice Age bear remains in Italy’s Alps",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-mountain-guide-exploring-italys-dolomites-discovered-a-cave-containing-hundreds-of-bones-and-nearly-complete-skeletons-of-an-extinct-ice-age-cave-bear-potentially-making-it-a-major-new-source-of-remains-of-the-rare-species/articleshow/136946578.cms",
+      "publishedAt": "2026-12-22T17:52:41.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.5
+    },
     {
       "id": "1j7yqpl",
       "feed": "serious",
@@ -1107,18 +1131,6 @@
       "confidence": 0.6
     },
     {
-      "id": "vyvvkm",
-      "feed": "stupid",
-      "headline": "4,000-year-old Egyptian potter's handprint found on funerary object",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-4000-year-old-handprint-left-by-an-ancient-egyptian-potter-survived-on-the-bottom-of-a-clay-funerary-object-researchers-say-the-imprint-captures-the-moment-the-object-was-made/articleshow/136923878.cms",
-      "publishedAt": "2026-12-21T15:25:00.000Z",
-      "absurdity": 2,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "1clwhfu",
       "feed": "serious",
       "headline": "OYO’s Ritesh Agarwal reflects on journey from cleaning hotel rooms to leading a $2.8 billion company",
@@ -1239,28 +1251,28 @@
       "confidence": 0.55
     },
     {
-      "id": "zt6zff",
+      "id": "vwe7pu",
       "feed": "serious",
-      "headline": "Gen Z’s sense of justice should not become devoid of roots, says Binoy Viswam",
+      "headline": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
       "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/gen-zs-sense-of-justice-should-not-become-devoid-of-roots-says-binoy-viswam/article71845503.ece",
-      "publishedAt": "2026-12-22T17:11:33.000Z",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T18:05:19.000Z",
       "absurdity": 0,
-      "india": true,
+      "india": false,
       "confidence": 0.6
     },
     {
-      "id": "8hv23p",
-      "feed": "stupid",
-      "headline": "Kalyan Banerjee, Yusuf Pathan share light-hearted moment in parliament",
+      "id": "1t2lmtk",
+      "feed": "serious",
+      "headline": "Rs 76 Lakh, 3 kg Gold, Cartridges: Death Of UP Woman Leads To Shocking Find",
       "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/newsmo/short-videos/kalyan-banerjee-yusuf-pathan-share-light-hearted-moment-in-parliament-3067015-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T17:09:03.000Z",
-      "absurdity": 1,
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/rs-76-lakh-3-kg-gold-death-of-elderly-up-woman-leads-cops-to-secret-treasure-12500637#publisher=newsstand",
+      "publishedAt": "2026-12-22T17:54:52.000Z",
+      "absurdity": 0,
       "india": true,
-      "confidence": 0.6
+      "confidence": 0.7
     }
   ]
 }
