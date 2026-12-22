@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T21:27:03.399Z",
+  "generatedAt": "2026-12-22T22:27:23.840Z",
   "stupid": [
     {
       "id": "a2514a",
@@ -245,16 +245,52 @@
   ],
   "serious": [
     {
+      "id": "1cyvw24",
+      "feed": "serious",
+      "headline": "Corruption case registered against a SEBI general manager",
+      "summary": "A corruption case has been registered against a general manager at SEBI. According to the report, the allegation is that crores of rupees were involved in a deal to manage an investigation. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/cbi-sebi-general-manager-bribery-extortion-c2c-advanced-systems-case-ntc-vhrw-rptc-2728482-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T22:15:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
       "id": "1a25vox",
       "feed": "serious",
       "headline": "UP's CM Kamal Yojana crosses 3 crore target, 28.22 lakh applications in a day",
       "summary": "Uttar Pradesh's CM Kamal Yojana has set a record by crossing its target of 3 crore. According to the report, the scheme received 28.22 lakh applications in a single day. No other details about the scheme or its benefits were given in the available text.",
       "source": "India Today",
       "url": "https://www.aajtak.in/uttar-pradesh/story/cm-kamal-yojana-registration-crosses-3-crore-pm-modi-first-installment-one-crore-women-ntc-vhrw-rptc-2728479-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T21:15:06.000Z",
+      "publishedAt": "2026-12-22T22:15:03.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "📈"
+    },
+    {
+      "id": "d9v47s",
+      "feed": "serious",
+      "headline": "Bank of Maharashtra Rs 92-crore fraud: 12 questioned, Rs 19 crore traced",
+      "summary": "Twelve people have been questioned in connection with a Rs 92-crore fraud at Bank of Maharashtra. Investigators have traced Rs 19 crore to certain accounts. No other details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/maharashtra/story/bank-of-maharashtra-cyberattack-six-detained-rs-15-crore-frozen-3067089-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T21:51:28.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
+      "id": "vmnxw1",
+      "feed": "serious",
+      "headline": "Calcutta High Court seeks state affidavit on Samserganj encounter",
+      "summary": "The Calcutta High Court has asked the West Bengal government to file an affidavit on the Samserganj encounter. No other details were available in the text provided.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-seeks-affidavit-from-west-bengal-government-on-samserganj-encounter/article71845003.ece",
+      "publishedAt": "2026-12-22T21:30:26.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
     },
     {
       "id": "1t4qxuq",
@@ -281,6 +317,18 @@
       "emoji": "⚓"
     },
     {
+      "id": "olirb9",
+      "feed": "serious",
+      "headline": "Arindam Bagchi appointed India's next High Commissioner to Sri Lanka",
+      "summary": "Arindam Bagchi has been appointed India's next High Commissioner to Sri Lanka. A 1995-batch Indian Foreign Service officer, he is currently serving as India's Ambassador and Permanent Representative to the United Nations.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/diplomat-arindam-bagchi-appointed-indias-next-high-commissioner-to-sri-lanka-12501439#publisher=newsstand",
+      "publishedAt": "2026-12-22T20:42:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🇱🇰"
+    },
+    {
       "id": "zjrr40",
       "feed": "serious",
       "headline": "Omar Abdullah says a militant's son is not a militant",
@@ -305,100 +353,40 @@
       "emoji": "🌶️"
     },
     {
-      "id": "1c016xd",
+      "id": "r22rht",
       "feed": "serious",
-      "headline": "VIF and Muslim World League unveil Delhi Declaration on religious harmony",
-      "summary": "The Vivekananda International Foundation (VIF) and the Muslim World League have unveiled the Delhi Declaration on 'Religious Harmony and Peaceful Coexistence'. According to the declaration, its foundational principles are based on joint interactions with a range of religious and community leaders. No further details were provided in the available text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/vif-muslim-world-league-unveil-delhi-declaration-on-religious-harmony-and-peaceful-coexistence/article71846536.ece",
-      "publishedAt": "2026-12-22T20:29:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤝"
-    },
-    {
-      "id": "1g3gi03",
-      "feed": "serious",
-      "headline": "No decision yet on Siang dam, Central team tells Arunachal residents",
-      "summary": "A Central team told residents of Arunachal Pradesh that no decision has yet been taken to build the Siang dam. The Home Ministry said discussions were held in a cordial, open and conducive atmosphere, with participants getting an opportunity to freely express their views, apprehensions and expectations.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/no-decision-yet-to-build-siang-dam-inter-ministerial-team-tells-arunachal-pradesh-locals/article71845578.ece",
-      "publishedAt": "2026-12-22T20:27:58.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏞️"
-    },
-    {
-      "id": "1nel85x",
-      "feed": "serious",
-      "headline": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
-      "summary": "The Jharkhand Assembly has rejected the Constitution (132nd Amendment) Bill. Speaking in the House, Chief Minister Hemant Soren asked the BJP to clarify how many seats Jharkhand would have, and how many seats tribals and Dalits would get.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jharkhand/jharkhand-assembly-rejects-constitution-132nd-amendment-bill/article71846217.ece",
-      "publishedAt": "2026-12-22T20:27:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📜"
-    },
-    {
-      "id": "132aeh3",
-      "feed": "serious",
-      "headline": "Ladakh Police seeks Income Tax probe into Wangchuk's HIAL over donations",
-      "summary": "Ladakh Police has sought an Income Tax probe against Sonam Wangchuk's HIAL and a linked firm over donations. Wangchuk's wife Gitanjali Angmo called the allegations \"absolutely baseless and fabricated narratives\". She accused the Union Territory administration of misusing government machinery for political vendetta.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/ladakh/ladakh-police-seeks-i-t-probe-against-wangchuks-hial-linked-firm-over-donations/article71846579.ece",
-      "publishedAt": "2026-12-22T20:27:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏔️"
-    },
-    {
-      "id": "10xffa2",
-      "feed": "serious",
-      "headline": "Bombay High Court sets aside Maharashtra law linking pharmacology certificate to allopathy",
-      "summary": "The Bombay High Court has set aside a Maharashtra law that linked a pharmacology certificate to the practice of allopathy. The Bench ordered the State and the Maharashtra Medical Council to stop implementing the Certificate Course in Modern Pharmacology registration scheme, and to record that the CCMP gives no authority to practise allopathy.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-sets-aside-maharashtra-law-linking-pharmacology-certificate-to-the-practice-of-allopathy/article71845886.ece",
-      "publishedAt": "2026-12-22T20:18:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "lhaysp",
-      "feed": "serious",
-      "headline": "IMD says its websites were hit by cyber attack for over a week",
-      "summary": "The India Meteorological Department has confirmed that its websites were malfunctioning for over a week due to a cyber attack. Data was not compromised, but public access to weather information continues to be affected.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece",
-      "publishedAt": "2026-12-22T20:16:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌦️"
-    },
-    {
-      "id": "kz2nc0",
-      "feed": "serious",
-      "headline": "Noorpur prepares for PM Modi's visit as Jayant Chaudhary balances politics",
-      "summary": "Ahead of the Prime Minister's visit to Noorpur, locals say Jayant Chaudhary, grandson of Chaudhary Charan Singh, is balancing his grandfather's peasant-politics legacy with his alliance with the NDA. This comes as the footprint of that politics shrinks. The balancing act is expected to be tested in 2027.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/modi-on-the-banner-charan-singh-in-the-heart-noorpur-readies-for-pms-visit/article71846651.ece",
-      "publishedAt": "2026-12-22T20:00:19.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌾"
-    },
-    {
-      "id": "ovq13o",
-      "feed": "serious",
-      "headline": "Satellite images show major rebuilding at Lashkar-e-Taiba's Muridke base",
-      "summary": "New satellite imagery of Markaz Taiba in Muridke, Pakistan, shows extensive construction at the site. The images come 19 months after the complex was hit by Indian strikes on May 7, 2025.",
+      "headline": "Mumbai's new iconic building policy sets ₹5,000-crore turnover threshold for developers",
+      "summary": "Mumbai's new iconic building policy sets eligibility conditions for developers. They must have an annual turnover of Rs 5,000 crore or a construction track record of 1 million sq m. The policy also lays down strict norms on plot eligibility.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/terror-hqs-rise-from-rubble-satellite-images-expose-massive-rebuild-at-lashkars-muridke-base-12498298",
-      "publishedAt": "2026-12-22T17:37:19.000Z",
+      "url": "https://www.ndtvprofit.com/business/mumbais-new-iconic-building-policy-only-developers-with-rs-5-000-crore-turnover-need-apply-12500761",
+      "publishedAt": "2026-12-22T16:46:10.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛰️"
+      "emoji": "🏙️"
+    },
+    {
+      "id": "1n9e4ky",
+      "feed": "serious",
+      "headline": "Delhi DTC bus driver says he pressed accelerator instead of brake",
+      "summary": "CCTV footage from inside a DTC bus reportedly shows how the driver ran over dozens of people. According to Delhi police sources, the driver, identified as Sanjay, claimed he mistakenly pressed the accelerator instead of the brake of the electric bus. The report's headline says he then blamed the brakes.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/cctv-shows-moment-dtc-bus-ran-over-dozens-in-delhi-passengers-fleeing-12499342",
+      "publishedAt": "2026-12-22T16:02:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
+    },
+    {
+      "id": "4z7yb4",
+      "feed": "serious",
+      "headline": "Yes Bank AT1 coupon due tomorrow; bank cites Supreme Court review plea",
+      "summary": "Yes Bank's 9.50% AT1 bonds have a coupon payment date of December 23. The lender has referred the debenture trustee to its pending review petition in the Supreme Court.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/yes-bank-at1-coupon-due-tomorrow-but-bank-points-trustee-to-its-supreme-court-review-plea-12499406",
+      "publishedAt": "2026-12-22T13:21:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💰"
     },
     {
       "id": "rbf9wl",
@@ -425,64 +413,76 @@
       "emoji": "🔬"
     },
     {
-      "id": "x2ji0",
+      "id": "r7xs7",
       "feed": "serious",
-      "headline": "Suvendu Adhikari says Rahul Gandhi is neither Army nor NDRF, on mine site entry",
-      "summary": "Suvendu Adhikari commented on Rahul Gandhi being denied entry to a mine site. He asked who was responsible for the work there and said it was ECL, the NDRF or the Army. Adhikari said Gandhi is neither an Army personnel nor an NDRF member.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/rahul-gandhi-neither-army-nor-ndrf-suvendu-adhikari-on-mine-site-no-entry-12499022",
-      "publishedAt": "2026-12-22T12:51:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
-    },
-    {
-      "id": "u41adz",
-      "feed": "serious",
-      "headline": "UN raises 2027 Palestinian aid appeal to $4.6 billion",
-      "summary": "The United Nations has increased its 2027 funding request for the occupied West Bank and Gaza to $4.6 billion. It said Israeli restrictions are driving up the cost of delivering aid. The text provided does not give a breakdown of how the money would be spent.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
-      "publishedAt": "2026-12-22T21:09:30.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌍"
-    },
-    {
-      "id": "17zq1p5",
-      "feed": "serious",
-      "headline": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
-      "summary": "Democrats in the US have vowed to block the sale of the American Red Cross headquarters to the Trump library foundation. The price is reportedly a quarter of the property's value. A US government agency says \"all applicable laws\" were followed in the sale.",
+      "headline": "Israel's new PM Eisenkot meets Trump for first time; Iran on agenda",
+      "summary": "Israel's new prime minister, Eisenkot, has flown to Florida to meet Donald Trump for the first time. The trip is expected to set the tone of his relationship with Trump, with Iran high on the agenda.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T21:08:21.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T22:17:03.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤝"
+    },
+    {
+      "id": "goxoub",
+      "feed": "serious",
+      "headline": "SpaceX catches both Starship rocket and Super Heavy booster in air",
+      "summary": "Elon Musk's SpaceX has reportedly caught both the Starship rocket and its Super Heavy booster in the air. The report describes the vehicle as being about as tall as a 41-storey building.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/science/story/spacex-starship-flight-16-historic-double-catch-both-rocket-stages-recovered-elon-musk-ntc-vhrw-dskc-2728481-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T22:15:03.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚀"
+    },
+    {
+      "id": "ecd3pp",
+      "feed": "serious",
+      "headline": "Trump plans to make Red Cross headquarters a White House extension",
+      "summary": "Donald Trump plans to turn the Red Cross headquarters into an extension of the White House, and the plan has sparked a row. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/trump-red-cross-headquarters-deal-white-house-expansion-democrats-3067090-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T22:10:11.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🏛️"
     },
     {
-      "id": "4zbu0j",
+      "id": "1wobhcu",
       "feed": "serious",
-      "headline": "Hegseth to be summoned over Iran war if Democrats take Senate",
-      "summary": "The incoming armed services committee chair has called on Pentagon chief Pete Hegseth to testify about the Iran war once Democrats take control of the Senate. The chair wants answers on the shifting rationales for the war and on civilian harm. The text gives no date for any hearing.",
+      "headline": "Over 70 quarantined in Basel after measles outbreak",
+      "summary": "More than 70 people have been quarantined in the Swiss border city of Basel after a measles outbreak. Three cases were identified there last week, and more than 350 people across Switzerland, France and Germany have been traced.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
-      "publishedAt": "2026-12-22T20:57:23.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+      "publishedAt": "2026-12-22T22:06:12.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🏛️"
+      "emoji": "🩺"
     },
     {
-      "id": "x9rkzi",
+      "id": "aws8wv",
       "feed": "serious",
-      "headline": "Trump picks Jarrod Agen as new White House communications director",
-      "summary": "US President Donald Trump has picked energy official Jarrod Agen as the new White House communications director. Agen is set to replace Steven Cheung in the role. The text describes the post as one that focuses on long-term communications strategy.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
-      "publishedAt": "2026-12-22T20:57:10.000Z",
+      "headline": "Russia and Ukraine intensify bridge strikes before first Christmas ceasefire",
+      "summary": "Russia and Ukraine have stepped up attacks on bridges ahead of the first Christmas ceasefire. Ukraine also says it has successfully launched a new ballistic missile produced domestically.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T21:32:03.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇺🇸"
+      "emoji": "🌉"
+    },
+    {
+      "id": "12ysaaz",
+      "feed": "serious",
+      "headline": "Father who lost wife and son in Gaza war rebuilds life in Spain",
+      "summary": "Mohamed al-Kurdi, a father who lost his wife and son in Israel's war, is now in Spain with his daughter. The report describes his effort to build a new life there after the loss. The text provided gives no further details about how he reached Spain or his circumstances.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+      "publishedAt": "2026-12-22T21:31:52.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕊️"
     }
   ],
   "drop": {
@@ -757,6 +757,18 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.55
+    },
+    {
+      "id": "p4i1il",
+      "feed": "serious",
+      "headline": "Stock To Watch Today: Maruti Suzuki, Wipro, L&T, Cupid, Paytm, Dr Reddy's & More",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/stock-to-watch-today-maruti-suzuki-wipro-l-t-cupid-paytm-shalimar-paints-jubilant-foodworks-more-12501116",
+      "publishedAt": "2026-12-22T18:30:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     },
     {
       "id": "17cihic",
@@ -1095,6 +1107,18 @@
       "confidence": 0.6
     },
     {
+      "id": "719pmx",
+      "feed": "serious",
+      "headline": "Gold Rate Today: Prices In Mumbai, Hyderabad, Chennai, Bengaluru And Other Cities",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-22-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-and-other-indian-cities-12496898",
+      "publishedAt": "2026-12-22T01:49:58.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.75
+    },
+    {
       "id": "1clwhfu",
       "feed": "serious",
       "headline": "OYO’s Ritesh Agarwal reflects on journey from cleaning hotel rooms to leading a $2.8 billion company",
@@ -1221,7 +1245,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/elections/assembly-chunav/story/varanasi-sir-enumeration-form-disposable-plates-four-officials-notice-ntc-vhrw-dskc-2728478-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T21:15:06.000Z",
+      "publishedAt": "2026-12-22T22:15:03.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
