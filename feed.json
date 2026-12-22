@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T19:30:42.880Z",
+  "generatedAt": "2026-12-22T20:02:56.273Z",
   "stupid": [
     {
       "id": "a2514a",
@@ -245,16 +245,40 @@
   ],
   "serious": [
     {
-      "id": "146b0i1",
+      "id": "iu4i15",
       "feed": "serious",
-      "headline": "Blast in Dhanbad mine leaves over 15 workers injured",
-      "summary": "An explosion in a mine in Dhanbad has left more than 15 workers injured, according to the report headline. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/dhanbad-bharat-cooking-coal-limited-mine-blast-ntc-vhrw-rpti-2728474-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T19:24:03.000Z",
+      "headline": "Kerala High Court seeks report on car's sun film in Mangalapuram case",
+      "summary": "The Kerala High Court has asked the government to report whether the car involved in the Mangalapuram rape case was using an unauthorised sun control film on its windows. No further details of the case or the court's directions were available in the information provided.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-asks-government-to-report-whether-car-involved-in-mangalapuram-rape-case-used-unauthorised-sun-control-film/article71845832.ece",
+      "publishedAt": "2026-12-22T19:49:21.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⛏️"
+      "emoji": "⚖️"
+    },
+    {
+      "id": "1hed0gj",
+      "feed": "serious",
+      "headline": "Karnataka legislature rejects delimitation-linked Constitution amendment amid BJP protests",
+      "summary": "Karnataka's legislature passed a resolution welcoming 33% reservation for women in the Lok Sabha and State Assemblies. It rejected the 132nd Constitution Amendment Bill, 2026, saying women's reservation should not be linked to delimitation, which disproportionately affects states that have effectively implemented population control measures. The BJP protested during the proceedings.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
+      "publishedAt": "2026-12-22T19:45:43.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "73y18g",
+      "feed": "serious",
+      "headline": "Development should not come at tribals' expense, says Kharge",
+      "summary": "Congress president Mallikarjun Kharge said development should not come at the expense of tribals' rights. Congress leader Rahul Gandhi claimed that Adivasis are facing the most \"intense onslaught\" from the government. No further details were provided in the text available.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/development-should-not-come-at-the-expense-of-tribals-rights-kharge/article71846582.ece",
+      "publishedAt": "2026-12-22T19:32:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌳"
     },
     {
       "id": "1c016xd",
@@ -305,6 +329,18 @@
       "emoji": "⚖️"
     },
     {
+      "id": "kdyg2q",
+      "feed": "serious",
+      "headline": "Electrical cable explodes inside BCCL mine in Dhanbad, over 15 workers injured",
+      "summary": "An electrical cable exploded inside a BCCL mine in Dhanbad, leaving more than 15 workers injured. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/jharkhand/story/munidih-colliery-cable-explosion-injures-workers-dhanbad-jharkhand-3067072-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T19:07:34.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
       "id": "92td62",
       "feed": "serious",
       "headline": "Fifth Sikh Takht added to Delhi's gurdwara rules after 27 years",
@@ -327,54 +363,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
-    },
-    {
-      "id": "132aeh3",
-      "feed": "serious",
-      "headline": "Ladakh Police seeks Income Tax probe into Wangchuk's HIAL over donations",
-      "summary": "Ladakh Police has sought an Income Tax probe against Sonam Wangchuk's HIAL and a linked firm over donations. Wangchuk's wife Gitanjali Angmo called the allegations \"absolutely baseless and fabricated narratives\". She accused the Union Territory administration of misusing government machinery for political vendetta.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/ladakh/ladakh-police-seeks-i-t-probe-against-wangchuks-hial-linked-firm-over-donations/article71846579.ece",
-      "publishedAt": "2026-12-22T18:56:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏔️"
-    },
-    {
-      "id": "9w0bno",
-      "feed": "serious",
-      "headline": "DVAC searches former DMK Minister Sakkarapani's residence in disproportionate assets case",
-      "summary": "The Directorate of Vigilance and Anti-Corruption (DVAC) conducted searches at the residence of former DMK Minister Sakkarapani. DVAC, Dindigul, has registered a case against the former Food and Civil Supplies Minister and his wife, Rajalakshmi, for allegedly amassing assets worth ₹10.19 crore, disproportionate to their known sources of income.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/dvac-conducts-searches-at-former-minister-sakkarapanis-residence-in-disproportionate-assets-case/article71844181.ece",
-      "publishedAt": "2026-12-22T18:54:47.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔍"
-    },
-    {
-      "id": "114lsuw",
-      "feed": "serious",
-      "headline": "Woman dies by suicide in Faridabad after harassment over Rs 5,000 loan instalment",
-      "summary": "A woman in Faridabad died by suicide after being harassed over a Rs 5,000 loan instalment, according to the report. The Government Railway Police handed her body to the family after a postmortem examination on Tuesday and is investigating the case.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/online-loan-recovery-threats-over-rs-5-000-drive-woman-to-suicide-in-faridabad-12500559#publisher=newsstand",
-      "publishedAt": "2026-12-22T18:52:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "1p907zm",
-      "feed": "serious",
-      "headline": "Parliament Winter Session: Goyal to make statement on trade agreements in Lok Sabha",
-      "summary": "On the agenda in Parliament's Winter Session 2026, Union Minister Piyush Goyal will make a statement in the Lok Sabha regarding trade agreements. The House will also take up the Supplementary Demands for Grants (First Batch for 2026-2027) for discussion and voting.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-updates-gst-bills-banking-reforms-lok-sabha-rajya-sabha-from-trade-deals-to-pm-modis-foreign-visits-parliaments-agenda-12496887#publisher=newsstand",
-      "publishedAt": "2026-12-22T18:50:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
     },
     {
       "id": "1n9e4ky",
@@ -443,34 +431,58 @@
       "summary": "Democrats in the US have vowed to block the sale of the American Red Cross headquarters to the Trump library foundation. The price is reportedly a quarter of the property's value. A US government agency says \"all applicable laws\" were followed in the sale.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T18:59:35.000Z",
+      "publishedAt": "2026-12-22T19:51:49.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🏛️"
     },
     {
-      "id": "40l9yh",
+      "id": "1jvizgz",
       "feed": "serious",
-      "headline": "Sixth man jailed over sexual abuse of British woman in Pelicot-like case",
-      "summary": "A sixth man has been jailed for the sexual abuse of a British woman in a case compared to the Pelicot case. Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
-      "publishedAt": "2026-12-22T18:47:59.000Z",
+      "headline": "SpaceX catches both Starship and Super Heavy rocket in historic first",
+      "summary": "SpaceX, the company led by Elon Musk, has made history by catching both the Starship and the Super Heavy rocket. The report describes the feat as a first for the company. No further details about the test, such as the location or the method of the catch, were provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/elon-musks-spacex-makes-history-catches-both-starship-and-super-heavy-rocket-3067081-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T19:46:42.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "⚖️"
+      "emoji": "🚀"
     },
     {
-      "id": "ycxlqb",
+      "id": "3zwe0j",
       "feed": "serious",
-      "headline": "Dhaka arrests lawyers and actors ahead of Sheikh Hasina's possible return",
-      "summary": "Bangladesh has been filling its jails with people ranging from lawyers to actors ahead of Sheikh Hasina's possible return. The arrests are seen as a wider crackdown on dissent and on any support voiced for the banned Awami League. The country has also seen a spike in violence as Hasina's return is anticipated.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/lawyers-to-actors-dhaka-fills-jails-ahead-of-sheikh-hasinas-possible-return-12498006#publisher=newsstand",
-      "publishedAt": "2026-12-22T18:46:41.000Z",
+      "headline": "Video of Israeli classroom debate on Palestinians goes viral",
+      "summary": "A video from an Israeli classroom is going viral after students denied Palestinians' humanity and rights during a school debate. According to the headline, one student said he would rather be a Nazi than an Arab. The text available does not give details on the school, the location or any response.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+      "publishedAt": "2026-12-22T19:30:41.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇧🇩"
+      "emoji": "🎥"
+    },
+    {
+      "id": "usrbst",
+      "feed": "serious",
+      "headline": "23 killed as second major landslide in weeks hits Peru",
+      "summary": "A landslide in Peru has killed 23 people, the second major landslide to hit the country in recent weeks. The disaster comes amid heavy rains linked to El Nino. No further details about the location, rescue efforts or the earlier landslide were available in the information provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/peru-hit-by-second-major-landslide-in-weeks-as-el-nino-intensifies-rains-3067078-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T19:29:39.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⛰️"
+    },
+    {
+      "id": "dgc0z9",
+      "feed": "serious",
+      "headline": "US FCC appeals court ruling in Disney licence renewal dispute",
+      "summary": "The US Federal Communications Commission has appealed a court ruling in a dispute over the renewal of a Disney licence. The appeal is described as the latest jab in a broader battle over press freedom in the United States. No further details about the ruling or the licence were provided.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+      "publishedAt": "2026-12-22T19:25:15.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "📺"
     }
   ],
   "drop": {
@@ -1203,15 +1215,15 @@
       "confidence": 0.55
     },
     {
-      "id": "1q35be1",
+      "id": "171f1oa",
       "feed": "serious",
-      "headline": "I'm 100% back: Jensen Huang confronts fallout from scandal and Capitol Hill grilling",
+      "headline": "वाराणसी: SIR फॉर्म कचरे में कैसे पहुंचे, जिनसे बने दोने-पत्तल! चुनाव आयोग ने 4 अधिकारियों को थमाया नोटिस",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/jensen-huang-confronts-fallout-from-nvidia-scandal-and-capitol-hill-grilling-says-he-is-100-percent-back-3067065-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T18:52:54.000Z",
+      "url": "https://www.aajtak.in/elections/assembly-chunav/story/varanasi-sir-enumeration-form-disposable-plates-four-officials-notice-ntc-vhrw-dskc-2728478-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T19:57:02.000Z",
       "absurdity": 0,
-      "india": false,
+      "india": true,
       "confidence": 0.6
     }
   ]
