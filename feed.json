@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T20:26:20.863Z",
+  "generatedAt": "2026-12-22T21:27:03.399Z",
   "stupid": [
     {
       "id": "a2514a",
@@ -245,6 +245,138 @@
   ],
   "serious": [
     {
+      "id": "1a25vox",
+      "feed": "serious",
+      "headline": "UP's CM Kamal Yojana crosses 3 crore target, 28.22 lakh applications in a day",
+      "summary": "Uttar Pradesh's CM Kamal Yojana has set a record by crossing its target of 3 crore. According to the report, the scheme received 28.22 lakh applications in a single day. No other details about the scheme or its benefits were given in the available text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/cm-kamal-yojana-registration-crosses-3-crore-pm-modi-first-installment-one-crore-women-ntc-vhrw-rptc-2728479-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T21:15:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📈"
+    },
+    {
+      "id": "1t4qxuq",
+      "feed": "serious",
+      "headline": "Andhra Pradesh puts total voter count at 3.78 crore after SIR",
+      "summary": "Andhra Pradesh has put its total number of voters at 3.78 crore after the Special Intensive Revision (SIR) of electoral rolls. Voters can check their details online at ceoandhra.nic.in or voters.eci.gov.in. Eligible citizens who are not yet registered may still apply during continuous updation of the rolls.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-puts-total-voter-count-at-378-crore-after-sir/article71845393.ece",
+      "publishedAt": "2026-12-22T21:06:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "1xje2ly",
+      "feed": "serious",
+      "headline": "Indian Navy to get two indigenous Shakti warfare systems",
+      "summary": "The Indian Navy is set to receive two indigenous Shakti warfare systems. The available text gives no further details about the systems, their capabilities, the timeline for delivery or the agencies involved in developing them.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/indian-navy-shakti-electronic-warfare-systems-bel-440-crore-defence-deal-3067088-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T20:52:30.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚓"
+    },
+    {
+      "id": "zjrr40",
+      "feed": "serious",
+      "headline": "Omar Abdullah says a militant's son is not a militant",
+      "summary": "Jammu and Kashmir Chief Minister Omar Abdullah said a militant's son is not a militant, commenting on relatives of separatists joining mainstream politics. His statement came a day after PDP leader Mehbooba Mufti appealed to the kin of separatist leaders such as Geelani, Shabir Shah and Bilal Lone to join her party.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/a-militants-son-is-not-a-militant-omar-abdullah-on-separatists-kin-joining-mainstream/article71845933.ece",
+      "publishedAt": "2026-12-22T20:36:50.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "43lv4q",
+      "feed": "serious",
+      "headline": "Expired spices worth Rs 36 lakh seized in Kalyan, trader arrested",
+      "summary": "Expired spices worth Rs 36 lakh have been seized in Kalyan, Maharashtra, and a trader has been arrested in connection with the case. The available text does not provide further details on how the stock was found, which authorities acted, or what charges the trader faces.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/maharashtra/story/kalyan-expired-spices-seizure-trader-held-fake-expiry-labels-3067085-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T20:33:23.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌶️"
+    },
+    {
+      "id": "1c016xd",
+      "feed": "serious",
+      "headline": "VIF and Muslim World League unveil Delhi Declaration on religious harmony",
+      "summary": "The Vivekananda International Foundation (VIF) and the Muslim World League have unveiled the Delhi Declaration on 'Religious Harmony and Peaceful Coexistence'. According to the declaration, its foundational principles are based on joint interactions with a range of religious and community leaders. No further details were provided in the available text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/vif-muslim-world-league-unveil-delhi-declaration-on-religious-harmony-and-peaceful-coexistence/article71846536.ece",
+      "publishedAt": "2026-12-22T20:29:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🤝"
+    },
+    {
+      "id": "1g3gi03",
+      "feed": "serious",
+      "headline": "No decision yet on Siang dam, Central team tells Arunachal residents",
+      "summary": "A Central team told residents of Arunachal Pradesh that no decision has yet been taken to build the Siang dam. The Home Ministry said discussions were held in a cordial, open and conducive atmosphere, with participants getting an opportunity to freely express their views, apprehensions and expectations.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/no-decision-yet-to-build-siang-dam-inter-ministerial-team-tells-arunachal-pradesh-locals/article71845578.ece",
+      "publishedAt": "2026-12-22T20:27:58.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏞️"
+    },
+    {
+      "id": "1nel85x",
+      "feed": "serious",
+      "headline": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
+      "summary": "The Jharkhand Assembly has rejected the Constitution (132nd Amendment) Bill. Speaking in the House, Chief Minister Hemant Soren asked the BJP to clarify how many seats Jharkhand would have, and how many seats tribals and Dalits would get.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jharkhand/jharkhand-assembly-rejects-constitution-132nd-amendment-bill/article71846217.ece",
+      "publishedAt": "2026-12-22T20:27:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📜"
+    },
+    {
+      "id": "132aeh3",
+      "feed": "serious",
+      "headline": "Ladakh Police seeks Income Tax probe into Wangchuk's HIAL over donations",
+      "summary": "Ladakh Police has sought an Income Tax probe against Sonam Wangchuk's HIAL and a linked firm over donations. Wangchuk's wife Gitanjali Angmo called the allegations \"absolutely baseless and fabricated narratives\". She accused the Union Territory administration of misusing government machinery for political vendetta.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/ladakh/ladakh-police-seeks-i-t-probe-against-wangchuks-hial-linked-firm-over-donations/article71846579.ece",
+      "publishedAt": "2026-12-22T20:27:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏔️"
+    },
+    {
+      "id": "10xffa2",
+      "feed": "serious",
+      "headline": "Bombay High Court sets aside Maharashtra law linking pharmacology certificate to allopathy",
+      "summary": "The Bombay High Court has set aside a Maharashtra law that linked a pharmacology certificate to the practice of allopathy. The Bench ordered the State and the Maharashtra Medical Council to stop implementing the Certificate Course in Modern Pharmacology registration scheme, and to record that the CCMP gives no authority to practise allopathy.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-sets-aside-maharashtra-law-linking-pharmacology-certificate-to-the-practice-of-allopathy/article71845886.ece",
+      "publishedAt": "2026-12-22T20:18:35.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "lhaysp",
+      "feed": "serious",
+      "headline": "IMD says its websites were hit by cyber attack for over a week",
+      "summary": "The India Meteorological Department has confirmed that its websites were malfunctioning for over a week due to a cyber attack. Data was not compromised, but public access to weather information continues to be affected.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece",
+      "publishedAt": "2026-12-22T20:16:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌦️"
+    },
+    {
       "id": "kz2nc0",
       "feed": "serious",
       "headline": "Noorpur prepares for PM Modi's visit as Jayant Chaudhary balances politics",
@@ -255,78 +387,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🌾"
-    },
-    {
-      "id": "iu4i15",
-      "feed": "serious",
-      "headline": "Kerala High Court seeks report on car's sun film in Mangalapuram case",
-      "summary": "The Kerala High Court has asked the government to report whether the car involved in the Mangalapuram rape case was using an unauthorised sun control film on its windows. No further details of the case or the court's directions were available in the information provided.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-asks-government-to-report-whether-car-involved-in-mangalapuram-rape-case-used-unauthorised-sun-control-film/article71845832.ece",
-      "publishedAt": "2026-12-22T19:49:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "1hed0gj",
-      "feed": "serious",
-      "headline": "Karnataka legislature rejects delimitation-linked Constitution amendment amid BJP protests",
-      "summary": "Karnataka's legislature passed a resolution welcoming 33% reservation for women in the Lok Sabha and State Assemblies. It rejected the 132nd Constitution Amendment Bill, 2026, saying women's reservation should not be linked to delimitation, which disproportionately affects states that have effectively implemented population control measures. The BJP protested during the proceedings.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
-      "publishedAt": "2026-12-22T19:45:43.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "73y18g",
-      "feed": "serious",
-      "headline": "Development should not come at tribals' expense, says Kharge",
-      "summary": "Congress president Mallikarjun Kharge said development should not come at the expense of tribals' rights. Congress leader Rahul Gandhi claimed that Adivasis are facing the most \"intense onslaught\" from the government. No further details were provided in the text available.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/development-should-not-come-at-the-expense-of-tribals-rights-kharge/article71846582.ece",
-      "publishedAt": "2026-12-22T19:32:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌳"
-    },
-    {
-      "id": "yqtznp",
-      "feed": "serious",
-      "headline": "Four workers die of carbon monoxide poisoning at West Bengal steel plant",
-      "summary": "Four workers died of carbon monoxide poisoning at a steel plant in West Bengal. The incident comes only days after an explosion at the Chinakuri underground coal mine in the same district, which has led to the deaths of at least 42 people.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/4-workers-die-of-carbon-monoxide-poisoning-at-steel-plant-in-west-bengal-12501344#publisher=newsstand",
-      "publishedAt": "2026-12-22T19:29:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚠️"
-    },
-    {
-      "id": "1c016xd",
-      "feed": "serious",
-      "headline": "VIF and Muslim World League unveil Delhi Declaration on religious harmony",
-      "summary": "The Vivekananda International Foundation (VIF) and the Muslim World League have unveiled the Delhi Declaration on 'Religious Harmony and Peaceful Coexistence'. According to the declaration, its foundational principles are based on joint interactions with a range of religious and community leaders. No further details were provided in the available text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/vif-muslim-world-league-unveil-delhi-declaration-on-religious-harmony-and-peaceful-coexistence/article71846536.ece",
-      "publishedAt": "2026-12-22T19:23:12.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤝"
-    },
-    {
-      "id": "3osbqe",
-      "feed": "serious",
-      "headline": "Centre and Wildlife Board clear 2,000 MW Sharavathi Pumped Storage Project",
-      "summary": "The Centre and the Wildlife Board have given the green signal to the 2,000 MW Sharavathi Pumped Storage Project. Officials in the department said the project is expected to play a crucial role in meeting the State's growing demand for electricity and the Centre's target for renewable energy sources.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/centre-and-wildlife-board-gives-green-signal-to-2000-mw-sharavathi-pumped-storage-project/article71846191.ece",
-      "publishedAt": "2026-12-22T19:15:58.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚡"
     },
     {
       "id": "ovq13o",
@@ -377,52 +437,16 @@
       "emoji": "⛏️"
     },
     {
-      "id": "1h18tfr",
+      "id": "u41adz",
       "feed": "serious",
-      "headline": "Bessent mocks Iran as energy crisis forces third shutdown this month",
-      "summary": "Bessent offered a mocking holiday greeting to Iran as an energy crisis there forced the third shutdown this month, according to the headline. The accompanying text offers no further details on the shutdowns, their causes or their scale.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/iran-energy-crisis-scott-bessent-mocks-tehran-over-third-fuel-conservation-holiday-3067083-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T20:13:56.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⚡"
-    },
-    {
-      "id": "eebexv",
-      "feed": "serious",
-      "headline": "Israel's Eisenkot to meet Trump in Florida on first foreign trip as PM",
-      "summary": "Eisenkot will meet Trump at his Florida home on his first visit to the US as Prime Minister. The meeting bypasses the White House and Washington.",
+      "headline": "UN raises 2027 Palestinian aid appeal to $4.6 billion",
+      "summary": "The United Nations has increased its 2027 funding request for the occupied West Bank and Gaza to $4.6 billion. It said Israeli restrictions are driving up the cost of delivering aid. The text provided does not give a breakdown of how the money would be spent.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-      "publishedAt": "2026-12-22T20:01:27.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+      "publishedAt": "2026-12-22T21:09:30.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🤝"
-    },
-    {
-      "id": "19twdc7",
-      "feed": "serious",
-      "headline": "Cyberattack in France steals personal data of thousands of journalists",
-      "summary": "Thousands of journalists' personal data was stolen in a cyberattack in France. The Commission de la Carte d'Identité des Journalistes Professionnels (CCIJP) said the accessed information included names, photos, dates and places of birth, nationalities, home addresses, emails and telephone numbers. It informed journalists in its database through an email.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/thousands-of-journalists-personal-data-stolen-in-cyberattack-in-france-12501378#publisher=newsstand",
-      "publishedAt": "2026-12-22T20:00:49.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🔓"
-    },
-    {
-      "id": "lrp3lb",
-      "feed": "serious",
-      "headline": "At least 23 killed in Peru landslide that swept vehicles into river",
-      "summary": "At least 23 people have been killed after a landslide in Peru swept vehicles into a river. It is the second major landslide to hit the country in two weeks, following heavy rains linked to El Nino.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
-      "publishedAt": "2026-12-22T19:57:51.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌧️"
+      "emoji": "🌍"
     },
     {
       "id": "17zq1p5",
@@ -431,58 +455,34 @@
       "summary": "Democrats in the US have vowed to block the sale of the American Red Cross headquarters to the Trump library foundation. The price is reportedly a quarter of the property's value. A US government agency says \"all applicable laws\" were followed in the sale.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T19:51:49.000Z",
+      "publishedAt": "2026-12-22T21:08:21.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🏛️"
     },
     {
-      "id": "1jvizgz",
+      "id": "4zbu0j",
       "feed": "serious",
-      "headline": "SpaceX catches both Starship and Super Heavy rocket in historic first",
-      "summary": "SpaceX, the company led by Elon Musk, has made history by catching both the Starship and the Super Heavy rocket. The report describes the feat as a first for the company. No further details about the test, such as the location or the method of the catch, were provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/science/story/elon-musks-spacex-makes-history-catches-both-starship-and-super-heavy-rocket-3067081-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T19:46:42.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚀"
-    },
-    {
-      "id": "1vt46vo",
-      "feed": "serious",
-      "headline": "French foreign minister visits Gaza crossing, says blockade is lifted",
-      "summary": "France's foreign minister visited a Gaza crossing and said the blockade of Gaza has been lifted. The report adds that five babies have died from the cold this winter.",
+      "headline": "Hegseth to be summoned over Iran war if Democrats take Senate",
+      "summary": "The incoming armed services committee chair has called on Pentagon chief Pete Hegseth to testify about the Iran war once Democrats take control of the Senate. The chair wants answers on the shifting rationales for the war and on civilian harm. The text gives no date for any hearing.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
-      "publishedAt": "2026-12-22T19:39:23.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+      "publishedAt": "2026-12-22T20:57:23.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇫🇷"
+      "emoji": "🏛️"
     },
     {
-      "id": "3zwe0j",
+      "id": "x9rkzi",
       "feed": "serious",
-      "headline": "Video of Israeli classroom debate on Palestinians goes viral",
-      "summary": "A video from an Israeli classroom is going viral after students denied Palestinians' humanity and rights during a school debate. According to the headline, one student said he would rather be a Nazi than an Arab. The text available does not give details on the school, the location or any response.",
+      "headline": "Trump picks Jarrod Agen as new White House communications director",
+      "summary": "US President Donald Trump has picked energy official Jarrod Agen as the new White House communications director. Agen is set to replace Steven Cheung in the role. The text describes the post as one that focuses on long-term communications strategy.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
-      "publishedAt": "2026-12-22T19:30:41.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
+      "publishedAt": "2026-12-22T20:57:10.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🎥"
-    },
-    {
-      "id": "usrbst",
-      "feed": "serious",
-      "headline": "23 killed as second major landslide in weeks hits Peru",
-      "summary": "A landslide in Peru has killed 23 people, the second major landslide to hit the country in recent weeks. The disaster comes amid heavy rains linked to El Nino. No further details about the location, rescue efforts or the earlier landslide were available in the information provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/peru-hit-by-second-major-landslide-in-weeks-as-el-nino-intensifies-rains-3067078-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T19:29:39.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⛰️"
+      "emoji": "🇺🇸"
     }
   ],
   "drop": {
@@ -734,6 +734,30 @@
     ]
   },
   "held": [
+    {
+      "id": "1120ktw",
+      "feed": "serious",
+      "headline": "Footage of five bat species reveals a shared technique for catching insects mid-air",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/researchers-filmed-five-species-of-bats-catching-insects-in-flight-footage-reveals-a-remarkably-consistent-wing-to-tail-to-mouth-hunting-technique/articleshow/136949661.cms",
+      "publishedAt": "2026-12-22T21:15:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1tv862r",
+      "feed": "serious",
+      "headline": "GPS study reveals the surprising urban habits of endangered Hawaiian owls",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/in-2021-researchers-fitted-five-endangered-hawaiian-pueo-owls-on-oahu-with-gps-trackers-more-than-3150-location-records-reveal-where-they-roost-by-day-and-how-they-use-urban-areas-at-night/articleshow/136949079.cms",
+      "publishedAt": "2026-12-22T20:15:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.55
+    },
     {
       "id": "17cihic",
       "feed": "serious",
@@ -1071,30 +1095,6 @@
       "confidence": 0.6
     },
     {
-      "id": "189jr3",
-      "feed": "stupid",
-      "headline": "Tool-using monkeys caught abducting babies of another species on island",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/discovery/scientists-studying-monkeys-using-tools-on-a-panamanian-island-accidentally-discovered-they-were-abducting-baby-monkeys-of-another-species-researchers-are-trying-to-understand-the-unusual-behaviour/articleshow/136918397.cms",
-      "publishedAt": "2026-12-22T00:20:00.000Z",
-      "absurdity": 2,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "1puicoa",
-      "feed": "serious",
-      "headline": "Princess Anne's secret mission beyond royal duties: Why the 76-year-old is breeding Britain's critically endangered horses at her 730-acre estate",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/princess-annes-secret-mission-beyond-royal-duties-the-76-year-old-is-breeding-a-critically-endangered-horse-at-her-730-acre-estate-where-fewer-than-500-purebred-suffolk-punch-horses-remain-in-the-uk/articleshow/136915831.cms",
-      "publishedAt": "2026-12-21T22:27:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.5
-    },
-    {
       "id": "1clwhfu",
       "feed": "serious",
       "headline": "OYO’s Ritesh Agarwal reflects on journey from cleaning hotel rooms to leading a $2.8 billion company",
@@ -1221,22 +1221,10 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/elections/assembly-chunav/story/varanasi-sir-enumeration-form-disposable-plates-four-officials-notice-ntc-vhrw-dskc-2728478-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T20:15:04.000Z",
+      "publishedAt": "2026-12-22T21:15:06.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "1pgshw3",
-      "feed": "serious",
-      "headline": "UP Polls: Cricketer Mohammed Shami To Share Stage With PM In Hapur Today",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/up-polls-cricketer-mohammed-shami-to-share-stage-with-pm-modi-in-hapur-today-12501373#publisher=newsstand",
-      "publishedAt": "2026-12-22T19:51:40.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     }
   ]
 }
