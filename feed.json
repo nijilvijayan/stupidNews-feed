@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T03:26:22.276Z",
+  "generatedAt": "2026-12-22T04:01:26.426Z",
   "stupid": [
     {
       "id": "wagff3",
@@ -217,44 +217,128 @@
       "absurdity": 3,
       "india": false,
       "emoji": "🕷️"
-    },
-    {
-      "id": "1siqo0d",
-      "feed": "stupid",
-      "headline": "Bronx Zoo uses lifelike puppet to raise gull chick abandoned by parents",
-      "summary": "Zookeepers at the Bronx Zoo in the US created a lifelike puppet to raise a gull chick. The chick's parents had abandoned their eggs, so the keepers used the puppet to care for the young bird.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/us-zoo-uses-lifelike-bird-puppet-to-raise-chick-after-its-parents-abandon-eggs-101797737301323.html",
-      "publishedAt": "2026-12-20T03:51:37.000Z",
-      "absurdity": 2,
-      "india": false,
-      "emoji": "🐦"
     }
   ],
   "serious": [
     {
-      "id": "1fawdbj",
+      "id": "ctl0bd",
       "feed": "serious",
-      "headline": "Ola in crisis: once valued at ₹54,000 crore, now struggling to repay debt",
-      "summary": "Ola was a company valued at about ₹54,000 crore in 2021, but it is now reportedly unable to repay its debt. The report asks why the crisis has deepened for the company. No further details were provided in the text available.",
+      "headline": "CM Kamal Yojna: first ₹10,000 instalment to be paid to women today",
+      "summary": "The first ₹10,000 payment under the CM Kamal Yojna is due to be released today, according to the report, which says 2.80 crore women will receive it. The report also carries a guide on how beneficiaries can check which bank account will get the money. No other details are given in the available text.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/business/news/story/bhavish-aggarwal-ola-cabs-debt-default-ani-technologies-credit-rating-downgrade-valuation-dip-dpmx-smsr-2727786-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T03:15:04.000Z",
+      "url": "https://www.aajtak.in/business/utility/story/cm-kamal-yojna-first-rs-10000-release-today-pm-modi-cm-yogi-varanasi-deposit-in-aadhaar-seeding-account-tutc-dskc-2727794-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T03:57:02.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📉"
+      "emoji": "💰"
     },
     {
-      "id": "eku6q3",
+      "id": "bnkn4t",
       "feed": "serious",
-      "headline": "Chinakuri mine blast: Former Navy divers join rescue on 10th day",
-      "summary": "Former Navy divers have joined the rescue operation at the Chinakuri mine on the tenth day after the blast. Around 20 workers are still feared trapped. Families of the missing workers have stationed themselves at the mining site, waiting for information about their kin.",
+      "headline": "Delhi Police bust fake Adani CNG dealership racket, arrest West Bengal man",
+      "summary": "Delhi Police have busted a racket offering fake Adani CNG dealerships and arrested a man from West Bengal. Fraudsters used fake websites, email IDs and Google advertisements to target dealership aspirants across India. Police have traced 16 fraud cases worth ₹1 crore. A Delhi complainant was duped of ₹21.09 lakh.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/chinakuri-asansol-mine-blast-rescue-death-toll-updates-december-22-2026/article71843730.ece",
-      "publishedAt": "2026-12-22T03:08:26.000Z",
+      "url": "https://www.thehindu.com/news/cities/Delhi/fake-adani-cng-dealership-racket-busted-west-bengal-man-held-16-fraud-cases-worth-1-crore-traced/article71843764.ece",
+      "publishedAt": "2026-12-22T03:51:16.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "1blq31w",
+      "feed": "serious",
+      "headline": "Sensex opens higher, gains 245 points; Nifty crosses 25,500",
+      "summary": "The Sensex opened higher on the day, gaining 245 points in early trade. The Nifty also moved up and crossed the 25,500 mark. The available report gives no further details on the reasons for the gains or on individual stocks and sectors.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/business/market/story/stock-market-opening-sensex-opens-higher-gains-245-points-nifty-crosses-25500-it-stocks-drive-early-gains-3066387-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T03:50:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📈"
+    },
+    {
+      "id": "d61u7s",
+      "feed": "serious",
+      "headline": "Fields Medallist Akshay Venkatesh discusses mathematics and AI",
+      "summary": "Fields Medallist Akshay Venkatesh features in an in-depth conversation on what artificial intelligence means for the practice of mathematics. The discussion explores how natural-language AI is changing proofs and what mathematicians should value when machines solve conjectures. It also looks at why mathematics remains a deeply human endeavour.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/videos/fields-medalist-akshay-venkatesh-on-the-history-and-future-of-mathematics-and-ai/article71843783.ece",
+      "publishedAt": "2026-12-22T03:49:29.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🧮"
+    },
+    {
+      "id": "8i0vba",
+      "feed": "serious",
+      "headline": "Magnitude 4 earthquake jolts Karnataka; tremors felt in several districts",
+      "summary": "A magnitude 4 earthquake jolted Karnataka, and tremors were felt in multiple districts. The available report does not give the epicentre, the time of the quake, or any information on damage or injuries.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/karnataka/story/karnataka-earthquake-dakshina-kannada-magnitude-tremor-chikkamagaluru-3066378-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T03:45:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌍"
+    },
+    {
+      "id": "14xva9u",
+      "feed": "serious",
+      "headline": "Asansol mine blast death toll rises to 42 on Day 6",
+      "summary": "The death toll from the methane explosion at the Chinakuri No. 3 coal mine in Asansol has climbed to 42 on the sixth day. Rescue efforts are continuing, with teams from multiple agencies involved. Distress among the families of those affected is also growing as the operation goes on.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
+      "publishedAt": "2026-12-22T03:43:02.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⛏️"
+    },
+    {
+      "id": "17gyy5o",
+      "feed": "serious",
+      "headline": "Parliament Winter Session: Opposition protests as Lok Sabha takes up Corporate Laws Bill",
+      "summary": "The Lok Sabha is set to take up the Corporate Laws Bill, and Union minister Goyal is to make a statement on trade agreements. Opposition MPs protested loudly, demanding a discussion on their notices over issues such as the rights of Scheduled Tribes communities, in light of recent protests in Chhattisgarh.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
+      "publishedAt": "2026-12-22T03:42:19.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "1rthwt9",
+      "feed": "serious",
+      "headline": "ECL agrees to give permanent jobs to kin of six Chinakuri mine blast victims",
+      "summary": "Eastern Coalfields Limited has agreed to offer permanent jobs to relatives of the six workers who died in the Chinakuri mine blast. The jobs, on compassionate grounds within ECL, were decided after several rounds of negotiations with the families. The families had refused to accept the bodies even after DNA profiling confirmed the identities.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-mine-blast-ecl-agrees-to-offer-permanent-jobs-to-kin-of-6-deceased-workers/article71843755.ece",
+      "publishedAt": "2026-12-22T03:39:57.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "1ownff2",
+      "feed": "serious",
+      "headline": "Farooq Abdullah says Delimitation Bill aims to rule India for 100 years",
+      "summary": "Dr. Farooq Abdullah said the Delimitation Bill has been passed to rule India for 100 years. He accused the Centre of changing the Constitution, dismantling the federal structure and playing communal politics. The available text does not carry any response from the government.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-bill-passed-to-rule-india-for-100-years-dr-farooq-abdullah/article71841872.ece",
+      "publishedAt": "2026-12-22T03:32:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "18nt81z",
+      "feed": "serious",
+      "headline": "A defining week for India's global trade ambitions",
+      "summary": "India saw major trade developments over five days, which signal a new approach to its global trade ambitions. The piece notes, however, that the real work begins now. The text provided gives no further details on the specific agreements or developments involved.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/op-ed/a-defining-week-for-indias-global-trade-ambitions/article71842217.ece",
+      "publishedAt": "2026-12-22T03:28:26.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌐"
     },
     {
       "id": "1dfpc56",
@@ -263,106 +347,10 @@
       "summary": "Tremors were felt in Sakleshpur and Mudigere. Residents who were busy with morning chores or working in agricultural fields felt the tremors for a couple of seconds.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/karnataka/tremors-earthquake-in-sakleshpur-mudigere-karnataka-december-22/article71843702.ece",
-      "publishedAt": "2026-12-22T03:08:00.000Z",
+      "publishedAt": "2026-12-22T03:16:09.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🌍"
-    },
-    {
-      "id": "1ao2r7h",
-      "feed": "serious",
-      "headline": "Kota student dies by suicide in hostel; police register case",
-      "summary": "A student in Kota has died by suicide in a hostel, according to a report. Police have lodged a case under relevant sections to ascertain the cause of death. If you or someone you know is struggling, please reach out to a helpline or a trusted person.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/cities/stay-happy-enjoy-my-death-kota-student-dies-by-suicide-in-hostel-12491037#publisher=newsstand",
-      "publishedAt": "2026-12-22T03:01:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "1vvna3m",
-      "feed": "serious",
-      "headline": "Fake photos and geo-tagging used to divert ₹3.9 lakh from PM funds in Madhya Pradesh",
-      "summary": "A report describes how Rs 3.9 lakh was diverted from PM funds in Madhya Pradesh using fake pictures and geo-tagging. The text provided gives no further details on how the scheme worked or who was involved.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/pmay-awas-yojana-fraud-singrauli-11-booked-rs-3-9-lakh-fund-diversion-madhya-pradesh-singrauli-3066353-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T03:01:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕵️"
-    },
-    {
-      "id": "lpolqs",
-      "feed": "serious",
-      "headline": "Arrangements made at Anjanadri Hills for Hanumamala Visarjana on December 22",
-      "summary": "Elaborate arrangements are being made on Anjanadri Hills for the Hanumamala Visarjana on December 22. Anticipating over 1.5 lakh devotees, the administration is working to ensure darshan without any inconvenience.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/elaborate-arrangements-on-anjanadri-hills-for-hanumamala-visarjana-today/article71841448.ece",
-      "publishedAt": "2026-12-22T02:57:38.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛕"
-    },
-    {
-      "id": "ismzkt",
-      "feed": "serious",
-      "headline": "Eyewitnesses recount DTC bus crash into vehicles and pedestrians in Delhi",
-      "summary": "Eyewitnesses have described the moments after a DTC bus ploughed into vehicles and pedestrians in Delhi. An advocate who saw the crash from his scooter joined locals in rescuing victims. Schoolchildren travelling in the bus were thrown against one another as it rammed into a wall near the Hamdard red light.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece",
-      "publishedAt": "2026-12-22T02:55:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
-      "id": "h6v2mp",
-      "feed": "serious",
-      "headline": "ED freezes 1,424 bank accounts linked to drug money",
-      "summary": "The Enforcement Directorate has frozen 1,424 bank accounts linked to drug money. It also secured assets worth ₹74 crore in three cross-border \"narco-hawala\" cases from Manipur and Mizoram.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/ed-freezes-1424-bank-accounts-linked-to-drug-money/article71842013.ece",
-      "publishedAt": "2026-12-22T02:55:38.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
-    },
-    {
-      "id": "uevife",
-      "feed": "serious",
-      "headline": "Unclaimed gold exposes ₹5.5 crore fake loan fraud at Canara Bank, Lucknow",
-      "summary": "Unclaimed gold has exposed a fake loan fraud of Rs 5.5 crore at a Canara Bank branch in Lucknow, according to a report. The text provided offers no further details about the case.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/lucknow/story/canara-bank-gold-loan-fraud-lucknow-alambagh-rajajipuram-hazratganj-mohanlalgang-fake-jewellery-rs-5-5-crore-3066351-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T02:55:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🪙"
-    },
-    {
-      "id": "1z0qgve",
-      "feed": "serious",
-      "headline": "Tamil Nadu has not received full 12 tmc ft Krishna water quota since 1996",
-      "summary": "Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna water since 1996. The highest realisation so far was 8.237 tmc ft. during 2020-21. It was followed by 8.058 tmc ft. in 2019-20 and 8.056 tmc ft. in 2011-12.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-has-never-received-its-full-annual-quota-of-12-tmc-ft-of-krishna-water-since-1996/article71840709.ece",
-      "publishedAt": "2026-12-22T02:46:18.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💧"
-    },
-    {
-      "id": "1n6fzt2",
-      "feed": "serious",
-      "headline": "Mehbooba Mufti says Kashmir needs reconciliation, PDP open to Geelani's granddaughter joining",
-      "summary": "PDP leader Mehbooba Mufti said Kashmir needs reconciliation and that her party is open to people like the granddaughter of Geelani joining the mainstream. She said the PDP is for multi-pronged reconciliations in Kashmir.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/kashmir-needs-reconciliation-pdp-open-for-people-like-granddaughter-of-geelani-to-join-mainstream-mehbooba-mufti/article71842126.ece",
-      "publishedAt": "2026-12-22T02:37:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗣️"
     },
     {
       "id": "1gknzwo",
@@ -389,6 +377,30 @@
       "emoji": "🚀"
     },
     {
+      "id": "f6mfpg",
+      "feed": "serious",
+      "headline": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "summary": "Thousands of people in the northwest United States are without power as a winter storm hits the region. More rain, snow and powerful winds are expected across the country this week, as millions of people travel for Christmas.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T03:36:05.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌨️"
+    },
+    {
+      "id": "1nbcktd",
+      "feed": "serious",
+      "headline": "Anthropic updates Claude 'constitution' to curb AI misuse",
+      "summary": "Anthropic has updated the Claude 'constitution', a document meant to curb misuse of AI. The revised version sets out rules for how Claude should behave when working with other AI systems. The available text gives no further details on the specific changes.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+      "publishedAt": "2026-12-22T03:24:09.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤖"
+    },
+    {
       "id": "2tltw6",
       "feed": "serious",
       "headline": "Three MERS cases in China's Urumqi need probe but no alarm, experts say",
@@ -401,52 +413,16 @@
       "emoji": "🦠"
     },
     {
-      "id": "739jod",
+      "id": "q51fvo",
       "feed": "serious",
-      "headline": "Meta launches Muse Network for AI agents to coordinate plans with friends",
-      "summary": "Meta has launched Muse Network, a service designed to let AI agents coordinate plans with friends. The announcement, as available in the given text, offers no further details on how the feature works, when it will be available, or in which regions it will be offered.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/meta-launches-muse-network-to-let-ai-agents-coordinate-plans-with-friends-3066355-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T03:00:46.000Z",
+      "headline": "UN Security Council recommends Catherine Pollard as interim chief",
+      "summary": "The UN Security Council has recommended Catherine Pollard as interim chief. The move comes as deep divisions have stalled the Council's search for a successor to outgoing Secretary-General Antonio Guterres.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+      "publishedAt": "2026-12-22T03:03:14.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🤖"
-    },
-    {
-      "id": "sfrute",
-      "feed": "serious",
-      "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at same price, with a catch",
-      "summary": "Anthropic has launched new versions of its Claude Opus and Sonnet models, numbered 5.6 in the headline. The company is keeping prices unchanged from earlier versions, but the report says there is a catch. The given text does not explain what the catch is or detail the models' features.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/anthropic-launches-claude-opus-56-and-sonnet-56-at-the-same-price-but-there-is-a-catch-3066356-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T03:00:17.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💻"
-    },
-    {
-      "id": "1k80cst",
-      "feed": "serious",
-      "headline": "Sheikh Hasina shares new timeline for her return to Bangladesh",
-      "summary": "Sheikh Hasina has shared a new timeline for her return to Bangladesh, according to a report headlined 'Any day now'. The available text does not give the specific dates, the conditions attached to her return, or any reaction from authorities in Bangladesh.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-new-dates-bangladesh-return-awami-league-violence-tarique-rahman-3066354-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T02:38:08.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇧🇩"
-    },
-    {
-      "id": "1q77vvc",
-      "feed": "serious",
-      "headline": "Trump administration to sell Red Cross headquarters for $25 million: report",
-      "summary": "The Trump administration is set to sell the Red Cross headquarters for $25 million, according to a report. The story notes that in his second term, Trump has moved aggressively to imprint his image and influence on the US capital, its landmarks, and cultural and historical institutions that he has sought to reshape.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/trump-administration-to-sell-red-cross-headquarters-for-25-million-report-12496984#publisher=newsstand",
-      "publishedAt": "2026-12-22T02:34:35.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏛️"
+      "emoji": "🇺🇳"
     },
     {
       "id": "svz6tr",
@@ -471,6 +447,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
+    },
+    {
+      "id": "hh5bu7",
+      "feed": "serious",
+      "headline": "Cashfree CEO says company is not for sale despite acquisition rumours",
+      "summary": "Cashfree CEO Akash Sinha has said the company is not for sale. He clarified that neither he nor co-founder Reeju Datta had any plans to sell the company or step down. He said acquisition rumours have left employees' families worried.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/cashfree-ceo-says-acquisition-rumours-leave-employees-families-worried-insists-company-is-not-for-sale-101797757421129.html",
+      "publishedAt": "2026-12-20T09:22:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏢"
     }
   ],
   "drop": {
@@ -1182,40 +1170,40 @@
       "confidence": 0.6
     },
     {
-      "id": "1e7d125",
+      "id": "tchxwa",
       "feed": "serious",
-      "headline": "जूता चुराई की नेग पर बवाल, वर-वधु पक्ष में जमकर मारपीट... दूल्हे को बनाया बंधक",
+      "headline": "करोड़ों की मालकिन, घर में नोटों के बंडल... अकेले जिंदगी गुजार रहीं संतोष की मौत ने खड़े किए सवाल",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/uttar-pradesh/story/hapur-wedding-clash-joota-churai-ceremony-saali-jija-news-groom-hostage-up-news-lcly-strc-2727792-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T03:15:04.000Z",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/shahjahanpur-77-year-old-woman-santosh-living-alone-cash-gold-silver-recovered-crores-rs-lclg-strc-2727809-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T03:57:02.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
     },
     {
-      "id": "2p7nl9",
-      "feed": "stupid",
-      "headline": "Farting Comet: 'फार्टिंग' धूमकेतु ने अंतरिक्ष में पलट दी अपनी घूमने की दिशा, वैज्ञानिक भी हैरान",
+      "id": "96e4w5",
+      "feed": "serious",
+      "headline": "रोजी-रोटी का सहारा था मोबाइल, गड्ढे में गिरा तो सीने तक गंदे पानी में उतर गया शख्स, VIDEO",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/science/story/farting-comet-41p-spin-reversal-hubble-discovery-dskc-2727790-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T03:15:04.000Z",
-      "absurdity": 2,
-      "india": false,
-      "confidence": 0.55
-    },
-    {
-      "id": "4wpq4n",
-      "feed": "serious",
-      "headline": "APMEU stages protest in Vijayawada, demands resolution of long-pending issues",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/apmeu-stages-protest-in-vijayawada-demands-resolution-of-long-pending-issues/article71842252.ece",
-      "publishedAt": "2026-12-22T02:58:03.000Z",
+      "url": "https://www.aajtak.in/trending/story/sangam-vihar-delhi-waterlogged-pothole-mobile-search-video-viral-tstf-dskc-2727795-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T03:57:02.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.7
+      "confidence": 0.6
+    },
+    {
+      "id": "1lj4i7s",
+      "feed": "serious",
+      "headline": "Elon Musk starts gifting free SpaceX shares to every kid in the US",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/elon-musk-starts-gifting-free-spacex-shares-to-every-kid-in-the-us-3066377-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T03:45:25.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
     }
   ]
 }
