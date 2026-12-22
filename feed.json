@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T00:27:24.484Z",
+  "generatedAt": "2026-12-22T01:26:45.428Z",
   "stupid": [
     {
       "id": "1s40jjr",
@@ -221,13 +221,25 @@
   ],
   "serious": [
     {
+      "id": "qcndvv",
+      "feed": "serious",
+      "headline": "US court orders Zoho co-founder Sridhar Vembu to post ₹15,709 crore bond in divorce case",
+      "summary": "A US court has reportedly handed Zoho co-founder Sridhar Vembu a setback in his divorce case. He has been asked to deposit a bond of ₹15,709 crore, according to the headline. No further details of the case or the court's order were provided in the text available.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/shridhar-vembu-divorce-case-us-court-upholds-15000-crore-bond-pramila-srinivasan-ntc-vhrw-dskc-2727737-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T01:15:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
       "id": "hm3eta",
       "feed": "serious",
       "headline": "Jhansi medical college suspends 69 students over ragging, imposes Rs 1.65 lakh fine",
       "summary": "Action has been taken over ragging at a medical college in Jhansi, Uttar Pradesh. According to the headline, 69 students have been suspended and a total fine of Rs 1.65 lakh has been imposed. No further details were available in the given text.",
       "source": "India Today",
       "url": "https://www.aajtak.in/education/news/story/jhansi-maharani-laxmibai-medical-college-ragging-juniors-69-suspended-fined-ntc-vhrw-dskc-2727734-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T00:15:04.000Z",
+      "publishedAt": "2026-12-22T01:15:02.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏥"
@@ -239,7 +251,7 @@
       "summary": "Prime Minister Narendra Modi will transfer the first instalment of the CM Kamal scheme today. According to the headline, women beneficiaries will receive ₹10,000 each in their bank accounts. No further details about the scheme were provided in the text available.",
       "source": "India Today",
       "url": "https://www.aajtak.in/uttar-pradesh/story/cm-kalyan-yojana-ki-pahli-kist-pm-modi-varanasi-cm-yogi-ntc-vhrw-dskc-2727729-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T00:15:04.000Z",
+      "publishedAt": "2026-12-22T01:15:02.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "💰"
@@ -251,10 +263,34 @@
       "summary": "Videos from a building fire in Gurugram show a 12-year-old boy named Samad being saved after he was caught by a pigeon net. His mother, who was panicking, fell from the 16th floor and died. The available text is limited to a video, so further details on the fire are not provided.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/haryana/story/gurugram-ild-grand-society-fire-woman-dies-videos-ntc-vhrw-dskc-2727726-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T00:15:04.000Z",
+      "publishedAt": "2026-12-22T01:15:02.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🔥"
+    },
+    {
+      "id": "bbh5hp",
+      "feed": "serious",
+      "headline": "India's solar boom: 100 GW took 15 years, next 100 may take two",
+      "summary": "A report looks at India's rapid growth in solar power capacity. It points to 100 GW being added over 15 years and asks whether another 100 GW could come in just two years. The text available does not give further figures or details on how this might happen.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/india-solar-enerygy-boom-capacity-200-gw-2027-100-gw-15-years-itspc-3065879-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T01:00:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "☀️"
+    },
+    {
+      "id": "wgmkqq",
+      "feed": "serious",
+      "headline": "Fog persists across North India as fresh western disturbance approaches",
+      "summary": "Fog continues to affect parts of North India while a fresh western disturbance approaches the region. The available text gives no further details on the areas affected, visibility levels or the expected impact of the weather system.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/india-weather-fog-persists-as-western-disturbance-brings-christmas-rain-and-snow-3066325-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T01:00:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌫️"
     },
     {
       "id": "wtf1b8",
@@ -291,30 +327,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🥛"
-    },
-    {
-      "id": "1twlzhy",
-      "feed": "serious",
-      "headline": "Hydropower project raises concern over Western Ghats forests and communities",
-      "summary": "A hydropower project being pushed as part of the drive for clean energy is raising concerns about the future of forests and communities in the Western Ghats. The region is regarded as one of India's richest biodiversity hotspots. The debate highlights the tension between expanding renewable power and protecting fragile ecosystems and the people who live in them.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T23:06:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌳"
-    },
-    {
-      "id": "1jzuclr",
-      "feed": "serious",
-      "headline": "NIA recovers ammunition in 2021 Lanjhi IED blast case in Jharkhand",
-      "summary": "The National Investigation Agency has recovered ammunition in connection with the 2021 Lanjhi IED blast case in Jharkhand. Three personnel of the Jharkhand Jaguar were killed in the blast. Three others were grievously injured, including one Assistant Sub-Inspector and Radio Operator of the CRPF.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/bihar/nia-recovers-ammunition-in-2021-lanjhi-ied-blast-case-of-jharkhand/article71842982.ece",
-      "publishedAt": "2026-12-21T22:47:30.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔍"
     },
     {
       "id": "1parhik",
@@ -365,6 +377,42 @@
       "emoji": "🚌"
     },
     {
+      "id": "1nvtapc",
+      "feed": "serious",
+      "headline": "US clears $12 billion defence deal for Saudi Arabia amid Houthi attacks",
+      "summary": "The United States has cleared a defence deal worth $12 billion for Saudi Arabia. The move comes amid ongoing attacks by Houthi forces. The available text does not specify what equipment the deal covers or give other details of the agreement.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/saudi-arabia-missile-defence-us-approves-usd-12-billion-satellite-system-sale-3066332-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T00:47:42.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛡️"
+    },
+    {
+      "id": "15243s8",
+      "feed": "serious",
+      "headline": "Study finds diabetes risk higher in women aged 18–30 than men",
+      "summary": "A study has found that the risk of diabetes is higher in women aged 18 to 30 than in men of the same age. The text available does not provide details on the study's size, methods, location or the reasons behind the finding.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/health/story/diabetes-risk-young-working-women-medibuddy-corporate-health-study-3066107-2026-12-22?utm_source=rss",
+      "publishedAt": "2026-12-22T00:30:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🩺"
+    },
+    {
+      "id": "14juwbp",
+      "feed": "serious",
+      "headline": "Sirens sound in Kuwait City as Iranian attack threatens country",
+      "summary": "Sirens sounded across Kuwait City as the military responded to missile and drone threats. Kuwait is reported to be under Iranian attack. The available text gives no further details on casualties, damage or the scale of the attack.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+      "publishedAt": "2026-12-22T00:20:07.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚨"
+    },
+    {
       "id": "9hlcmd",
       "feed": "serious",
       "headline": "Israel's Gadi Eisenkot to meet Trump at Mar-a-Lago, Iran top agenda",
@@ -411,42 +459,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "💼"
-    },
-    {
-      "id": "ppr2jy",
-      "feed": "serious",
-      "headline": "North Korea adopts new measures to strengthen its nuclear arsenal",
-      "summary": "North Korea has adopted new measures to strengthen its nuclear arsenal. Leader Kim Jong Un reaffirmed the country's stance that its nuclear status is irreversible. The provided report gives no further details on the specific measures adopted.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-      "publishedAt": "2026-12-21T23:43:42.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "☢️"
-    },
-    {
-      "id": "14uevb9",
-      "feed": "serious",
-      "headline": "Who is Saddam Haftar, new military commander of eastern Libya?",
-      "summary": "Saddam Haftar is the new military commander in eastern Libya. He is the son of the powerful commander of the country's eastern military forces. He is reported to be eyeing the presidency, at a time when efforts are under way to reunify the divided country.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
-      "publishedAt": "2026-12-21T23:42:12.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇱🇾"
-    },
-    {
-      "id": "1w07uay",
-      "feed": "serious",
-      "headline": "Iraq condemns drone strike on vehicle amid suspicion of assassination",
-      "summary": "Iraq has condemned a drone strike on a vehicle in the south of the country, amid suspicion that it was an assassination. Kataib Hezbollah has blamed the \"Zionist-American enemy\" for the attack. The report does not give further details on who was targeted or who carried out the strike.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
-      "publishedAt": "2026-12-21T23:38:01.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚁"
     }
   ],
   "drop": {
@@ -737,6 +749,30 @@
     ]
   },
   "held": [
+    {
+      "id": "70qrdu",
+      "feed": "serious",
+      "headline": "Endangered butterfly returns to Ontario park after 34 years, reaching 208 adults",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/scientists-reintroduced-an-endangered-butterfly-missing-from-an-ontario-park-since-1990-four-years-later-its-population-reached-208-adults-at-one-site-matching-canadas-largest-surviving-populations/articleshow/136921005.cms",
+      "publishedAt": "2026-12-22T01:00:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "189jr3",
+      "feed": "stupid",
+      "headline": "Tool-using monkeys caught abducting babies of another species on island",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/scientists-studying-monkeys-using-tools-on-a-panamanian-island-accidentally-discovered-they-were-abducting-baby-monkeys-of-another-species-researchers-are-trying-to-understand-the-unusual-behaviour/articleshow/136918397.cms",
+      "publishedAt": "2026-12-22T00:20:00.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.6
+    },
     {
       "id": "1puicoa",
       "feed": "serious",
@@ -1050,18 +1086,6 @@
       "confidence": 0.55
     },
     {
-      "id": "1rb1hll",
-      "feed": "serious",
-      "headline": "Ancient Bible passages predicting the return of Jesus discovered after nearly 2,000 years",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/ancient-bible-passages-predicting-the-return-of-jesus-discovered-after-nearly-2000-years-egyptian-papyrus-fragment-is-among-the-earliest-known-manuscripts-of-the-book-of-revelation/articleshow/136890398.cms",
-      "publishedAt": "2026-12-20T18:25:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "1e0k7o8",
       "feed": "stupid",
       "headline": "Singapore Airlines flight attendant leaves flying after 4 years, now earns more as tattoo artist",
@@ -1140,22 +1164,10 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/jensen-huang-apologises-nvidia-staff-alice-huang-affair-ntc-vhrw-dskc-2727728-2026-12-22?utm_source=rss",
-      "publishedAt": "2026-12-22T00:15:04.000Z",
+      "publishedAt": "2026-12-22T01:15:02.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.5
-    },
-    {
-      "id": "18d1slz",
-      "feed": "stupid",
-      "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T22:46:57.000Z",
-      "absurdity": 3,
-      "india": false,
-      "confidence": 0.6
     }
   ]
 }
