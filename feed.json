@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T20:02:56.273Z",
+  "generatedAt": "2026-12-22T20:05:29.861Z",
   "stupid": [
     {
       "id": "a2514a",
@@ -281,6 +281,18 @@
       "emoji": "🌳"
     },
     {
+      "id": "yqtznp",
+      "feed": "serious",
+      "headline": "Four workers die of carbon monoxide poisoning at West Bengal steel plant",
+      "summary": "Four workers died of carbon monoxide poisoning at a steel plant in West Bengal. The incident comes only days after an explosion at the Chinakuri underground coal mine in the same district, which has led to the deaths of at least 42 people.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/4-workers-die-of-carbon-monoxide-poisoning-at-steel-plant-in-west-bengal-12501344#publisher=newsstand",
+      "publishedAt": "2026-12-22T19:29:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚠️"
+    },
+    {
       "id": "1c016xd",
       "feed": "serious",
       "headline": "VIF and Muslim World League unveil Delhi Declaration on religious harmony",
@@ -303,6 +315,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "⚡"
+    },
+    {
+      "id": "1bp8yb",
+      "feed": "serious",
+      "headline": "Delhi bus rams motorcycle from behind, leaving a family shattered",
+      "summary": "A family was travelling on a motorcycle from Nand Nagri to Sangam Vihar to attend the birthday party of Joginder's nephew on Monday. They were waiting at a traffic signal when a DTC bus rammed into the vehicle from behind. The crash has left the family shattered.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/will-be-both-mother-father-to-the-girls-delhi-crash-leaves-family-shattered-12501327#publisher=newsstand",
+      "publishedAt": "2026-12-22T19:12:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
     },
     {
       "id": "39ibcf",
@@ -329,40 +353,16 @@
       "emoji": "⚖️"
     },
     {
-      "id": "kdyg2q",
+      "id": "e17yo3",
       "feed": "serious",
-      "headline": "Electrical cable explodes inside BCCL mine in Dhanbad, over 15 workers injured",
-      "summary": "An electrical cable exploded inside a BCCL mine in Dhanbad, leaving more than 15 workers injured. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/jharkhand/story/munidih-colliery-cable-explosion-injures-workers-dhanbad-jharkhand-3067072-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T19:07:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
-    },
-    {
-      "id": "92td62",
-      "feed": "serious",
-      "headline": "Fifth Sikh Takht added to Delhi's gurdwara rules after 27 years",
-      "summary": "The Delhi Assembly passed a Bill in January 2022 to include Takht Sri Damdama Sahib in the capital's gurdwara management framework. The move came weeks before elections in Punjab. The headline describes it as the fifth Sikh Takht to find a place in Delhi's gurdwara rules, 27 years on.",
+      "headline": "Woman found dead in Delhi; police begin investigation",
+      "summary": "A woman identified as Rekha was found dead in Delhi, police said. A PCR call about the matter was received at Gazipur police station on Tuesday. Police have begun a probe into the death.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/27-years-on-5th-sikh-takht-finally-gets-a-place-in-delhis-gurdwara-rules-12501313#publisher=newsstand",
-      "publishedAt": "2026-12-22T19:04:36.000Z",
+      "url": "https://www.ndtv.com/delhi-news/woman-found-dead-in-east-delhi-probe-on-cops-12501321#publisher=newsstand",
+      "publishedAt": "2026-12-22T19:08:07.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1nh5jb1",
-      "feed": "serious",
-      "headline": "Allahabad High Court: NSA cannot be invoked over traffic jam from peaceful protest",
-      "summary": "The Allahabad High Court said the National Security Act cannot be invoked if a peaceful protest causes a traffic jam. The court said peacefully taking out a procession is an exercise of the fundamental right to collectively demonstrate, and a temporary inconvenience to the public does not by itself justify invoking the NSA.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/allahabad-high-court-says-cant-invoke-national-security-act-if-peaceful-protest-causes-traffic-jam-12501310#publisher=newsstand",
-      "publishedAt": "2026-12-22T19:01:44.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
+      "emoji": "🚓"
     },
     {
       "id": "1n9e4ky",
@@ -425,6 +425,18 @@
       "emoji": "📈"
     },
     {
+      "id": "19twdc7",
+      "feed": "serious",
+      "headline": "Cyberattack in France steals personal data of thousands of journalists",
+      "summary": "Thousands of journalists' personal data was stolen in a cyberattack in France. The Commission de la Carte d'Identité des Journalistes Professionnels (CCIJP) said the accessed information included names, photos, dates and places of birth, nationalities, home addresses, emails and telephone numbers. It informed journalists in its database through an email.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/thousands-of-journalists-personal-data-stolen-in-cyberattack-in-france-12501378#publisher=newsstand",
+      "publishedAt": "2026-12-22T20:00:49.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🔓"
+    },
+    {
       "id": "17zq1p5",
       "feed": "serious",
       "headline": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
@@ -471,18 +483,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "⛰️"
-    },
-    {
-      "id": "dgc0z9",
-      "feed": "serious",
-      "headline": "US FCC appeals court ruling in Disney licence renewal dispute",
-      "summary": "The US Federal Communications Commission has appealed a court ruling in a dispute over the renewal of a Disney licence. The appeal is described as the latest jab in a broader battle over press freedom in the United States. No further details about the ruling or the licence were provided.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
-      "publishedAt": "2026-12-22T19:25:15.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "📺"
     }
   ],
   "drop": {
@@ -1225,6 +1225,18 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
+    },
+    {
+      "id": "1pgshw3",
+      "feed": "serious",
+      "headline": "UP Polls: Cricketer Mohammed Shami To Share Stage With PM In Hapur Today",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/up-polls-cricketer-mohammed-shami-to-share-stage-with-pm-modi-in-hapur-today-12501373#publisher=newsstand",
+      "publishedAt": "2026-12-22T19:51:40.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     }
   ]
 }
