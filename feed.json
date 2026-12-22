@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T22:27:23.840Z",
+  "generatedAt": "2026-12-22T23:25:37.012Z",
   "stupid": [
     {
       "id": "a2514a",
@@ -245,13 +245,25 @@
   ],
   "serious": [
     {
+      "id": "16pfi0k",
+      "feed": "serious",
+      "headline": "Green card applicants face possible 10-year ban under new US immigration rules",
+      "summary": "A Hindi report says new US immigration rules have raised worries for green card applicants, who may face a 10-year ban. No further details were provided in the available text, so the specific provisions, who is covered and when the rules take effect are not known.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/trump-administration-new-green-card-rules-10-year-ban-advance-parole-immigrants-ntc-vhrw-dskc-2728483-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T23:15:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛂"
+    },
+    {
       "id": "1cyvw24",
       "feed": "serious",
       "headline": "Corruption case registered against a SEBI general manager",
       "summary": "A corruption case has been registered against a general manager at SEBI. According to the report, the allegation is that crores of rupees were involved in a deal to manage an investigation. No further details were available in the text provided.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/cbi-sebi-general-manager-bribery-extortion-c2c-advanced-systems-case-ntc-vhrw-rptc-2728482-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T22:15:03.000Z",
+      "publishedAt": "2026-12-22T23:15:06.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
@@ -263,7 +275,7 @@
       "summary": "Uttar Pradesh's CM Kamal Yojana has set a record by crossing its target of 3 crore. According to the report, the scheme received 28.22 lakh applications in a single day. No other details about the scheme or its benefits were given in the available text.",
       "source": "India Today",
       "url": "https://www.aajtak.in/uttar-pradesh/story/cm-kamal-yojana-registration-crosses-3-crore-pm-modi-first-installment-one-crore-women-ntc-vhrw-rptc-2728479-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T22:15:03.000Z",
+      "publishedAt": "2026-12-22T23:15:06.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "📈"
@@ -293,66 +305,6 @@
       "emoji": "⚖️"
     },
     {
-      "id": "1t4qxuq",
-      "feed": "serious",
-      "headline": "Andhra Pradesh puts total voter count at 3.78 crore after SIR",
-      "summary": "Andhra Pradesh has put its total number of voters at 3.78 crore after the Special Intensive Revision (SIR) of electoral rolls. Voters can check their details online at ceoandhra.nic.in or voters.eci.gov.in. Eligible citizens who are not yet registered may still apply during continuous updation of the rolls.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-puts-total-voter-count-at-378-crore-after-sir/article71845393.ece",
-      "publishedAt": "2026-12-22T21:06:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1xje2ly",
-      "feed": "serious",
-      "headline": "Indian Navy to get two indigenous Shakti warfare systems",
-      "summary": "The Indian Navy is set to receive two indigenous Shakti warfare systems. The available text gives no further details about the systems, their capabilities, the timeline for delivery or the agencies involved in developing them.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/indian-navy-shakti-electronic-warfare-systems-bel-440-crore-defence-deal-3067088-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T20:52:30.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚓"
-    },
-    {
-      "id": "olirb9",
-      "feed": "serious",
-      "headline": "Arindam Bagchi appointed India's next High Commissioner to Sri Lanka",
-      "summary": "Arindam Bagchi has been appointed India's next High Commissioner to Sri Lanka. A 1995-batch Indian Foreign Service officer, he is currently serving as India's Ambassador and Permanent Representative to the United Nations.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/diplomat-arindam-bagchi-appointed-indias-next-high-commissioner-to-sri-lanka-12501439#publisher=newsstand",
-      "publishedAt": "2026-12-22T20:42:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🇱🇰"
-    },
-    {
-      "id": "zjrr40",
-      "feed": "serious",
-      "headline": "Omar Abdullah says a militant's son is not a militant",
-      "summary": "Jammu and Kashmir Chief Minister Omar Abdullah said a militant's son is not a militant, commenting on relatives of separatists joining mainstream politics. His statement came a day after PDP leader Mehbooba Mufti appealed to the kin of separatist leaders such as Geelani, Shabir Shah and Bilal Lone to join her party.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/a-militants-son-is-not-a-militant-omar-abdullah-on-separatists-kin-joining-mainstream/article71845933.ece",
-      "publishedAt": "2026-12-22T20:36:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "43lv4q",
-      "feed": "serious",
-      "headline": "Expired spices worth Rs 36 lakh seized in Kalyan, trader arrested",
-      "summary": "Expired spices worth Rs 36 lakh have been seized in Kalyan, Maharashtra, and a trader has been arrested in connection with the case. The available text does not provide further details on how the stock was found, which authorities acted, or what charges the trader faces.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/maharashtra/story/kalyan-expired-spices-seizure-trader-held-fake-expiry-labels-3067085-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T20:33:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌶️"
-    },
-    {
       "id": "r22rht",
       "feed": "serious",
       "headline": "Mumbai's new iconic building policy sets ₹5,000-crore turnover threshold for developers",
@@ -377,16 +329,16 @@
       "emoji": "🚌"
     },
     {
-      "id": "4z7yb4",
+      "id": "1hetnhx",
       "feed": "serious",
-      "headline": "Yes Bank AT1 coupon due tomorrow; bank cites Supreme Court review plea",
-      "summary": "Yes Bank's 9.50% AT1 bonds have a coupon payment date of December 23. The lender has referred the debenture trustee to its pending review petition in the Supreme Court.",
+      "headline": "Harsh Goenka offers five-point plan to revive Goa tourism",
+      "summary": "Industrialist Harsh Goenka has put forward a five-point rescue plan for Goa tourism. Comparing Goa with destinations such as Bali, Thailand and Sri Lanka, he says the sector must be built on trust, value and hospitality.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/yes-bank-at1-coupon-due-tomorrow-but-bank-points-trustee-to-its-supreme-court-review-plea-12499406",
-      "publishedAt": "2026-12-22T13:21:03.000Z",
+      "url": "https://www.ndtvprofit.com/trending/harsh-goenkas-five-point-rescue-plan-for-goa-tourism-from-ending-taxi-monopoly-to-curbing-overcharging-12499976",
+      "publishedAt": "2026-12-22T13:48:16.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💰"
+      "emoji": "🏖️"
     },
     {
       "id": "rbf9wl",
@@ -413,28 +365,100 @@
       "emoji": "🔬"
     },
     {
-      "id": "r7xs7",
-      "feed": "serious",
-      "headline": "Israel's new PM Eisenkot meets Trump for first time; Iran on agenda",
-      "summary": "Israel's new prime minister, Eisenkot, has flown to Florida to meet Donald Trump for the first time. The trip is expected to set the tone of his relationship with Trump, with Iran high on the agenda.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T22:17:03.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🤝"
-    },
-    {
       "id": "goxoub",
       "feed": "serious",
       "headline": "SpaceX catches both Starship rocket and Super Heavy booster in air",
       "summary": "Elon Musk's SpaceX has reportedly caught both the Starship rocket and its Super Heavy booster in the air. The report describes the vehicle as being about as tall as a 41-storey building.",
       "source": "India Today",
       "url": "https://www.aajtak.in/science/story/spacex-starship-flight-16-historic-double-catch-both-rocket-stages-recovered-elon-musk-ntc-vhrw-dskc-2728481-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T22:15:03.000Z",
+      "publishedAt": "2026-12-22T23:15:06.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🚀"
+    },
+    {
+      "id": "10kprqy",
+      "feed": "serious",
+      "headline": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+      "summary": "Gadi Eisenkot, described as Israel's Prime Minister, has arrived at US President Donald Trump's Mar-a-Lago estate for a meeting. The report describes it as their first meeting. No further details about the agenda or expected outcomes were given in the available text.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+      "publishedAt": "2026-12-22T22:55:17.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤝"
+    },
+    {
+      "id": "awjamr",
+      "feed": "serious",
+      "headline": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+      "summary": "The US has approved a proposed $12 billion sale of a ballistic warning system to Saudi Arabia. The State Department said the sale would advance US foreign policy and national security goals. No other details about the system or the timeline were provided in the available text.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+      "publishedAt": "2026-12-22T22:36:31.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛡️"
+    },
+    {
+      "id": "w0b2s7",
+      "feed": "serious",
+      "headline": "Hegseth and top US military officials to face Senate hearings over Iran war",
+      "summary": "Pete Hegseth and other top US military officials are set to face Senate hearings over the Iran war. The available text gives no further details, so the dates, the specific questions lawmakers plan to raise and the other officials involved are not known.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/iran-war-oversight-hearings-jack-reed-summons-pete-hegseth-3067091-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T22:34:16.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "8jvnbx",
+      "feed": "serious",
+      "headline": "Nvidia CEO Jensen Huang repeats call on US chip exports",
+      "summary": "Nvidia CEO Jensen Huang has reiterated his call on US chip exports. The report says the co-founder, after long denying the possibility, admitted during congressional hearings in early December that the California-based company's processors had been diverted for use by Chinese entities. Further details of his latest remarks were not provided.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/nvidia-ceo-jensen-huang-reiterates-call-for-us-chip-exports-12501535#publisher=newsstand",
+      "publishedAt": "2026-12-22T22:32:24.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💻"
+    },
+    {
+      "id": "x4py4l",
+      "feed": "serious",
+      "headline": "North Korea warns Japan could become a target over military buildup",
+      "summary": "North Korea has accused Tokyo of escalating military tensions in the region and warned that Japan could become a target over its \"reckless\" military buildup. The country's state news agency reported the warning on Wednesday. No further details were given in the available text.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/north-korea-threatens-to-target-japan-over-military-buildup-12501524#publisher=newsstand",
+      "publishedAt": "2026-12-22T22:20:35.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚠️"
+    },
+    {
+      "id": "1vum26d",
+      "feed": "serious",
+      "headline": "Construction crane falls onto apartment building in Istanbul's Silivri",
+      "summary": "A construction crane toppled onto a six-storey apartment building in Istanbul's Silivri district. The available text does not say whether anyone was injured, what caused the crane to fall, or how much damage was done to the building.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+      "publishedAt": "2026-12-22T22:17:06.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏗️"
+    },
+    {
+      "id": "ca99vk",
+      "feed": "serious",
+      "headline": "Mexican president condemns death of another Mexican in US ICE custody",
+      "summary": "Mexico's President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales, another Mexican who died in US Immigration and Customs Enforcement custody. She called it outrageous. The available text gives no further details on the circumstances of his death or any response from US authorities.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+      "publishedAt": "2026-12-22T22:13:39.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚖️"
     },
     {
       "id": "ecd3pp",
@@ -459,30 +483,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🩺"
-    },
-    {
-      "id": "aws8wv",
-      "feed": "serious",
-      "headline": "Russia and Ukraine intensify bridge strikes before first Christmas ceasefire",
-      "summary": "Russia and Ukraine have stepped up attacks on bridges ahead of the first Christmas ceasefire. Ukraine also says it has successfully launched a new ballistic missile produced domestically.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T21:32:03.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌉"
-    },
-    {
-      "id": "12ysaaz",
-      "feed": "serious",
-      "headline": "Father who lost wife and son in Gaza war rebuilds life in Spain",
-      "summary": "Mohamed al-Kurdi, a father who lost his wife and son in Israel's war, is now in Spain with his daughter. The report describes his effort to build a new life there after the loss. The text provided gives no further details about how he reached Spain or his circumstances.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-      "publishedAt": "2026-12-22T21:31:52.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕊️"
     }
   ],
   "drop": {
@@ -735,6 +735,18 @@
   },
   "held": [
     {
+      "id": "xcjm9e",
+      "feed": "serious",
+      "headline": "Polish study sheds light on old myths linking storks to birth and owls to death",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/old-tales-say-storks-bring-babies-and-barn-owls-bring-death-a-study-in-poland-found-a-grain-of-truth-in-both-beliefs-but-the-landscape-may-explain-why/articleshow/136950010.cms",
+      "publishedAt": "2026-12-22T22:15:00.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
       "id": "1120ktw",
       "feed": "serious",
       "headline": "Footage of five bat species reveals a shared technique for catching insects mid-air",
@@ -757,18 +769,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.55
-    },
-    {
-      "id": "p4i1il",
-      "feed": "serious",
-      "headline": "Stock To Watch Today: Maruti Suzuki, Wipro, L&T, Cupid, Paytm, Dr Reddy's & More",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/stock-to-watch-today-maruti-suzuki-wipro-l-t-cupid-paytm-shalimar-paints-jubilant-foodworks-more-12501116",
-      "publishedAt": "2026-12-22T18:30:01.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "17cihic",
@@ -999,18 +999,6 @@
       "confidence": 0.6
     },
     {
-      "id": "kq63pn",
-      "feed": "serious",
-      "headline": "Scientists uncover honey and royal jelly inside 2,500-year-old Greek jars",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/scientists-solve-a-70-year-mystery-inside-2500-year-old-bronze-jars-found-at-an-ancient-greek-shrine-in-italy-chemical-tests-reveal-traces-of-honey-and-royal-jelly-offering-clues-about-ancient-religious-offerings/articleshow/136921812.cms",
-      "publishedAt": "2026-12-22T06:31:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.5
-    },
-    {
       "id": "gxg0yj",
       "feed": "stupid",
       "headline": "Baby Won't Sleep? Korean YouTuber Shares 3-Minute Trick That Worked For Him",
@@ -1107,16 +1095,16 @@
       "confidence": 0.6
     },
     {
-      "id": "719pmx",
+      "id": "yi61el",
       "feed": "serious",
-      "headline": "Gold Rate Today: Prices In Mumbai, Hyderabad, Chennai, Bengaluru And Other Cities",
+      "headline": "Gold Rate Today In Maharashtra: Check Prices In Pune, Nagpur And Other Cities",
       "summary": "",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-22-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-and-other-indian-cities-12496898",
-      "publishedAt": "2026-12-22T01:49:58.000Z",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-december-22-check-18k-22k-and-24k-gold-prices-in-mumbai-pune-nagpur-and-other-cities-12496918",
+      "publishedAt": "2026-12-22T02:01:42.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.75
+      "confidence": 0.7
     },
     {
       "id": "1clwhfu",
@@ -1239,16 +1227,16 @@
       "confidence": 0.55
     },
     {
-      "id": "171f1oa",
+      "id": "k0jnf6",
       "feed": "serious",
-      "headline": "वाराणसी: SIR फॉर्म कचरे में कैसे पहुंचे, जिनसे बने दोने-पत्तल! चुनाव आयोग ने 4 अधिकारियों को थमाया नोटिस",
+      "headline": "Mohammed Shami fuels RLD buzz, to share stage with PM Modi at Hapur rally today",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/elections/assembly-chunav/story/varanasi-sir-enumeration-form-disposable-plates-four-officials-notice-ntc-vhrw-dskc-2728478-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T22:15:03.000Z",
+      "url": "https://www.indiatoday.in/elections/assembly/story/mohammed-shami-modi-hapur-rally-rld-2027-election-speculation-3067092-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-22T23:14:40.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.6
+      "confidence": 0.75
     }
   ]
 }
