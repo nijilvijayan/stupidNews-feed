@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T19:26:42.949Z",
+  "generatedAt": "2026-12-23T19:44:17.948Z",
   "stupid": [
     {
       "id": "n8aitw",
@@ -281,6 +281,66 @@
   ],
   "serious": [
     {
+      "id": "1sbyzap",
+      "feed": "serious",
+      "headline": "Centre approves Shashi Tharoor's proposal on buying buses with MPLADS funds",
+      "summary": "The Centre has approved a proposal by Shashi Tharoor that would allow Members of Parliament to use their MP Local Area Development Scheme funds to buy buses. The report headline says the proposal has received the Centre's nod. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/shashi-tharoor-mplads-fund-bus-purchase-government-approval-ntc-vhrw-dskc-2729235-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-23T19:39:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
+    },
+    {
+      "id": "18hzkil",
+      "feed": "serious",
+      "headline": "SEBI chairman calls IIMB a place where start-ups can dream big",
+      "summary": "Addressing young entrepreneurs and start-ups at IIMB, SEBI chairman Mr. Panday described the institute as a place where start-ups can dream big and take off. He urged researchers and students to engage actively with SEBI through rigorous research, constructive criticism and informed debates, all leading to better regulations.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/iimb-a-place-where-start-ups-can-dream-big-and-take-off-sebi-chairman/article71849975.ece",
+      "publishedAt": "2026-12-23T19:24:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎓"
+    },
+    {
+      "id": "1fj7ljr",
+      "feed": "serious",
+      "headline": "Chennai has faced water scarcity and harsh summers before, say reports",
+      "summary": "Chennai is no stranger to water scarcity and harsh summers. On at least five occasions in the last 20-odd years, the situation was precarious around New Year Day. One example is 2005, when the city was placed under a system of supply on alternate days, as is being done now.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/chennai-is-no-stranger-to-water-scarcity-and-harsh-summer/article71848957.ece",
+      "publishedAt": "2026-12-23T19:22:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💧"
+    },
+    {
+      "id": "1y2vai2",
+      "feed": "serious",
+      "headline": "Tamil Nadu's transgender sports events likely to be postponed amid consultation concerns",
+      "summary": "The State and Zonal level sports tournaments for transgender persons in Tamil Nadu are set to be postponed. Concerns have been raised from across communities, including welfare board members, over a lack of consultation. The community is seeking wider consultation before the events go ahead.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadus-transgender-sports-event-to-be-postponed-community-seeks-wider-consultation/article71848922.ece",
+      "publishedAt": "2026-12-23T19:20:16.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏅"
+    },
+    {
+      "id": "jminif",
+      "feed": "serious",
+      "headline": "Delhi DTC bus crash probe focuses on speed; CCTV footage questions preliminary report",
+      "summary": "The probe into the Delhi DTC bus crash is focusing on speed, while CCTV footage has raised questions over the preliminary report. Driver Sanjay will be produced before a court on Thursday after two days in police custody. A pregnant woman and her newborn remain critical, and two other patients at HAHC Hospital are also battling for their lives.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-dtc-bus-crash-probe-focuses-on-speed-as-cctv-footage-raises-questions-over-preliminary-report/article71849689.ece",
+      "publishedAt": "2026-12-23T19:18:50.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
+    },
+    {
       "id": "10x6u0r",
       "feed": "serious",
       "headline": "Karnataka HC orders police probe after man's cheque bounce defence exposes alleged court-job scam",
@@ -389,40 +449,40 @@
       "emoji": "🍁"
     },
     {
-      "id": "8gia9q",
+      "id": "e3vuub",
       "feed": "serious",
-      "headline": "Tamil Nadu prepares action plans to add 1,008 MLD drinking water before summer",
-      "summary": "The Tamil Nadu government has prepared action plans to augment drinking water supply by 1,008 million litres per day (MLD) ahead of summer. No further details on the plans, the regions covered, or the timeline were available in the given text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-prepares-action-plans-to-augment-drinking-water-supply-by-1008-mld-ahead-of-summer/article71848782.ece",
-      "publishedAt": "2026-12-23T18:14:03.000Z",
+      "headline": "Pregnant woman in Uttar Pradesh gang-raped and beheaded; husband, father-in-law accused",
+      "summary": "A pregnant woman identified as Usha was gang-raped and beheaded in Uttar Pradesh, with her husband and father-in-law named as the accused. Her parents have demanded justice. They allege that they had approached the police earlier but no action was taken. No further details were given in the report.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/pregnant-up-woman-gang-raped-beheaded-by-husband-father-in-law-12503820",
+      "publishedAt": "2026-12-23T10:29:11.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💧"
+      "emoji": "⚖️"
     },
     {
-      "id": "8ptljy",
+      "id": "165d6ho",
       "feed": "serious",
-      "headline": "Two tigers found dead at Bihar's Valmiki Reserve; territorial fight suspected",
-      "summary": "Two tigers have been found dead at Valmiki Reserve in Bihar. A territorial fight between the animals is suspected as the cause of death. The available text does not give further details on when and where the carcasses were found or on any official investigation.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/valmiki-tiger-reserve-two-juvenile-tigers-found-dead-bihar-3067788-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T18:13:21.000Z",
+      "headline": "Hubtown shares fall 20% as company denies ED raid reports",
+      "summary": "Shares of Hubtown tanked 20% after reports of Enforcement Directorate raids and searches, which the company has denied. The stock has now fallen 28.35% year-to-date and 28.12% over the last 12 months.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/hubtown-shares-tank-20-percent-company-denies-ed-raids-and-search-reports-12503195",
+      "publishedAt": "2026-12-23T08:14:41.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🐅"
+      "emoji": "📉"
     },
     {
-      "id": "164tshj",
+      "id": "1cuieh2",
       "feed": "serious",
-      "headline": "Chhattisgarh civic polls record 85.51% turnout, panchayats log 80.87%",
-      "summary": "Civic polls in Chhattisgarh recorded a turnout of 85.51 per cent, while panchayat elections logged 80.87 per cent. The available text does not give further details, such as the number of bodies that went to the polls or the date of counting.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/chhattisgarh-civic-polls-85-51-percent-turnout-panchayat-elections-80-87-percent-ptag-3067790-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T18:07:26.000Z",
+      "headline": "77-year-old man attacked by son and daughter-in-law in Mumbai",
+      "summary": "A 77-year-old man in Mumbai was strangled and pushed to the floor by his son and daughter-in-law. According to the report, even after the attack, both accused threatened the elderly man with dire consequences. No further details were given in the available text.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/mumbai-news/77-year-old-man-strangled-pushed-to-floor-by-son-daughter-in-law-in-mumbai-12503098",
+      "publishedAt": "2026-12-23T07:54:04.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗳️"
+      "emoji": "🚨"
     },
     {
       "id": "1x29y4s",
@@ -459,66 +519,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🏠"
-    },
-    {
-      "id": "152jxcq",
-      "feed": "serious",
-      "headline": "Russian air strikes kill at least 10 in Ukraine before Christmas ceasefire",
-      "summary": "Russian air strikes have killed at least 10 people in Ukraine. The attacks came in the hours before the first of three 48-hour ceasefires was due to begin. The two sides also stepped up attacks on bridges during this period.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T18:43:15.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💥"
-    },
-    {
-      "id": "1f588js",
-      "feed": "serious",
-      "headline": "Two Anglo American managers face criminal complaint over Chile river spill",
-      "summary": "Two managers at Anglo American face a criminal complaint after a spill seeped into a river that supplies water to 500,000 people in Santiago, Chile. The question raised is whether company bosses hid the cause of the toxic spill.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
-      "publishedAt": "2026-12-23T18:27:32.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌊"
-    },
-    {
-      "id": "1y0fnrl",
-      "feed": "serious",
-      "headline": "Nine killed in suspected mass shooting near Johannesburg, South Africa",
-      "summary": "Nine people have been killed in a suspected mass shooting near Johannesburg in South Africa. Police found the bodies on Wednesday morning after community members alerted them to a body lying in the open veld. Officers then deployed K9 units to the area.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/nine-killed-in-suspected-mass-shooting-near-south-africas-johannesburg-12506021#publisher=newsstand",
-      "publishedAt": "2026-12-23T18:15:11.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚨"
-    },
-    {
-      "id": "f4sngc",
-      "feed": "serious",
-      "headline": "National Farmers' Day 2026: How government is using AI and technology in agriculture",
-      "summary": "On National Farmers' Day 2026, a report looks at how the Government of India is using artificial intelligence, drones, satellite technology and digital platforms to modernise agriculture. It examines whether such tools can transform Indian farming. The text provided does not detail specific schemes, figures or outcomes.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/national-farmers-day-2026-can-ai-and-technology-transform-indian-agriculture-12501852#publisher=newsstand",
-      "publishedAt": "2026-12-23T02:56:38.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌾"
-    },
-    {
-      "id": "ott9e4",
-      "feed": "serious",
-      "headline": "North Carolina sanctuary euthanises Saber, a 16-year-old white tiger bred for magic shows",
-      "summary": "Saber, a white tiger bred for a Las Vegas magician, was euthanised at Carolina Tiger Rescue in 2026 after a prolonged decline in health. He was rescued in 2016 and had earlier had his teeth filed and claws removed. Staff remembered him as sociable. They noted white tigers are not a subspecies and inbreeding can cause health problems.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/a-white-tiger-named-saber-was-rescued-in-2016-when-a-colorado-animal-facility-closed-after-its-owner-fell-ill-he-spent-his-last-10-years-at-a-north-carolina-sanctuary-and-has-died-at-16/articleshow/136941806.cms",
-      "publishedAt": "2026-12-23T09:49:20.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🐅"
     }
   ],
   "drop": {
@@ -807,18 +807,6 @@
   },
   "held": [
     {
-      "id": "9tbjjt",
-      "feed": "stupid",
-      "headline": "'Cow Dung On Number Plates': Nitin On How Motorists Dodge Tolls,And How AI Will Catch Them",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/technology/cow-dung-on-number-plates-gadkari-on-how-motorists-dodge-tolls-and-how-ai-will-catch-them-12505879",
-      "publishedAt": "2026-12-23T17:38:38.000Z",
-      "absurdity": 3,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
       "id": "yv8g1s",
       "feed": "serious",
       "headline": "Yale fossil held for 120 years linked to mysterious 66-million-year-old Mongolian bird",
@@ -831,18 +819,6 @@
       "confidence": 0.7
     },
     {
-      "id": "ivuxy2",
-      "feed": "serious",
-      "headline": "\"His Courage Knows No Altitude\": PM Modi Meets flydubai Hero Smit Machchhar",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/pm-modi-meets-captain-smit-machchhar-the-flydubai-pilot-who-saved-174-lives-during-mid-air-cockpit-attack-12505283",
-      "publishedAt": "2026-12-23T16:24:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.75
-    },
-    {
       "id": "15082so",
       "feed": "serious",
       "headline": "'No one is indispensable': Anthropic CEO Dario Amodei on powerful tech bosses",
@@ -853,18 +829,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "rmjloc",
-      "feed": "serious",
-      "headline": "BJP Workers Sprinkle Gangajal On Road After Rahul Gandhi's Visit To Bengal",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/bjp-workers-sprinkle-gangajal-on-road-after-rahul-gandhis-visit-to-bengal-12504416",
-      "publishedAt": "2026-12-23T13:16:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "9xb9g5",
@@ -1021,6 +985,18 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.55
+    },
+    {
+      "id": "8l5qrq",
+      "feed": "serious",
+      "headline": "Gold Rates Today: Coin Vs Gold Bar Vs Jewellery Prices Across Major Indian Cities",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rates-today-coin-vs-gold-bar-vs-jewellery-prices-in-bengaluru-chennai-mumbai-pune-delhi-hyderabad-and-kochi-12502029",
+      "publishedAt": "2026-12-23T03:41:31.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     },
     {
       "id": "nfc3ot",
@@ -1284,6 +1260,18 @@
       "publishedAt": "2026-12-21T13:48:21.000Z",
       "absurdity": 2,
       "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "1msmbtk",
+      "feed": "stupid",
+      "headline": "Look: Central Florida Zoo introduces Micco, second orphaned Florida panther",
+      "summary": "",
+      "source": "UPI",
+      "url": "https://www.upi.com/Odd_News/2026/12/23/florida-panther-zoo/1161798052654/",
+      "publishedAt": "2026-12-23T19:24:41.000Z",
+      "absurdity": 1,
+      "india": false,
       "confidence": 0.6
     },
     {
