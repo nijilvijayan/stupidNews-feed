@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T00:37:42.358Z",
+  "generatedAt": "2026-12-23T01:27:07.588Z",
   "stupid": [
     {
       "id": "a2514a",
@@ -245,28 +245,16 @@
   ],
   "serious": [
     {
-      "id": "lm0yd1",
+      "id": "1iv9fqr",
       "feed": "serious",
-      "headline": "Four die of suffocation at Durgapur plant; 15 hurt in Dhanbad mine cable snap",
-      "summary": "A series of industrial accidents has continued after the one in Asansol. Four people died of suffocation at a plant in Durgapur, while 15 were injured when a cable snapped in a mine in Dhanbad. No further details on the causes, victims or any investigation were provided in the available text.",
+      "headline": "DTC bus driver under police scanner; CCTV footage adds new details",
+      "summary": "A report concerns a DTC bus driver said to be hiding something about an incident in which eight lives were lost. Police have reportedly gone through his past record, and CCTV footage has also brought new details to light. The text provided gives no further specifics, so the full findings are not yet clear.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/asansol-mine-accident-durgapur-steel-plant-four-dead-dhanbad-bccl-mine-15-injured-ntc-vhrw-dskc-2728484-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T00:30:09.000Z",
+      "url": "https://www.aajtak.in/india/delhi/story/delhi-dtc-bus-accident-driver-sanjay-previous-crash-cctv-video-brake-failure-2019-case-ntc-vhrw-dskc-2728485-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T01:15:05.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "1cyvw24",
-      "feed": "serious",
-      "headline": "Corruption case registered against a SEBI general manager",
-      "summary": "A corruption case has been registered against a general manager at SEBI. According to the report, the allegation is that crores of rupees were involved in a deal to manage an investigation. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/cbi-sebi-general-manager-bribery-extortion-c2c-advanced-systems-case-ntc-vhrw-rptc-2728482-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T00:30:09.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
+      "emoji": "🚌"
     },
     {
       "id": "1a25vox",
@@ -275,10 +263,34 @@
       "summary": "Uttar Pradesh's CM Kamal Yojana has set a record by crossing its target of 3 crore. According to the report, the scheme received 28.22 lakh applications in a single day. No other details about the scheme or its benefits were given in the available text.",
       "source": "India Today",
       "url": "https://www.aajtak.in/uttar-pradesh/story/cm-kamal-yojana-registration-crosses-3-crore-pm-modi-first-installment-one-crore-women-ntc-vhrw-rptc-2728479-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T00:30:09.000Z",
+      "publishedAt": "2026-12-23T01:15:05.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "📈"
+    },
+    {
+      "id": "17g7nih",
+      "feed": "serious",
+      "headline": "Distillers say India's ethanol-blending goals at risk, seek maize and rice supply",
+      "summary": "Distillers have warned that India's ethanol-blending ambitions are at risk. They have sent out an SOS over the supply of maize and rice, the grains used as feedstock. The available text gives no figures or further details on the shortfall or on any government response.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/india-ethanol-blending-programme-2026-27-kharif-maize-harvest-el-nino-sugar-import-fci-rice-itspc-3066488-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T01:00:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌽"
+    },
+    {
+      "id": "m4akba",
+      "feed": "serious",
+      "headline": "Dense fog covers Uttar Pradesh and Bihar as western disturbance builds",
+      "summary": "Dense fog has blanketed Uttar Pradesh and Bihar as a western disturbance builds up. The available text offers no further details on visibility levels, travel disruption or how long the conditions are expected to last.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/north-india-dense-fog-western-disturbance-christmas-weather-3066719-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T01:00:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌫️"
     },
     {
       "id": "1qbqv43",
@@ -329,42 +341,6 @@
       "emoji": "🏛️"
     },
     {
-      "id": "r22rht",
-      "feed": "serious",
-      "headline": "Mumbai's new iconic building policy sets ₹5,000-crore turnover threshold for developers",
-      "summary": "Mumbai's new iconic building policy sets eligibility conditions for developers. They must have an annual turnover of Rs 5,000 crore or a construction track record of 1 million sq m. The policy also lays down strict norms on plot eligibility.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/mumbais-new-iconic-building-policy-only-developers-with-rs-5-000-crore-turnover-need-apply-12500761",
-      "publishedAt": "2026-12-22T16:46:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏙️"
-    },
-    {
-      "id": "1n9e4ky",
-      "feed": "serious",
-      "headline": "Delhi DTC bus driver says he pressed accelerator instead of brake",
-      "summary": "CCTV footage from inside a DTC bus reportedly shows how the driver ran over dozens of people. According to Delhi police sources, the driver, identified as Sanjay, claimed he mistakenly pressed the accelerator instead of the brake of the electric bus. The report's headline says he then blamed the brakes.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/cctv-shows-moment-dtc-bus-ran-over-dozens-in-delhi-passengers-fleeing-12499342",
-      "publishedAt": "2026-12-22T16:02:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
-      "id": "1hetnhx",
-      "feed": "serious",
-      "headline": "Harsh Goenka offers five-point plan to revive Goa tourism",
-      "summary": "Industrialist Harsh Goenka has put forward a five-point rescue plan for Goa tourism. Comparing Goa with destinations such as Bali, Thailand and Sri Lanka, he says the sector must be built on trust, value and hospitality.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/trending/harsh-goenkas-five-point-rescue-plan-for-goa-tourism-from-ending-taxi-monopoly-to-curbing-overcharging-12499976",
-      "publishedAt": "2026-12-22T13:48:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏖️"
-    },
-    {
       "id": "rbf9wl",
       "feed": "serious",
       "headline": "Himalayan krait recorded in Assam at 154 metres, with first documented prey",
@@ -375,6 +351,42 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🐍"
+    },
+    {
+      "id": "goxoub",
+      "feed": "serious",
+      "headline": "SpaceX catches both Starship rocket and Super Heavy booster in air",
+      "summary": "Elon Musk's SpaceX has reportedly caught both the Starship rocket and its Super Heavy booster in the air. The report describes the vehicle as being about as tall as a 41-storey building.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/science/story/spacex-starship-flight-16-historic-double-catch-both-rocket-stages-recovered-elon-musk-ntc-vhrw-dskc-2728481-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T01:15:05.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚀"
+    },
+    {
+      "id": "17zq1p5",
+      "feed": "serious",
+      "headline": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+      "summary": "Democrats in the US have vowed to block the sale of the American Red Cross headquarters to the Trump library foundation. The price is reportedly a quarter of the property's value. A US government agency says \"all applicable laws\" were followed in the sale.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T01:08:35.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "1wlq97y",
+      "feed": "serious",
+      "headline": "L&T to take full control of boiler, turbine JVs with Mitsubishi",
+      "summary": "Larsen & Toubro plans to take full control of its boiler and turbine joint ventures with Mitsubishi in a deal worth Rs 661 crore. As part of this, the company will buy a 49% stake in L&T-MHI Power Boilers Private Limited for Rs 562 crore.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/l-t-takes-full-control-of-its-boiler-turbine-jvs-with-mitsubishi-in-rs-661-crore-deal-12499472",
+      "publishedAt": "2026-12-22T13:06:27.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏭"
     },
     {
       "id": "1js6ep9",
@@ -401,16 +413,16 @@
       "emoji": "🌍"
     },
     {
-      "id": "goxoub",
+      "id": "agjyih",
       "feed": "serious",
-      "headline": "SpaceX catches both Starship rocket and Super Heavy booster in air",
-      "summary": "Elon Musk's SpaceX has reportedly caught both the Starship rocket and its Super Heavy booster in the air. The report describes the vehicle as being about as tall as a 41-storey building.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/science/story/spacex-starship-flight-16-historic-double-catch-both-rocket-stages-recovered-elon-musk-ntc-vhrw-dskc-2728481-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T00:30:09.000Z",
+      "headline": "Russia strikes Kyiv and Zaporizhzhia ahead of Christmas ceasefire",
+      "summary": "Russia has attacked Ukraine's capital Kyiv and the city of Zaporizhzhia ahead of a Christmas ceasefire. Officials say one person was killed in a ballistic missile attack on Kyiv, while six others were killed in strikes on Zaporizhzhia.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "publishedAt": "2026-12-23T00:18:25.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🚀"
+      "emoji": "🇺🇦"
     },
     {
       "id": "agxk4k",
@@ -423,18 +435,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "⚠️"
-    },
-    {
-      "id": "17zq1p5",
-      "feed": "serious",
-      "headline": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
-      "summary": "Democrats in the US have vowed to block the sale of the American Red Cross headquarters to the Trump library foundation. The price is reportedly a quarter of the property's value. A US government agency says \"all applicable laws\" were followed in the sale.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T23:41:27.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏛️"
     },
     {
       "id": "1slf6c9",
@@ -471,18 +471,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🤝"
-    },
-    {
-      "id": "x4py4l",
-      "feed": "serious",
-      "headline": "North Korea warns Japan could become a target over military buildup",
-      "summary": "North Korea has accused Tokyo of escalating military tensions in the region and warned that Japan could become a target over its \"reckless\" military buildup. The country's state news agency reported the warning on Wednesday. No further details were given in the available text.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/north-korea-threatens-to-target-japan-over-military-buildup-12501524#publisher=newsstand",
-      "publishedAt": "2026-12-22T22:51:51.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⚠️"
     }
   ],
   "drop": {
@@ -867,6 +855,18 @@
       "confidence": 0.5
     },
     {
+      "id": "w10oc0",
+      "feed": "serious",
+      "headline": "Stock Market Holidays 2027: NSE, BSE Release Full List, Markets Shut On 10 Weekdays",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/stock-market-holidays-2027-nse-bse-release-full-list-markets-shut-on-10-weekdays-12498788",
+      "publishedAt": "2026-12-22T13:25:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
       "id": "67mthu",
       "feed": "stupid",
       "headline": "Vande Bharat Train Glides Through Snow-Covered Kashmir, Video Leaves Internet Spellbound",
@@ -1093,18 +1093,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "yi61el",
-      "feed": "serious",
-      "headline": "Gold Rate Today In Maharashtra: Check Prices In Pune, Nagpur And Other Cities",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-december-22-check-18k-22k-and-24k-gold-prices-in-mumbai-pune-nagpur-and-other-cities-12496918",
-      "publishedAt": "2026-12-22T02:01:42.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "1clwhfu",
