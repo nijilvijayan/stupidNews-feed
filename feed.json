@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T18:26:45.290Z",
+  "generatedAt": "2026-12-23T19:26:42.949Z",
   "stupid": [
     {
       "id": "n8aitw",
@@ -281,6 +281,78 @@
   ],
   "serious": [
     {
+      "id": "10x6u0r",
+      "feed": "serious",
+      "headline": "Karnataka HC orders police probe after man's cheque bounce defence exposes alleged court-job scam",
+      "summary": "A man who got a cheque bounce case quashed by arguing that the money he received was for an unlawful purpose now faces a police investigation. The Karnataka High Court has ordered a probe into an alleged court-job offer scam, as the same defence has exposed the transaction to scrutiny.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/mans-defence-of-unlawful-transaction-in-cheque-bounce-case-backfires-as-karnataka-hc-orders-police-probe-into-alleged-court-job-offer-scam/article71848581.ece",
+      "publishedAt": "2026-12-23T19:14:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "16x1pci",
+      "feed": "serious",
+      "headline": "Caste survey report stirs fresh churn in Karnataka Congress",
+      "summary": "Siddaramaiah has publicly urged the State government to accept the report of the commission headed by Madhusudan R. Naik and take steps to implement it. The call has stirred the pot within the Karnataka Congress, creating churn in the party yet again over the caste survey report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/caste-survey-report-creates-churn-in-karnataka-congress-yet-again/article71849682.ece",
+      "publishedAt": "2026-12-23T19:07:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📋"
+    },
+    {
+      "id": "ybrle3",
+      "feed": "serious",
+      "headline": "Stalin accuses TVK government of forfeiting Christians' reservation rights; DMK to appeal HC verdict",
+      "summary": "Tamil Nadu leader M.K. Stalin accused the TVK government of forfeiting Christians' reservation rights. The DMK will appeal against the Madras High Court verdict. He said it was deeply distressing that the court declared illegal, after many years, reports of state Backward Classes Commissions, particularly the Ambasankar and K.M. Natarajan Commissions.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-accuses-tvk-govt-of-forfeiting-christians-reservation-rights-dmk-to-appeal-against-madras-hc-verdict/article71848522.ece",
+      "publishedAt": "2026-12-23T18:59:34.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📜"
+    },
+    {
+      "id": "8fvrda",
+      "feed": "serious",
+      "headline": "Congress old guard backs Padmaja, but her return faces resistance in KPCC",
+      "summary": "Senior Congress leaders are backing Padmaja, even as her bid to re-enter the party faces strong headwinds within the KPCC. AICC general secretary (organisation) K.C. Venugopal refused to comment. A party insider said the KPCC has sought the Thrissur District Congress Committee's opinion on re-admitting her.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/congress-old-guard-backs-padmaja-even-as-her-re-entry-bid-faces-strong-headwinds-within-kpcc/article71848905.ece",
+      "publishedAt": "2026-12-23T18:44:25.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "nx4emm",
+      "feed": "serious",
+      "headline": "Telangana government and ElevenLabs sign pact for Telugu Voice AI services",
+      "summary": "The Telangana government and ElevenLabs have signed an agreement for Voice AI Telugu services. T-Hub facilitated the partnership, under which startups can work with models that perform across Indian languages. The arrangement is backed by credits and technical expertise from ElevenLabs.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-govt-elevenlabs-ink-pact-for-voice-ai-telugu-services/article71849358.ece",
+      "publishedAt": "2026-12-23T18:32:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎙️"
+    },
+    {
+      "id": "gluo0n",
+      "feed": "serious",
+      "headline": "Telangana ranks fourth in using AI tool for gram panchayat meeting records",
+      "summary": "Telangana ranks fourth in the use of an AI tool to document gram panchayat meetings. During the current financial year, 7,523 gram panchayats in the State have used SabhaSaar to generate minutes of 17,262 meetings.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-ranks-fourth-in-use-of-ai-tool-to-document-gram-panchayat-meetings/article71848490.ece",
+      "publishedAt": "2026-12-23T18:29:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
       "id": "1nd7tia",
       "feed": "serious",
       "headline": "Survey finds BJP govts face discontent in Rajasthan, Chhattisgarh; MP bucks trend",
@@ -291,6 +363,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "📊"
+    },
+    {
+      "id": "1lgm96f",
+      "feed": "serious",
+      "headline": "GST Bills will cut compliance costs and ease business, says Sitharaman",
+      "summary": "Finance Minister Nirmala Sitharaman says the GST Bills will reduce compliance costs, give certainty and further ease of doing business. The provisions remove GST officers' power to arrest, raise the prosecution threshold to ₹5 crore, and abolish tax notices where the sum involved is below ₹10,000 crore.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
+      "publishedAt": "2026-12-23T18:21:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🧾"
     },
     {
       "id": "b28gj9",
@@ -341,100 +425,40 @@
       "emoji": "🗳️"
     },
     {
-      "id": "ttki7a",
+      "id": "1x29y4s",
       "feed": "serious",
-      "headline": "Gujarat man arrested over viral video with Asiatic lion cubs in Gir",
-      "summary": "A man in Gujarat has been arrested after a video showing him with two Asiatic lion cubs in Gir spread on social media. An FIR was registered. The Asiatic lion is listed in Schedule I of the Wild Life (Protection) Act, 1972, which carries the law's highest level of protection.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/gujarat-man-arrested-over-viral-video-with-asiatic-lion-cubs-in-gir-12505996#publisher=newsstand",
-      "publishedAt": "2026-12-23T18:05:00.000Z",
+      "headline": "Palestinian citizens of Israel face attacks amid pro-Netanyahu protests",
+      "summary": "Palestinian citizens of Israel are facing racist attacks, threats and intimidation from pro-Netanyahu protesters, according to the report. The targeting has been described as an 'Arab Hunt'.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
+      "publishedAt": "2026-12-23T19:10:14.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🦁"
+      "india": false,
+      "emoji": "🇮🇱"
     },
     {
-      "id": "p0hxrl",
+      "id": "rtc2kp",
       "feed": "serious",
-      "headline": "Delhi white paper on AAP school model cites fewer classrooms, higher costs",
-      "summary": "A white paper in Delhi on the AAP's school model points to fewer classrooms, more toilets and higher costs. The AAP has hit back, accusing the BJP of recycling decade-old allegations. It argues that there is more to a school than its classrooms.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/fewer-classrooms-more-toilets-higher-costs-delhis-white-paper-on-aaps-school-model-12505977#publisher=newsstand",
-      "publishedAt": "2026-12-23T18:04:42.000Z",
+      "headline": "Elon Musk's wealth rises by $203 billion in 2026",
+      "summary": "Elon Musk, the world's richest man, has increased his wealth by $203 billion in 2026. The SpaceX CEO's net worth now stands at about $930 billion, even as global wealth inequality continues to rise.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
+      "publishedAt": "2026-12-23T18:55:34.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🏫"
+      "india": false,
+      "emoji": "💰"
     },
     {
-      "id": "1e7khal",
+      "id": "1d7m048",
       "feed": "serious",
-      "headline": "NHRC issues notices over coal mine tragedy, seeks reports within one week",
-      "summary": "The National Human Rights Commission has issued notices to the Coal Ministry, the West Bengal government, the ECL CMD and the DG Mines Safety over a coal mine tragedy. Calling it a \"serious issue\" of human rights violation, the rights body sought detailed reports from the authorities within one week.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/coal-mine-tragedy-nhrc-issues-notices-to-coal-ministry-west-bengal-government-ecl-cmd-dg-mines-safety/article71850259.ece",
-      "publishedAt": "2026-12-23T18:01:24.000Z",
+      "headline": "US new home sales fall to four-year low as mortgage rates spike",
+      "summary": "New home sales in the United States have hit a four-year low amid a spike in mortgage rates. The housing market shows regional disparities, with sales tumbling in the Northeast, West and South, while they rose in the Midwest.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
+      "publishedAt": "2026-12-23T18:53:07.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "⚠️"
-    },
-    {
-      "id": "1hfc5uj",
-      "feed": "serious",
-      "headline": "CDS study recommends Kerala Student Migration Observatory",
-      "summary": "A study by the Centre for Development Studies, titled 'International Migration for Higher Education from Kerala' and led by Prof. Vinoj Abraham, recommends a Kerala Student Migration Observatory. It also suggests district-level overseas education guidance centres, regulation of education consultancies, migration counselling in colleges and financial literacy programmes on overseas education loans.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/study-by-centre-for-development-studies-cds-recommends-creation-of-kerala-student-migration-observatory/article71849544.ece",
-      "publishedAt": "2026-12-23T17:58:45.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎓"
-    },
-    {
-      "id": "dwgocm",
-      "feed": "serious",
-      "headline": "Madras High Court strikes down reservation for certain Christian communities in TN jobs",
-      "summary": "The Madras High Court has struck down reservation for certain Christian communities in Tamil Nadu government jobs. The available text does not give further details on the court's reasoning, the communities concerned, or the next steps.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/law-news/story/tamil-nadu-christian-reservation-madras-high-court-cancels-government-job-quota-ptag-3067780-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T17:56:42.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "twuxd0",
-      "feed": "serious",
-      "headline": "Kolkata's Park Street Christmas carnival cut short after Asansol mining tragedy",
-      "summary": "The Bengal Catholic Association, which organises the Christmas carnival on Kolkata's Park Street, has decided to end the festivities early. The organisers said the move is in solidarity with the families affected by the tragedy in Asansol, where more than 30 miners were buried alive.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/kolkata-carnival-over-before-christmas-organisers-cite-asansol-tragedy-12505841#publisher=newsstand",
-      "publishedAt": "2026-12-23T17:54:36.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "d52ddx",
-      "feed": "serious",
-      "headline": "UP plans to bring its history to people, from Sarnath to school corridors",
-      "summary": "A report examines how Uttar Pradesh wants people to experience its history by walking through it, with the effort extending from the heritage site of Sarnath to school corridors. The available text gives no further details of the plan.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/sarnath-unesco-tag-uttar-pradesh-heritage-walks-school-clubs-utrith-3067783-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T17:54:31.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "kjllk7",
-      "feed": "serious",
-      "headline": "Hidden app fees and subscription traps draw Parliament scrutiny as dark patterns",
-      "summary": "Dark patterns, such as hidden fees and subscription traps in apps, are drawing scrutiny in Parliament. Several users of food delivery apps told NDTV that hidden charges push up the final amount they end up paying.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/what-are-dark-patterns-hidden-app-fees-and-subscription-traps-draw-parliament-scrutiny-raghav-chadha-lok-sabha-rajya-sabha-12505920#publisher=newsstand",
-      "publishedAt": "2026-12-23T17:45:15.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📱"
+      "india": false,
+      "emoji": "🏠"
     },
     {
       "id": "152jxcq",
@@ -443,10 +467,22 @@
       "summary": "Russian air strikes have killed at least 10 people in Ukraine. The attacks came in the hours before the first of three 48-hour ceasefires was due to begin. The two sides also stepped up attacks on bridges during this period.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T18:21:04.000Z",
+      "publishedAt": "2026-12-23T18:43:15.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "💥"
+    },
+    {
+      "id": "1f588js",
+      "feed": "serious",
+      "headline": "Two Anglo American managers face criminal complaint over Chile river spill",
+      "summary": "Two managers at Anglo American face a criminal complaint after a spill seeped into a river that supplies water to 500,000 people in Santiago, Chile. The question raised is whether company bosses hid the cause of the toxic spill.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
+      "publishedAt": "2026-12-23T18:27:32.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌊"
     },
     {
       "id": "1y0fnrl",
@@ -459,18 +495,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🚨"
-    },
-    {
-      "id": "1ya4td7",
-      "feed": "serious",
-      "headline": "Two killed in blast at chemical plant in northern China",
-      "summary": "Two people were killed in a blast at a chemical plant in northern China. Emergency services sent extra personnel from nearby towns to the scene, according to Xinhua.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/2-killed-in-blast-at-chemical-plant-in-northern-china-12505982#publisher=newsstand",
-      "publishedAt": "2026-12-23T18:00:38.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💥"
     },
     {
       "id": "f4sngc",
@@ -495,30 +519,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🐅"
-    },
-    {
-      "id": "rbf9wl",
-      "feed": "serious",
-      "headline": "Himalayan krait recorded in Assam at 154 metres, with first documented prey",
-      "summary": "Researchers documented the Himalayan krait in Assam, extending its known range. On December 10, 2025, it was found at Dehing-Patkai National Park, 154 metres above sea level, feeding on a Heller's red-necked keelback, its first documented prey. Habitat change, deforestation, road expansion and intensive agriculture may threaten the species.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/a-rare-himalayan-krait-has-been-photographed-in-assams-dehing-patkai-national-park-the-venomous-snake-was-recorded-at-just-154-metres-above-sea-level-while-preying-on-another-snake/articleshow/136940537.cms",
-      "publishedAt": "2026-12-22T13:19:32.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🐍"
-    },
-    {
-      "id": "1js6ep9",
-      "feed": "serious",
-      "headline": "India's science advances in 2026 span reactors, crop genomes and medical tools",
-      "summary": "Indian research made advances across several fields in 2026. These included a reactor reaching a historic milestone, scientists decoding crop genomes and the development of new medical tools. The report looks at the breakthroughs that stood out and why they matter.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/indias-science-leap-in-2026-the-breakthroughs-that-pushed-new-boundaries/articleshow/136952062.cms",
-      "publishedAt": "2026-12-22T13:00:59.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔬"
     }
   ],
   "drop": {
@@ -1299,49 +1299,13 @@
       "confidence": 0.55
     },
     {
-      "id": "gnl686",
+      "id": "wq5c33",
       "feed": "serious",
-      "headline": "Sweet success for Odisha as Bhadrak's Palua Ladu gets GI tag",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/palua-ladu-gi-tag-odisha-bhadrak-sweet-makers-3067786-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T18:06:15.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "1rj5614",
-      "feed": "serious",
-      "headline": "Don't be my mother-in-law: Delhi CM Rekha Gupta hits back at AAP over attire jibe",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/delhi/story/rekha-gupta-targets-aap-delhi-disaster-management-punjab-campaign-3067776-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T18:02:18.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "qr7dsu",
-      "feed": "serious",
-      "headline": "Leopard enters factory in Hosur, walks into cage set by Forest Department after 18 hours",
+      "headline": "Ruckus mars police housing cooperative society’s annual general body meeting in Kochi",
       "summary": "",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/leopard-enters-hosur-factory-forest-dept-begins-operation-to-capture-it/article71848349.ece",
-      "publishedAt": "2026-12-23T17:58:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "1el0k7q",
-      "feed": "serious",
-      "headline": "Saras mela showcases women’s talent, enterprise and traditions",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/saras-mela-showcases-womens-talent-enterprise-and-traditions/article71849621.ece",
-      "publishedAt": "2026-12-23T17:51:35.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/ruckus-mars-police-housing-cooperative-societys-annual-general-body-meeting-in-kochi/article71848798.ece",
+      "publishedAt": "2026-12-23T19:11:47.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
