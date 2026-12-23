@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T07:25:59.089Z",
+  "generatedAt": "2026-12-23T07:29:50.906Z",
   "stupid": [
     {
       "id": "cxys47",
@@ -245,6 +245,18 @@
   ],
   "serious": [
     {
+      "id": "n67bi7",
+      "feed": "serious",
+      "headline": "Report says US, China, Russia and India building space warfare capabilities",
+      "summary": "A report titled around the question of whether the next war will be fought in space says the United States, China, Russia and India are building up their capabilities for space warfare. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/science/story/space-war-us-china-russia-india-weapons-threats-preparation-dskc-2728705-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T07:24:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛰️"
+    },
+    {
       "id": "rggy6x",
       "feed": "serious",
       "headline": "Parliament Winter Session Day 3: Lok Sabha to take up three GST Bills",
@@ -411,18 +423,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🧠"
-    },
-    {
-      "id": "wp4pkd",
-      "feed": "serious",
-      "headline": "France protests against rising prices turn violent, over 660 arrested",
-      "summary": "Protests against rising prices in France have turned violent, with more than 660 people arrested. Christmas markets in the country have also been affected by the demonstrations. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/defence-news/photo/france-cost-of-living-protests-clashes-660-arrests-christmas-shopping-2728685-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T07:15:04.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇫🇷"
     },
     {
       "id": "tliwh1",
@@ -1293,7 +1293,19 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/entertainment/news/story/punjabi-singer-gippy-grewal-mohali-house-ed-raid-linked-to-2019-case-tmova-dskc-2728636-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T07:15:04.000Z",
+      "publishedAt": "2026-12-23T07:24:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "1u4l7m6",
+      "feed": "serious",
+      "headline": "CM कमल योजना: पहली किस्त आ गई तो बाकी ₹10000 कैसे मिलेंगे? जान लें नियम",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/business/utility/story/cm-kamal-yojana-second-installment-training-requirements-uttar-pradesh-cm-yogi-women-scheme-dpmx-smsr-2728544-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T07:24:02.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
@@ -1321,6 +1333,18 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.7
+    },
+    {
+      "id": "12yzl4c",
+      "feed": "serious",
+      "headline": "Udhayanidhi's double-meaning jibe at Vijay, Congress MLA sparks political row",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/udhayanidhi-stalin-remarks-tharahai-cuthbert-cm-vijay-suv-accident-tamil-nadu-vijay-3067260-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T06:49:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.75
     }
   ]
 }
