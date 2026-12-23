@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T19:47:15.298Z",
+  "generatedAt": "2026-12-23T20:26:18.386Z",
   "stupid": [
     {
       "id": "n8aitw",
@@ -281,16 +281,40 @@
   ],
   "serious": [
     {
+      "id": "16itmjo",
+      "feed": "serious",
+      "headline": "AAP accuses BJP of recycling claims in Delhi education white paper",
+      "summary": "The Aam Aadmi Party has accused the BJP of recycling old claims in its white paper on Delhi's education sector. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/delhi/story/delhi-education-white-paper-aap-accuses-bjp-of-recycling-old-allegations-3067839-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-23T20:17:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📄"
+    },
+    {
       "id": "1sbyzap",
       "feed": "serious",
       "headline": "Centre approves Shashi Tharoor's proposal on buying buses with MPLADS funds",
       "summary": "The Centre has approved a proposal by Shashi Tharoor that would allow Members of Parliament to use their MP Local Area Development Scheme funds to buy buses. The report headline says the proposal has received the Centre's nod. No further details were provided in the available text.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/shashi-tharoor-mplads-fund-bus-purchase-government-approval-ntc-vhrw-dskc-2729235-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-23T19:39:02.000Z",
+      "publishedAt": "2026-12-23T20:15:03.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚌"
+    },
+    {
+      "id": "yhtqhw",
+      "feed": "serious",
+      "headline": "BJP chief and MP CM inaugurate Narmada diversion project for Vindhya region",
+      "summary": "The BJP chief and the Madhya Pradesh Chief Minister inaugurated a diversion irrigation project meant to bring Narmada water to the Vindhya region. Speaking at a ceremony in Satna, Mr. Nabin said the project was first envisioned by former Prime Minister Atal Bihari Vajpayee.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/madhya-pradesh/bjp-chief-madhya-pradesh-cm-inaugurate-diversion-irrigation-project-to-bring-narmada-water-to-vindhya-region/article71849469.ece",
+      "publishedAt": "2026-12-23T20:14:48.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💧"
     },
     {
       "id": "73y18g",
@@ -413,66 +437,6 @@
       "emoji": "💊"
     },
     {
-      "id": "16x1pci",
-      "feed": "serious",
-      "headline": "Caste survey report stirs fresh churn in Karnataka Congress",
-      "summary": "Siddaramaiah has publicly urged the State government to accept the report of the commission headed by Madhusudan R. Naik and take steps to implement it. The call has stirred the pot within the Karnataka Congress, creating churn in the party yet again over the caste survey report.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/caste-survey-report-creates-churn-in-karnataka-congress-yet-again/article71849682.ece",
-      "publishedAt": "2026-12-23T19:07:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📋"
-    },
-    {
-      "id": "1ooyr7e",
-      "feed": "serious",
-      "headline": "IndiGo issues advisory as Delhi fog may cause flight delays",
-      "summary": "IndiGo has issued a travel advisory warning of possible delays because of fog in Delhi. The airline assured travellers that its operational teams are closely tracking the evolving weather situation. It said it is implementing proactive measures to minimise inconvenience to passengers.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/delhi-news/indigo-issues-travel-advisory-over-delhi-fog-warns-of-possible-delays-12506116#publisher=newsstand",
-      "publishedAt": "2026-12-23T19:04:22.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "47h9c7",
-      "feed": "serious",
-      "headline": "Indian woman missing after scuba dive near Pattaya",
-      "summary": "An Indian woman has been missing since she took part in a recreational scuba dive near Pattaya on December 20. The search continued on December 22, with rescue teams widening the area covered by divers.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/indian-woman-missing-after-she-went-scuba-diving-near-pattaya-3-days-ago-12505850#publisher=newsstand",
-      "publishedAt": "2026-12-23T19:00:59.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤿"
-    },
-    {
-      "id": "ybrle3",
-      "feed": "serious",
-      "headline": "Stalin accuses TVK government of forfeiting Christians' reservation rights; DMK to appeal HC verdict",
-      "summary": "Tamil Nadu leader M.K. Stalin accused the TVK government of forfeiting Christians' reservation rights. The DMK will appeal against the Madras High Court verdict. He said it was deeply distressing that the court declared illegal, after many years, reports of state Backward Classes Commissions, particularly the Ambasankar and K.M. Natarajan Commissions.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-accuses-tvk-govt-of-forfeiting-christians-reservation-rights-dmk-to-appeal-against-madras-hc-verdict/article71848522.ece",
-      "publishedAt": "2026-12-23T18:59:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📜"
-    },
-    {
-      "id": "4bxznd",
-      "feed": "serious",
-      "headline": "331 sanitation workers died cleaning sewers and septic tanks in five years: Centre",
-      "summary": "Minister of State for Social Justice Ramdas Athawale said 331 sanitation workers died while cleaning sewers and septic tanks in five years. He gave the yearly figures as 63 deaths in 2021, 88 in 2022, 70 in 2023, 59 in 2024 and 51 in 2025.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/331-sanitation-workers-died-cleaning-sewer-septic-tank-in-5-years-centre-12506096#publisher=newsstand",
-      "publishedAt": "2026-12-23T18:57:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📊"
-    },
-    {
       "id": "e3vuub",
       "feed": "serious",
       "headline": "Pregnant woman in Uttar Pradesh gang-raped and beheaded; husband, father-in-law accused",
@@ -509,16 +473,52 @@
       "emoji": "🚨"
     },
     {
-      "id": "1x29y4s",
+      "id": "13b0lga",
       "feed": "serious",
-      "headline": "Palestinian citizens of Israel face attacks amid pro-Netanyahu protests",
-      "summary": "Palestinian citizens of Israel are facing racist attacks, threats and intimidation from pro-Netanyahu protesters, according to the report. The targeting has been described as an 'Arab Hunt'.",
+      "headline": "Drone attacks hit three oil tankers near Basra; Iraq halts oil exports",
+      "summary": "Drone attacks have targeted three oil tankers near Basra in Iraq. A security official told Al Jazeera that Iraq is unable to export oil as the drone attacks escalate near the port of Basra.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
-      "publishedAt": "2026-12-23T19:10:14.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+      "publishedAt": "2026-12-23T19:50:40.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇮🇱"
+      "emoji": "🛢️"
+    },
+    {
+      "id": "1dvifw",
+      "feed": "serious",
+      "headline": "At least 34 killed in second Peru landslide in a week",
+      "summary": "At least 34 people were killed and more than 100 others were injured after a landslide struck San Gaban in southern Peru. It is the second landslide to hit the country in a week, according to the report.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+      "publishedAt": "2026-12-23T19:48:32.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⛰️"
+    },
+    {
+      "id": "tjuofj",
+      "feed": "serious",
+      "headline": "South Korean students take to streets over Chief Justice's ouster",
+      "summary": "South Korean students have poured onto the streets to protest the ruling party's ouster of the Chief Justice. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/south-korea-student-protests-chief-justice-jo-hee-de-impeachment-3067835-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-23T19:47:45.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "✊"
+    },
+    {
+      "id": "cle27t",
+      "feed": "serious",
+      "headline": "Earth microbes on Martian rock may have survived nine months in space",
+      "summary": "Microbes from Earth on a Martian rock may have survived nine months in space, according to the headline. No further details were available in the text provided.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/space/earth-microbes-spent-nine-months-on-a-piece-of-mars-outside-the-international-space-station-tests-suggest-some-survived/articleshow/136980333.cms",
+      "publishedAt": "2026-12-23T19:45:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🦠"
     }
   ],
   "drop": {
@@ -806,6 +806,18 @@
     ]
   },
   "held": [
+    {
+      "id": "1pvssdg",
+      "feed": "serious",
+      "headline": "Two of nine chimpanzees outsmart virtual prey by anticipating its movements",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/nine-chimpanzees-chased-virtual-prey-through-a-3d-world-on-a-touchscreen-seven-followed-it-but-two-worked-out-how-to-cut-it-off/articleshow/136981037.cms",
+      "publishedAt": "2026-12-23T20:00:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
     {
       "id": "yv8g1s",
       "feed": "serious",
