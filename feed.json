@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T20:26:18.386Z",
+  "generatedAt": "2026-12-23T20:49:05.274Z",
   "stupid": [
     {
       "id": "n8aitw",
@@ -281,6 +281,30 @@
   ],
   "serious": [
     {
+      "id": "1guqff7",
+      "feed": "serious",
+      "headline": "Ladakh's Nubra Valley gets 1.5 acres of defence land for civilian airport",
+      "summary": "Defence land measuring 1.5 acres has been made available for a civilian airport in Ladakh's Nubra Valley, which lies between Pakistan and China. The valley, about 160 km from Leh, is known for its sand dunes, exotic vegetables and the Nubra river. It drew 4.91 lakh tourists between January and October this year.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece",
+      "publishedAt": "2026-12-23T20:39:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "1lvxdpa",
+      "feed": "serious",
+      "headline": "Asansol Chinakuri mine blast: all 10 accused arrested, including company director and GM",
+      "summary": "All 10 accused in the Chinakuri mine blast case in Asansol have been arrested. Those taken into custody include the company's director and its general manager. No further details about the incident or the investigation were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/asansol-chinakuri-coal-mine-blast-all-10-accused-arrested-west-bengal-ntc-vhrw-dskc-2729250-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-23T20:39:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
       "id": "16itmjo",
       "feed": "serious",
       "headline": "AAP accuses BJP of recycling claims in Delhi education white paper",
@@ -291,18 +315,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "📄"
-    },
-    {
-      "id": "1sbyzap",
-      "feed": "serious",
-      "headline": "Centre approves Shashi Tharoor's proposal on buying buses with MPLADS funds",
-      "summary": "The Centre has approved a proposal by Shashi Tharoor that would allow Members of Parliament to use their MP Local Area Development Scheme funds to buy buses. The report headline says the proposal has received the Centre's nod. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/shashi-tharoor-mplads-fund-bus-purchase-government-approval-ntc-vhrw-dskc-2729235-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-23T20:15:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
     },
     {
       "id": "yhtqhw",
@@ -317,6 +329,30 @@
       "emoji": "💧"
     },
     {
+      "id": "1yvm01k",
+      "feed": "serious",
+      "headline": "Pakistan releases video of Afghanistan strikes; India criticises attack on residential areas",
+      "summary": "Pakistan has released a video of its strikes in Afghanistan. It also put out footage from the Pakistan Air Force, which it said showed two terror hideouts destroyed in the strikes. India has criticised the attack, saying residential areas were hit.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/pakistan-releases-afghan-strikes-video-india-slams-attack-on-residential-areas-12505458#publisher=newsstand",
+      "publishedAt": "2026-12-23T20:00:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛩️"
+    },
+    {
+      "id": "b3txom",
+      "feed": "serious",
+      "headline": "Rajasthan medical student, 26, dies after falling into lift shaft from fourth floor",
+      "summary": "A 26-year-old medical student in Rajasthan died after falling into a lift shaft from the fourth floor. She lived in a rented flat on the fifth floor of a building in Gokul Dham Colony on Old Jail Road and was heading up to her room when the accident happened.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/rajasthan-medical-student-falls-into-elevator-shaft-from-4th-floor-dies-12506172#publisher=newsstand",
+      "publishedAt": "2026-12-23T19:58:18.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏢"
+    },
+    {
       "id": "73y18g",
       "feed": "serious",
       "headline": "Development should not come at tribals' expense, says Kharge",
@@ -327,18 +363,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🌳"
-    },
-    {
-      "id": "139zl22",
-      "feed": "serious",
-      "headline": "Firm director and general manager arrested over Bengal mine blast",
-      "summary": "Alok Agarwal, director of Innovative Mining Projects Private Limited, and its general manager Soumen Chatterjee were arrested on Wednesday. Both are named as accused in the FIR. The Chief Minister's Office announced the arrests in a post on X. The headline says 10 people are accused in the case.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/west-bengal-chinakuri-coal-mine-blast-firm-director-general-manager-among-10-accused-arrested-12506152#publisher=newsstand",
-      "publishedAt": "2026-12-23T19:29:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
     },
     {
       "id": "18hzkil",
@@ -425,16 +449,16 @@
       "emoji": "⚖️"
     },
     {
-      "id": "4kn774",
+      "id": "1ws2ptp",
       "feed": "serious",
-      "headline": "Punjab government outlines its campaign against drugs, from border to villages",
-      "summary": "Alongside police action, the AAP government in Punjab has made village participation a part of its anti-drug campaign. It is also expanding de-addiction centres and rehabilitation facilities. The government's stated aim is to protect Punjab's youth and future generations from drugs. The campaign covers drones on the border and drug networks in villages.",
+      "headline": "TCS crosses $3.1 billion in annualised AI revenue, says Chandrasekaran",
+      "summary": "TCS has crossed $3.1 billion in annualised AI revenue, which accounts for more than 10% of its total revenue for the first time. Tata Sons Chairman N Chandrasekaran shared the milestone in his New Year letter.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/from-drone-smuggling-on-border-to-drug-mafias-in-villages-aap-governments-all-out-offensive-in-punjab-12506062#publisher=newsstand",
-      "publishedAt": "2026-12-23T19:09:54.000Z",
+      "url": "https://www.ndtvprofit.com/business/tcs-now-earns-3-1-billion-from-ai-the-big-numbers-from-chandrasekaran-s-new-year-letter-12503855",
+      "publishedAt": "2026-12-23T10:48:20.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💊"
+      "emoji": "🤖"
     },
     {
       "id": "e3vuub",
@@ -449,28 +473,16 @@
       "emoji": "⚖️"
     },
     {
-      "id": "165d6ho",
+      "id": "1pbplb6",
       "feed": "serious",
-      "headline": "Hubtown shares fall 20% as company denies ED raid reports",
-      "summary": "Shares of Hubtown tanked 20% after reports of Enforcement Directorate raids and searches, which the company has denied. The stock has now fallen 28.35% year-to-date and 28.12% over the last 12 months.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/hubtown-shares-tank-20-percent-company-denies-ed-raids-and-search-reports-12503195",
-      "publishedAt": "2026-12-23T08:14:41.000Z",
+      "headline": "'Toyflation' pushes up Christmas gift prices in the US",
+      "summary": "Toy prices in the United States have risen 13% since the war on Iran began, ahead of the Christmas shopping season. The increase has been driven by tariffs and higher shipping costs, a combination that has been dubbed 'toyflation'.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+      "publishedAt": "2026-12-23T20:01:07.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "📉"
-    },
-    {
-      "id": "1cuieh2",
-      "feed": "serious",
-      "headline": "77-year-old man attacked by son and daughter-in-law in Mumbai",
-      "summary": "A 77-year-old man in Mumbai was strangled and pushed to the floor by his son and daughter-in-law. According to the report, even after the attack, both accused threatened the elderly man with dire consequences. No further details were given in the available text.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/mumbai-news/77-year-old-man-strangled-pushed-to-floor-by-son-daughter-in-law-in-mumbai-12503098",
-      "publishedAt": "2026-12-23T07:54:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
+      "india": false,
+      "emoji": "🧸"
     },
     {
       "id": "13b0lga",
@@ -495,30 +507,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "⛰️"
-    },
-    {
-      "id": "tjuofj",
-      "feed": "serious",
-      "headline": "South Korean students take to streets over Chief Justice's ouster",
-      "summary": "South Korean students have poured onto the streets to protest the ruling party's ouster of the Chief Justice. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/south-korea-student-protests-chief-justice-jo-hee-de-impeachment-3067835-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-23T19:47:45.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "✊"
-    },
-    {
-      "id": "cle27t",
-      "feed": "serious",
-      "headline": "Earth microbes on Martian rock may have survived nine months in space",
-      "summary": "Microbes from Earth on a Martian rock may have survived nine months in space, according to the headline. No further details were available in the text provided.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/space/earth-microbes-spent-nine-months-on-a-piece-of-mars-outside-the-international-space-station-tests-suggest-some-survived/articleshow/136980333.cms",
-      "publishedAt": "2026-12-23T19:45:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🦠"
     }
   ],
   "drop": {
@@ -807,6 +795,18 @@
   },
   "held": [
     {
+      "id": "1270c1n",
+      "feed": "stupid",
+      "headline": "Scientists once estimated that blue suckers could live for about 40 years, but a study of fish from Montana's Missouri River found some had hatched in the 1890s and lived for up to 130 years",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/scientists-once-estimated-that-blue-suckers-could-live-for-about-40-years-but-a-study-of-fish-from-montanas-missouri-river-found-some-had-hatched-in-the-1890s-and-lived-for-up-to-130-years/articleshow/136944970.cms",
+      "publishedAt": "2026-12-23T20:24:00.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.55
+    },
+    {
       "id": "1pvssdg",
       "feed": "serious",
       "headline": "Two of nine chimpanzees outsmart virtual prey by anticipating its movements",
@@ -841,6 +841,18 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
+    },
+    {
+      "id": "t9d5uq",
+      "feed": "serious",
+      "headline": "Mohammed Shami Meets PM Modi At UP Rally Amid Buzz Over Joining RLD",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/mohammed-shami-meets-pm-narendra-modi-at-up-rally-amid-buzz-over-joining-rld-12503825",
+      "publishedAt": "2026-12-23T12:03:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     },
     {
       "id": "9xb9g5",
@@ -997,18 +1009,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.55
-    },
-    {
-      "id": "8l5qrq",
-      "feed": "serious",
-      "headline": "Gold Rates Today: Coin Vs Gold Bar Vs Jewellery Prices Across Major Indian Cities",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rates-today-coin-vs-gold-bar-vs-jewellery-prices-in-bengaluru-chennai-mumbai-pune-delhi-hyderabad-and-kochi-12502029",
-      "publishedAt": "2026-12-23T03:41:31.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "nfc3ot",
@@ -1297,18 +1297,6 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.55
-    },
-    {
-      "id": "wq5c33",
-      "feed": "serious",
-      "headline": "Ruckus mars police housing cooperative society’s annual general body meeting in Kochi",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/ruckus-mars-police-housing-cooperative-societys-annual-general-body-meeting-in-kochi/article71848798.ece",
-      "publishedAt": "2026-12-23T19:11:47.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
     }
   ]
 }
