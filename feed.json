@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T07:29:50.906Z",
+  "generatedAt": "2026-12-23T08:26:59.668Z",
   "stupid": [
+    {
+      "id": "8qx70o",
+      "feed": "stupid",
+      "headline": "Silchar man gets iPhone he asked Assam CM for, nearly three months on",
+      "summary": "A man from Silchar who made an unusual request for an iPhone to Assam Chief Minister Himanta Biswa Sarma has finally received one. The Chief Minister handed him the smartphone on December 22, nearly three months after the request.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/guwahati-news/assam-man-asks-chief-minister-himanta-sarma-for-iphone-gets-one-nearly-3-months-later-12502797#publisher=newsstand",
+      "publishedAt": "2026-12-23T06:52:16.000Z",
+      "absurdity": 3,
+      "india": true,
+      "emoji": "📱"
+    },
     {
       "id": "cxys47",
       "feed": "stupid",
@@ -245,16 +257,52 @@
   ],
   "serious": [
     {
-      "id": "n67bi7",
+      "id": "9iz5ui",
       "feed": "serious",
-      "headline": "Report says US, China, Russia and India building space warfare capabilities",
-      "summary": "A report titled around the question of whether the next war will be fought in space says the United States, China, Russia and India are building up their capabilities for space warfare. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/science/story/space-war-us-china-russia-india-weapons-threats-preparation-dskc-2728705-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T07:24:02.000Z",
+      "headline": "Four workers die after inhaling toxic gas at Durgapur steel plant",
+      "summary": "Four workers were killed at a steel plant in Durgapur after inhaling toxic gas. According to Anjan Mondal, in-charge of the Coke Oven police station, they had entered a gas chamber attached to the pollution-control unit in the Direct Reduced Iron (DRI) section for cleaning and inspection.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/several-killed-toxic-gas-inhalement-durgapur-steel-plant/article71847908.ece",
+      "publishedAt": "2026-12-23T08:21:01.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛰️"
+      "emoji": "⚠️"
+    },
+    {
+      "id": "1wctn0b",
+      "feed": "serious",
+      "headline": "AAP says ED raided premises of Punjab CM Mann's father-in-law",
+      "summary": "The Aam Aadmi Party says the Enforcement Directorate conducted raids at premises linked to Punjab Chief Minister Bhagwant Mann's father-in-law. AAP leader Anurag Dhanda alleged that other tactics, including forging an alliance and ED raids against leaders, had failed to counter Mann, and that his family was now being harassed.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/punjab/ed-conducted-raids-at-premises-of-cm-manns-father-in-law-aap/article71848195.ece",
+      "publishedAt": "2026-12-23T08:20:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "v9g1lk",
+      "feed": "serious",
+      "headline": "Over 100 flights delayed as dense fog hits Delhi airport operations",
+      "summary": "More than 100 flights faced delays at Delhi airport as dense fog affected operations. Poor visibility left a large number of passengers facing hardship. Many of them were stuck inside aircraft that were waiting in queue for take-off.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/over-100-flights-face-delays-as-dense-fog-impacts-operations-at-delhi-airport/article71847740.ece",
+      "publishedAt": "2026-12-23T08:17:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌫️"
+    },
+    {
+      "id": "7y7u86",
+      "feed": "serious",
+      "headline": "Indian government sources say Sheikh Hasina did not try to enter Bangladesh",
+      "summary": "Indian government sources have said that Sheikh Hasina did not try to enter Bangladesh. The statement comes after a claim made by an aide of Tarique Rahman. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/sheikh-hasina-did-not-try-to-enter-bangladesh-indian-govt-sources-after-tarique-rahmans-aides-claim-3067346-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T08:17:35.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🇧🇩"
     },
     {
       "id": "rggy6x",
@@ -263,130 +311,94 @@
       "summary": "The Lok Sabha is set to take up three key GST Bills for consideration and passage on Day 3 of the Winter Session. The government has also agreed to a day-long discussion in both the Lok Sabha and Rajya Sabha on the recent tribal protests, starting December 28.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
-      "publishedAt": "2026-12-23T07:15:25.000Z",
+      "publishedAt": "2026-12-23T08:16:35.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "nwxux",
+      "id": "3xo6bj",
       "feed": "serious",
-      "headline": "TANSI land deal cases that haunted Jayalalithaa: a look back",
-      "summary": "The row over the TANSI land deals began within a month of the Mahamaham tragedy in Kumbakonam in February 1992. The long and unsavoury cases went on to haunt Jayalalithaa for years.",
+      "headline": "CROSSHAIR-N defence system with eight missiles tested at Pokhran",
+      "summary": "A defence system called CROSSHAIR-N, which carries eight missiles, has been tested at Pokhran. According to the headline, drones and helicopters were the targets in the trial. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/defence-news/story/crosshair-n-drdo-naval-vshorads-missile-launcher-pokhran-trials-indian-navy-dskc-2728778-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T08:15:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚀"
+    },
+    {
+      "id": "o2whdm",
+      "feed": "serious",
+      "headline": "Rahul Gandhi's convoy stopped by barricades before Asansol on way to mine accident site",
+      "summary": "Rahul Gandhi's convoy was stopped by barricades before Asansol, according to a live report. He wants to visit the site of a mine accident. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/rahul-gandhi-west-bengal-visit-andal-asansol-chinakuri-coal-mine-accident-ntc-apdy-dskc-2728717-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T08:15:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚧"
+    },
+    {
+      "id": "1ijq9us",
+      "feed": "serious",
+      "headline": "Keralam Cabinet sanctions ₹43.03 crore for 'pravasi pension' payments",
+      "summary": "The Keralam Cabinet has sanctioned ₹43.03 crore for payment of the 'pravasi pension'. It also approved setting up seven special courts for SC/ST cases. A 'Special Land Acquisition Unit' will be formed for speedy land acquisition for development linked to Vizhinjam port, Satheesan said.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/the-long-and-unsavoury-tansi-cases-that-haunted-jayalalithaa/article71846431.ece",
-      "publishedAt": "2026-12-23T07:13:34.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/keralam-cabinet-sanctions-4303-crore-for-payment-of-pravasi-pension/article71848133.ece",
+      "publishedAt": "2026-12-23T08:07:09.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⚖️"
+      "emoji": "📋"
     },
     {
-      "id": "13jyxv7",
+      "id": "kz2nc0",
       "feed": "serious",
-      "headline": "Sabarimala pilgrim rush unprecedented; Tirupati model may be adopted, says Keralam CM",
-      "summary": "After the weekly Cabinet meeting discussed crowd management at Sabarimala, Chief Minister V.D. Satheesan said the rush of pilgrims was unprecedented. He said numbers have risen by 25,000 to 40,000 a day, exceeding the carrying capacity of Nilackal, Pamba and Sannidhanam. The Tirupati model may be adopted to manage future influx.",
+      "headline": "Noorpur prepares for PM Modi's visit as Jayant Chaudhary balances politics",
+      "summary": "Ahead of the Prime Minister's visit to Noorpur, locals say Jayant Chaudhary, grandson of Chaudhary Charan Singh, is balancing his grandfather's peasant-politics legacy with his alliance with the NDA. This comes as the footprint of that politics shrinks. The balancing act is expected to be tested in 2027.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-rush-unprecedented-tirupati-model-may-be-adopted-to-manage-future-influx-says-keralam-cm/article71847998.ece",
-      "publishedAt": "2026-12-23T07:13:04.000Z",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/modi-on-the-banner-charan-singh-in-the-heart-noorpur-readies-for-pms-visit/article71846651.ece",
+      "publishedAt": "2026-12-23T08:07:02.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛕"
+      "emoji": "🌾"
     },
     {
-      "id": "gxiqtn",
+      "id": "1pvnzgn",
       "feed": "serious",
-      "headline": "Delhi HC asks Mahua Moitra and Yusuf Pathan to find solution together",
-      "summary": "The Delhi High Court has asked Mahua Moitra and Yusuf Pathan to sit together and find a solution in the defamation row between them. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/law-news/story/mahua-moitra-yusuf-pathan-defamation-case-delhi-high-court-mediation-ptag-3067248-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T07:09:59.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "4jelyj",
-      "feed": "serious",
-      "headline": "DoT alerts WhatsApp users to keep SIM in phone before Jan 1 deadline",
-      "summary": "The Department of Telecommunications has alerted WhatsApp users to keep their SIM in the phone ahead of the January 1 SIM binding deadline.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/whatsapp-users-keep-your-sim-in-the-phone-dot-alerts-ahead-of-jan-1-sim-binding-deadline-3067268-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T07:06:40.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📱"
-    },
-    {
-      "id": "1njx3c8",
-      "feed": "serious",
-      "headline": "Raghav Chadha says Zomato and Swiggy are looting customers at checkout",
-      "summary": "Raghav Chadha has alleged that Zomato and Swiggy are looting customers at checkout, and he explains how this happens. The given text does not provide further details.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/raghav-chadha-rajya-sabha-speech-quick-commerce-platforms-in-india-zomato-swiggy-zepto-handling-fee-itspc-3067271-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T07:02:45.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛵"
-    },
-    {
-      "id": "4q060d",
-      "feed": "serious",
-      "headline": "Pregnant UP woman gang-raped and beheaded months after love marriage; husband arrested",
-      "summary": "A pregnant woman in Uttar Pradesh was gang-raped and beheaded, months after her love marriage. Her husband has been arrested. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/up-pregnant-woman-gang-raped-beheaded-hamirpur-husband-arrested-3067282-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T06:59:29.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "7asr3t",
-      "feed": "serious",
-      "headline": "Shashi Tharoor-led panel backs land bridge between India and Sri Lanka",
-      "summary": "A panel headed by Shashi Tharoor has backed the idea of a land bridge to Sri Lanka, described in the headline as a possible new Ram Setu. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/india-sri-lanka-land-railway-bridge-shashi-tharoor-parliament-panel-proposal-3067272-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T06:55:54.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌉"
-    },
-    {
-      "id": "454vxz",
-      "feed": "serious",
-      "headline": "Rijiju says Banking Reforms Bill to go to Standing Committee after Opposition demand",
-      "summary": "Parliamentary Affairs Minister Kiren Rijiju said the Banking Reforms Bill will be referred to the Standing Committee after the Opposition's demand. He said the government had agreed to discuss issues concerning Adivasis in the Lok Sabha on December 28, 2026. It would also be discussed in the Rajya Sabha through a calling attention motion or another appropriate procedure.",
+      "headline": "Khera raises exam irregularities and paper leaks in Rajya Sabha",
+      "summary": "Raising the issue during Zero Hour in the Rajya Sabha, Mr. Khera alleged that the government had failed to learn from earlier examination controversies, including the NEET row. He said the government was testing students' patience and questioned the accountability of authorities responsible for conducting competitive examinations.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kiren-rijiju-says-banking-reforms-bill-to-be-referred-to-standing-committee-after-oppositions-demand/article71847962.ece",
-      "publishedAt": "2026-12-23T06:49:22.000Z",
+      "url": "https://www.thehindu.com/news/national/khera-flags-exam-irregularities-paper-leaks-in-rajya-sabha-says-government-testing-students-patience/article71848101.ece",
+      "publishedAt": "2026-12-23T08:02:32.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏛️"
+      "emoji": "📝"
     },
     {
-      "id": "19qgcx4",
+      "id": "f7s5j6",
       "feed": "serious",
-      "headline": "Budget 2027: What could get cheaper or costlier, according to experts",
-      "summary": "Ahead of the Budget on February 1, people are expecting relief on equity capital gains taxes. Cheaper EV items and solar and green energy equipment are also among the expectations, along with other things, according to experts.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-things-that-could-get-cheaper-or-costlier-according-to-experts-12502232",
-      "publishedAt": "2026-12-23T04:47:45.000Z",
+      "headline": "Congress shares 1982 report on Sonia Gandhi's name deletion from voter roll",
+      "summary": "Congress has shared a 1982 report from The Hindu on the deletion of Sonia Gandhi's name from the voter roll, saying the bid to defame her stands 'demolished'. The party also said Prime Minister Narendra Modi and Home Minister Amit Shah owe Sonia Gandhi and the nation an apology.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/bid-to-defame-demolished-congress-shares-1982-news-report-on-sonia-gandhis-name-deletion-from-voter-roll/article71847619.ece",
+      "publishedAt": "2026-12-23T08:02:01.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💰"
+      "emoji": "🗳️"
     },
     {
-      "id": "14bydtb",
+      "id": "qq1y5g",
       "feed": "serious",
-      "headline": "Bangladesh PM's aide says Sheikh Hasina tried to slip past border, was returned",
-      "summary": "An aide to the Bangladesh PM says Sheikh Hasina tried to slip past the border and was returned. Hasina came to India in August 2024 after a student-led uprising toppled her 15-year government. She has narrowed her return timeline and said she will go to Bangladesh between 25 and 27 December.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/sheikh-hasina-tried-to-cross-petrapole-border-was-turned-back-bangladesh-pms-aide-rashed-khan-12501795",
-      "publishedAt": "2026-12-23T03:07:23.000Z",
+      "headline": "Goa draws ₹7,258-crore hotel investment pipeline with 5,337 branded rooms proposed",
+      "summary": "Goa has attracted a hotel investment pipeline worth ₹7,258 crore, with 5,337 branded hotel rooms proposed. The planned investments cover luxury beachfront resorts, premium lifestyle hotels, airport hospitality, business hotels and wellness-led developments. The proposals point to wide interest in the state's hospitality sector across several segments of the market.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/goa/the-proposed-investments-span-luxury-beachfront-resorts-premium-lifestyle-hotels-airport-hospitality-business-hotels-and-wellness-led-developments/article71844327.ece",
+      "publishedAt": "2026-12-23T08:01:44.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🇧🇩"
+      "emoji": "🏨"
     },
     {
       "id": "f4sngc",
@@ -401,64 +413,52 @@
       "emoji": "🌾"
     },
     {
-      "id": "152jxcq",
+      "id": "t2v1st",
       "feed": "serious",
-      "headline": "Russian air strikes kill at least 10 in Ukraine before Christmas ceasefire",
-      "summary": "Russian air strikes have killed at least 10 people in Ukraine. The attacks came in the hours before the first of three 48-hour ceasefires was due to begin. The two sides also stepped up attacks on bridges during this period.",
+      "headline": "UK renews call for Jimmy Lai's release after reports of hospitalisation",
+      "summary": "The UK has renewed its calls for the release of Jimmy Lai following reports that he has been hospitalised. His family have repeatedly warned about his deteriorating health during the years he has spent behind bars. The text provides no further details on his condition or on any response to the UK's appeal.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T07:21:26.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T08:04:26.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "💥"
+      "emoji": "⚖️"
     },
     {
-      "id": "136g2cd",
+      "id": "1arlezu",
       "feed": "serious",
-      "headline": "Elon Musk says Neuralink's Blindsight is ready for human trial",
-      "summary": "Elon Musk has said that Neuralink's Blindsight is ready for a human trial. He also claimed that Neuralink can cure blindness. No further details on the trial, its timeline or the technology were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/neuralink-can-cure-blindness-elon-musk-says-blindsight-ready-for-human-trial-but-no-fda-clearance-yet-3067289-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T07:15:16.000Z",
+      "headline": "Serbia's student movement agrees on Dejan Šoškić as PM choice",
+      "summary": "Serbia's student movement has finally agreed on its choice for prime minister, two months after Vučić was ousted. The pick is Dejan Šoškić, a former governor of the National Bank of Serbia. He is one of very few people from the Student List with experience of running a major state institution.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T08:03:46.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🧠"
+      "emoji": "🇷🇸"
     },
     {
-      "id": "tliwh1",
+      "id": "vob29f",
       "feed": "serious",
-      "headline": "Afghan Taliban says 12 killed in Pakistani air strike",
-      "summary": "The Afghan Taliban has said that 12 people were killed in a Pakistani air strike. Pakistan has launched repeated attacks on Afghanistan, alleging that armed groups operate from the country.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
-      "publishedAt": "2026-12-23T07:05:53.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "✈️"
-    },
-    {
-      "id": "1y8l7pf",
-      "feed": "serious",
-      "headline": "US military kills two in strike on alleged drug boat in Caribbean",
-      "summary": "The US military has killed two people in a strike on an alleged drug boat in the Caribbean. Rights groups say the continued US campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-      "publishedAt": "2026-12-23T06:49:52.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚤"
-    },
-    {
-      "id": "1hetnhx",
-      "feed": "serious",
-      "headline": "Harsh Goenka offers five-point plan to revive Goa tourism",
-      "summary": "Industrialist Harsh Goenka has put forward a five-point rescue plan for Goa tourism. Comparing Goa with destinations such as Bali, Thailand and Sri Lanka, he says the sector must be built on trust, value and hospitality.",
+      "headline": "Air India employee accused of killing wife with hammer in Delhi, calls police",
+      "summary": "A 33-year-old Air India employee has been accused of killing his 29-year-old wife with a hammer in Delhi. He then reportedly dialled the police himself. The accused works as a Senior Associate Manager with Air India in Gurugram. No further details about the case were given in the available text.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/trending/harsh-goenkas-five-point-rescue-plan-for-goa-tourism-from-ending-taxi-monopoly-to-curbing-overcharging-12499976",
-      "publishedAt": "2026-12-22T13:48:16.000Z",
+      "url": "https://www.ndtv.com/india-news/air-india-employee-kills-wife-with-hammer-in-delhi-then-dials-police-12499816",
+      "publishedAt": "2026-12-22T17:52:35.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏖️"
+      "emoji": "🚔"
+    },
+    {
+      "id": "1n9e4ky",
+      "feed": "serious",
+      "headline": "Delhi DTC bus driver says he pressed accelerator instead of brake",
+      "summary": "CCTV footage from inside a DTC bus reportedly shows how the driver ran over dozens of people. According to Delhi police sources, the driver, identified as Sanjay, claimed he mistakenly pressed the accelerator instead of the brake of the electric bus. The report's headline says he then blamed the brakes.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/cctv-shows-moment-dtc-bus-ran-over-dozens-in-delhi-passengers-fleeing-12499342",
+      "publishedAt": "2026-12-22T16:02:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
     },
     {
       "id": "rbf9wl",
@@ -735,6 +735,18 @@
   },
   "held": [
     {
+      "id": "adu5pl",
+      "feed": "serious",
+      "headline": "An American chestnut blight first detected at the Bronx Zoo in 1904 killed",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/nature/an-american-chestnut-blight-first-detected-at-the-bronx-zoo-in-1904-killed-an-estimated-3-to-4-billion-trees-three-hybrid-descendants-have-now-been-planted-at-the-us-capitol-to-help-restore-the-lost-species/articleshow/136949382.cms",
+      "publishedAt": "2026-12-23T07:40:17.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
+    },
+    {
       "id": "14m2wwz",
       "feed": "serious",
       "headline": "Instagram head Adam Mosseri explains why AI label sometimes shows up on non-AI posts",
@@ -781,18 +793,6 @@
       "absurdity": 1,
       "india": true,
       "confidence": 0.5
-    },
-    {
-      "id": "1ftnfln",
-      "feed": "serious",
-      "headline": "Gold, Silver Rate Live, Dec 23: MCX Gold, Silver Fall; Check City-wise 18K, 24K Gold Price",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-and-silver-live-updates-today-december-23-check-18k-24k-22k-gold-prices-in-mumbai-chennai-and-other-cities-mcx-gold-silver-commodity-prices-12501670",
-      "publishedAt": "2026-12-23T05:29:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
     },
     {
       "id": "1104gue",
@@ -963,18 +963,6 @@
       "confidence": 0.5
     },
     {
-      "id": "w10oc0",
-      "feed": "serious",
-      "headline": "Stock Market Holidays 2027: NSE, BSE Release Full List, Markets Shut On 10 Weekdays",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/stock-market-holidays-2027-nse-bse-release-full-list-markets-shut-on-10-weekdays-12498788",
-      "publishedAt": "2026-12-22T13:25:45.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
       "id": "67mthu",
       "feed": "stupid",
       "headline": "Vande Bharat Train Glides Through Snow-Covered Kashmir, Video Leaves Internet Spellbound",
@@ -1047,18 +1035,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1x4iu4o",
-      "feed": "serious",
-      "headline": "Fossil Collection Display: Ichthyosaur fossil holds pterosaur remains; may include Mary Anning finds",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-200-million-year-old-marine-reptile-fossil-preserves-the-remains-of-a-flying-pterosaur-inside-its-stomach-scientists-say-it-is-the-only-known-evidence-that-an-ichthyosaur-ate-or-scavenged-a-flying-reptile/articleshow/136929130.cms",
-      "publishedAt": "2026-12-22T11:25:36.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "khmgfo",
       "feed": "serious",
       "headline": "Woman Says Rs 2 Lakh Salary May Still Not Be Enough To Buy A House In Bengaluru",
@@ -1066,18 +1042,6 @@
       "source": "NDTV",
       "url": "https://www.ndtv.com/offbeat/woman-says-rs-2-lakh-salary-may-still-not-be-enough-to-buy-a-house-in-bengaluru-12498946#publisher=newsstand",
       "publishedAt": "2026-12-22T11:09:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "t4rtib",
-      "feed": "serious",
-      "headline": "Row Over Chennai Music Event Title. Political Parties, Tamil Groups Object",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/row-over-chennai-music-event-title-political-parties-tamil-groups-object-12498751",
-      "publishedAt": "2026-12-22T10:55:28.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
@@ -1093,18 +1057,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.55
-    },
-    {
-      "id": "1nwrswf",
-      "feed": "serious",
-      "headline": "Why A Mother Regrets Sending Her 6-Year-Old Son For A Selfie With IAS Tukaram Mundhe",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/trending/why-a-mother-regrets-sending-her-6-year-old-son-for-a-selfie-with-ias-tukaram-mundhe-12498719",
-      "publishedAt": "2026-12-22T10:04:19.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.5
     },
     {
       "id": "1930205",
@@ -1165,18 +1117,6 @@
       "absurdity": 2,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "1sd839p",
-      "feed": "stupid",
-      "headline": "Russian Woman Spots Cab Driver Watching Reels While Driving, Internet Says 'Stop Him'",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/russian-woman-spots-cab-driver-watching-reels-while-driving-internet-says-stop-him-12497219#publisher=newsstand",
-      "publishedAt": "2026-12-22T04:12:07.000Z",
-      "absurdity": 2,
-      "india": true,
-      "confidence": 0.5
     },
     {
       "id": "14nd78p",
@@ -1263,18 +1203,6 @@
       "confidence": 0.55
     },
     {
-      "id": "8ue789",
-      "feed": "serious",
-      "headline": "Flydubai pilot Smit Machchhar visits Abu Dhabi temple in first appearance after recovery",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/flydubai-pilot-smit-machchhar-visits-abu-dhabi-temple-in-first-appearance-after-recovery-101797838333855.html",
-      "publishedAt": "2026-12-21T07:54:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
       "id": "1wjn62r",
       "feed": "stupid",
       "headline": "Ohio woman's $100,000 lottery ticket was a birthday present",
@@ -1287,64 +1215,64 @@
       "confidence": 0.55
     },
     {
-      "id": "65ogfs",
+      "id": "gmr3r2",
       "feed": "serious",
-      "headline": "Gippy Grewal ED Raid: पंजाबी सिंगर गिप्पी ग्रेवाल के घर ED की रेड, सुबह-सुबह पहुंची टीम, 2019 के पुराने केस से जुड़े तार?",
+      "headline": "Mohammad Shami, star cricketer, set to join politics",
       "summary": "",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/entertainment/news/story/punjabi-singer-gippy-grewal-mohali-house-ed-raid-linked-to-2019-case-tmova-dskc-2728636-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T07:24:02.000Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/mohammad-shami-star-cricketer-set-to-join-politics/article71847804.ece",
+      "publishedAt": "2026-12-23T08:19:36.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "1u4l7m6",
-      "feed": "serious",
-      "headline": "CM कमल योजना: पहली किस्त आ गई तो बाकी ₹10000 कैसे मिलेंगे? जान लें नियम",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/business/utility/story/cm-kamal-yojana-second-installment-training-requirements-uttar-pradesh-cm-yogi-women-scheme-dpmx-smsr-2728544-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T07:24:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "1t3xiaz",
-      "feed": "serious",
-      "headline": "Work from Hospital zone in Bengaluru blurs line between care and career",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/trending-news/story/work-from-hospital-zone-in-bengaluru-blurs-line-between-care-and-career-fuels-debate-3067277-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T06:59:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "n7nhwg",
-      "feed": "serious",
-      "headline": "Elon Musk lands Starship fully intact: Why Nasa is happier than SpaceX",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/science/story/elon-musk-lands-starship-super-heavy-fully-intact-why-nasa-is-happier-than-spacex-3067270-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T06:53:45.000Z",
-      "absurdity": 0,
-      "india": false,
       "confidence": 0.7
     },
     {
-      "id": "12yzl4c",
+      "id": "h1brht",
       "feed": "serious",
-      "headline": "Udhayanidhi's double-meaning jibe at Vijay, Congress MLA sparks political row",
+      "headline": "Maruti Suzuki's 2027 launch plan: New SUVs, EVs and facelifts on the way",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/udhayanidhi-stalin-remarks-tharahai-cuthbert-cm-vijay-suv-accident-tamil-nadu-vijay-3067260-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T06:49:20.000Z",
+      "url": "https://www.indiatoday.in/auto/cars/story/maruti-suzukis-2027-launch-plan-new-suvs-evs-and-facelifts-on-the-way-3067344-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T08:15:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "fhucnc",
+      "feed": "serious",
+      "headline": "PM Kusum Yojana: सिर्फ फसल नहीं... खेत में बिजली से भी करें कमाई! किसानों के लिए धांसू सरकारी स्कीम",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/agriculture/agriculture-rural-news/photo/pm-kusum-scheme-solar-pump-subsidy-farmer-income-application-save-irrigation-costs-earn-extra-income-dpmx-2728775-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T08:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.75
+    },
+    {
+      "id": "14zprve",
+      "feed": "stupid",
+      "headline": "IPS केके विश्नोई ने रिक्शा चालकों के साथ तापा अलाव, पूछा पुलिस कप्तान को पहचानते हो? जवाब सुनकर मुस्कराए",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/ips-sp-kk-bishnoi-bonfire-with-e-rickshaw-drivers-in-late-night-bijnor-lclg-strc-2728754-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T08:15:04.000Z",
+      "absurdity": 1,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "1n9xark",
+      "feed": "serious",
+      "headline": "Space Station in trouble: Indian-origin astronaut to fix it during crucial spacewalk",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/iss-cooling-system-failure-anil-menon-christmas-eve-spacewalk-3067296-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T07:59:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     }
   ]
 }
