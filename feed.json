@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T22:26:22.199Z",
+  "generatedAt": "2026-12-23T23:26:17.479Z",
   "stupid": [
     {
       "id": "n8aitw",
@@ -287,10 +287,34 @@
       "summary": "The Aam Aadmi Party has announced candidates for all 117 seats in Punjab. According to the report, 34 sitting MLAs have been denied tickets. The list also gives a chance to the officer on special duty (OSD) to Chief Minister Bhagwant Mann.",
       "source": "India Today",
       "url": "https://www.aajtak.in/elections/assembly-chunav/story/aap-punjab-assembly-election-candidates-final-list-rajbir-singh-ghuman-ntc-vhrw-dskc-2729253-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-23T22:15:06.000Z",
+      "publishedAt": "2026-12-23T23:15:03.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🗳️"
+    },
+    {
+      "id": "167r23z",
+      "feed": "serious",
+      "headline": "Indian paediatrician becomes public figure by challenging pharmaceutical companies",
+      "summary": "An Indian paediatrician has gained a public profile by taking on powerful pharmaceutical companies. The story, titled as a doctor taking on India's healthcare giants to save children, focuses on his campaign. The text provided gives no further details on the specific companies, the issues involved or the outcomes of his efforts.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T22:54:43.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🩺"
+    },
+    {
+      "id": "j2hxcf",
+      "feed": "serious",
+      "headline": "Bihar's Bathua Mango and Malbhog Rice receive GI tags",
+      "summary": "Bihar's Bathua Mango and Malbhog Rice have received Geographical Indication (GI) tags. According to the headline, Chief Minister Samrat thanked Prime Minister Narendra Modi for the recognition. No further details about the products, the GI process or the regions involved were provided in the text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/bihar/story/bathua-mango-malbhog-rice-gi-tags-bihar-agricultural-heritage-3067843-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-23T22:30:58.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🥭"
     },
     {
       "id": "1oox5ar",
@@ -329,76 +353,52 @@
       "emoji": "✈️"
     },
     {
-      "id": "16itmjo",
+      "id": "brrjrn",
       "feed": "serious",
-      "headline": "AAP accuses BJP of recycling claims in Delhi education white paper",
-      "summary": "The Aam Aadmi Party has accused the BJP of recycling old claims in its white paper on Delhi's education sector. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/delhi/story/delhi-education-white-paper-aap-accuses-bjp-of-recycling-old-allegations-3067839-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-23T20:17:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📄"
-    },
-    {
-      "id": "yhtqhw",
-      "feed": "serious",
-      "headline": "BJP chief and MP CM inaugurate Narmada diversion project for Vindhya region",
-      "summary": "The BJP chief and the Madhya Pradesh Chief Minister inaugurated a diversion irrigation project meant to bring Narmada water to the Vindhya region. Speaking at a ceremony in Satna, Mr. Nabin said the project was first envisioned by former Prime Minister Atal Bihari Vajpayee.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/madhya-pradesh/bjp-chief-madhya-pradesh-cm-inaugurate-diversion-irrigation-project-to-bring-narmada-water-to-vindhya-region/article71849469.ece",
-      "publishedAt": "2026-12-23T20:14:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💧"
-    },
-    {
-      "id": "1yvm01k",
-      "feed": "serious",
-      "headline": "Pakistan releases video of Afghanistan strikes; India criticises attack on residential areas",
-      "summary": "Pakistan has released a video of its strikes in Afghanistan. It also put out footage from the Pakistan Air Force, which it said showed two terror hideouts destroyed in the strikes. India has criticised the attack, saying residential areas were hit.",
+      "headline": "Pakistan releases video of Afghan strikes; India criticises attack on residential areas",
+      "summary": "Pakistan has released video of strikes in Afghanistan. It also released Pakistan Air Force footage that it said showed two terror hideouts destroyed in the strikes. According to the headline, India criticised the attack, saying residential areas were hit. The text gives no further details on casualties, locations or responses from Afghanistan.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/pakistan-releases-afghan-strikes-video-india-slams-attack-on-residential-areas-12505458#publisher=newsstand",
+      "url": "https://www.ndtv.com/world-news/pakistan-releases-afghan-strikes-video-india-slams-attack-on-residential-areas-12505458",
       "publishedAt": "2026-12-23T20:00:45.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛩️"
+      "emoji": "✈️"
     },
     {
-      "id": "b3txom",
+      "id": "1lphzo5",
       "feed": "serious",
-      "headline": "Rajasthan medical student, 26, dies after falling into lift shaft from fourth floor",
-      "summary": "A 26-year-old medical student in Rajasthan died after falling into a lift shaft from the fourth floor. She lived in a rented flat on the fifth floor of a building in Gokul Dham Colony on Old Jail Road and was heading up to her room when the accident happened.",
+      "headline": "Budget 2027: Taxpayers hope for income tax relief and changes to new regime",
+      "summary": "Ahead of Budget 2027, key expectations include a higher standard deduction and changes to the new tax regime. Taxpayers are also hoping for greater tax benefits under Section 80C and additional relief on home loan interest and health-related expenses. The report is part of live updates on what the Budget may bring.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/rajasthan-medical-student-falls-into-elevator-shaft-from-4th-floor-dies-12506172#publisher=newsstand",
-      "publishedAt": "2026-12-23T19:58:18.000Z",
+      "url": "https://www.ndtvprofit.com/business/union-budget-2027-income-tax-relief-expectations-live-updates-december-23-12501750",
+      "publishedAt": "2026-12-23T17:55:36.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏢"
+      "emoji": "💰"
     },
     {
-      "id": "1tj054h",
+      "id": "1qrh8jy",
       "feed": "serious",
-      "headline": "Falling gold prices may hurt rural spending in 2027, warns Axis MF",
-      "summary": "Axis Mutual Fund has warned that falling gold prices could restrict household borrowing and weaken rural consumption in 2027. India's outstanding gold loans rose to Rs 23.3 lakh crore in September 2026. Gold loans had helped fuel rural spending, and a price crash could reverse that support.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/personal-finance/gold-loans-fuelled-rural-spending-now-the-price-crash-could-reverse-it-says-axis-mf-12505740",
-      "publishedAt": "2026-12-23T17:21:15.000Z",
+      "headline": "Idaho's 1921 mercury mine still contaminates insects and bull trout",
+      "summary": "A mercury mine in Idaho that began operating in 1921 is still contaminating insects and bull trout, according to the title. No further details were provided.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/nature/a-historic-1921-mercury-mine-in-idaho-is-still-contaminating-insects-and-bull-trout-scientists-found-mercury-levels-in-aquatic-insects-up-to-1778-times-higher-downstream/articleshow/136952124.cms",
+      "publishedAt": "2026-12-23T23:10:00.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "📉"
+      "india": false,
+      "emoji": "🐟"
     },
     {
-      "id": "1pom0eu",
+      "id": "zu0mzg",
       "feed": "serious",
-      "headline": "NSE introduces MCP servers so AI assistants can access market data",
-      "summary": "The National Stock Exchange has introduced MCP servers that allow AI assistants such as ChatGPT and Claude to access market data. The assistants can also draw on historical records and information on listed companies through the new servers.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/technology/nse-now-lets-chatgpt-and-claude-tap-its-market-data-heres-how-it-works-12505097",
-      "publishedAt": "2026-12-23T14:33:36.000Z",
+      "headline": "Sheikh Hasina's vow to return is dividing Bangladesh",
+      "summary": "Sheikh Hasina has promised to return to Bangladesh, where she faces a death sentence. Her vow is dividing opinion in the country, according to the report. The text provided offers no further details on when or how she might return, or on who supports or opposes the move.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T23:00:48.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🤖"
+      "india": false,
+      "emoji": "🇧🇩"
     },
     {
       "id": "1ws2ptp",
@@ -413,28 +413,52 @@
       "emoji": "🤖"
     },
     {
-      "id": "e3vuub",
+      "id": "1dydkdn",
       "feed": "serious",
-      "headline": "Pregnant woman in Uttar Pradesh gang-raped and beheaded; husband, father-in-law accused",
-      "summary": "A pregnant woman identified as Usha was gang-raped and beheaded in Uttar Pradesh, with her husband and father-in-law named as the accused. Her parents have demanded justice. They allege that they had approached the police earlier but no action was taken. No further details were given in the report.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/pregnant-up-woman-gang-raped-beheaded-by-husband-father-in-law-12503820",
-      "publishedAt": "2026-12-23T10:29:11.000Z",
+      "headline": "Chile shuts major copper mine amid environmental contamination crisis",
+      "summary": "Chile has shut down a major copper mine amid an environmental contamination crisis. Executives of Anglo American face legal scrutiny over what the report calls the country's 'greatest environmental tragedy'. The text provides no further details on the mine's name, the nature of the contamination or the legal proceedings.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+      "publishedAt": "2026-12-23T22:32:54.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
+      "india": false,
+      "emoji": "⛏️"
     },
     {
-      "id": "o45of8",
+      "id": "emoxez",
       "feed": "serious",
-      "headline": "Cupid promoter raises stake to 34.78% after buying 9.2 lakh shares",
-      "summary": "Cupid promoter Aditya Kumar Halwasiya has raised his stake in the company to 34.78% after acquiring 9.2 lakh shares. The purchase comes as the stock continues its multibagger run in 2026, having rallied 296% this year.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/cupids-young-promoter-buys-more-shares-after-a-296-rally-this-year-heres-how-much-he-owns-now-12503746",
-      "publishedAt": "2026-12-23T10:08:16.000Z",
+      "headline": "Trial finds no clear survival benefit from Tamiflu in severely ill flu patients",
+      "summary": "The international REMAP-CAP trial found no established survival benefit from oseltamivir (Tamiflu) among influenza patients needing intensive care organ support. It covered 442 patients at 139 hospitals in 18 countries, given five days, ten days or no treatment. Deaths were 17, 32 and 30 respectively. The findings do not prove harm, and further research is warranted.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/tamiflu-is-one-of-the-worlds-most-used-flu-drugs-but-in-a-trial-of-flu-patients-sick-enough-for-intensive-care-it-did-not-improve-survival-and-20-of-those-who-got-it-died-within-90-days-against-14-who-did-not/articleshow/136949843.cms",
+      "publishedAt": "2026-12-23T22:27:00.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "📈"
+      "india": false,
+      "emoji": "💊"
+    },
+    {
+      "id": "ubq39r",
+      "feed": "serious",
+      "headline": "US and China agree to extend trade truce by six months",
+      "summary": "The United States and China have agreed to extend their trade truce for six months. The truce followed a tariff war that Donald Trump waged against China in early 2025, which pushed tariffs on Chinese imports as high as 145%. The text provides no further details on the terms of the extension.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334#publisher=newsstand",
+      "publishedAt": "2026-12-23T22:16:24.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤝"
+    },
+    {
+      "id": "1vah2tl",
+      "feed": "serious",
+      "headline": "Severe weather hits US on busiest travel day before Christmas",
+      "summary": "Severe weather is sweeping across the United States on the busiest travel day before Christmas. Blizzard warnings are in place across large parts of the central US. In the south, there is a threat of flash flooding and tornadoes. The text provides no further details on travel disruptions or affected areas.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T22:16:20.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌨️"
     },
     {
       "id": "1mbnohw",
@@ -495,30 +519,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "⚖️"
-    },
-    {
-      "id": "el0j4j",
-      "feed": "serious",
-      "headline": "US military drills near Guantanamo Bay raise tensions with Cuba",
-      "summary": "US military drills near Guantanamo Bay have raised tensions in the region. Amid questions over whether Washington is planning an invasion of Cuba, the country's top envoy in Washington has said Havana is \"not a threat\". The available details are limited, and the report does not spell out what the drills involve or what the US intends.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
-      "publishedAt": "2026-12-23T21:33:27.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇨🇺"
-    },
-    {
-      "id": "nu9q58",
-      "feed": "serious",
-      "headline": "Record El Nino triggers deadly floods across South America",
-      "summary": "Torrential rain linked to a record El Nino has inundated parts of South America ahead of the holidays. In Bolivia, 34 miners are trapped. Thousands of people have been displaced across Paraguay and Peru. The report describes the floods as deadly, but the available text gives no further details on casualties or rescue efforts.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-      "publishedAt": "2026-12-23T21:32:01.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌊"
     }
   ],
   "drop": {
@@ -867,18 +867,6 @@
       "confidence": 0.7
     },
     {
-      "id": "1pcxuna",
-      "feed": "serious",
-      "headline": "Harsh Goenka On Chinese Electric Comb 'Detangle' That Regrew Hair In Mice In 28 Days",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/science/possibilities-are-exciting-harsh-goenka-on-chinese-electric-comb-detangle-that-regrew-97-85-hair-in-mice-in-28-days-12505335",
-      "publishedAt": "2026-12-23T15:29:56.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "15082so",
       "feed": "serious",
       "headline": "'No one is indispensable': Anthropic CEO Dario Amodei on powerful tech bosses",
@@ -888,6 +876,18 @@
       "publishedAt": "2026-12-23T14:48:59.000Z",
       "absurdity": 0,
       "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1irevr9",
+      "feed": "serious",
+      "headline": "Air India Brings Premium Economy To Mumbai-New York Flights From Jan 9",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/flying-mumbai-to-new-york-air-india-is-upgrading-flights-to-brand-new-boeing-787-9s-from-jan-9-check-benefits-schedule-12504647",
+      "publishedAt": "2026-12-23T13:00:08.000Z",
+      "absurdity": 0,
+      "india": true,
       "confidence": 0.6
     },
     {
@@ -1071,6 +1071,18 @@
       "confidence": 0.55
     },
     {
+      "id": "1e9qpqu",
+      "feed": "serious",
+      "headline": "Gold Rate Today, December 23: 24K, 22K, 18K Prices In Major Cities",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-23-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-and-other-indian-cities-12501675",
+      "publishedAt": "2026-12-23T01:29:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "7crsgn",
       "feed": "serious",
       "headline": "J.R.'s Release: Condor flies free after wing treatment; joins California's wild population",
@@ -1153,18 +1165,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.5
-    },
-    {
-      "id": "1j7yqpl",
-      "feed": "serious",
-      "headline": "DNA from a 1931 specimen solves the century-old mystery of Africa’s spotted lion",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/dna-from-a-spotted-big-cat-collected-in-1931-solves-a-century-old-african-mystery-the-elusive-marozi-was-neither-a-hybrid-nor-a-new-big-cat/articleshow/136943937.cms",
-      "publishedAt": "2026-12-22T16:35:27.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
     },
     {
       "id": "11c2gnm",
@@ -1333,6 +1333,30 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.55
+    },
+    {
+      "id": "1le68wr",
+      "feed": "serious",
+      "headline": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+      "summary": "",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+      "publishedAt": "2026-12-23T23:08:24.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1n623to",
+      "feed": "stupid",
+      "headline": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "summary": "",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T23:00:52.000Z",
+      "absurdity": 1,
+      "india": false,
+      "confidence": 0.6
     },
     {
       "id": "1q99lxl",
