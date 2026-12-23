@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T19:44:17.948Z",
+  "generatedAt": "2026-12-23T19:47:15.298Z",
   "stupid": [
     {
       "id": "n8aitw",
@@ -293,6 +293,30 @@
       "emoji": "🚌"
     },
     {
+      "id": "73y18g",
+      "feed": "serious",
+      "headline": "Development should not come at tribals' expense, says Kharge",
+      "summary": "Congress president Mallikarjun Kharge said development should not come at the expense of tribals' rights. Congress leader Rahul Gandhi claimed that Adivasis are facing the most \"intense onslaught\" from the government. No further details were provided in the text available.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/development-should-not-come-at-the-expense-of-tribals-rights-kharge/article71846582.ece",
+      "publishedAt": "2026-12-23T19:32:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌳"
+    },
+    {
+      "id": "139zl22",
+      "feed": "serious",
+      "headline": "Firm director and general manager arrested over Bengal mine blast",
+      "summary": "Alok Agarwal, director of Innovative Mining Projects Private Limited, and its general manager Soumen Chatterjee were arrested on Wednesday. Both are named as accused in the FIR. The Chief Minister's Office announced the arrests in a post on X. The headline says 10 people are accused in the case.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/west-bengal-chinakuri-coal-mine-blast-firm-director-general-manager-among-10-accused-arrested-12506152#publisher=newsstand",
+      "publishedAt": "2026-12-23T19:29:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
       "id": "18hzkil",
       "feed": "serious",
       "headline": "SEBI chairman calls IIMB a place where start-ups can dream big",
@@ -329,6 +353,18 @@
       "emoji": "🏅"
     },
     {
+      "id": "1it1ne9",
+      "feed": "serious",
+      "headline": "NHRC seeks reports from Bengal and Coal Ministry on Asansol mine blast",
+      "summary": "The National Human Rights Commission has sought detailed reports on the Asansol mine blast from the West Bengal government and the Coal Ministry. Describing the matter as a serious issue of human rights violation, the commission has asked for the reports within one week.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/rights-panel-seeks-report-on-asansol-mine-blast-from-bengal-coal-ministry-12506117#publisher=newsstand",
+      "publishedAt": "2026-12-23T19:19:31.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
       "id": "jminif",
       "feed": "serious",
       "headline": "Delhi DTC bus crash probe focuses on speed; CCTV footage questions preliminary report",
@@ -339,6 +375,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚌"
+    },
+    {
+      "id": "mpuev2",
+      "feed": "serious",
+      "headline": "Thick fog and smog blanket Delhi, disrupting flights",
+      "summary": "The national capital woke up to a thick layer of smog this morning. It hampered visibility across the region and caused massive flight disruptions. Flights were grounded as the dense fog and trapped smog kept Delhi under difficult conditions.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/dense-fog-grounded-flights-trapped-smog-keeps-delhi-on-edge-12506042#publisher=newsstand",
+      "publishedAt": "2026-12-23T19:14:47.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌫️"
     },
     {
       "id": "10x6u0r",
@@ -353,6 +401,18 @@
       "emoji": "⚖️"
     },
     {
+      "id": "4kn774",
+      "feed": "serious",
+      "headline": "Punjab government outlines its campaign against drugs, from border to villages",
+      "summary": "Alongside police action, the AAP government in Punjab has made village participation a part of its anti-drug campaign. It is also expanding de-addiction centres and rehabilitation facilities. The government's stated aim is to protect Punjab's youth and future generations from drugs. The campaign covers drones on the border and drug networks in villages.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/from-drone-smuggling-on-border-to-drug-mafias-in-villages-aap-governments-all-out-offensive-in-punjab-12506062#publisher=newsstand",
+      "publishedAt": "2026-12-23T19:09:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💊"
+    },
+    {
       "id": "16x1pci",
       "feed": "serious",
       "headline": "Caste survey report stirs fresh churn in Karnataka Congress",
@@ -363,6 +423,30 @@
       "absurdity": 0,
       "india": true,
       "emoji": "📋"
+    },
+    {
+      "id": "1ooyr7e",
+      "feed": "serious",
+      "headline": "IndiGo issues advisory as Delhi fog may cause flight delays",
+      "summary": "IndiGo has issued a travel advisory warning of possible delays because of fog in Delhi. The airline assured travellers that its operational teams are closely tracking the evolving weather situation. It said it is implementing proactive measures to minimise inconvenience to passengers.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/delhi-news/indigo-issues-travel-advisory-over-delhi-fog-warns-of-possible-delays-12506116#publisher=newsstand",
+      "publishedAt": "2026-12-23T19:04:22.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "47h9c7",
+      "feed": "serious",
+      "headline": "Indian woman missing after scuba dive near Pattaya",
+      "summary": "An Indian woman has been missing since she took part in a recreational scuba dive near Pattaya on December 20. The search continued on December 22, with rescue teams widening the area covered by divers.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/indian-woman-missing-after-she-went-scuba-diving-near-pattaya-3-days-ago-12505850#publisher=newsstand",
+      "publishedAt": "2026-12-23T19:00:59.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🤿"
     },
     {
       "id": "ybrle3",
@@ -377,76 +461,16 @@
       "emoji": "📜"
     },
     {
-      "id": "8fvrda",
+      "id": "4bxznd",
       "feed": "serious",
-      "headline": "Congress old guard backs Padmaja, but her return faces resistance in KPCC",
-      "summary": "Senior Congress leaders are backing Padmaja, even as her bid to re-enter the party faces strong headwinds within the KPCC. AICC general secretary (organisation) K.C. Venugopal refused to comment. A party insider said the KPCC has sought the Thrissur District Congress Committee's opinion on re-admitting her.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/congress-old-guard-backs-padmaja-even-as-her-re-entry-bid-faces-strong-headwinds-within-kpcc/article71848905.ece",
-      "publishedAt": "2026-12-23T18:44:25.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "nx4emm",
-      "feed": "serious",
-      "headline": "Telangana government and ElevenLabs sign pact for Telugu Voice AI services",
-      "summary": "The Telangana government and ElevenLabs have signed an agreement for Voice AI Telugu services. T-Hub facilitated the partnership, under which startups can work with models that perform across Indian languages. The arrangement is backed by credits and technical expertise from ElevenLabs.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-govt-elevenlabs-ink-pact-for-voice-ai-telugu-services/article71849358.ece",
-      "publishedAt": "2026-12-23T18:32:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎙️"
-    },
-    {
-      "id": "gluo0n",
-      "feed": "serious",
-      "headline": "Telangana ranks fourth in using AI tool for gram panchayat meeting records",
-      "summary": "Telangana ranks fourth in the use of an AI tool to document gram panchayat meetings. During the current financial year, 7,523 gram panchayats in the State have used SabhaSaar to generate minutes of 17,262 meetings.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/telangana-ranks-fourth-in-use-of-ai-tool-to-document-gram-panchayat-meetings/article71848490.ece",
-      "publishedAt": "2026-12-23T18:29:09.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1nd7tia",
-      "feed": "serious",
-      "headline": "Survey finds BJP govts face discontent in Rajasthan, Chhattisgarh; MP bucks trend",
-      "summary": "A survey has found discontent with the BJP governments in Rajasthan and Chhattisgarh. Madhya Pradesh, however, bucks the trend, according to the survey. The available text gives no further details on the survey's methodology, sample size, or the specific findings.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/bjp-government-survey-rajasthan-madhya-pradesh-chhattisgarh-voter-dissatisfaction-sachin-pilot-bhajan-lal-sharma-mohan-yadav-vishnu-dev-sai-congress-3067796-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T18:22:45.000Z",
+      "headline": "331 sanitation workers died cleaning sewers and septic tanks in five years: Centre",
+      "summary": "Minister of State for Social Justice Ramdas Athawale said 331 sanitation workers died while cleaning sewers and septic tanks in five years. He gave the yearly figures as 63 deaths in 2021, 88 in 2022, 70 in 2023, 59 in 2024 and 51 in 2025.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/331-sanitation-workers-died-cleaning-sewer-septic-tank-in-5-years-centre-12506096#publisher=newsstand",
+      "publishedAt": "2026-12-23T18:57:50.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "📊"
-    },
-    {
-      "id": "1lgm96f",
-      "feed": "serious",
-      "headline": "GST Bills will cut compliance costs and ease business, says Sitharaman",
-      "summary": "Finance Minister Nirmala Sitharaman says the GST Bills will reduce compliance costs, give certainty and further ease of doing business. The provisions remove GST officers' power to arrest, raise the prosecution threshold to ₹5 crore, and abolish tax notices where the sum involved is below ₹10,000 crore.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
-      "publishedAt": "2026-12-23T18:21:38.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🧾"
-    },
-    {
-      "id": "b28gj9",
-      "feed": "serious",
-      "headline": "Nearly 11,000 Indians caught in Canada's sweeping immigration crackdown",
-      "summary": "Nearly 11,000 Indians have been caught up in Canada's sweeping immigration crackdown, according to the report. The available text does not give further details on the nature of the action, the period covered, or what the Indians caught in it now face.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/indians-abroad/story/canadas-immigration-crackdown-nearly-11000-indians-caught-in-deportation-pipeline-3067795-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T18:18:46.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🍁"
     },
     {
       "id": "e3vuub",
@@ -495,30 +519,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🇮🇱"
-    },
-    {
-      "id": "rtc2kp",
-      "feed": "serious",
-      "headline": "Elon Musk's wealth rises by $203 billion in 2026",
-      "summary": "Elon Musk, the world's richest man, has increased his wealth by $203 billion in 2026. The SpaceX CEO's net worth now stands at about $930 billion, even as global wealth inequality continues to rise.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
-      "publishedAt": "2026-12-23T18:55:34.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💰"
-    },
-    {
-      "id": "1d7m048",
-      "feed": "serious",
-      "headline": "US new home sales fall to four-year low as mortgage rates spike",
-      "summary": "New home sales in the United States have hit a four-year low amid a spike in mortgage rates. The housing market shows regional disparities, with sales tumbling in the Northeast, West and South, while they rose in the Midwest.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
-      "publishedAt": "2026-12-23T18:53:07.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏠"
     }
   ],
   "drop": {
