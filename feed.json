@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T20:49:05.274Z",
+  "generatedAt": "2026-12-23T21:26:20.887Z",
   "stupid": [
     {
       "id": "n8aitw",
@@ -281,6 +281,18 @@
   ],
   "serious": [
     {
+      "id": "13tw6nr",
+      "feed": "serious",
+      "headline": "Chandigarh Municipal Corporation polls record 75.3% provisional turnout, up from 2021",
+      "summary": "Chandigarh recorded a provisional voter turnout of 75.3% in its Municipal Corporation elections. The figure represents an increase of 15.5 percentage points compared with the 60.8% turnout recorded in the 2021 Municipal Corporation election. The statement describing the numbers noted that the turnout figure is provisional.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-polls-record-753-turnout-up-sharply-from-2021/article71850057.ece",
+      "publishedAt": "2026-12-23T20:45:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
       "id": "1guqff7",
       "feed": "serious",
       "headline": "Ladakh's Nubra Valley gets 1.5 acres of defence land for civilian airport",
@@ -291,18 +303,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "✈️"
-    },
-    {
-      "id": "1lvxdpa",
-      "feed": "serious",
-      "headline": "Asansol Chinakuri mine blast: all 10 accused arrested, including company director and GM",
-      "summary": "All 10 accused in the Chinakuri mine blast case in Asansol have been arrested. Those taken into custody include the company's director and its general manager. No further details about the incident or the investigation were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/asansol-chinakuri-coal-mine-blast-all-10-accused-arrested-west-bengal-ntc-vhrw-dskc-2729250-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-23T20:39:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
     },
     {
       "id": "16itmjo",
@@ -365,6 +365,18 @@
       "emoji": "🌳"
     },
     {
+      "id": "139zl22",
+      "feed": "serious",
+      "headline": "Firm director and general manager arrested over Bengal mine blast",
+      "summary": "Alok Agarwal, director of Innovative Mining Projects Private Limited, and its general manager Soumen Chatterjee were arrested on Wednesday. Both are named as accused in the FIR. The Chief Minister's Office announced the arrests in a post on X. The headline says 10 people are accused in the case.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/west-bengal-chinakuri-coal-mine-blast-firm-director-general-manager-among-10-accused-arrested-12506152#publisher=newsstand",
+      "publishedAt": "2026-12-23T19:29:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
       "id": "18hzkil",
       "feed": "serious",
       "headline": "SEBI chairman calls IIMB a place where start-ups can dream big",
@@ -413,42 +425,6 @@
       "emoji": "⚖️"
     },
     {
-      "id": "jminif",
-      "feed": "serious",
-      "headline": "Delhi DTC bus crash probe focuses on speed; CCTV footage questions preliminary report",
-      "summary": "The probe into the Delhi DTC bus crash is focusing on speed, while CCTV footage has raised questions over the preliminary report. Driver Sanjay will be produced before a court on Thursday after two days in police custody. A pregnant woman and her newborn remain critical, and two other patients at HAHC Hospital are also battling for their lives.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-dtc-bus-crash-probe-focuses-on-speed-as-cctv-footage-raises-questions-over-preliminary-report/article71849689.ece",
-      "publishedAt": "2026-12-23T19:18:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
-      "id": "mpuev2",
-      "feed": "serious",
-      "headline": "Thick fog and smog blanket Delhi, disrupting flights",
-      "summary": "The national capital woke up to a thick layer of smog this morning. It hampered visibility across the region and caused massive flight disruptions. Flights were grounded as the dense fog and trapped smog kept Delhi under difficult conditions.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/dense-fog-grounded-flights-trapped-smog-keeps-delhi-on-edge-12506042#publisher=newsstand",
-      "publishedAt": "2026-12-23T19:14:47.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌫️"
-    },
-    {
-      "id": "10x6u0r",
-      "feed": "serious",
-      "headline": "Karnataka HC orders police probe after man's cheque bounce defence exposes alleged court-job scam",
-      "summary": "A man who got a cheque bounce case quashed by arguing that the money he received was for an unlawful purpose now faces a police investigation. The Karnataka High Court has ordered a probe into an alleged court-job offer scam, as the same defence has exposed the transaction to scrutiny.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/mans-defence-of-unlawful-transaction-in-cheque-bounce-case-backfires-as-karnataka-hc-orders-police-probe-into-alleged-court-job-offer-scam/article71848581.ece",
-      "publishedAt": "2026-12-23T19:14:20.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
       "id": "1ws2ptp",
       "feed": "serious",
       "headline": "TCS crosses $3.1 billion in annualised AI revenue, says Chandrasekaran",
@@ -471,6 +447,30 @@
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
+    },
+    {
+      "id": "rt2fwf",
+      "feed": "serious",
+      "headline": "Russia fires ballistic missiles at Ukraine ahead of 48-hour Christmas ceasefire",
+      "summary": "Russia launched a series of ballistic missiles into Ukraine ahead of a 48-hour Christmas ceasefire. The report says Russia refused to compromise before the truce was due to begin. No further details on casualties, locations or the terms of the ceasefire were provided in the available text.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+      "publishedAt": "2026-12-23T20:45:07.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚀"
+    },
+    {
+      "id": "1y2p3ll",
+      "feed": "serious",
+      "headline": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+      "summary": "Russian strikes killed at least seven people in Kyiv hours before a Christmas ceasefire. Separately, Canada summoned Moscow's ambassador to Ottawa after a Russian drone hit a Canadian diplomatic residential building. The available text does not give further details on the damage, any injuries at the building, or Russia's response.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+      "publishedAt": "2026-12-23T20:42:49.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕊️"
     },
     {
       "id": "1pbplb6",
@@ -507,6 +507,18 @@
       "absurdity": 0,
       "india": false,
       "emoji": "⛰️"
+    },
+    {
+      "id": "tjuofj",
+      "feed": "serious",
+      "headline": "South Korean students take to streets over Chief Justice's ouster",
+      "summary": "South Korean students have poured onto the streets to protest the ruling party's ouster of the Chief Justice. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/south-korea-student-protests-chief-justice-jo-hee-de-impeachment-3067835-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-23T19:47:45.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "✊"
     }
   ],
   "drop": {
@@ -794,6 +806,18 @@
     ]
   },
   "held": [
+    {
+      "id": "19ecmlm",
+      "feed": "serious",
+      "headline": "Scientists solve a century-old mystery surrounding China's sealed Silk Road cave",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/more-than-60000-manuscripts-and-artworks-were-sealed-inside-a-silk-road-cave-in-china-new-research-dates-its-closure-to-ad-1002-1022-ruling-out-theories-linked-to-later-invasions/articleshow/136974858.cms",
+      "publishedAt": "2026-12-23T20:45:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
     {
       "id": "1270c1n",
       "feed": "stupid",
@@ -1296,6 +1320,30 @@
       "publishedAt": "2026-12-22T15:41:14.000Z",
       "absurdity": 1,
       "india": false,
+      "confidence": 0.55
+    },
+    {
+      "id": "xsl2ha",
+      "feed": "serious",
+      "headline": "जांच की आहट का असर? ट्रंप की क्रिप्टो कंपनी से UAE के निवेशकों की विदाई, 49% हिस्सेदारी ट्रस्ट को सौंपी",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/uae-investors-exit-trump-family-crypto-firm-world-liberty-financial-stake-transfer-ntc-vhrw-dskc-2729251-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-23T21:15:04.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1q99lxl",
+      "feed": "serious",
+      "headline": "Spider found in dal served at Gujarat's Jamnagar government hostel, kitchen shut",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/jamnagar-hostel-kitchen-shut-spider-found-in-dal-3067840-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-23T20:58:00.000Z",
+      "absurdity": 0,
+      "india": true,
       "confidence": 0.55
     }
   ]
