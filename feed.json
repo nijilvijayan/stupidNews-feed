@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T21:26:20.887Z",
+  "generatedAt": "2026-12-23T22:26:22.199Z",
   "stupid": [
     {
       "id": "n8aitw",
@@ -281,6 +281,30 @@
   ],
   "serious": [
     {
+      "id": "dcvj0z",
+      "feed": "serious",
+      "headline": "AAP fields candidates on all 117 Punjab seats; 34 MLAs dropped",
+      "summary": "The Aam Aadmi Party has announced candidates for all 117 seats in Punjab. According to the report, 34 sitting MLAs have been denied tickets. The list also gives a chance to the officer on special duty (OSD) to Chief Minister Bhagwant Mann.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/elections/assembly-chunav/story/aap-punjab-assembly-election-candidates-final-list-rajbir-singh-ghuman-ntc-vhrw-dskc-2729253-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-23T22:15:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "1oox5ar",
+      "feed": "serious",
+      "headline": "Varanasi police rescue kidnapped 2-month-old baby within four days",
+      "summary": "Police in Varanasi have rescued a two-month-old baby who was kidnapped for a childless couple. The infant was recovered in four days. No further details were provided in the report.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/varanasi-police-rescue-kidnapped-infant-arrest-four-accused-3067842-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-23T21:46:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "👶"
+    },
+    {
       "id": "13tw6nr",
       "feed": "serious",
       "headline": "Chandigarh Municipal Corporation polls record 75.3% provisional turnout, up from 2021",
@@ -353,76 +377,28 @@
       "emoji": "🏢"
     },
     {
-      "id": "73y18g",
+      "id": "1tj054h",
       "feed": "serious",
-      "headline": "Development should not come at tribals' expense, says Kharge",
-      "summary": "Congress president Mallikarjun Kharge said development should not come at the expense of tribals' rights. Congress leader Rahul Gandhi claimed that Adivasis are facing the most \"intense onslaught\" from the government. No further details were provided in the text available.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/development-should-not-come-at-the-expense-of-tribals-rights-kharge/article71846582.ece",
-      "publishedAt": "2026-12-23T19:32:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌳"
-    },
-    {
-      "id": "139zl22",
-      "feed": "serious",
-      "headline": "Firm director and general manager arrested over Bengal mine blast",
-      "summary": "Alok Agarwal, director of Innovative Mining Projects Private Limited, and its general manager Soumen Chatterjee were arrested on Wednesday. Both are named as accused in the FIR. The Chief Minister's Office announced the arrests in a post on X. The headline says 10 people are accused in the case.",
+      "headline": "Falling gold prices may hurt rural spending in 2027, warns Axis MF",
+      "summary": "Axis Mutual Fund has warned that falling gold prices could restrict household borrowing and weaken rural consumption in 2027. India's outstanding gold loans rose to Rs 23.3 lakh crore in September 2026. Gold loans had helped fuel rural spending, and a price crash could reverse that support.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/west-bengal-chinakuri-coal-mine-blast-firm-director-general-manager-among-10-accused-arrested-12506152#publisher=newsstand",
-      "publishedAt": "2026-12-23T19:29:11.000Z",
+      "url": "https://www.ndtvprofit.com/personal-finance/gold-loans-fuelled-rural-spending-now-the-price-crash-could-reverse-it-says-axis-mf-12505740",
+      "publishedAt": "2026-12-23T17:21:15.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚨"
+      "emoji": "📉"
     },
     {
-      "id": "18hzkil",
+      "id": "1pom0eu",
       "feed": "serious",
-      "headline": "SEBI chairman calls IIMB a place where start-ups can dream big",
-      "summary": "Addressing young entrepreneurs and start-ups at IIMB, SEBI chairman Mr. Panday described the institute as a place where start-ups can dream big and take off. He urged researchers and students to engage actively with SEBI through rigorous research, constructive criticism and informed debates, all leading to better regulations.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/iimb-a-place-where-start-ups-can-dream-big-and-take-off-sebi-chairman/article71849975.ece",
-      "publishedAt": "2026-12-23T19:24:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎓"
-    },
-    {
-      "id": "1fj7ljr",
-      "feed": "serious",
-      "headline": "Chennai has faced water scarcity and harsh summers before, say reports",
-      "summary": "Chennai is no stranger to water scarcity and harsh summers. On at least five occasions in the last 20-odd years, the situation was precarious around New Year Day. One example is 2005, when the city was placed under a system of supply on alternate days, as is being done now.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/chennai-is-no-stranger-to-water-scarcity-and-harsh-summer/article71848957.ece",
-      "publishedAt": "2026-12-23T19:22:54.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💧"
-    },
-    {
-      "id": "1y2vai2",
-      "feed": "serious",
-      "headline": "Tamil Nadu's transgender sports events likely to be postponed amid consultation concerns",
-      "summary": "The State and Zonal level sports tournaments for transgender persons in Tamil Nadu are set to be postponed. Concerns have been raised from across communities, including welfare board members, over a lack of consultation. The community is seeking wider consultation before the events go ahead.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadus-transgender-sports-event-to-be-postponed-community-seeks-wider-consultation/article71848922.ece",
-      "publishedAt": "2026-12-23T19:20:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏅"
-    },
-    {
-      "id": "1it1ne9",
-      "feed": "serious",
-      "headline": "NHRC seeks reports from Bengal and Coal Ministry on Asansol mine blast",
-      "summary": "The National Human Rights Commission has sought detailed reports on the Asansol mine blast from the West Bengal government and the Coal Ministry. Describing the matter as a serious issue of human rights violation, the commission has asked for the reports within one week.",
+      "headline": "NSE introduces MCP servers so AI assistants can access market data",
+      "summary": "The National Stock Exchange has introduced MCP servers that allow AI assistants such as ChatGPT and Claude to access market data. The assistants can also draw on historical records and information on listed companies through the new servers.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/rights-panel-seeks-report-on-asansol-mine-blast-from-bengal-coal-ministry-12506117#publisher=newsstand",
-      "publishedAt": "2026-12-23T19:19:31.000Z",
+      "url": "https://www.ndtvprofit.com/technology/nse-now-lets-chatgpt-and-claude-tap-its-market-data-heres-how-it-works-12505097",
+      "publishedAt": "2026-12-23T14:33:36.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⚖️"
+      "emoji": "🤖"
     },
     {
       "id": "1ws2ptp",
@@ -449,76 +425,100 @@
       "emoji": "⚖️"
     },
     {
-      "id": "rt2fwf",
+      "id": "o45of8",
       "feed": "serious",
-      "headline": "Russia fires ballistic missiles at Ukraine ahead of 48-hour Christmas ceasefire",
-      "summary": "Russia launched a series of ballistic missiles into Ukraine ahead of a 48-hour Christmas ceasefire. The report says Russia refused to compromise before the truce was due to begin. No further details on casualties, locations or the terms of the ceasefire were provided in the available text.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-      "publishedAt": "2026-12-23T20:45:07.000Z",
+      "headline": "Cupid promoter raises stake to 34.78% after buying 9.2 lakh shares",
+      "summary": "Cupid promoter Aditya Kumar Halwasiya has raised his stake in the company to 34.78% after acquiring 9.2 lakh shares. The purchase comes as the stock continues its multibagger run in 2026, having rallied 296% this year.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/cupids-young-promoter-buys-more-shares-after-a-296-rally-this-year-heres-how-much-he-owns-now-12503746",
+      "publishedAt": "2026-12-23T10:08:16.000Z",
       "absurdity": 0,
-      "india": false,
-      "emoji": "🚀"
+      "india": true,
+      "emoji": "📈"
     },
     {
-      "id": "1y2p3ll",
+      "id": "1mbnohw",
       "feed": "serious",
-      "headline": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
-      "summary": "Russian strikes killed at least seven people in Kyiv hours before a Christmas ceasefire. Separately, Canada summoned Moscow's ambassador to Ottawa after a Russian drone hit a Canadian diplomatic residential building. The available text does not give further details on the damage, any injuries at the building, or Russia's response.",
+      "headline": "Democrats question Trump administration's sale of Red Cross headquarters",
+      "summary": "The Trump administration has agreed to sell the American Red Cross's historic headquarters to a private foundation. The deal, reported to be worth $25 million, has drawn criticism from Democrats, who are calling it out.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-      "publishedAt": "2026-12-23T20:42:49.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+      "publishedAt": "2026-12-23T21:54:24.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "17k14ej",
+      "feed": "serious",
+      "headline": "South Korean students protest push to oust Supreme Court chief justice",
+      "summary": "Thousands of students in South Korea have protested against the government's push to oust the Supreme Court chief justice. No further details were provided in the report.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+      "publishedAt": "2026-12-23T21:43:40.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "✊"
+    },
+    {
+      "id": "b8i2pn",
+      "feed": "serious",
+      "headline": "International force to deploy to Gaza by February, says Board of Peace official",
+      "summary": "A Board of Peace senior adviser, Gruenbaum, says an international force will deploy to Gaza by February. He said Hamas must demilitarise and that the diplomatic pathway has a 'concrete timeline'.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+      "publishedAt": "2026-12-23T21:43:13.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🕊️"
     },
     {
-      "id": "1pbplb6",
+      "id": "8ypiw3",
       "feed": "serious",
-      "headline": "'Toyflation' pushes up Christmas gift prices in the US",
-      "summary": "Toy prices in the United States have risen 13% since the war on Iran began, ahead of the Christmas shopping season. The increase has been driven by tariffs and higher shipping costs, a combination that has been dubbed 'toyflation'.",
+      "headline": "Yemeni families survive on credit as shopkeepers face unpaid debts",
+      "summary": "Families in Yemen are buying food on credit, leaving grocery shop owners grappling with unpaid debts. The shopkeepers are forced to make tough choices between helping others and keeping their own businesses afloat.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-      "publishedAt": "2026-12-23T20:01:07.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+      "publishedAt": "2026-12-23T21:34:45.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🧸"
+      "emoji": "🛒"
     },
     {
-      "id": "13b0lga",
+      "id": "187chu5",
       "feed": "serious",
-      "headline": "Drone attacks hit three oil tankers near Basra; Iraq halts oil exports",
-      "summary": "Drone attacks have targeted three oil tankers near Basra in Iraq. A security official told Al Jazeera that Iraq is unable to export oil as the drone attacks escalate near the port of Basra.",
+      "headline": "Beirut port blast: Over 50 indicted, but families may wait years",
+      "summary": "A Lebanese judge has indicted more than 50 people in connection with the Beirut port blast. However, the victims' families could still have to wait years for a verdict, raising questions about how close they are to justice.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-      "publishedAt": "2026-12-23T19:50:40.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
+      "publishedAt": "2026-12-23T21:33:30.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🛢️"
+      "emoji": "⚖️"
     },
     {
-      "id": "1dvifw",
+      "id": "el0j4j",
       "feed": "serious",
-      "headline": "At least 34 killed in second Peru landslide in a week",
-      "summary": "At least 34 people were killed and more than 100 others were injured after a landslide struck San Gaban in southern Peru. It is the second landslide to hit the country in a week, according to the report.",
+      "headline": "US military drills near Guantanamo Bay raise tensions with Cuba",
+      "summary": "US military drills near Guantanamo Bay have raised tensions in the region. Amid questions over whether Washington is planning an invasion of Cuba, the country's top envoy in Washington has said Havana is \"not a threat\". The available details are limited, and the report does not spell out what the drills involve or what the US intends.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
-      "publishedAt": "2026-12-23T19:48:32.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+      "publishedAt": "2026-12-23T21:33:27.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "⛰️"
+      "emoji": "🇨🇺"
     },
     {
-      "id": "tjuofj",
+      "id": "nu9q58",
       "feed": "serious",
-      "headline": "South Korean students take to streets over Chief Justice's ouster",
-      "summary": "South Korean students have poured onto the streets to protest the ruling party's ouster of the Chief Justice. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/south-korea-student-protests-chief-justice-jo-hee-de-impeachment-3067835-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-23T19:47:45.000Z",
+      "headline": "Record El Nino triggers deadly floods across South America",
+      "summary": "Torrential rain linked to a record El Nino has inundated parts of South America ahead of the holidays. In Bolivia, 34 miners are trapped. Thousands of people have been displaced across Paraguay and Peru. The report describes the floods as deadly, but the available text gives no further details on casualties or rescue efforts.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+      "publishedAt": "2026-12-23T21:32:01.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "✊"
+      "emoji": "🌊"
     }
   ],
   "drop": {
@@ -807,6 +807,18 @@
   },
   "held": [
     {
+      "id": "1t7s1qp",
+      "feed": "stupid",
+      "headline": "Florida python spotted 33 feet up a palm leads scientists to unexpected discovery",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/a-young-burmese-python-kept-appearing-33-feet-up-a-florida-palm-leaving-researchers-curious-scientists-tracking-356-invasive-snakes-eventually-uncovered-a-surprising-winter-pattern-behind-their-unusual-tree-climbing-behaviour/articleshow/136983717.cms",
+      "publishedAt": "2026-12-23T22:00:00.000Z",
+      "absurdity": 3,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
       "id": "19ecmlm",
       "feed": "serious",
       "headline": "Scientists solve a century-old mystery surrounding China's sealed Silk Road cave",
@@ -855,6 +867,18 @@
       "confidence": 0.7
     },
     {
+      "id": "1pcxuna",
+      "feed": "serious",
+      "headline": "Harsh Goenka On Chinese Electric Comb 'Detangle' That Regrew Hair In Mice In 28 Days",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/science/possibilities-are-exciting-harsh-goenka-on-chinese-electric-comb-detangle-that-regrew-97-85-hair-in-mice-in-28-days-12505335",
+      "publishedAt": "2026-12-23T15:29:56.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
       "id": "15082so",
       "feed": "serious",
       "headline": "'No one is indispensable': Anthropic CEO Dario Amodei on powerful tech bosses",
@@ -865,18 +889,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "t9d5uq",
-      "feed": "serious",
-      "headline": "Mohammed Shami Meets PM Modi At UP Rally Amid Buzz Over Joining RLD",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/mohammed-shami-meets-pm-narendra-modi-at-up-rally-amid-buzz-over-joining-rld-12503825",
-      "publishedAt": "2026-12-23T12:03:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "9xb9g5",
@@ -1321,18 +1333,6 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.55
-    },
-    {
-      "id": "xsl2ha",
-      "feed": "serious",
-      "headline": "जांच की आहट का असर? ट्रंप की क्रिप्टो कंपनी से UAE के निवेशकों की विदाई, 49% हिस्सेदारी ट्रस्ट को सौंपी",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/uae-investors-exit-trump-family-crypto-firm-world-liberty-financial-stake-transfer-ntc-vhrw-dskc-2729251-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-23T21:15:04.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
     },
     {
       "id": "1q99lxl",
