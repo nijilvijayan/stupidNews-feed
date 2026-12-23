@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T23:25:37.012Z",
+  "generatedAt": "2026-12-23T00:26:19.226Z",
   "stupid": [
     {
       "id": "a2514a",
@@ -245,16 +245,16 @@
   ],
   "serious": [
     {
-      "id": "16pfi0k",
+      "id": "lm0yd1",
       "feed": "serious",
-      "headline": "Green card applicants face possible 10-year ban under new US immigration rules",
-      "summary": "A Hindi report says new US immigration rules have raised worries for green card applicants, who may face a 10-year ban. No further details were provided in the available text, so the specific provisions, who is covered and when the rules take effect are not known.",
+      "headline": "Four die of suffocation at Durgapur plant; 15 hurt in Dhanbad mine cable snap",
+      "summary": "A series of industrial accidents has continued after the one in Asansol. Four people died of suffocation at a plant in Durgapur, while 15 were injured when a cable snapped in a mine in Dhanbad. No further details on the causes, victims or any investigation were provided in the available text.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/trump-administration-new-green-card-rules-10-year-ban-advance-parole-immigrants-ntc-vhrw-dskc-2728483-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T23:15:06.000Z",
+      "url": "https://www.aajtak.in/india/news/story/asansol-mine-accident-durgapur-steel-plant-four-dead-dhanbad-bccl-mine-15-injured-ntc-vhrw-dskc-2728484-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T00:15:02.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛂"
+      "emoji": "🚨"
     },
     {
       "id": "1cyvw24",
@@ -263,7 +263,7 @@
       "summary": "A corruption case has been registered against a general manager at SEBI. According to the report, the allegation is that crores of rupees were involved in a deal to manage an investigation. No further details were available in the text provided.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/cbi-sebi-general-manager-bribery-extortion-c2c-advanced-systems-case-ntc-vhrw-rptc-2728482-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T23:15:06.000Z",
+      "publishedAt": "2026-12-23T00:15:02.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
@@ -275,10 +275,22 @@
       "summary": "Uttar Pradesh's CM Kamal Yojana has set a record by crossing its target of 3 crore. According to the report, the scheme received 28.22 lakh applications in a single day. No other details about the scheme or its benefits were given in the available text.",
       "source": "India Today",
       "url": "https://www.aajtak.in/uttar-pradesh/story/cm-kamal-yojana-registration-crosses-3-crore-pm-modi-first-installment-one-crore-women-ntc-vhrw-rptc-2728479-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T23:15:06.000Z",
+      "publishedAt": "2026-12-23T00:15:02.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "📈"
+    },
+    {
+      "id": "1t4qxuq",
+      "feed": "serious",
+      "headline": "Andhra Pradesh puts total voter count at 3.78 crore after SIR",
+      "summary": "Andhra Pradesh has put its total number of voters at 3.78 crore after the Special Intensive Revision (SIR) of electoral rolls. Voters can check their details online at ceoandhra.nic.in or voters.eci.gov.in. Eligible citizens who are not yet registered may still apply during continuous updation of the rolls.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-puts-total-voter-count-at-378-crore-after-sir/article71845393.ece",
+      "publishedAt": "2026-12-22T22:02:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
     },
     {
       "id": "d9v47s",
@@ -371,10 +383,34 @@
       "summary": "Elon Musk's SpaceX has reportedly caught both the Starship rocket and its Super Heavy booster in the air. The report describes the vehicle as being about as tall as a 41-storey building.",
       "source": "India Today",
       "url": "https://www.aajtak.in/science/story/spacex-starship-flight-16-historic-double-catch-both-rocket-stages-recovered-elon-musk-ntc-vhrw-dskc-2728481-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T23:15:06.000Z",
+      "publishedAt": "2026-12-23T00:15:02.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🚀"
+    },
+    {
+      "id": "agxk4k",
+      "feed": "serious",
+      "headline": "IRGC says four Iranians killed in Iraq attack, warns US of response",
+      "summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) says four Iranians have been killed in an attack in Iraq. It warned that the United States will receive a \"harsh response\". The report, from a live blog on the Iran war, gave no further details on where the attack took place or who carried it out.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚠️"
+    },
+    {
+      "id": "17zq1p5",
+      "feed": "serious",
+      "headline": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+      "summary": "Democrats in the US have vowed to block the sale of the American Red Cross headquarters to the Trump library foundation. The price is reportedly a quarter of the property's value. A US government agency says \"all applicable laws\" were followed in the sale.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T23:41:27.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏛️"
     },
     {
       "id": "10kprqy",
@@ -447,42 +483,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🏗️"
-    },
-    {
-      "id": "ca99vk",
-      "feed": "serious",
-      "headline": "Mexican president condemns death of another Mexican in US ICE custody",
-      "summary": "Mexico's President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales, another Mexican who died in US Immigration and Customs Enforcement custody. She called it outrageous. The available text gives no further details on the circumstances of his death or any response from US authorities.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-      "publishedAt": "2026-12-22T22:13:39.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "ecd3pp",
-      "feed": "serious",
-      "headline": "Trump plans to make Red Cross headquarters a White House extension",
-      "summary": "Donald Trump plans to turn the Red Cross headquarters into an extension of the White House, and the plan has sparked a row. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/trump-red-cross-headquarters-deal-white-house-expansion-democrats-3067090-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-22T22:10:11.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1wobhcu",
-      "feed": "serious",
-      "headline": "Over 70 quarantined in Basel after measles outbreak",
-      "summary": "More than 70 people have been quarantined in the Swiss border city of Basel after a measles outbreak. Three cases were identified there last week, and more than 350 people across Switzerland, France and Germany have been traced.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-      "publishedAt": "2026-12-22T22:06:12.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🩺"
     }
   ],
   "drop": {
