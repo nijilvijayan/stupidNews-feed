@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T06:26:18.163Z",
+  "generatedAt": "2026-12-23T07:25:59.089Z",
   "stupid": [
     {
       "id": "cxys47",
@@ -13,6 +13,18 @@
       "absurdity": 3,
       "india": true,
       "emoji": "🎄"
+    },
+    {
+      "id": "10iv691",
+      "feed": "stupid",
+      "headline": "CIA revisits 1970s dragonfly-shaped spy gadget that never went operational",
+      "summary": "The CIA has revisited an experiment from the 1970s in which a spy gadget was disguised as a dragonfly. The insect-sized vehicle, called the insectothopter, was developed by the agency's Office of Research and Development. According to the report, the device never went operational.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/a-spy-gadget-disguised-as-a-dragonfly-cia-revisits-1970s-experiment-that-never-went-operational-101798006916531.html",
+      "publishedAt": "2026-12-23T06:33:15.000Z",
+      "absurdity": 3,
+      "india": false,
+      "emoji": "🪰"
     },
     {
       "id": "14i2s5k",
@@ -233,124 +245,112 @@
   ],
   "serious": [
     {
-      "id": "5v6ht",
-      "feed": "serious",
-      "headline": "At least nine workers die of suffocation in Odisha's Kandhamal",
-      "summary": "At least nine workers died of suffocation in Odisha's Kandhamal district, police said. The incident took place at Puruna Sahi in Baliguda, within Sarangada police station limits. The workers, who hailed from Nayagarh district, were sleeping in a house when it happened.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/odisha/workers-die-of-suffocation-in-odishas-kandhamal-district-updates/article71847840.ece",
-      "publishedAt": "2026-12-23T06:20:13.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "r6zm4r",
-      "feed": "serious",
-      "headline": "MTDC opens tenders to private investors for upgrading 11 properties",
-      "summary": "The Maharashtra Tourism Development Corporation has opened tenders to private investors for upgrading 11 government properties. The plan is to transform MTDC resorts into star-category properties. An official said suggestions from stakeholders, investors and experts will be considered.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/the-plan-is-to-transform-mtdc-resorts-into-star-category-properties-suggestions-from-stakeholders-investors-and-experts-will-be-considered-an-official-said/article71847836.ece",
-      "publishedAt": "2026-12-23T06:14:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏨"
-    },
-    {
-      "id": "1ua1zwr",
-      "feed": "serious",
-      "headline": "Blast-hit Bengal mine handed to firm facing two-year ban by Coal India arm",
-      "summary": "A Bengal mine hit by a blast has been handed over to a firm that faces a two-year ban by a Coal India subsidiary, according to the report. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/chinakuri-mine-contract-bkb-transport-bccl-debarment-ecl-scrutiny-3067240-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T06:10:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
-    },
-    {
       "id": "rggy6x",
       "feed": "serious",
       "headline": "Parliament Winter Session Day 3: Lok Sabha to take up three GST Bills",
       "summary": "The Lok Sabha is set to take up three key GST Bills for consideration and passage on Day 3 of the Winter Session. The government has also agreed to a day-long discussion in both the Lok Sabha and Rajya Sabha on the recent tribal protests, starting December 28.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
-      "publishedAt": "2026-12-23T06:06:05.000Z",
+      "publishedAt": "2026-12-23T07:15:25.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "6tug7e",
+      "id": "nwxux",
       "feed": "serious",
-      "headline": "Delhi pollution persists; Ashok Vihar AQI at 401, in severe category",
-      "summary": "Air pollution in Delhi continues, with Ashok Vihar recording an Air Quality Index of 401, which falls in the severe category.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/science/story/delhi-aqi-ashok-vihar-severe-air-pollution-december-2026-smog-3067218-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T05:57:51.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "😷"
-    },
-    {
-      "id": "bvx59",
-      "feed": "serious",
-      "headline": "Three killed, 15 students hurt as school van hits lorry in Nadia",
-      "summary": "Three people were killed and 15 students were injured when a school van collided with a lorry in Nadia district of West Bengal. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/nadia-school-van-accident-two-children-driver-killed-fifteen-students-injured-school-van-collides-lorry-west-bengal-3067223-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T05:53:27.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚑"
-    },
-    {
-      "id": "1qx5719",
-      "feed": "serious",
-      "headline": "Nine workers found dead at Odisha home; generator fumes suspected",
-      "summary": "Nine workers were found dead at a home in Odisha. Suffocation from generator fumes is suspected as the cause of their deaths.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/9-labourers-found-dead-at-rented-home-in-odisha-cops-suspect-suffocation-from-generator-fumes-3067229-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T05:52:27.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "1ub0r88",
-      "feed": "serious",
-      "headline": "Australian wanted in ₹239-crore bank fraud extradited from Philippines: CBI",
-      "summary": "An Australian national wanted in a ₹239-crore bank fraud case has been extradited from the Philippines, the CBI said. The agency had registered a case in 2006 against Earthtech Enterprises Ltd, its director O.P. Aggarwal and others for allegedly defrauding NAFED of ₹239.39 crore, its spokesperson said in a statement.",
+      "headline": "TANSI land deal cases that haunted Jayalalithaa: a look back",
+      "summary": "The row over the TANSI land deals began within a month of the Mahamaham tragedy in Kumbakonam in February 1992. The long and unsavoury cases went on to haunt Jayalalithaa for years.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/australian-national-wanted-in-239-crore-bank-fraud-case-extradited-from-philippines-cbi/article71847815.ece",
-      "publishedAt": "2026-12-23T05:50:24.000Z",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/the-long-and-unsavoury-tansi-cases-that-haunted-jayalalithaa/article71846431.ece",
+      "publishedAt": "2026-12-23T07:13:34.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
     },
     {
-      "id": "1iaxj8u",
+      "id": "13jyxv7",
       "feed": "serious",
-      "headline": "India-Myanmar border drug trade needs joint action, says analysis",
-      "summary": "The illegal drug trade along the India-Myanmar border remains a concern, and India's response has largely been limited to border restrictions and seizures. The trade flows both ways: India supplies materials used in Myanmar's methamphetamine production, and the resulting narcotics flow back across the border. The piece argues that joint action is needed to tackle the issue.",
+      "headline": "Sabarimala pilgrim rush unprecedented; Tirupati model may be adopted, says Keralam CM",
+      "summary": "After the weekly Cabinet meeting discussed crowd management at Sabarimala, Chief Minister V.D. Satheesan said the rush of pilgrims was unprecedented. He said numbers have risen by 25,000 to 40,000 a day, exceeding the carrying capacity of Nilackal, Pamba and Sannidhanam. The Tirupati model may be adopted to manage future influx.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tackling-the-india-myanmar-drug-trade/article71846549.ece",
-      "publishedAt": "2026-12-23T05:41:20.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-rush-unprecedented-tirupati-model-may-be-adopted-to-manage-future-influx-says-keralam-cm/article71847998.ece",
+      "publishedAt": "2026-12-23T07:13:04.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛂"
+      "emoji": "🛕"
     },
     {
-      "id": "16qwqar",
+      "id": "gxiqtn",
       "feed": "serious",
-      "headline": "Sanjay Raut warns Congress against 'Only Congress' campaign amid MVA rift",
-      "summary": "Shiv Sena (UBT) MP Sanjay Raut said the Congress cannot unilaterally remove the NCP (SP) from the Opposition alliance. He warned that an 'Only Thackeray' campaign could create a political storm in Maharashtra, as a rift widens in the Maha Vikas Aghadi.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/mva-rift-widens-as-sanjay-raut-warns-congress-against-only-congress-campaign/article71846469.ece",
-      "publishedAt": "2026-12-23T05:36:19.000Z",
+      "headline": "Delhi HC asks Mahua Moitra and Yusuf Pathan to find solution together",
+      "summary": "The Delhi High Court has asked Mahua Moitra and Yusuf Pathan to sit together and find a solution in the defamation row between them. No further details were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/law-news/story/mahua-moitra-yusuf-pathan-defamation-case-delhi-high-court-mediation-ptag-3067248-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T07:09:59.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗳️"
+      "emoji": "⚖️"
+    },
+    {
+      "id": "4jelyj",
+      "feed": "serious",
+      "headline": "DoT alerts WhatsApp users to keep SIM in phone before Jan 1 deadline",
+      "summary": "The Department of Telecommunications has alerted WhatsApp users to keep their SIM in the phone ahead of the January 1 SIM binding deadline.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/whatsapp-users-keep-your-sim-in-the-phone-dot-alerts-ahead-of-jan-1-sim-binding-deadline-3067268-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T07:06:40.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📱"
+    },
+    {
+      "id": "1njx3c8",
+      "feed": "serious",
+      "headline": "Raghav Chadha says Zomato and Swiggy are looting customers at checkout",
+      "summary": "Raghav Chadha has alleged that Zomato and Swiggy are looting customers at checkout, and he explains how this happens. The given text does not provide further details.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/raghav-chadha-rajya-sabha-speech-quick-commerce-platforms-in-india-zomato-swiggy-zepto-handling-fee-itspc-3067271-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T07:02:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛵"
+    },
+    {
+      "id": "4q060d",
+      "feed": "serious",
+      "headline": "Pregnant UP woman gang-raped and beheaded months after love marriage; husband arrested",
+      "summary": "A pregnant woman in Uttar Pradesh was gang-raped and beheaded, months after her love marriage. Her husband has been arrested. No further details were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/up-pregnant-woman-gang-raped-beheaded-hamirpur-husband-arrested-3067282-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T06:59:29.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "7asr3t",
+      "feed": "serious",
+      "headline": "Shashi Tharoor-led panel backs land bridge between India and Sri Lanka",
+      "summary": "A panel headed by Shashi Tharoor has backed the idea of a land bridge to Sri Lanka, described in the headline as a possible new Ram Setu. No further details were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/india-sri-lanka-land-railway-bridge-shashi-tharoor-parliament-panel-proposal-3067272-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T06:55:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌉"
+    },
+    {
+      "id": "454vxz",
+      "feed": "serious",
+      "headline": "Rijiju says Banking Reforms Bill to go to Standing Committee after Opposition demand",
+      "summary": "Parliamentary Affairs Minister Kiren Rijiju said the Banking Reforms Bill will be referred to the Standing Committee after the Opposition's demand. He said the government had agreed to discuss issues concerning Adivasis in the Lok Sabha on December 28, 2026. It would also be discussed in the Rajya Sabha through a calling attention motion or another appropriate procedure.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kiren-rijiju-says-banking-reforms-bill-to-be-referred-to-standing-committee-after-oppositions-demand/article71847962.ece",
+      "publishedAt": "2026-12-23T06:49:22.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
     },
     {
       "id": "19qgcx4",
@@ -365,6 +365,18 @@
       "emoji": "💰"
     },
     {
+      "id": "14bydtb",
+      "feed": "serious",
+      "headline": "Bangladesh PM's aide says Sheikh Hasina tried to slip past border, was returned",
+      "summary": "An aide to the Bangladesh PM says Sheikh Hasina tried to slip past the border and was returned. Hasina came to India in August 2024 after a student-led uprising toppled her 15-year government. She has narrowed her return timeline and said she will go to Bangladesh between 25 and 27 December.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/sheikh-hasina-tried-to-cross-petrapole-border-was-turned-back-bangladesh-pms-aide-rashed-khan-12501795",
+      "publishedAt": "2026-12-23T03:07:23.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🇧🇩"
+    },
+    {
       "id": "f4sngc",
       "feed": "serious",
       "headline": "National Farmers' Day 2026: How government is using AI and technology in agriculture",
@@ -377,28 +389,64 @@
       "emoji": "🌾"
     },
     {
-      "id": "1s3q3g5",
+      "id": "152jxcq",
       "feed": "serious",
-      "headline": "Trump says no immediate plan for more military action in Iran",
-      "summary": "US President Donald Trump said there is no immediate plan for further military action in Iran after meeting Israel's new prime minister, Eisenkot. It was their first meeting. Eisenkot described Trump as the \"best friend of Israel\".",
+      "headline": "Russian air strikes kill at least 10 in Ukraine before Christmas ceasefire",
+      "summary": "Russian air strikes have killed at least 10 people in Ukraine. The attacks came in the hours before the first of three 48-hour ceasefires was due to begin. The two sides also stepped up attacks on bridges during this period.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T06:15:28.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T07:21:26.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🌍"
+      "emoji": "💥"
     },
     {
-      "id": "1vz662s",
+      "id": "136g2cd",
       "feed": "serious",
-      "headline": "Hezbollah supporters block many roads in Lebanon's Beirut",
-      "summary": "Supporters of Hezbollah have blocked many roads in Beirut, the capital of Lebanon. The report is a breaking news story, and no further details were provided at the time of writing.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
-      "publishedAt": "2026-12-23T06:07:12.000Z",
+      "headline": "Elon Musk says Neuralink's Blindsight is ready for human trial",
+      "summary": "Elon Musk has said that Neuralink's Blindsight is ready for a human trial. He also claimed that Neuralink can cure blindness. No further details on the trial, its timeline or the technology were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/neuralink-can-cure-blindness-elon-musk-says-blindsight-ready-for-human-trial-but-no-fda-clearance-yet-3067289-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T07:15:16.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🚧"
+      "emoji": "🧠"
+    },
+    {
+      "id": "wp4pkd",
+      "feed": "serious",
+      "headline": "France protests against rising prices turn violent, over 660 arrested",
+      "summary": "Protests against rising prices in France have turned violent, with more than 660 people arrested. Christmas markets in the country have also been affected by the demonstrations. No further details were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/defence-news/photo/france-cost-of-living-protests-clashes-660-arrests-christmas-shopping-2728685-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T07:15:04.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇫🇷"
+    },
+    {
+      "id": "tliwh1",
+      "feed": "serious",
+      "headline": "Afghan Taliban says 12 killed in Pakistani air strike",
+      "summary": "The Afghan Taliban has said that 12 people were killed in a Pakistani air strike. Pakistan has launched repeated attacks on Afghanistan, alleging that armed groups operate from the country.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+      "publishedAt": "2026-12-23T07:05:53.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "✈️"
+    },
+    {
+      "id": "1y8l7pf",
+      "feed": "serious",
+      "headline": "US military kills two in strike on alleged drug boat in Caribbean",
+      "summary": "The US military has killed two people in a strike on an alleged drug boat in the Caribbean. Rights groups say the continued US campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+      "publishedAt": "2026-12-23T06:49:52.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚤"
     },
     {
       "id": "1hetnhx",
@@ -435,42 +483,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🔬"
-    },
-    {
-      "id": "1t7nhgc",
-      "feed": "serious",
-      "headline": "Utah earthquakes reveal partly molten rock beneath Colorado Plateau",
-      "summary": "Earthquakes in Utah have revealed partly molten rock beneath the Colorado Plateau, according to the headline. No further details were provided in the text, so the depth, extent and significance of the finding are not known from the available information.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/earth/nearly-1700-earthquakes-beneath-utahs-colorado-plateau-expose-hidden-geological-activity-scientists-detect-partly-molten-rock-suggesting-magma-spread-farther-inland-than-the-regions-volcanoes-reveal/articleshow/136945388.cms",
-      "publishedAt": "2026-12-22T17:52:35.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌋"
-    },
-    {
-      "id": "92e7bd",
-      "feed": "serious",
-      "headline": "Two unusual atmospheric waves kept parts of US above 100°F in March 2026",
-      "summary": "Two unusual atmospheric waves kept parts of the United States above 100°F in March 2026, according to the headline. No further details were provided.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/earth/scientists-reveal-why-temperatures-crossed-100f-in-parts-of-the-us-in-march-2026-two-unusual-atmospheric-wave-patterns-helped-keep-summer-like-heat-in-place-for-more-than-10-days/articleshow/136947590.cms",
-      "publishedAt": "2026-12-22T14:20:07.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌡️"
-    },
-    {
-      "id": "12px6gj",
-      "feed": "serious",
-      "headline": "NASA seeks firms to save Hubble after 28-mile orbital drop",
-      "summary": "NASA is looking for companies to help save the Hubble Space Telescope after its orbit dropped by 28 miles. No further details were provided in the available text.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/space/nasas-hubble-space-telescope-has-dropped-28-miles-towards-earth-since-2022-and-faces-a-50-chance-of-falling-back-by-december-2033-agency-asks-private-space-companies-to-rescue-the-iconic-observatory/articleshow/136942859.cms",
-      "publishedAt": "2026-12-22T14:02:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🔭"
     }
   ],
   "drop": {
@@ -723,6 +735,54 @@
   },
   "held": [
     {
+      "id": "14m2wwz",
+      "feed": "serious",
+      "headline": "Instagram head Adam Mosseri explains why AI label sometimes shows up on non-AI posts",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/instagram-head-adam-mosseri-explains-why-ai-label-sometimes-shows-up-on-non-ai-posts-101798007938477.html",
+      "publishedAt": "2026-12-23T06:50:17.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "o38dhc",
+      "feed": "serious",
+      "headline": "Dutch woman entered hibernation-like state every winter for 30 years; scientists study her brain and genome to find out why",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/for-more-than-30-years-a-woman-slipped-into-a-hibernation-like-state-every-winter-with-her-body-temperature-falling-as-low-as-31c-and-dutch-scientists-are-now-reading-her-genome-to-find-out-why/articleshow/136942998.cms",
+      "publishedAt": "2026-12-23T06:48:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.55
+    },
+    {
+      "id": "316r1q",
+      "feed": "serious",
+      "headline": "\"No Questions Asked\": Startup Founder Says Women Employees Get Monthly Period Leave, Internet Reacts",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/no-questions-asked-startup-founder-says-women-employees-get-monthly-period-leave-internet-reacts-12502694#publisher=newsstand",
+      "publishedAt": "2026-12-23T06:27:22.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "1c98624",
+      "feed": "stupid",
+      "headline": "Indian Traveller Reveals 5 Things London Has Lost Since 1988",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/indian-traveller-reveals-5-things-london-has-lost-since-1988-12502572#publisher=newsstand",
+      "publishedAt": "2026-12-23T05:59:03.000Z",
+      "absurdity": 1,
+      "india": true,
+      "confidence": 0.5
+    },
+    {
       "id": "1ftnfln",
       "feed": "serious",
       "headline": "Gold, Silver Rate Live, Dec 23: MCX Gold, Silver Fall; Check City-wise 18K, 24K Gold Price",
@@ -829,18 +889,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.55
-    },
-    {
-      "id": "17cihic",
-      "feed": "serious",
-      "headline": "How eight years of megadrought reshaped the movements of Arizona's rattlesnakes",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/44-radio-tagged-rattlesnakes-monitored-for-eight-years-during-arizonas-prolonged-megadrought-the-unusual-patterns-in-their-movements-revealed-a-little-known-side-of-how-desert-predators-respond-when-familiar-seasonal-conditions-begin-to-change/articleshow/136946317.cms",
-      "publishedAt": "2026-12-22T18:30:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
     },
     {
       "id": "iizwxt",
@@ -1155,18 +1203,6 @@
       "confidence": 0.5
     },
     {
-      "id": "jj7e61",
-      "feed": "serious",
-      "headline": "National Mathematics Day 2026: Why India Celebrates December 22 In Honour Of Srinivasa Ramanujan",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/national-mathematics-day-2026-why-india-celebrates-december-22-in-honour-of-srinivasa-ramanujan-12496991#publisher=newsstand",
-      "publishedAt": "2026-12-22T02:38:57.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
       "id": "1clwhfu",
       "feed": "serious",
       "headline": "OYO’s Ritesh Agarwal reflects on journey from cleaning hotel rooms to leading a $2.8 billion company",
@@ -1239,18 +1275,6 @@
       "confidence": 0.7
     },
     {
-      "id": "1m8yild",
-      "feed": "serious",
-      "headline": "US man buried up to his chin inside industrial silo rescued after nine-hour operation",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/us-man-buried-up-to-his-chin-inside-industrial-silo-rescued-after-nine-hour-operation-101797834702507.html",
-      "publishedAt": "2026-12-21T06:46:37.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
-    },
-    {
       "id": "1wjn62r",
       "feed": "stupid",
       "headline": "Ohio woman's $100,000 lottery ticket was a birthday present",
@@ -1263,63 +1287,39 @@
       "confidence": 0.55
     },
     {
-      "id": "77nokd",
+      "id": "65ogfs",
       "feed": "serious",
-      "headline": "नेत्रहीन लोग भी देख पाएंगे! Elon Musk के Neuralink नया डिवाइस Blindsight लॉन्चिंग के लिए तैयार",
+      "headline": "Gippy Grewal ED Raid: पंजाबी सिंगर गिप्पी ग्रेवाल के घर ED की रेड, सुबह-सुबह पहुंची टीम, 2019 के पुराने केस से जुड़े तार?",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/technology/tech-news/story/elon-musk-neuralink-blindsight-device-ready-to-launch-wait-for-fda-ttecr-dskc-2728586-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T06:15:03.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
-    },
-    {
-      "id": "wxtrlb",
-      "feed": "serious",
-      "headline": "Students perform Dhimsa as RTC bus returns to Anakapalli tribal village after a decade",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/students-perform-dhimsa-as-rtc-bus-returns-to-anakapalli-tribal-village-after-a-decade/article71844140.ece",
-      "publishedAt": "2026-12-23T06:11:32.000Z",
+      "url": "https://www.aajtak.in/entertainment/news/story/punjabi-singer-gippy-grewal-mohali-house-ed-raid-linked-to-2019-case-tmova-dskc-2728636-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T07:15:04.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.65
-    },
-    {
-      "id": "1kskekr",
-      "feed": "serious",
-      "headline": "Vishal Sikka says routine coding deserves to be replaced by AI",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/we-dont-need-that-many-devs-ex-infosys-ceo-vishal-sikka-says-routine-coding-deserves-to-be-replaced-by-ai-3067233-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T06:05:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "1tfzlva",
-      "feed": "serious",
-      "headline": "Samsung reveals Exynos 2700, chip that will power Galaxy S27 in 2027",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/samsung-reveals-exynos-2700-chip-that-will-power-galaxy-s27-in-2027-3067222-2026-12-23?utm_source=rss",
-      "publishedAt": "2026-12-23T05:48:09.000Z",
-      "absurdity": 0,
-      "india": false,
       "confidence": 0.6
     },
     {
-      "id": "gmr3r2",
+      "id": "1t3xiaz",
       "feed": "serious",
-      "headline": "Mohammad Shami, star cricketer, set to join politics",
+      "headline": "Work from Hospital zone in Bengaluru blurs line between care and career",
       "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/mohammad-shami-star-cricketer-set-to-join-politics/article71847804.ece",
-      "publishedAt": "2026-12-23T05:37:48.000Z",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/trending-news/story/work-from-hospital-zone-in-bengaluru-blurs-line-between-care-and-career-fuels-debate-3067277-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T06:59:34.000Z",
       "absurdity": 0,
       "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "n7nhwg",
+      "feed": "serious",
+      "headline": "Elon Musk lands Starship fully intact: Why Nasa is happier than SpaceX",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/elon-musk-lands-starship-super-heavy-fully-intact-why-nasa-is-happier-than-spacex-3067270-2026-12-23?utm_source=rss",
+      "publishedAt": "2026-12-23T06:53:45.000Z",
+      "absurdity": 0,
+      "india": false,
       "confidence": 0.7
     }
   ]
