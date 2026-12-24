@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T09:02:42.467Z",
+  "generatedAt": "2026-12-24T09:27:06.872Z",
   "stupid": [
     {
       "id": "fdnfz",
@@ -305,6 +305,30 @@
   ],
   "serious": [
     {
+      "id": "1vt5e3p",
+      "feed": "serious",
+      "headline": "Nearly 11,000 Indians face removal proceedings in Canada this year",
+      "summary": "Nearly 11,000 Indians face removal proceedings in Canada this year. The number of Indians actually removed from the country has risen sharply in recent years. It stood at 1,424 in 2020, rose to 2,004 in 2024 and reached 3,779 in 2025.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/nearly-11000-indians-face-removal-proceedings-in-canada-this-year/article71852168.ece",
+      "publishedAt": "2026-12-24T09:14:44.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🇨🇦"
+    },
+    {
+      "id": "r9fto6",
+      "feed": "serious",
+      "headline": "Winter Session Day 4: Lok Sabha to continue GST Bills debate",
+      "summary": "On Day 4 of Parliament's Winter Session, the Lok Sabha is set to continue its debate on the GST Bills. The House is likely to adjourn early on Christmas Eve. Before the day's proceedings, NDA parliamentary leaders are scheduled to hold a meeting.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
+      "publishedAt": "2026-12-24T09:10:36.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
       "id": "oy73cg",
       "feed": "serious",
       "headline": "Woman's decapitated body found by roadside in Coimbatore; police search for head",
@@ -327,18 +351,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏔️"
-    },
-    {
-      "id": "r9fto6",
-      "feed": "serious",
-      "headline": "Winter Session Day 4: Lok Sabha to continue GST Bills debate",
-      "summary": "On Day 4 of Parliament's Winter Session, the Lok Sabha is set to continue its debate on the GST Bills. The House is likely to adjourn early on Christmas Eve. Before the day's proceedings, NDA parliamentary leaders are scheduled to hold a meeting.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
-      "publishedAt": "2026-12-24T08:49:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
     },
     {
       "id": "206unc",
@@ -437,42 +449,6 @@
       "emoji": "🚔"
     },
     {
-      "id": "1ei9jhx",
-      "feed": "serious",
-      "headline": "Why Air India is betting big on Mumbai amid Pakistan airspace ban",
-      "summary": "The story asks why Air India is making a big bet on Mumbai at a time when Pakistan's airspace ban is in place. The available text gives only the question in the headline and no further details, reasons, figures or official statements, so no additional facts can be reported here.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/why-is-air-india-betting-big-on-mumbai-amid-pakistans-airspace-ban-3068059-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T08:33:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "y57yym",
-      "feed": "serious",
-      "headline": "Congress attacks UP government over unspent budget, citing CAG report",
-      "summary": "Congress general secretary in-charge communications Jairam Ramesh cited a CAG report to say that, out of a budget exceeding ₹8 lakh crore, about ₹1.78 lakh crore remained unspent in Uttar Pradesh. Slamming the state government, the party used the slogan 'Yogi-Modi jodi, vikas ki kamar todi' to criticise the Yogi Adityanath and Narendra Modi leadership.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-modi-jodi-vikas-ki-kamar-todi-congress-slams-up-government-on-unspent-budget/article71851823.ece",
-      "publishedAt": "2026-12-24T08:24:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📊"
-    },
-    {
-      "id": "2frs9t",
-      "feed": "serious",
-      "headline": "Air India to shift major operational hub back to Mumbai, says Fadnavis",
-      "summary": "Maharashtra Chief Minister Devendra Fadnavis said Air India will shift its major operational hub back to Mumbai from New Delhi. He was addressing a press conference attended by Tata Sons Chairman N. Chandrasekaran and top Air India management. Fadnavis noted that the airline had moved its headquarters to New Delhi a few years ago, before it was sold to the Tata Group.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/air-india-to-shift-back-its-major-operational-hub-to-mumbai-from-new-delhi-maharashtra-cm-fadnavis/article71852104.ece",
-      "publishedAt": "2026-12-24T08:23:45.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛫"
-    },
-    {
       "id": "16o6bdt",
       "feed": "serious",
       "headline": "Man who fired at Ekta Kapoor's office attacks police during inspection, shot",
@@ -483,6 +459,30 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚓"
+    },
+    {
+      "id": "gmz1jx",
+      "feed": "serious",
+      "headline": "Nepal flood death toll rises to 4,568",
+      "summary": "The death toll from the Nepal flood disaster has risen to 4,568. At least 541 people, including 38 foreigners, are among those who have been declared dead after the August floods.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+      "publishedAt": "2026-12-24T08:57:40.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌊"
+    },
+    {
+      "id": "10c8fg5",
+      "feed": "serious",
+      "headline": "Suicide attack at funeral near Peshawar kills at least 12",
+      "summary": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar in Pakistan.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+      "publishedAt": "2026-12-24T08:46:50.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕯️"
     },
     {
       "id": "sxpmd4",
@@ -509,18 +509,6 @@
       "emoji": "🕊️"
     },
     {
-      "id": "1hdtz7g",
-      "feed": "serious",
-      "headline": "Zelenskyy praises Ukraine's first indigenously produced ballistic missile, the FP-7",
-      "summary": "President Volodymyr Zelenskyy has praised the success of Ukraine's FP-7 missile, describing it as a pivotal advancement in the country's defence capabilities. The FP-7 is Ukraine's first indigenously produced ballistic missile. The available text offers no further details on its specifications, range or deployment.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-      "publishedAt": "2026-12-24T08:25:13.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚀"
-    },
-    {
       "id": "1nuv50i",
       "feed": "serious",
       "headline": "China develops 5mm aerogel heat shield that withstands over 1,000 degrees Celsius",
@@ -543,6 +531,18 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🐟"
+    },
+    {
+      "id": "emoxez",
+      "feed": "serious",
+      "headline": "Trial finds no clear survival benefit from Tamiflu in severely ill flu patients",
+      "summary": "The international REMAP-CAP trial found no established survival benefit from oseltamivir (Tamiflu) among influenza patients needing intensive care organ support. It covered 442 patients at 139 hospitals in 18 countries, given five days, ten days or no treatment. Deaths were 17, 32 and 30 respectively. The findings do not prove harm, and further research is warranted.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/tamiflu-is-one-of-the-worlds-most-used-flu-drugs-but-in-a-trial-of-flu-patients-sick-enough-for-intensive-care-it-did-not-improve-survival-and-20-of-those-who-got-it-died-within-90-days-against-14-who-did-not/articleshow/136949843.cms",
+      "publishedAt": "2026-12-23T22:27:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💊"
     }
   ],
   "drop": {
@@ -1299,16 +1299,28 @@
       "confidence": 0.55
     },
     {
-      "id": "kfxqij",
+      "id": "m7ppp2",
       "feed": "serious",
-      "headline": "6 महीने की उम्र के बाद बच्चे को दें ये डाइट, प्रोटीन और विटामिन की नहीं होगी कमी, AIIMS के डॉक्टर ने बताया",
+      "headline": "खाली डब्बों से डरा बांग्लादेश, शेख हसीना को रोकने के लिए भारत से रेल सेवा पर लगाई रोक!",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/health/story/sattu-diet-to-your-kid-for-protein-and-vitamin-aiims-doctor-bacche-ke-liye-diet-tvisa-dskc-2729674-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T08:57:03.000Z",
+      "url": "https://www.aajtak.in/world/story/bangladesh-suspends-india-freight-trains-gede-darshana-border-security-sheikh-hasina-return-ntcppl-dskc-2729707-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T09:15:09.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.7
+      "confidence": 0.6
+    },
+    {
+      "id": "ezcbgp",
+      "feed": "serious",
+      "headline": "दिल्ली मेट्रो में नौकरी फिर शादी, ऐसे काम के साथ की तैयारी... चौथे अटेंप्ट में बने UPSC ESE टॉपर, पढ़ें हर्ष शर्मा की जर्नी",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/education/results/story/harsh-sharma-delhi-metro-upsc-ese-2026-civil-engineering-air1-success-story-edmm-dskc-2729703-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T09:15:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.5
     },
     {
       "id": "khlr86",
