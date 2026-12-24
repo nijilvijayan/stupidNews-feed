@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T20:26:22.644Z",
+  "generatedAt": "2026-12-24T21:26:41.562Z",
   "stupid": [
     {
       "id": "17ua8ub",
@@ -365,6 +365,78 @@
   ],
   "serious": [
     {
+      "id": "k4b1lb",
+      "feed": "serious",
+      "headline": "Bank of India halts online fund transfers amid suspected cyber attack",
+      "summary": "Bank of India has reportedly stopped online fund transfers, triggering alarm over a possible cyber attack. The available report does not give further details on the nature of the suspected attack, how long the restriction will last, or how customers have been affected.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/bank-of-india-cyber-attacks-digital-banking-services-suspended-security-measures-ntc-acwi-dskc-2730265-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-24T21:15:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
+      "id": "1jjth4k",
+      "feed": "serious",
+      "headline": "PM Surya Ghar: new rule and deadline for Rs 78,000 subsidy",
+      "summary": "A report talks about a new rule under the PM Surya Ghar scheme, which offers 300 units of free electricity. It mentions a deadline linked to the subsidy of Rs 78,000 under the scheme. The available text gives no further details on the rule or the deadline.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/business/utility/story/pm-surya-ghar-4-january-new-rule-300-unit-free-bijli-78000-rupee-subsidy-check-its-deadline-tutc-dskc-2730059-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T21:15:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "☀️"
+    },
+    {
+      "id": "fsnur6",
+      "feed": "serious",
+      "headline": "NHRC full bench sets aside order on parental consent for Christmas events",
+      "summary": "The full bench of the NHRC has set aside an order passed by its single bench. That earlier order had asked schools to obtain consent from children's parents for participation in Christmas celebrations. Christmas celebrations in West Bengal are described as muted.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
+      "publishedAt": "2026-12-24T21:07:34.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎄"
+    },
+    {
+      "id": "vwpgl4",
+      "feed": "serious",
+      "headline": "West Bengal Police arrest Tulu Mondal in fake receipt scam",
+      "summary": "West Bengal Police have arrested Tulu Mondal, described as the prime accused in a fake receipt scam linked to illegal stone quarrying. No further details about the case, the amount involved or the arrest were given in the available report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-police-arrest-tulu-mondal-prime-accused-in-fake-receipt-scam-involving-illegal-stone-quarrying/article71853084.ece",
+      "publishedAt": "2026-12-24T20:58:53.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
+      "id": "1izdv5u",
+      "feed": "serious",
+      "headline": "Modi says India and Nepal committed to taking ties to new heights",
+      "summary": "Prime Minister Narendra Modi spoke over the phone with his Nepalese counterpart Balendra Shah. Modi said India and Nepal are committed to taking their ties to new heights. No other details of the conversation were provided in the available report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+      "publishedAt": "2026-12-24T20:45:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🤝"
+    },
+    {
+      "id": "iyztb",
+      "feed": "serious",
+      "headline": "Pumps brought to drain water from Asansol mine; all 10 accused arrested",
+      "summary": "Pumps have been brought to drain water from a mine in West Bengal's Asansol. All 10 accused in the case have been arrested. They include Alok Agarwal, director of Innovative Mining Projects Private Limited, which was carrying out the mining operations, and its general manager Soumen Chatterjee.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/pumps-brought-to-drain-water-from-west-bengals-asansol-mine/article71853882.ece",
+      "publishedAt": "2026-12-24T20:29:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
       "id": "ll5332",
       "feed": "serious",
       "headline": "Intellectually disabled woman raped in Palghar gives birth to baby girl",
@@ -375,18 +447,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
-    },
-    {
-      "id": "1jjth4k",
-      "feed": "serious",
-      "headline": "PM Surya Ghar: new rule and deadline for Rs 78,000 subsidy",
-      "summary": "A report talks about a new rule under the PM Surya Ghar scheme, which offers 300 units of free electricity. It mentions a deadline linked to the subsidy of Rs 78,000 under the scheme. The available text gives no further details on the rule or the deadline.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/business/utility/story/pm-surya-ghar-4-january-new-rule-300-unit-free-bijli-78000-rupee-subsidy-check-its-deadline-tutc-dskc-2730059-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T20:15:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "☀️"
     },
     {
       "id": "1rry4mh",
@@ -401,6 +461,30 @@
       "emoji": "🚌"
     },
     {
+      "id": "g2hp3u",
+      "feed": "serious",
+      "headline": "Coimbatore techie seen with boyfriend hours before beheading; police probe",
+      "summary": "A Coimbatore techie, identified as Swathi, was seen with her boyfriend, now a suspect, hours before she was beheaded. Police found portions of a birthday cake, two knives, a helmet and gift items near her body in the early hours of Thursday.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/hours-before-she-was-beheaded-coimbatore-techie-seen-with-suspect-boyfriend-12510327#publisher=newsstand",
+      "publishedAt": "2026-12-24T20:07:48.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "6p0i6r",
+      "feed": "serious",
+      "headline": "Delhi wakes to foggy Christmas Day; IMD issues yellow alert",
+      "summary": "Delhi saw foggy conditions on Christmas Day, Friday, and the India Meteorological Department has issued a yellow alert. The weather body warned that the fog might affect road traffic and advised drivers to exercise caution while travelling.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/foggy-christmas-day-for-delhi-weather-body-issues-yellow-alert-12510412#publisher=newsstand",
+      "publishedAt": "2026-12-24T20:02:27.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌫️"
+    },
+    {
       "id": "wjkp0z",
       "feed": "serious",
       "headline": "Waris Punjab De candidate alleges death threats on Facebook, seeks security",
@@ -411,6 +495,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚨"
+    },
+    {
+      "id": "icjtso",
+      "feed": "serious",
+      "headline": "Traffic restrictions in central Delhi for Christmas celebrations",
+      "summary": "Delhi has announced traffic restrictions in the central part of the city for Christmas celebrations. Those planning to visit India Gate and Central Vista have been asked to allow extra travel time, park only in designated parking lots, and avoid stopping their vehicles on approach roads, the advisory said.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/delhi-news/traffic-restrictions-in-central-delhi-for-christmas-celebrations-12510442#publisher=newsstand",
+      "publishedAt": "2026-12-24T19:47:12.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚦"
     },
     {
       "id": "105wcqz",
@@ -425,64 +521,16 @@
       "emoji": "📝"
     },
     {
-      "id": "1vhhgp2",
+      "id": "1h1a853",
       "feed": "serious",
-      "headline": "Kuki man killed in ambush in Manipur on Christmas Eve",
-      "summary": "A Kuki man was killed in an ambush in Manipur on Christmas Eve. The killing undermines an appeal made in November by Kuki and Naga church leaders for restraint during the festive season. It also raises concerns over the safety of residents living along the Myanmar border.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/manipur/kuki-man-killed-in-manipur-ambush/article71853748.ece",
-      "publishedAt": "2026-12-24T19:26:18.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "17zqr01",
-      "feed": "serious",
-      "headline": "Army and J&K Police bust terror hideout in Poonch",
-      "summary": "The Army and Jammu and Kashmir Police have busted a terror hideout in Poonch. Grenades and ammunition were recovered during the operation. No further details, such as the exact location of the hideout or any arrests, were given in the available report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/army-jk-police-recover-3-grenades-ak-magazine-from-suspected-hideout-in-poonch-3068531-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-24T19:25:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🪖"
-    },
-    {
-      "id": "i6gxzj",
-      "feed": "serious",
-      "headline": "UP woman found hanging at in-laws' home 21 days after marriage",
-      "summary": "A woman in Uttar Pradesh was found hanging at her matrimonial home just 21 days after her marriage. Police said she had locked herself in a room at the house in Bhothiyahi village, under Kothibhar police station limits. Her body was later found hanging from a ceiling hook.",
+      "headline": "Sundaram-Clayton director quits, citing promoter differences diverting MD's focus",
+      "summary": "A director of Sundaram-Clayton has resigned, citing differences among the company's promoters that have persisted for some time. In his statement, he said he believes the time and attention of Managing Director Dr Lakshmi Venu have been diverted because of the rift.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/21-days-into-marriage-up-woman-found-hanging-at-in-laws-home-12510425#publisher=newsstand",
-      "publishedAt": "2026-12-24T19:24:20.000Z",
+      "url": "https://www.ndtvprofit.com/business/sundaram-clayton-director-r-anandakrishnan-quits-says-promoter-rift-diverted-md-lakshmi-venus-focus-12510104",
+      "publishedAt": "2026-12-24T17:36:06.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "1iyrg2x",
-      "feed": "serious",
-      "headline": "Gurugram high-rise fire: Builder and son arrested in Amritsar after woman's death",
-      "summary": "A builder and his son have been arrested in Amritsar three days after a fire at a Sector 37D society in Gurugram killed a woman. Farhana Khan, 42, died while trying to escape the blaze that engulfed her 16th-floor apartment. The arrests follow allegations of serious fire-safety lapses. Two society officials have also been arrested.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/haryana/gurugram-high-rise-fire-builder-and-son-arrested-in-amritsar-three-days-after-blaze-claims-life-of-woman/article71854258.ece",
-      "publishedAt": "2026-12-24T19:14:47.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔥"
-    },
-    {
-      "id": "1n2pz4p",
-      "feed": "serious",
-      "headline": "Court scraps petition by KT Rama Rao's wife in egg donation case",
-      "summary": "Kalvakuntla Shailima, wife of BRS leader KT Rama Rao, had approached the High Court against the police move to name her as an accused in a human egg donation racket. The court has scrapped her petition. Further details of the case were not given.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/ktrs-wife-named-in-human-egg-donation-racket-court-scraps-her-petition-12510401#publisher=newsstand",
-      "publishedAt": "2026-12-24T19:13:57.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
+      "emoji": "💼"
     },
     {
       "id": "7ryyu9",
@@ -521,18 +569,6 @@
       "emoji": "🎁"
     },
     {
-      "id": "1xr9n0p",
-      "feed": "serious",
-      "headline": "Budget 2027: Speculation over tax relief on salary and freelance income",
-      "summary": "Ahead of Budget 2027, there is widespread speculation about whether taxpayers can expect major relief on salary and freelance income. The report looks at taking up freelance work alongside a regular job, what is allowed and how such income is taxed. The provided text does not detail any specific proposals or rules.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-freelancing-on-the-side-of-your-job-whats-allowed-and-how-its-taxed-12508673",
-      "publishedAt": "2026-12-24T12:47:42.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💼"
-    },
-    {
       "id": "kkoks8",
       "feed": "serious",
       "headline": "Shoffr CEO confirms electric cab startup has shut down",
@@ -545,64 +581,28 @@
       "emoji": "🚕"
     },
     {
-      "id": "1ivvx6j",
+      "id": "13tywr5",
       "feed": "serious",
-      "headline": "Severe US weather triggers Christmas travel chaos",
-      "summary": "Severe weather across the United States, including rain, blizzards and floods, has caused chaos for people travelling over Christmas. The available text does not give details on the regions affected, flight cancellations or road closures.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/us-news/story/us-winter-storm-disrupts-christmas-travel-as-flights-are-delayed-and-cancelled-3068539-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-24T20:07:42.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌨️"
-    },
-    {
-      "id": "1fwfh35",
-      "feed": "serious",
-      "headline": "Chandrasekaran says Air India is out of the air crash effect",
-      "summary": "N Chandrasekaran said Air India is out of the air crash effect. The airline has received two Airbus A350-1000 aircraft in the past 30 days and expects eight more in 2027, along with five Boeing planes.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/air-india-crash-we-are-out-of-the-air-crash-effect-n-chandrasekaran-on-airlines-recovery-and-road-ahead-12507457",
-      "publishedAt": "2026-12-24T08:05:57.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "1lcw04f",
-      "feed": "serious",
-      "headline": "Al Jazeera reporter reflects on Christmas Eve in hometown Bethlehem",
-      "summary": "Al Jazeera's Nida Ibrahim reflects on spending Christmas Eve in her hometown of Bethlehem, in the occupied West Bank. The available text offers no further detail on what she describes or how the occasion was marked this year.",
+      "headline": "Palestinians mark a muted Christmas Eve under occupation",
+      "summary": "Palestinians are marking a muted Christmas Eve under occupation, according to the Jerusalem Daily report. No further details were provided in the available text.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-      "publishedAt": "2026-12-24T19:52:23.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+      "publishedAt": "2026-12-24T20:30:39.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🎄"
+      "emoji": "🕊️"
     },
     {
-      "id": "y5q8qf",
+      "id": "1b87h4q",
       "feed": "serious",
-      "headline": "Bhopal man accused of raping neighbour, threatening to release her video",
-      "summary": "A man in Bhopal has been accused of raping his neighbour, threatening to release her video and offering her Rs 5 lakh. The incident took place on Monday night while the survivor was finishing household chores and her husband was sleeping in another room.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/bhopal-news/bhopal-woman-raped-filmed-threatened-offered-rs-5-lakh-to-settle-12507607",
-      "publishedAt": "2026-12-24T07:52:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "1lgzs3n",
-      "feed": "serious",
-      "headline": "Drone strikes hit vehicles in Iraq's Jurf al-Sakhar, a Kataib Hezbollah stronghold",
-      "summary": "Drone strikes have hit vehicles in Jurf al-Sakhar in Iraq, a former stronghold of Kataib Hezbollah. The Iraqi government has reported an explosion in the area, while security sources say members of Kataib Hezbollah were killed. No further details were given in the available text.",
+      "headline": "Winter storm leaves over 250,000 US homes without power before Christmas",
+      "summary": "A massive cross-country winter storm has hammered the US power grid, leaving more than 250,000 homes without power just before Christmas. The storm has also grounded flights and snarled holiday travel across the nation.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-      "publishedAt": "2026-12-24T19:36:19.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+      "publishedAt": "2026-12-24T20:24:59.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🚁"
+      "emoji": "❄️"
     }
   ],
   "drop": {
@@ -951,9 +951,21 @@
   },
   "held": [
     {
+      "id": "7vw51d",
+      "feed": "stupid",
+      "headline": "4,000-year-old handprint found beneath ancient Egyptian clay soul house",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-4000-year-old-handprint-found-under-an-ancient-egyptian-clay-soul-house-at-cambridges-fitzwilliam-museum-may-preserve-the-moment-it-was-moved-out-of-the-workshop-to-dry/articleshow/137006032.cms",
+      "publishedAt": "2026-12-24T21:00:00.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
       "id": "rtkx1n",
       "feed": "stupid",
-      "headline": "Employee Shows Boss Unsent Resignation, What Manager Does Next Leaves Him Stunned",
+      "headline": "Employee Shows Boss Unsent Resignation Email, What Manager Does Next Leaves Him Stunned",
       "summary": "",
       "source": "NDTV",
       "url": "https://www.ndtv.com/offbeat/employee-shows-boss-unsent-resignation-what-manager-does-next-leaves-him-stunned-12509885#publisher=newsstand",
@@ -1071,18 +1083,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1l1sxih",
-      "feed": "serious",
-      "headline": "Eicher, TMPV, Hyundai: Goldman Sachs Revises Targets On 11 Auto Stocks | Check Full List",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/eicher-motors-sansera-tmpv-ashok-leyland-tata-motors-hyundai-endurance-technologies-craftsman-goldman-sachs-revises-targets-on-11-auto-stocks-today-si-12506590",
-      "publishedAt": "2026-12-24T02:49:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
       "id": "1lrevz1",
       "feed": "serious",
       "headline": "McKinsey urges consultants to stop ‘mindless’ AI use as bills soar: report",
@@ -1187,18 +1187,6 @@
       "url": "https://www.hindustantimes.com/trending/spacex-began-with-a-mariachi-band-party-elon-musk-recalls-companys-early-days-101798022993000.html",
       "publishedAt": "2026-12-23T11:29:44.000Z",
       "absurdity": 2,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "ztwaiu",
-      "feed": "serious",
-      "headline": "Brian Benedict's partnerships have helped protect more than 50 islands for seabirds",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/a-maine-refuge-manager-helped-assess-4500-islands-for-wildlife-value-brian-benedicts-partnerships-have-helped-protect-more-than-50-islands-for-seabirds-over-25-years/articleshow/136954051.cms",
-      "publishedAt": "2026-12-23T10:49:23.000Z",
-      "absurdity": 0,
       "india": false,
       "confidence": 0.6
     },
@@ -1345,18 +1333,6 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.55
-    },
-    {
-      "id": "vvl126",
-      "feed": "serious",
-      "headline": "'सिर्फ मुनाफा नहीं, नागरिकों की सुरक्षा भी जरूरी', बिग टेक कंपनियों को अश्विनी वैष्णव की चेतावनी",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/ashwini-vaishnaw-digital-security-big-tech-companies-accountability-india-ntc-drmt-rpti-2730212-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T20:15:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     }
   ]
 }
