@@ -1,19 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T16:26:46.067Z",
+  "generatedAt": "2026-12-24T16:40:59.586Z",
   "stupid": [
-    {
-      "id": "19hog8o",
-      "feed": "stupid",
-      "headline": "Woman builds home resembling a graveyard, now plans to demolish and rebuild",
-      "summary": "A woman had a house built with grave-like chairs and a cemetery-style look. According to the report's headline, she now plans to have it demolished and rebuilt. No further details were provided in the text, so the reasons for the change are not known.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/trending/story/chinese-woman-16000-courtyard-looks-like-graveyard-plans-to-rebuild-tstsd-dskc-2730027-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T16:15:05.000Z",
-      "absurdity": 3,
-      "india": true,
-      "emoji": "🏚️"
-    },
     {
       "id": "knwsew",
       "feed": "stupid",
@@ -361,9 +349,105 @@
       "absurdity": 1,
       "india": false,
       "emoji": "🎟️"
+    },
+    {
+      "id": "o5c9sn",
+      "feed": "stupid",
+      "headline": "Missouri neighbourhood's 'Magic Potty' Christmas tradition returns for 10th year",
+      "summary": "A neighbourhood in Missouri has brought back its unusual \"Magic Potty\" Christmas tradition for a tenth year. According to the report, the custom began after a portable toilet was left forgotten in the area. Details of what the tradition involves were not provided in the text, but residents have clearly kept it going for a decade.",
+      "source": "UPI",
+      "url": "https://www.upi.com/Odd_News/2026/12/21/lees-summit-missouri-magic-potty/6381797873163/",
+      "publishedAt": "2026-12-21T17:20:28.000Z",
+      "absurdity": 3,
+      "india": false,
+      "emoji": "🚽"
     }
   ],
   "serious": [
+    {
+      "id": "yx6p0t",
+      "feed": "serious",
+      "headline": "Pollution may force Parliament's winter sessions out of Delhi, says Ajay Maken",
+      "summary": "Congress MP Ajay Maken has said pollution could force Parliament's winter sessions to be held outside Delhi. He noted that the capital recorded only 63 days of good or satisfactory air quality this year. Other MPs sought ₹30,221 crore for drought-hit Maharashtra and asked for sign language telecast of parliamentary debates.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/pollution-may-force-parliaments-winter-sessions-out-of-delhi-congress-mp-ajay-maken/article71853539.ece",
+      "publishedAt": "2026-12-24T16:34:17.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "😷"
+    },
+    {
+      "id": "27ckp1",
+      "feed": "serious",
+      "headline": "Keralam's urban local bodies improve rankings in Swachh Survekshan 2025-26",
+      "summary": "Urban local bodies from Keralam have made considerable improvement in the Swachh Survekshan rankings for 2025-26. As many as 12 of them have secured ranks among the top 100 cleanest cities in the country. Last year, eight urban local bodies from the State featured in the list.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/keralams-urban-local-bodies-make-considerable-improvement-in-swachh-survekshan-rankings-for-2025-26/article71853576.ece",
+      "publishedAt": "2026-12-24T16:33:39.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🧹"
+    },
+    {
+      "id": "1dd8gin",
+      "feed": "serious",
+      "headline": "BJP launches campaign song for Uttar Pradesh Assembly elections",
+      "summary": "The BJP has launched a campaign song for the Uttar Pradesh Assembly elections. The 176-second song, filmed on a bulldozer, highlights benefits being provided to women, law and order, bulldozer action against the mafia, expressways, the Ram Temple and other development initiatives.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/bjps-campaign-song-for-uttar-pradesh-focuses-on-law-and-order-and-zero-tolerance-for-crime/article71853502.ece",
+      "publishedAt": "2026-12-24T16:32:46.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎵"
+    },
+    {
+      "id": "4z1xe0",
+      "feed": "serious",
+      "headline": "Future City records 4% fall in crime in first year",
+      "summary": "Future City recorded a 4% fall in overall crime in its first year, though crimes against women and children rose. POCSO cases increased 19% and offences under the SC/ST Act rose 56%. Cybercrime declined 17%. The commissionerate reports progress in setting up its policing infrastructure.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/future-city-records-4-fall-in-crime-in-first-year-crimes-against-women-and-children-rise/article71852626.ece",
+      "publishedAt": "2026-12-24T16:30:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚓"
+    },
+    {
+      "id": "q41ren",
+      "feed": "serious",
+      "headline": "Amit Shah says Rahul Gandhi calls everyone a traitor",
+      "summary": "Union Home Minister Amit Shah has criticised Rahul Gandhi, saying Rahul thinks insults sound better in English and calls everyone a traitor. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/amit-shah-attacks-rahul-gandhi-traitor-remarks-delimitation-bill-pakistan-3068452-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T16:26:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗣️"
+    },
+    {
+      "id": "1r3yh2t",
+      "feed": "serious",
+      "headline": "Young woman's decapitated body found near Coimbatore graveyard; police seek estranged boyfriend",
+      "summary": "The decapitated body of a young woman was found near a graveyard in Coimbatore. City police have launched a search for her estranged boyfriend. A partially cut cake, two knives and a helmet were found close to the spot. Police suspect the accused brought her to the secluded spot intending to commit the crime.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/decapitated-body-of-young-woman-found-near-graveyard-in-coimbatore-city-police-launch-a-search-for-estranged-boyfriend/article71853803.ece",
+      "publishedAt": "2026-12-24T16:24:27.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "1lgm96f",
+      "feed": "serious",
+      "headline": "GST Bills will cut compliance costs and ease business, says Sitharaman",
+      "summary": "Finance Minister Nirmala Sitharaman says the GST Bills will reduce compliance costs, give certainty and further ease of doing business. The provisions remove GST officers' power to arrest, raise the prosecution threshold to ₹5 crore, and abolish tax notices where the sum involved is below ₹10,000 crore.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
+      "publishedAt": "2026-12-24T16:20:35.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🧾"
+    },
     {
       "id": "17xyk67",
       "feed": "serious",
@@ -437,66 +521,6 @@
       "emoji": "🐘"
     },
     {
-      "id": "10t50gt",
-      "feed": "serious",
-      "headline": "Shivakumar dares Kumaraswamy to name Assembly seat he will contest in 2028",
-      "summary": "Karnataka Chief Minister D.K. Shivakumar has dared H.D. Kumaraswamy to announce the Assembly seat he will contest from in 2028. Shivakumar also expressed hope that the Congress would return to power in 2028, winning 141 seats.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-dk-shivakumar-dares-hd-kumaraswamy-to-announce-the-assembly-seat-he-will-contest-from-in-2028/article71853848.ece",
-      "publishedAt": "2026-12-24T15:57:40.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1hv4hne",
-      "feed": "serious",
-      "headline": "Supreme Court orders no coercive steps against Kolathur residents",
-      "summary": "The Supreme Court has ordered that no coercive steps be taken against residents of Kolathur. Their homes at Bharath Rajiv Gandhi Nagar in Kolathur are facing demolition. No further details of the case were given in the text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/no-coercive-steps-against-kolathur-residents-orders-sc/article71853751.ece",
-      "publishedAt": "2026-12-24T15:57:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏠"
-    },
-    {
-      "id": "gacu2a",
-      "feed": "serious",
-      "headline": "Congress asks J&K Speaker to defer swearing-in of LG nominees",
-      "summary": "The Congress has asked the Jammu and Kashmir Assembly Speaker to put off the swearing-in of five nominees of the Lieutenant Governor until the High Court gives its verdict. The request concerns the five nominated members, and the party wants the oath-taking to wait for the court's decision on the matter.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/jammu-kashmir-mla-nominations-congress-seeks-oath-delay-nc-moves-high-court-3068435-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T15:56:41.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "uwoytw",
-      "feed": "serious",
-      "headline": "Protests erupt over conduct of CLAT 2027 exam after results",
-      "summary": "Protests against the way the CLAT 2027 exam was conducted erupted shortly after the results were declared on December 18, 2026. The report explains the controversy surrounding the test.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/clat-2027-controversy-explained-unfair-exam-faulty-answer-key-ai-doubts-court-petitions-exam-reforms/article71852227.ece",
-      "publishedAt": "2026-12-24T15:53:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📝"
-    },
-    {
-      "id": "1vj5sdc",
-      "feed": "serious",
-      "headline": "Four Tamil Nadu deep tech firms get Centre's RDI funding support",
-      "summary": "Four Tamil Nadu-based companies have received approval for their projects from the Technology Development Board under the Centre's RDI funding support. They are XYMA Analytics Private Limited, Big Bang Boom Solutions Private Limited, Sthyr Energy Private Limited and Meine Electric Private Limited. All four are described as deep tech firms.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/four-tamil-nadu-based-deep-tech-firms-secure-centres-rdi-funding-support/article71853800.ece",
-      "publishedAt": "2026-12-24T15:51:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔬"
-    },
-    {
       "id": "12fr1kb",
       "feed": "serious",
       "headline": "Nine highway toll plazas now operate under barrier-less tolling",
@@ -567,30 +591,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "✈️"
-    },
-    {
-      "id": "kkoks8",
-      "feed": "serious",
-      "headline": "Shoffr CEO confirms electric cab startup has shut down",
-      "summary": "Shoffr CEO Vikas Bardia has confirmed that the electric cab startup has ceased operations. He said a failed expansion and a cash crunch led to the shutdown, and called it heartbreaking.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/shoffr-ceo-says-failed-expansion-cash-crunch-led-to-cab-firm-s-shutdown-calls-it-heartbreaking-101798108289373.html",
-      "publishedAt": "2026-12-24T10:55:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚕"
-    },
-    {
-      "id": "fzmehw",
-      "feed": "serious",
-      "headline": "Afghanistan launches counterstrikes in Waziristan after Pakistani airstrikes in Paktika",
-      "summary": "Afghanistan has launched counterstrikes in Waziristan after Pakistani airstrikes killed civilians in Afghanistan's Paktika province. No further details were provided in the report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/video/afghanistan-launches-counterstrikes-in-waziristan-following-pakistani-airstrikes-in-paktika-ytvd-3068446-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T16:08:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚨"
     }
   ],
   "drop": {
@@ -1323,18 +1323,6 @@
       "confidence": 0.55
     },
     {
-      "id": "11c2gnm",
-      "feed": "serious",
-      "headline": "Singapore jails Indian man for punching co-passenger over seat reclining dispute on Scoot flight",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/singapore-jails-indian-man-for-punching-co-passenger-over-seat-reclining-dispute-on-scoot-flight-101797955123113.html",
-      "publishedAt": "2026-12-22T16:03:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
       "id": "mcyi0h",
       "feed": "stupid",
       "headline": "No palak paneer, Aloo Gobhi: Indian CA claims he went hungry on Rs 3 lakh business class Lufthansa flight, airline responds",
@@ -1369,6 +1357,18 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.55
+    },
+    {
+      "id": "1kwmfr",
+      "feed": "serious",
+      "headline": "'मेरा प्रमोशन क्यों टला?', फेयरवेल पर HC के जज ने कॉलेजियम पर उठाए सवाल",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/delhi/story/delhi-hc-justice-manoj-jain-collegium-system-transparency-promotion-ntc-dtc-rpti-2730028-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T16:30:15.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     }
   ]
 }
