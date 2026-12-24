@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T03:27:18.043Z",
+  "generatedAt": "2026-12-24T04:26:21.943Z",
   "stupid": [
     {
       "id": "2o4y3r",
@@ -281,112 +281,64 @@
   ],
   "serious": [
     {
-      "id": "hkb8st",
+      "id": "1j4q3q",
       "feed": "serious",
-      "headline": "Coast Guard rescues 105 Gangasagar-bound pilgrims stranded at sea",
-      "summary": "A group of 105 pilgrims travelling to Gangasagar was stranded in the middle of the sea. The Coast Guard carried out a rescue operation and brought them to safety. No further details were available in the report.",
+      "headline": "CAG report on Delhi Fire Service raises questions about fire tender speeds",
+      "summary": "A CAG report on the Delhi Fire Service has reportedly made surprising disclosures, including a claim about fire tenders running at a speed of 300. The available text is limited, so further details of the findings are not clear from the given information.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/west-bengal-sagar-island-indian-coast-guard-rescues-105-pilgrims-stranded-ferry-ntc-amkr-rpti-2729304-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T03:15:03.000Z",
+      "url": "https://www.aajtak.in/india/news/story/delhi-fire-services-cag-report-300-kmph-speed-data-discrepancies-ntc-aktw-dskc-2729357-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T04:15:02.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚢"
+      "emoji": "🚒"
     },
     {
-      "id": "h5s1ij",
+      "id": "qa9aap",
       "feed": "serious",
-      "headline": "Suspect in firing outside Guru Randhawa's home shot by police; accomplice escapes",
-      "summary": "A suspect in the firing outside singer Guru Randhawa's home was shot by police, according to the report. His accomplice managed to escape. No further details on the incident, the injuries or the search for the second person were given in the text.",
+      "headline": "Dense fog leaves train passengers stranded, trains running up to 11 hours late",
+      "summary": "Thick fog has disrupted train services, with several trains running up to 11 hours behind schedule. Passengers have been left stuck along the way as a result of the delays. No further details on specific trains or routes are available in the given text.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/punjab/story/guru-randhawa-home-firing-suspect-shot-in-batala-police-encounter-accomplice-escapes-3067877-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T03:14:55.000Z",
+      "url": "https://www.aajtak.in/business/utility/story/vande-bharat-to-rajdhani-express-67-trains-running-late-upto-11-hours-due-to-fog-tutc-dskc-2729407-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T04:15:02.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚓"
+      "emoji": "🌫️"
     },
     {
-      "id": "11ejvh8",
+      "id": "labqdd",
       "feed": "serious",
-      "headline": "UPI payments remain free as government defers merchant fee",
-      "summary": "UPI payments will continue to be free of charge, as the government has deferred a merchant fee. No new date has been announced for when the fee could be rolled out. The report gave no other details on the decision.",
+      "headline": "CM Kamal Yojana: Documents to keep ready for second instalment",
+      "summary": "Beneficiaries of the CM Kamal Yojana who have received the first instalment of ₹10,000 are being advised to keep three documents ready to claim the second instalment. The given text does not list which documents are required or give other scheme details.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/upi-payments-stay-free-as-govt-defers-merchant-fee-no-new-rollout-date-yet-3067876-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T03:13:27.000Z",
+      "url": "https://www.aajtak.in/business/utility/story/cm-kamal-yojana-second-installment-required-documents-uttar-pradesh-women-scheme-cm-yogi-dpmx-smsr-2729290-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T04:15:02.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📱"
+      "emoji": "📄"
     },
     {
-      "id": "r9fto6",
+      "id": "86mc0a",
       "feed": "serious",
-      "headline": "Winter Session Day 4: Lok Sabha to continue GST Bills debate",
-      "summary": "On Day 4 of Parliament's Winter Session, the Lok Sabha is set to continue its debate on the GST Bills. The House is likely to adjourn early on Christmas Eve. Before the day's proceedings, NDA parliamentary leaders are scheduled to hold a meeting.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
-      "publishedAt": "2026-12-24T03:12:41.000Z",
+      "headline": "Parliament to adjourn early on Christmas Eve despite no official holiday",
+      "summary": "Parliament will adjourn early today, Christmas Eve, though it is not an official holiday. Several opposition MPs had been demanding that Parliament should not function on December 24, so that members could take part in Christmas festivities.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/no-holiday-but-parliament-to-adjourn-early-today-on-christmas-eve-12503659#publisher=newsstand",
+      "publishedAt": "2026-12-24T04:01:36.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "ukdigw",
+      "id": "2ean62",
       "feed": "serious",
-      "headline": "331 sanitation workers died cleaning sewers and septic tanks in five years",
-      "summary": "The government has said 331 sanitation workers died while cleaning sewers and septic tanks in five years. In a written reply, Minister of State Ramdas Athawale gave yearly figures: 63 deaths in 2021, 88 in 2022, 70 in 2023, 59 in 2024 and 51 in 2025.",
+      "headline": "All 10 accused arrested in Bengal mine blast case, including firm director",
+      "summary": "All 10 accused in the Bengal mine blast case have been arrested. They include Alok Agarwal, director of Innovative Mining Projects Private Limited, and its general manager Soumen Chatterjee, both named in the FIR. The Chief Minister's Office announced the arrests in a post on X.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/331-sanitation-workers-died-during-sewer-septic-tank-cleaning-in-5-years-government/article71851341.ece",
-      "publishedAt": "2026-12-24T03:07:54.000Z",
+      "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-case-all-10-accused-arrested-mining-firm-director-and-gm-held/article71851372.ece",
+      "publishedAt": "2026-12-24T03:59:59.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📋"
-    },
-    {
-      "id": "6izrui",
-      "feed": "serious",
-      "headline": "Four arrested as UP exam cheating racket using Bluetooth devices busted",
-      "summary": "Police in Uttar Pradesh busted an exam cheating racket that used Bluetooth devices and arrested four people. Recovered from the accused were five Bluetooth devices, SIM cards and related equipment, 13 earbuds, eight earbud cells, four Aadhaar cards, three admit cards, three OMR sheets, question papers and six mobile phones.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/up-exam-cheating-racket-using-bluetooth-devices-busted-4-arrested-12506632#publisher=newsstand",
-      "publishedAt": "2026-12-24T03:07:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎧"
-    },
-    {
-      "id": "1uezgbo",
-      "feed": "serious",
-      "headline": "Videos of Darshan and Pavithra Gowda partying played in Renukaswamy murder case",
-      "summary": "In the Renukaswamy murder case, Special Public Prosecutor Prasanna Kumar played videos of actors Darshan and Pavithra Gowda partying in court. The prosecution said the videos were meant to show that witness Chikkanna had known the two accused for a long time and shared a personal relationship with them.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/in-renukaswamy-murder-case-actors-darshan-pavithra-gowda-partying-video-played-in-court-12506628#publisher=newsstand",
-      "publishedAt": "2026-12-24T03:05:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "y8nsuc",
-      "feed": "serious",
-      "headline": "Sheikh Hasina has finalised homecoming date and route, says aide",
-      "summary": "An aide, Abu Obaidha Arin, said former Bangladesh prime minister Sheikh Hasina has finalised the date and route of her homecoming. Despite facing a death sentence, she has expressed her determination and outlined plans to return via the Benapole-Petrapole land crossing, he said.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/sheikh-hasina-has-finalised-date-route-of-her-bangladesh-homecoming-aide-12506611#publisher=newsstand",
-      "publishedAt": "2026-12-24T03:04:26.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🇧🇩"
-    },
-    {
-      "id": "kowk03",
-      "feed": "serious",
-      "headline": "Assam landlord arrested over alleged sexual assault of 19-year-old tenant",
-      "summary": "A landlord in Assam has been arrested over the alleged sexual assault of a 19-year-old tenant. After the incident, the survivor's family also accused the landlord, identified as Matin, of trying to intimidate and threaten them, presumably to stop them from coming forward and pursuing legal action.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/assam-landlord-arrested-over-alleged-sexual-assault-of-19-year-old-tenant-12506613#publisher=newsstand",
-      "publishedAt": "2026-12-24T02:57:59.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
+      "emoji": "🚨"
     },
     {
       "id": "mggue4",
@@ -395,34 +347,34 @@
       "summary": "Dense fog blanketed Delhi, with the IMD issuing an orange alert for all 11 districts. The warning remains in force until 9 a.m. Poor visibility has disrupted flight operations. Air India, IndiGo and Delhi Airport have issued advisories for passengers. Office goers were also reported to be struggling in the conditions.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/cities/Delhi/dense-fog-in-new-delhi-imd-orange-alert-flight-operation-disrupted/article71851352.ece",
-      "publishedAt": "2026-12-24T02:57:54.000Z",
+      "publishedAt": "2026-12-24T03:55:31.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🌫️"
     },
     {
-      "id": "1fj7ljr",
+      "id": "t12dvd",
       "feed": "serious",
-      "headline": "Chennai has faced water scarcity and harsh summers before, say reports",
-      "summary": "Chennai is no stranger to water scarcity and harsh summers. On at least five occasions in the last 20-odd years, the situation was precarious around New Year Day. One example is 2005, when the city was placed under a system of supply on alternate days, as is being done now.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/chennai-is-no-stranger-to-water-scarcity-and-harsh-summer/article71848957.ece",
-      "publishedAt": "2026-12-24T02:53:12.000Z",
+      "headline": "Sensex and Nifty slip as Dalal Street opens lower on Christmas Eve",
+      "summary": "Indian equity markets began the Christmas Eve session in the red, with the benchmark Sensex and Nifty both slipping in early trade. The given text does not provide figures or reasons for the decline.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/business/market/story/opening-bell-sensex-opens-150-points-lower-nifty-below-25500-hdfc-bank-down-1-3067894-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T03:50:28.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💧"
+      "emoji": "📉"
     },
     {
-      "id": "1g1jax2",
+      "id": "14xva9u",
       "feed": "serious",
-      "headline": "Man who fired at Ekta Kapoor's office shot after attacking police",
-      "summary": "Tushar Khokhariya, arrested in Jaipur last week, was being taken to the Balaji Telefilms office for a spot inspection. Police said he allegedly attacked the team, tried to choke the driver, and was shot. He is the man accused of firing at Ekta Kapoor's office.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/balaji-telefilms-shooting-accused-arrested-for-firing-outside-ekta-kapoors-office-injured-in-encounter-12506539#publisher=newsstand",
-      "publishedAt": "2026-12-24T02:52:13.000Z",
+      "headline": "Asansol mine blast death toll rises to 42 on Day 6",
+      "summary": "The death toll from the methane explosion at the Chinakuri No. 3 coal mine in Asansol has climbed to 42 on the sixth day. Rescue efforts are continuing, with teams from multiple agencies involved. Distress among the families of those affected is also growing as the operation goes on.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
+      "publishedAt": "2026-12-24T03:47:50.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚓"
+      "emoji": "⛏️"
     },
     {
       "id": "gryown",
@@ -431,82 +383,142 @@
       "summary": "Sensex is likely to open in the red on a day when Asian markets are advancing. Brent crude continues to hold above $90 despite signals of de-escalation on Iran from Trump. The report is part of live updates on the Sensex, Nifty and the wider share market.",
       "source": "NDTV",
       "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-24-december-oil-prices-12506554#publisher=newsstand",
-      "publishedAt": "2026-12-24T02:37:54.000Z",
+      "publishedAt": "2026-12-24T03:47:25.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "📉"
     },
     {
-      "id": "1vzm4qu",
+      "id": "8in8sw",
       "feed": "serious",
-      "headline": "Andhra Pradesh faced both drought and floods in one hydrological year",
-      "summary": "In 2026, Andhra Pradesh witnessed one of its driest spells in recent El Nino years. Rainfall was distributed unequally, which meant abundance for some regions and prolonged dry spells for others. The State thus battled both drought and flooding within the same agricultural hydrological year.",
+      "headline": "Plan to buy luxury vehicle for Thiruvananthapuram Mayor sparks row",
+      "summary": "A proposal to purchase a luxury vehicle for the Thiruvananthapuram Mayor has kicked up a row. The council meeting approved the purchase despite objections raised during the discussion. The given text does not provide the vehicle's cost or details of who objected.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/a-year-when-andhra-pradesh-battled-both-drought-and-flooding-in-the-same-agricultural-hydrological-year/article71848996.ece",
-      "publishedAt": "2026-12-24T02:26:33.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/proposed-purchase-of-luxury-vehicle-for-thiruvananthapuram-mayor-kicks-up-row/article71850083.ece",
+      "publishedAt": "2026-12-24T03:46:24.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🌧️"
+      "emoji": "🚗"
     },
     {
-      "id": "1ttomb4",
+      "id": "1u4krgw",
       "feed": "serious",
-      "headline": "Gurugram building fire: CM Saini vows action against builder, orders safety checks",
-      "summary": "Haryana Chief Minister Nayab Singh Saini has promised action against the builder after a fire in a Gurugram building. He has also ordered safety checks. The provided text carries no further details on the fire, such as casualties or its cause.",
+      "headline": "Carlsberg India shares list today: what investors should know",
+      "summary": "Shares of Carlsberg India are set to list today following its IPO. The report looks at what investors should know about the listing. The given text does not provide details such as the issue price, subscription levels or expected listing gains.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/gurugram/story/gurugram-high-rise-fire-haryana-chief-minister-nayab-singh-saini-vows-action-against-builder-orders-statewide-safety-inspections-ptag-3067821-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T02:22:45.000Z",
+      "url": "https://www.indiatoday.in/business/ipo/story/carlsberg-india-ipo-listing-today-64-times-subscription-allotment-status-3067889-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T03:45:49.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🔥"
+      "emoji": "🍺"
     },
     {
-      "id": "fsz2ub",
+      "id": "x7m2qr",
       "feed": "serious",
-      "headline": "Sam Altman voices concern over AI dangers, makes demand of government",
-      "summary": "A Hindi report on AI dangers says Sam Altman has expressed concern about the technology and has made a big demand of the government. The available text gives no further details about what the demand is or what specific risks were discussed.",
+      "headline": "Nvidia AI chips found in Iranian drones used against US troops",
+      "summary": "Nvidia AI chips have reportedly been found in Iranian drones that were used in attacks on American soldiers. The technology is said to have reached Iran via China and Southeast Asia. The given text offers no further details on the attacks or how the chips were obtained.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/technology/tech-news/story/openai-sam-altman-ai-regulation-superintelligence-out-of-control-ttecr-dskc-2729291-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T03:15:03.000Z",
+      "url": "https://www.aajtak.in/defence-news/story/nvidia-ai-chips-iranian-drones-us-forces-jetson-orin-thor-smuggling-dskc-2729354-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T04:15:02.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🤖"
+      "emoji": "🛩️"
     },
     {
-      "id": "1sjv9nk",
+      "id": "17wqryn",
       "feed": "serious",
-      "headline": "Looking back at Sheikh Hasina's 1981 return to Dhaka after exile",
-      "summary": "Sheikh Hasina returned to Dhaka on May 17, 1981, after six years in exile and took charge of a faction-ridden Awami League. Within days, a mutiny killed President Rahman, paving the way for Ershad. His rule ended in 1990 under a movement she led jointly with Khaleda Zia.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
-      "publishedAt": "2026-12-24T02:49:07.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇧🇩"
-    },
-    {
-      "id": "9v9r4g",
-      "feed": "serious",
-      "headline": "Five missing after chemical plant explosion in China",
-      "summary": "An explosion at a chemical plant in China damaged buildings. State news agency Xinhua said five people were missing and one was injured. State broadcaster CCTV, however, said two people were dead. The differing official accounts of casualties were not reconciled in the report.",
+      "headline": "IBM gives workers December 31 deadline to relocate from US or quit",
+      "summary": "IBM has reportedly told workers to move out of the US or quit their jobs by December 31. The decision affects most employees in its consulting business who depend on company sponsorship for US work visas or green cards.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/china-dexin-chemical-plant-explosion-5-missing-buildings-damaged-12506413#publisher=newsstand",
-      "publishedAt": "2026-12-24T02:41:20.000Z",
+      "url": "https://www.ndtv.com/business-news/move-out-of-us-or-quit-job-ibm-gives-workers-december-31-deadline-12506767#publisher=newsstand",
+      "publishedAt": "2026-12-24T04:00:56.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "💥"
+      "emoji": "💼"
     },
     {
-      "id": "115lbpe",
+      "id": "11wwpuj",
       "feed": "serious",
-      "headline": "Can West Africa stay economically united after the Sahel split?",
-      "summary": "The article asks whether West Africa can remain economically united after the split involving the Sahel states. It notes that trade and transport links still bind the Sahel states to their former ECOWAS partners.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
-      "publishedAt": "2026-12-24T02:33:44.000Z",
+      "headline": "South Korean students protest against removal of Chief Justice Jo",
+      "summary": "Students in South Korea have protested against the removal of Chief Justice Jo, with a call to \"show them why we are angry\". The Democratic Party filed a motion to impeach Jo last month. This came weeks after the Supreme Court overturned the conviction of Han Duck-soo, who served as prime minister under Yoon.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/south-korea-students-protest-against-chief-justice-jo-hee-de-removal-lee-jae-myung-12505037#publisher=newsstand",
+      "publishedAt": "2026-12-24T03:49:00.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🌍"
+      "emoji": "✊"
+    },
+    {
+      "id": "zdioyr",
+      "feed": "serious",
+      "headline": "Cloudflare reports 3,000% jump in cyberattack calls in December",
+      "summary": "Cloudflare has reported a 3,000% jump in cyberattack calls in December, as AI-driven hacking takes over. The text provided gives no further details on the nature of the calls, who was targeted or how the figure was calculated.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/cloudflare-sees-3000-surge-in-cyberattack-calls-in-december-as-ai-hacking-takes-over-3067892-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T03:48:22.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛡️"
+    },
+    {
+      "id": "10cggj5",
+      "feed": "serious",
+      "headline": "Finland shoots down flying object, probes suspected airspace violation",
+      "summary": "Finland has shot down a flying object that may have been a drone or a missile. Authorities have launched an investigation into a suspected violation of the country's territorial airspace. No further details were given on where the object came from or where it was brought down.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+      "publishedAt": "2026-12-24T03:46:57.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚨"
+    },
+    {
+      "id": "1qrh8jy",
+      "feed": "serious",
+      "headline": "Idaho's 1921 mercury mine still contaminates insects and bull trout",
+      "summary": "A mercury mine in Idaho that began operating in 1921 is still contaminating insects and bull trout, according to the title. No further details were provided.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/nature/a-historic-1921-mercury-mine-in-idaho-is-still-contaminating-insects-and-bull-trout-scientists-found-mercury-levels-in-aquatic-insects-up-to-1778-times-higher-downstream/articleshow/136952124.cms",
+      "publishedAt": "2026-12-23T23:10:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🐟"
+    },
+    {
+      "id": "e3vuub",
+      "feed": "serious",
+      "headline": "Pregnant woman in Uttar Pradesh gang-raped and beheaded; husband, father-in-law accused",
+      "summary": "A pregnant woman identified as Usha was gang-raped and beheaded in Uttar Pradesh, with her husband and father-in-law named as the accused. Her parents have demanded justice. They allege that they had approached the police earlier but no action was taken. No further details were given in the report.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/pregnant-up-woman-gang-raped-beheaded-by-husband-father-in-law-12503820",
+      "publishedAt": "2026-12-23T10:29:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "emoxez",
+      "feed": "serious",
+      "headline": "Trial finds no clear survival benefit from Tamiflu in severely ill flu patients",
+      "summary": "The international REMAP-CAP trial found no established survival benefit from oseltamivir (Tamiflu) among influenza patients needing intensive care organ support. It covered 442 patients at 139 hospitals in 18 countries, given five days, ten days or no treatment. Deaths were 17, 32 and 30 respectively. The findings do not prove harm, and further research is warranted.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/tamiflu-is-one-of-the-worlds-most-used-flu-drugs-but-in-a-trial-of-flu-patients-sick-enough-for-intensive-care-it-did-not-improve-survival-and-20-of-those-who-got-it-died-within-90-days-against-14-who-did-not/articleshow/136949843.cms",
+      "publishedAt": "2026-12-23T22:27:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💊"
+    },
+    {
+      "id": "cle27t",
+      "feed": "serious",
+      "headline": "Earth microbes on Martian rock may have survived nine months in space",
+      "summary": "Microbes from Earth on a Martian rock may have survived nine months in space, according to the headline. No further details were available in the text provided.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/space/earth-microbes-spent-nine-months-on-a-piece-of-mars-outside-the-international-space-station-tests-suggest-some-survived/articleshow/136980333.cms",
+      "publishedAt": "2026-12-23T19:45:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🦠"
     }
   ],
   "drop": {
@@ -795,6 +807,18 @@
   },
   "held": [
     {
+      "id": "1fe6rzm",
+      "feed": "stupid",
+      "headline": "US police department scraps plan to auction off K9 dog after public outrage",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/us/us-police-department-scraps-plan-to-auction-off-k9-dog-after-public-outrage-101798084445292.html",
+      "publishedAt": "2026-12-24T03:58:30.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
       "id": "1lrevz1",
       "feed": "serious",
       "headline": "McKinsey urges consultants to stop ‘mindless’ AI use as bills soar: report",
@@ -814,18 +838,6 @@
       "source": "Hindustan Times",
       "url": "https://www.hindustantimes.com/trending/learned-kalaripayattu-on-youtube-won-khelo-india-gold-telangana-cm-revanth-reddy-hails-chakali-venkata-lakshmi-101798078499309.html",
       "publishedAt": "2026-12-24T02:21:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "15kno46",
-      "feed": "serious",
-      "headline": "Stock Picks Today: HAL, Carlsberg, Jindal Steel, Coromandel And More On Brokerages' Radar",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/stock-picks-today-hindustan-aeronautics-aegis-vopak-adani-power-carlsberg-india-jindal-steel-aegis-logistics-coromandel-international-and-more-on-brok-12506469",
-      "publishedAt": "2026-12-24T01:32:19.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
@@ -891,6 +903,18 @@
       "confidence": 0.7
     },
     {
+      "id": "ivuxy2",
+      "feed": "serious",
+      "headline": "\"His Courage Knows No Altitude\": PM Modi Meets flydubai Hero Smit Machchhar",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/pm-modi-meets-captain-smit-machchhar-the-flydubai-pilot-who-saved-174-lives-during-mid-air-cockpit-attack-12505283",
+      "publishedAt": "2026-12-23T16:24:16.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.75
+    },
+    {
       "id": "15082so",
       "feed": "serious",
       "headline": "'No one is indispensable': Anthropic CEO Dario Amodei on powerful tech bosses",
@@ -900,18 +924,6 @@
       "publishedAt": "2026-12-23T14:48:59.000Z",
       "absurdity": 0,
       "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "1irevr9",
-      "feed": "serious",
-      "headline": "Air India Brings Premium Economy To Mumbai-New York Flights From Jan 9",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/flying-mumbai-to-new-york-air-india-is-upgrading-flights-to-brand-new-boeing-787-9s-from-jan-9-check-benefits-schedule-12504647",
-      "publishedAt": "2026-12-23T13:00:08.000Z",
-      "absurdity": 0,
-      "india": true,
       "confidence": 0.6
     },
     {
@@ -1321,6 +1333,18 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.55
+    },
+    {
+      "id": "7czza0",
+      "feed": "serious",
+      "headline": "Ekta Kapoor office firing accused tries to strangle driver inside cop car, shot",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/mumbai/story/ekta-kapoor-balaji-telefilms-office-firing-accused-tries-to-strangle-driver-inside-cop-car-shot-3067895-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T03:56:46.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     }
   ]
 }
