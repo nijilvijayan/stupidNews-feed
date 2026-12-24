@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:37:45.338Z",
+  "generatedAt": "2026-12-24T14:27:05.608Z",
   "stupid": [
     {
       "id": "1euyb00",
@@ -25,6 +25,18 @@
       "absurdity": 3,
       "india": true,
       "emoji": "📱"
+    },
+    {
+      "id": "39tqb",
+      "feed": "stupid",
+      "headline": "NORAD begins 71st annual mission to track Santa Claus",
+      "summary": "The North American Aerospace Defense Command, or NORAD, has started its 71st annual mission to track Santa Claus as he travels across the globe. The yearly tradition has now run for more than seven decades.",
+      "source": "UPI",
+      "url": "https://www.upi.com/Odd_News/2026/12/24/norad-santa-tracker-live/2141798119139/",
+      "publishedAt": "2026-12-24T13:37:30.000Z",
+      "absurdity": 2,
+      "india": false,
+      "emoji": "🎅"
     },
     {
       "id": "w094z1",
@@ -349,68 +361,128 @@
       "absurdity": 2,
       "india": false,
       "emoji": "🦫"
-    },
-    {
-      "id": "1cbbg7j",
-      "feed": "stupid",
-      "headline": "Chimpanzee escapes Washington sanctuary, walks across highway, then returns",
-      "summary": "A primate sanctuary in Washington has confirmed that one of its chimpanzees escaped from the facility. The animal walked across a highway before returning to the sanctuary. The report, which comes with a video, offers no further details on how the chimpanzee got out or whether anyone was hurt.",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/21/escaped-chimp-chimpanzee-sanctaury-northwest-washington/2581797862531/",
-      "publishedAt": "2026-12-21T14:19:49.000Z",
-      "absurdity": 3,
-      "india": false,
-      "emoji": "🐒"
     }
   ],
   "serious": [
     {
-      "id": "pjir6d",
+      "id": "qhtk0b",
       "feed": "serious",
-      "headline": "DSC exams in Kurnool from December 26 for 404 teacher posts",
-      "summary": "District Selection Committee examinations in Kurnool will begin on December 26 at nine centres, with 19,812 candidates appearing. The tests, meant to fill 404 teacher posts, will be held in two sessions a day over 14 days.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/dsc-examinations-in-kurnool-from-december-26-at-nine-centres-for-19812-candidates/article71852076.ece",
-      "publishedAt": "2026-12-24T13:31:59.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📝"
-    },
-    {
-      "id": "r9fto6",
-      "feed": "serious",
-      "headline": "Winter Session Day 4: Lok Sabha to continue GST Bills debate",
-      "summary": "On Day 4 of Parliament's Winter Session, the Lok Sabha is set to continue its debate on the GST Bills. The House is likely to adjourn early on Christmas Eve. Before the day's proceedings, NDA parliamentary leaders are scheduled to hold a meeting.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
-      "publishedAt": "2026-12-24T13:31:18.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "zfvxc1",
-      "feed": "serious",
-      "headline": "Properties of six Pakistani terrorists in Poonch to be attached",
-      "summary": "DGP Nalin Prabhat has given approval for attaching the properties of six Pakistani terrorists in Poonch, according to the headline. No further details were provided in the available text.",
+      "headline": "PM Modi speaks to Balen Shah over phone, discusses Nepal floods",
+      "summary": "Prime Minister Narendra Modi spoke to Balen Shah over the phone. According to the report, the two discussed the floods in Nepal and bilateral ties. No further details of the conversation were given in the text provided.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/poonch-jammu-kashmir-police-attachment-properties-six-pakistan-based-terrorists-uapa-ntc-pvzs-rpti-2729944-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T13:30:18.000Z",
+      "url": "https://www.indiatoday.in/india/story/balen-shah-narendra-modi-nepal-india-agreements-cricket-3068383-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T14:22:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📞"
+    },
+    {
+      "id": "fm9i00",
+      "feed": "serious",
+      "headline": "Two Indian sailors missing after projectile strike on tanker in Gulf of Oman",
+      "summary": "Two Indian sailors are missing after a projectile struck a tanker in the Gulf of Oman. The Ministry of External Affairs said 13 Indian crew members were aboard the vessel. Eight have been safely evacuated ashore, and three are receiving medical treatment for injuries.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/2-indian-sailors-missing-after-projectile-strike-on-tanker-in-gulf-of-oman-12509292#publisher=newsstand",
+      "publishedAt": "2026-12-24T14:17:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚢"
+    },
+    {
+      "id": "150odzv",
+      "feed": "serious",
+      "headline": "Bank of Maharashtra donates to CM relief fund amid statewide drought",
+      "summary": "Bank of Maharashtra has made a donation to the Chief Minister's relief fund as the state faces a drought. The headline puts the amount at Rs 11 crore, though the accompanying text does not state the figure.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/bank-of-maharashtra-rs-11-crore-maharashtra-drought-relief-3068386-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T14:16:36.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
+      "id": "1xm0te1",
+      "feed": "serious",
+      "headline": "RBI banking rule changes to take effect from the new year",
+      "summary": "A report says five major banking rules will change from the new year and will affect all account holders. The text provided only carries the label RBI New Banking Rules, and does not list the specific changes.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/business/utility/story/rbi-new-rule-january-2027-bank-account-holders-fraud-digital-tutd-dskc-2729970-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T14:15:07.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
+      "id": "1uyogef",
+      "feed": "serious",
+      "headline": "Andhra Pradesh sets up Rare Earth Development Corporation for coastal minerals",
+      "summary": "Andhra Pradesh has set up a Rare Earth Development Corporation, a wholly owned subsidiary of the APMDC. It is tasked with developing an integrated rare earth industry covering the full value chain, from beach sand mining to making high-value permanent magnets, and with reducing India's import dependence, particularly on China.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-sets-up-rare-earth-development-corporation-to-tap-states-coastal-mineral-resources/article71852906.ece",
+      "publishedAt": "2026-12-24T14:11:53.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "iorx6t",
+      "feed": "serious",
+      "headline": "Teenager's death after Hyderabad return raises Nipah fears in Andhra Pradesh",
+      "summary": "The death of a teenager who returned from Hyderabad has sparked fears of Nipah transmission in Andhra Pradesh. The Department of Health, Medical and Family Welfare said Nipah has not been confirmed in any tests so far. It urged the public not to believe unverified news or rumours and to rely on official information.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/death-of-hyderabad-returned-teenager-sparks-fears-of-nipah-transmission-in-ap/article71853205.ece",
+      "publishedAt": "2026-12-24T14:11:36.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏥"
+    },
+    {
+      "id": "1kas3sd",
+      "feed": "serious",
+      "headline": "Chikkamagaluru DC asks banks not to force farmers to repay loans",
+      "summary": "The Deputy Commissioner of Chikkamagaluru has asked banks not to force farmers to repay their loans. No further details were provided in the text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/chikkamagaluru-dc-asks-banks-not-to-force-farmers-for-loan-repay/article71853090.ece",
+      "publishedAt": "2026-12-24T14:09:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌾"
+    },
+    {
+      "id": "1b268mg",
+      "feed": "serious",
+      "headline": "Kerala considering law to make celebrities liable for misleading ads",
+      "summary": "Keralam Minister Bindhu Krishna said a law to hold celebrities liable for misleading advertisements is under consideration. She said the State Consumer Disputes Redressal Commission and 14 district-level commissions are actively working to safeguard consumer interests and ensure time-bound redressal of grievances.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/law-to-hold-celebrities-liable-for-misleading-ads-under-consideration-keralam-minister-bindhu-krishna/article71852675.ece",
+      "publishedAt": "2026-12-24T14:00:24.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
     },
     {
-      "id": "11thsl8",
+      "id": "1419qhk",
       "feed": "serious",
-      "headline": "Kannada organisations condemn Thane MP's demand to make Belagavi a Union Territory",
-      "summary": "Kannada organisations have condemned a demand by a Thane MP to convert Belagavi into a Union Territory. The central committee of Kannada organisations said that Karnataka MPs have not raised their objections to the demand.",
+      "headline": "Singareni management to strengthen safety measures in mines",
+      "summary": "Singareni management plans to strengthen safety measures in its mines. No further details were provided in the text.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/kannada-organisations-condemn-thane-mps-demand-for-converting-belagavi-into-ut/article71851691.ece",
-      "publishedAt": "2026-12-24T13:28:31.000Z",
+      "url": "https://www.thehindu.com/news/national/telangana/singareni-management-to-strengthen-safety-measures-in-mines/article71853077.ece",
+      "publishedAt": "2026-12-24T13:59:45.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗺️"
+      "emoji": "⛑️"
+    },
+    {
+      "id": "1h75ulc",
+      "feed": "serious",
+      "headline": "Parents body says Bodhan AI Tutor must supplement, not replace, teachers",
+      "summary": "The Parents Association of Andhra Pradesh has cautioned that the Bodhan AI Tutor should only supplement teachers and not replace them. Citing UDISE+ 2024-25 data, the association pointed out that just 17.8% of the State's government schools have functional computers or digital devices, raising questions about readiness for such a tool.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/parents-body-in-andhra-pradesh-says-bodhan-ai-tutor-should-not-replace-teachers/article71851493.ece",
+      "publishedAt": "2026-12-24T13:58:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎓"
     },
     {
       "id": "8xornr",
@@ -419,130 +491,46 @@
       "summary": "Mohan Parasaran, former Solicitor General of India, has passed away. He was appointed to the post in February 2013 during the United Progressive Alliance government. He went on to represent the Centre in several high-profile cases in the Supreme Court.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/former-solicitor-general-mohan-parasaran-death-december-24-2026/article71852797.ece",
-      "publishedAt": "2026-12-24T13:27:26.000Z",
+      "publishedAt": "2026-12-24T13:58:15.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
     },
     {
-      "id": "1hlzb5b",
+      "id": "rsayp9",
       "feed": "serious",
-      "headline": "Fisheries department to start Matsya Darshini at four new locations in Karnataka",
-      "summary": "The Fisheries Department has identified four new locations in Karnataka to start Matsya Darshini. Managing Director Dinesh Kumar Kaller said the expansion was announced in the 2026 State Budget, at a projected cost of ₹25 lakh for each location.",
+      "headline": "EAGLE Force seizes drug trafficker's properties worth ₹40 lakh",
+      "summary": "The EAGLE Force has seized properties worth ₹40 lakh belonging to a drug trafficker. The action follows the seizure of 160 kg of marijuana and the arrest of three persons by Kulsumpura Police. The seized assets include 38 guntas of agricultural land and a 192-square-yard plot.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/fisheries-department-to-cast-its-net-wider-identifies-four-new-locations-in-karnataka-to-start-matsya-darshini/article71841892.ece",
-      "publishedAt": "2026-12-24T13:26:59.000Z",
+      "url": "https://www.thehindu.com/news/national/telangana/eagle-force-seizes-drug-traffickers-properties-worth-40-lakh/article71853089.ece",
+      "publishedAt": "2026-12-24T13:57:44.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🐟"
+      "emoji": "🚔"
     },
     {
-      "id": "16e3ou3",
+      "id": "101ysgx",
       "feed": "serious",
-      "headline": "Ministers inspect large-scale concrete pouring work in Amaravati",
-      "summary": "Ministers inspected massive concrete pouring work in Amaravati. The target is to pour 20,370 cubic metres of concrete for the raft foundation of the Legislative Assembly building by the night of December 25.",
+      "headline": "Ayurvedic drug makers seek MPs' help to bring national institute to Keralam",
+      "summary": "Ayurvedic drug manufacturers have sought the intervention of MPs to bring a national institute to Keralam. The State is bidding to host one of the proposed institutes. It cites the availability of land, transport, financial and infrastructural support, research and educational opportunities, a vast hospital network and a thriving tourism sector as advantages.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/ministers-inspect-massive-concrete-pouring-work-in-amaravati/article71852725.ece",
-      "publishedAt": "2026-12-24T13:24:19.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/ayurvedic-drug-manufacturers-seek-mps-intervention-to-bring-national-institute-to-keralam/article71852985.ece",
+      "publishedAt": "2026-12-24T13:56:02.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏗️"
+      "emoji": "🌿"
     },
     {
-      "id": "bglw2j",
+      "id": "aticlg",
       "feed": "serious",
-      "headline": "Villupuram police shoot murder accused in leg after attack on SI",
-      "summary": "Villupuram police shot the prime accused in the murder of Kaviarasan, identified as Dheena, in the leg after an attack on a sub-inspector. A special team had taken him to Kottapakkathuveli to recover a machete allegedly used in the murder when the incident occurred.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/villupuram-police-shoot-murder-accused-in-the-leg-after-attack-on-si/article71848271.ece",
-      "publishedAt": "2026-12-24T13:23:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚓"
-    },
-    {
-      "id": "1marmdd",
-      "feed": "serious",
-      "headline": "Minister switches on fourth pump at Narlapur pumphouse of PRLIS",
-      "summary": "A minister switched on the fourth pump of the Narlapur pumphouse of the PRLIS. Water from Srisailam will be lifted into the Narlapur reservoir to meet drinking water needs until July next year.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/minister-switches-on-4th-pump-of-narlapur-ph-of-prlis/article71852834.ece",
-      "publishedAt": "2026-12-24T13:22:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💧"
-    },
-    {
-      "id": "1yux8b2",
-      "feed": "serious",
-      "headline": "Future City sees 9% fall in road accidents in 2026",
-      "summary": "Future City recorded a 9% fall in road accidents, while fatal crashes dropped 6% in 2026. Pedestrian deaths fell from 59 to 33, and two-wheeler rider fatalities declined from 193 to 182. Traffic police booked over 6.76 lakh violations and collected ₹34.53 crore in penalties.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/future-city-records-9-fall-in-road-accidents-fatal-crashes-fall-6-in-2026/article71852634.ece",
-      "publishedAt": "2026-12-24T13:22:45.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚦"
-    },
-    {
-      "id": "1x955no",
-      "feed": "serious",
-      "headline": "High Court halts Punjab government's cash scheme for women ahead of polls",
-      "summary": "The High Court has halted the Punjab government's flagship cash scheme for women ahead of the state polls. Under the Mukh Mantri Mawan Dheeyan Satkar Yojana, Scheduled Caste women get Rs 1,500 a month and all other eligible women Rs 1,000, paid directly into their bank accounts.",
+      "headline": "Delhi DTC bus crash: new CCTV footage emerges, driver sent to judicial custody",
+      "summary": "New CCTV footage of the Delhi DTC bus accident has emerged, and the driver has been sent to judicial custody. The accident killed eight people and injured 36 others. A detailed technical examination of the bus is still pending.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/punjab-and-haryana-high-court-stays-bhagwant-mann-governments-rs-1-000-womens-aid-scheme-photo-contest-12509123#publisher=newsstand",
-      "publishedAt": "2026-12-24T13:22:40.000Z",
+      "url": "https://www.ndtvprofit.com/india/delhi-dtc-bus-crash-new-cctv-footage-of-accident-emerges-driver-sent-to-14-day-judicial-custody-12509022",
+      "publishedAt": "2026-12-24T13:00:23.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "12he1ej",
-      "feed": "serious",
-      "headline": "Amit Shah to unveil Lachit Barphukan statue in Madhya Pradesh, says Assam CM",
-      "summary": "Union Home Minister Amit Shah will unveil a statue of Lachit Barphukan in Madhya Pradesh, according to the Assam Chief Minister. Lachit Barphukan was a legendary army commander of the Ahom kingdom, which existed from 1228 to 1826.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/madhya-pradesh/ahom-general-lachit-barphukans-statue-to-be-unveiled-by-amit-shah-in-madhya-pradesh-assam-cm/article71852933.ece",
-      "publishedAt": "2026-12-24T13:22:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗿"
-    },
-    {
-      "id": "l27kl9",
-      "feed": "serious",
-      "headline": "Congress MPs protest in Lok Sabha over Rahul Gandhi being stopped in Bengal",
-      "summary": "Opposition protests erupted in the Lok Sabha over Rahul Gandhi being stopped from visiting a coal mine in Bengal and the purification of a road with Ganga jal. Congress MPs rushed into the Well of the House, raising slogans. They described the incidents as an insult to the Leader of Opposition.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/opposition-protests-in-lok-sabha-over-rahul-gandhi-being-stopped-from-visiting-bengal-coal-mine-road-purification-with-ganga-jal/article71852025.ece",
-      "publishedAt": "2026-12-24T13:21:30.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1j1ofrj",
-      "feed": "serious",
-      "headline": "Cybercriminals target former Advocate General P.S. Raman in phishing attempt",
-      "summary": "Former Advocate General P.S. Raman was targeted by a gang of cybercriminals. He almost fell for a phishing attempt aimed at gaining access to his personal details and passwords. According to the report, the fraudsters wanted to wipe out all the money in his bank accounts.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/cybercriminals-target-former-advocate-general-ps-raman/article71852789.ece",
-      "publishedAt": "2026-12-24T13:21:27.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎣"
-    },
-    {
-      "id": "co82qv",
-      "feed": "serious",
-      "headline": "Government plans WhatsApp-Arattai interoperability, AI labels and algorithm opt-out",
-      "summary": "The government is planning interoperability between WhatsApp and Arattai, labels for AI-generated content, and an option for users to opt out of algorithms. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/government-plans-whatsapp-arattai-interoperability-ai-labels-algorithm-opt-out-3068330-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T13:19:12.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📱"
+      "emoji": "🚌"
     },
     {
       "id": "kkoks8",
@@ -557,28 +545,28 @@
       "emoji": "🚕"
     },
     {
-      "id": "tncizw",
+      "id": "hzzzji",
       "feed": "serious",
-      "headline": "Rahul Gandhi reportedly says he doesn't care after Akhilesh Yadav's 'traitors' objection",
-      "summary": "According to sources, Akhilesh Yadav cautioned the Congress leadership against calling alliance partners traitors and using harsh language against them. The headline says Rahul Gandhi gave a \"Don't Care\" reply to the objection. No further details of the exchange were provided in the text.",
+      "headline": "Women elected sarpanch in Rajasthan often sidelined by husbands who run the show",
+      "summary": "In Rajasthan, women who are elected sarpanch often see their husbands take over the role in practice. Known as the 'Sarpanch Pati', the husband frequently makes decisions on her behalf. The report examines how this reality limits the authority of elected women representatives at the village level.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/in-meet-with-priyanka-gandhi-akhilesh-yadavs-complaint-against-rahul-gandhi-traitor-attacks-on-allies-12506904",
-      "publishedAt": "2026-12-24T06:44:10.000Z",
+      "url": "https://www.ndtv.com/india-news/women-elected-sarpanch-but-men-run-the-show-the-reality-in-rajasthan-women-reservation-33-12508071",
+      "publishedAt": "2026-12-24T09:45:52.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗣️"
+      "emoji": "🏛️"
     },
     {
-      "id": "2b07dx",
+      "id": "1fwfh35",
       "feed": "serious",
-      "headline": "Ukraine and European allies propose extending 48-hour truce into January",
-      "summary": "Kyiv and several nations, including the UK and France, have proposed that the current 48-hour ceasefire be extended. They want it to run for at least two weeks, and for longer if possible. The proposal would carry the truce into January.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T13:27:00.000Z",
+      "headline": "Chandrasekaran says Air India is out of the air crash effect",
+      "summary": "N Chandrasekaran said Air India is out of the air crash effect. The airline has received two Airbus A350-1000 aircraft in the past 30 days and expects eight more in 2027, along with five Boeing planes.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/air-india-crash-we-are-out-of-the-air-crash-effect-n-chandrasekaran-on-airlines-recovery-and-road-ahead-12507457",
+      "publishedAt": "2026-12-24T08:05:57.000Z",
       "absurdity": 0,
-      "india": false,
-      "emoji": "🕊️"
+      "india": true,
+      "emoji": "✈️"
     },
     {
       "id": "13i1od0",
@@ -603,6 +591,18 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🐢"
+    },
+    {
+      "id": "1nuv50i",
+      "feed": "serious",
+      "headline": "China develops 5mm aerogel heat shield that withstands over 1,000 degrees Celsius",
+      "summary": "China has developed a heat shield based on aerogel that is just 5mm thick and can withstand temperatures above 1,000 degrees Celsius. A demonstration of the material was shared by Chinese ambassador Xie Feng, drawing attention to the country's advances in thermal insulation technology.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/china-develops-ultra-thin-heat-shield-that-can-withstand-temperatures-above-1-000-degrees-celsius-12507574#publisher=newsstand",
+      "publishedAt": "2026-12-24T07:46:42.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🔥"
     }
   ],
   "drop": {
@@ -950,6 +950,18 @@
     ]
   },
   "held": [
+    {
+      "id": "1t2nm5s",
+      "feed": "serious",
+      "headline": "American Express CEO accused of making objectionable remarks against Indians, Israelis: Report",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/american-express-ceo-steve-squeri-sued-by-bodyguard-over-alleged-racist-antisemitic-remarks-report-101798114856297.html",
+      "publishedAt": "2026-12-24T13:21:24.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
+    },
     {
       "id": "hlyifi",
       "feed": "stupid",
@@ -1347,18 +1359,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1rs81b6",
-      "feed": "stupid",
-      "headline": "Swiggy’s most expensive order of 2026 came from this city, customer spent Rs 45,000 on this dish",
-      "summary": "",
-      "source": "India.com",
-      "url": "https://www.india.com/viral/swiggys-most-expensive-order-of-2026-came-from-this-city-customer-spent-rs-45000-on-this-dish-8555505/",
-      "publishedAt": "2026-12-21T13:48:21.000Z",
-      "absurdity": 2,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
       "id": "1msmbtk",
       "feed": "stupid",
       "headline": "Look: Central Florida Zoo introduces Micco, second orphaned Florida panther",
@@ -1383,13 +1383,13 @@
       "confidence": 0.55
     },
     {
-      "id": "337tdi",
+      "id": "kpm75n",
       "feed": "serious",
-      "headline": "Tourists Spit Gutkha On Snow In Gulmarg, Video Sparks Outrage",
+      "headline": "His delivery bag usually carries orders. This time, it carried an injured puppy",
       "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/tourists-spit-gutkha-on-snow-in-gulmarg-video-sparks-outrage-12509125#publisher=newsstand",
-      "publishedAt": "2026-12-24T13:24:07.000Z",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/his-delivery-bag-usually-carries-orders-this-time-it-carried-an-injured-puppy-3068373-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T13:58:00.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
