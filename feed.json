@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T23:26:17.479Z",
+  "generatedAt": "2026-12-24T00:27:00.644Z",
   "stupid": [
     {
       "id": "n8aitw",
@@ -281,18 +281,6 @@
   ],
   "serious": [
     {
-      "id": "dcvj0z",
-      "feed": "serious",
-      "headline": "AAP fields candidates on all 117 Punjab seats; 34 MLAs dropped",
-      "summary": "The Aam Aadmi Party has announced candidates for all 117 seats in Punjab. According to the report, 34 sitting MLAs have been denied tickets. The list also gives a chance to the officer on special duty (OSD) to Chief Minister Bhagwant Mann.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/elections/assembly-chunav/story/aap-punjab-assembly-election-candidates-final-list-rajbir-singh-ghuman-ntc-vhrw-dskc-2729253-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-23T23:15:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
       "id": "167r23z",
       "feed": "serious",
       "headline": "Indian paediatrician becomes public figure by challenging pharmaceutical companies",
@@ -329,52 +317,148 @@
       "emoji": "👶"
     },
     {
-      "id": "13tw6nr",
+      "id": "1ihlopa",
       "feed": "serious",
-      "headline": "Chandigarh Municipal Corporation polls record 75.3% provisional turnout, up from 2021",
-      "summary": "Chandigarh recorded a provisional voter turnout of 75.3% in its Municipal Corporation elections. The figure represents an increase of 15.5 percentage points compared with the 60.8% turnout recorded in the 2021 Municipal Corporation election. The statement describing the numbers noted that the turnout figure is provisional.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-polls-record-753-turnout-up-sharply-from-2021/article71850057.ece",
-      "publishedAt": "2026-12-23T20:45:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1guqff7",
-      "feed": "serious",
-      "headline": "Ladakh's Nubra Valley gets 1.5 acres of defence land for civilian airport",
-      "summary": "Defence land measuring 1.5 acres has been made available for a civilian airport in Ladakh's Nubra Valley, which lies between Pakistan and China. The valley, about 160 km from Leh, is known for its sand dunes, exotic vegetables and the Nubra river. It drew 4.91 lakh tourists between January and October this year.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece",
-      "publishedAt": "2026-12-23T20:39:09.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "brrjrn",
-      "feed": "serious",
-      "headline": "Pakistan releases video of Afghan strikes; India criticises attack on residential areas",
-      "summary": "Pakistan has released video of strikes in Afghanistan. It also released Pakistan Air Force footage that it said showed two terror hideouts destroyed in the strikes. According to the headline, India criticised the attack, saying residential areas were hit. The text gives no further details on casualties, locations or responses from Afghanistan.",
+      "headline": "Dense fog hits Delhi airport: 12 flights cancelled, 140 delayed",
+      "summary": "Delhi and other parts of the NCR woke up to dense fog on Wednesday, with visibility low in areas near the airports. The poor visibility led to the cancellation of 12 flights and delays in 140 others at Delhi airport.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/pakistan-releases-afghan-strikes-video-india-slams-attack-on-residential-areas-12505458",
-      "publishedAt": "2026-12-23T20:00:45.000Z",
+      "url": "https://www.ndtv.com/india-news/11-flights-cancelled-140-delayed-due-to-dense-fog-at-delhi-airport-12505180",
+      "publishedAt": "2026-12-23T19:03:25.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "✈️"
+      "emoji": "🌫️"
     },
     {
-      "id": "1lphzo5",
+      "id": "1pom0eu",
       "feed": "serious",
-      "headline": "Budget 2027: Taxpayers hope for income tax relief and changes to new regime",
-      "summary": "Ahead of Budget 2027, key expectations include a higher standard deduction and changes to the new tax regime. Taxpayers are also hoping for greater tax benefits under Section 80C and additional relief on home loan interest and health-related expenses. The report is part of live updates on what the Budget may bring.",
+      "headline": "NSE introduces MCP servers so AI assistants can access market data",
+      "summary": "The National Stock Exchange has introduced MCP servers that allow AI assistants such as ChatGPT and Claude to access market data. The assistants can also draw on historical records and information on listed companies through the new servers.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/union-budget-2027-income-tax-relief-expectations-live-updates-december-23-12501750",
-      "publishedAt": "2026-12-23T17:55:36.000Z",
+      "url": "https://www.ndtvprofit.com/technology/nse-now-lets-chatgpt-and-claude-tap-its-market-data-heres-how-it-works-12505097",
+      "publishedAt": "2026-12-23T14:33:36.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💰"
+      "emoji": "🤖"
+    },
+    {
+      "id": "qntvxg",
+      "feed": "serious",
+      "headline": "UN appoints Catherine Pollard as caretaker chief, first woman to lead it",
+      "summary": "The United Nations has appointed Catherine Pollard as its caretaker chief. She is the first woman to lead the organisation.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/catherine-pollard-un-caretaker-chief-security-council-deadlock-3067847-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T00:15:42.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇺🇳"
+    },
+    {
+      "id": "1ota8mk",
+      "feed": "serious",
+      "headline": "Afghanistan claims attack in Khyber Pakhtunkhwa after Pakistan air strike",
+      "summary": "Afghanistan has said it carried out an attack in Pakistan's Khyber Pakhtunkhwa province in retaliation for a Pakistani air strike. It claimed that several secret agents were killed. No further details were given in the available text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/pakistan-afghanistan-tensions-afghan-retaliatory-airstrike-khyber-pakhtunkhwa-ntc-vhrw-dskc-2729262-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T00:15:02.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚠️"
+    },
+    {
+      "id": "6kcs3o",
+      "feed": "serious",
+      "headline": "Malaysia's Anwar survives Barisan Nasional exit but faces tough months ahead",
+      "summary": "Malaysian Prime Minister Anwar Ibrahim has held on to power after Barisan Nasional quit his government. He now faces turbulent months ahead, along with a tough election that must be held by 2028.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+      "publishedAt": "2026-12-24T00:01:20.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇲🇾"
+    },
+    {
+      "id": "d43ck6",
+      "feed": "serious",
+      "headline": "Houthi drones target Riyadh; four tankers hit sea mines in Hormuz",
+      "summary": "The Saudi-led coalition says it shot down four Houthi drones launched at Riyadh. Separately, Iran says four oil tankers hit sea mines in the Strait of Hormuz. The developments were reported in a live blog on the Iran war.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛢️"
+    },
+    {
+      "id": "1fxmh7i",
+      "feed": "serious",
+      "headline": "SpaceX says it restricted Starlink in Ukraine over drone use",
+      "summary": "SpaceX has said it restricted Starlink service in Ukraine. In a statement, the company justified the decision by claiming that Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T23:54:02.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛰️"
+    },
+    {
+      "id": "1lb4cg3",
+      "feed": "serious",
+      "headline": "Myanmar to pause offensives over Christmas as air strikes continue",
+      "summary": "Myanmar's President Min Aung Hlaing has said offensives will stop from December 24 to 26 for Christmas. Air strikes are continuing, however. The opposition has called the move untrustworthy.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+      "publishedAt": "2026-12-23T23:37:15.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🎄"
+    },
+    {
+      "id": "1nokcxc",
+      "feed": "serious",
+      "headline": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+      "summary": "The UN General Assembly has unanimously approved Catherine Pollard as caretaker UN chief. She takes charge while the Security Council remains split over who should be the successor.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+      "publishedAt": "2026-12-23T23:36:16.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "ubq39r",
+      "feed": "serious",
+      "headline": "US and China agree to extend trade truce by six months",
+      "summary": "The United States and China have agreed to extend their trade truce for six months. The truce followed a tariff war that Donald Trump waged against China in early 2025, which pushed tariffs on Chinese imports as high as 145%. The text provides no further details on the terms of the extension.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334#publisher=newsstand",
+      "publishedAt": "2026-12-23T23:35:47.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤝"
+    },
+    {
+      "id": "1vah2tl",
+      "feed": "serious",
+      "headline": "Severe weather hits US on busiest travel day before Christmas",
+      "summary": "Severe weather is sweeping across the United States on the busiest travel day before Christmas. Blizzard warnings are in place across large parts of the central US. In the south, there is a threat of flash flooding and tornadoes. The text provides no further details on travel disruptions or affected areas.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T23:35:36.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌨️"
+    },
+    {
+      "id": "z6zf0d",
+      "feed": "serious",
+      "headline": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+      "summary": "Ukrainian President Volodymyr Zelenskyy has condemned Russian missile and drone strikes carried out ahead of the agreed ceasefire for Christmas.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "publishedAt": "2026-12-23T23:23:27.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕊️"
     },
     {
       "id": "1qrh8jy",
@@ -425,99 +509,15 @@
       "emoji": "⛏️"
     },
     {
-      "id": "emoxez",
+      "id": "e3vuub",
       "feed": "serious",
-      "headline": "Trial finds no clear survival benefit from Tamiflu in severely ill flu patients",
-      "summary": "The international REMAP-CAP trial found no established survival benefit from oseltamivir (Tamiflu) among influenza patients needing intensive care organ support. It covered 442 patients at 139 hospitals in 18 countries, given five days, ten days or no treatment. Deaths were 17, 32 and 30 respectively. The findings do not prove harm, and further research is warranted.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/discovery/tamiflu-is-one-of-the-worlds-most-used-flu-drugs-but-in-a-trial-of-flu-patients-sick-enough-for-intensive-care-it-did-not-improve-survival-and-20-of-those-who-got-it-died-within-90-days-against-14-who-did-not/articleshow/136949843.cms",
-      "publishedAt": "2026-12-23T22:27:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💊"
-    },
-    {
-      "id": "ubq39r",
-      "feed": "serious",
-      "headline": "US and China agree to extend trade truce by six months",
-      "summary": "The United States and China have agreed to extend their trade truce for six months. The truce followed a tariff war that Donald Trump waged against China in early 2025, which pushed tariffs on Chinese imports as high as 145%. The text provides no further details on the terms of the extension.",
+      "headline": "Pregnant woman in Uttar Pradesh gang-raped and beheaded; husband, father-in-law accused",
+      "summary": "A pregnant woman identified as Usha was gang-raped and beheaded in Uttar Pradesh, with her husband and father-in-law named as the accused. Her parents have demanded justice. They allege that they had approached the police earlier but no action was taken. No further details were given in the report.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334#publisher=newsstand",
-      "publishedAt": "2026-12-23T22:16:24.000Z",
+      "url": "https://www.ndtv.com/india-news/pregnant-up-woman-gang-raped-beheaded-by-husband-father-in-law-12503820",
+      "publishedAt": "2026-12-23T10:29:11.000Z",
       "absurdity": 0,
-      "india": false,
-      "emoji": "🤝"
-    },
-    {
-      "id": "1vah2tl",
-      "feed": "serious",
-      "headline": "Severe weather hits US on busiest travel day before Christmas",
-      "summary": "Severe weather is sweeping across the United States on the busiest travel day before Christmas. Blizzard warnings are in place across large parts of the central US. In the south, there is a threat of flash flooding and tornadoes. The text provides no further details on travel disruptions or affected areas.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T22:16:20.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌨️"
-    },
-    {
-      "id": "1mbnohw",
-      "feed": "serious",
-      "headline": "Democrats question Trump administration's sale of Red Cross headquarters",
-      "summary": "The Trump administration has agreed to sell the American Red Cross's historic headquarters to a private foundation. The deal, reported to be worth $25 million, has drawn criticism from Democrats, who are calling it out.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
-      "publishedAt": "2026-12-23T21:54:24.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "17k14ej",
-      "feed": "serious",
-      "headline": "South Korean students protest push to oust Supreme Court chief justice",
-      "summary": "Thousands of students in South Korea have protested against the government's push to oust the Supreme Court chief justice. No further details were provided in the report.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
-      "publishedAt": "2026-12-23T21:43:40.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "✊"
-    },
-    {
-      "id": "b8i2pn",
-      "feed": "serious",
-      "headline": "International force to deploy to Gaza by February, says Board of Peace official",
-      "summary": "A Board of Peace senior adviser, Gruenbaum, says an international force will deploy to Gaza by February. He said Hamas must demilitarise and that the diplomatic pathway has a 'concrete timeline'.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
-      "publishedAt": "2026-12-23T21:43:13.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕊️"
-    },
-    {
-      "id": "8ypiw3",
-      "feed": "serious",
-      "headline": "Yemeni families survive on credit as shopkeepers face unpaid debts",
-      "summary": "Families in Yemen are buying food on credit, leaving grocery shop owners grappling with unpaid debts. The shopkeepers are forced to make tough choices between helping others and keeping their own businesses afloat.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
-      "publishedAt": "2026-12-23T21:34:45.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛒"
-    },
-    {
-      "id": "187chu5",
-      "feed": "serious",
-      "headline": "Beirut port blast: Over 50 indicted, but families may wait years",
-      "summary": "A Lebanese judge has indicted more than 50 people in connection with the Beirut port blast. However, the victims' families could still have to wait years for a verdict, raising questions about how close they are to justice.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
-      "publishedAt": "2026-12-23T21:33:30.000Z",
-      "absurdity": 0,
-      "india": false,
+      "india": true,
       "emoji": "⚖️"
     }
   ],
@@ -855,6 +855,18 @@
       "confidence": 0.6
     },
     {
+      "id": "1tnop3i",
+      "feed": "serious",
+      "headline": "Trade Setup: Nifty Holds 25,400 As Bulls Eye Comeback; Buy The Dip Or Wait?",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-24-nifty-holds-25-400-as-bulls-prepare-comeback-buy-the-dip-or-wait-12505812",
+      "publishedAt": "2026-12-23T17:43:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
       "id": "yv8g1s",
       "feed": "serious",
       "headline": "Yale fossil held for 120 years linked to mysterious 66-million-year-old Mongolian bird",
@@ -1069,18 +1081,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.55
-    },
-    {
-      "id": "1e9qpqu",
-      "feed": "serious",
-      "headline": "Gold Rate Today, December 23: 24K, 22K, 18K Prices In Major Cities",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-23-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-and-other-indian-cities-12501675",
-      "publishedAt": "2026-12-23T01:29:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
     },
     {
       "id": "7crsgn",
@@ -1335,6 +1335,18 @@
       "confidence": 0.55
     },
     {
+      "id": "1nwj6ed",
+      "feed": "serious",
+      "headline": "Brazil's Rio de Janeiro To Introduce Tourist Tax In 2027",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/r-o-de-janeiro-to-introduce-tourist-tax-in-2027-12506360#publisher=newsstand",
+      "publishedAt": "2026-12-23T23:31:45.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
+    },
+    {
       "id": "1le68wr",
       "feed": "serious",
       "headline": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
@@ -1357,18 +1369,6 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "1q99lxl",
-      "feed": "serious",
-      "headline": "Spider found in dal served at Gujarat's Jamnagar government hostel, kitchen shut",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/jamnagar-hostel-kitchen-shut-spider-found-in-dal-3067840-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-23T20:58:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.55
     }
   ]
 }
