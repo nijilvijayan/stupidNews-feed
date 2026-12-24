@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T16:40:59.586Z",
+  "generatedAt": "2026-12-24T17:26:55.997Z",
   "stupid": [
     {
       "id": "knwsew",
@@ -37,6 +37,18 @@
       "absurdity": 3,
       "india": true,
       "emoji": "📱"
+    },
+    {
+      "id": "18l2xak",
+      "feed": "stupid",
+      "headline": "Minnesota woman's holiday display gives her home a funny nickname",
+      "summary": "A woman in Minnesota puts up a humorous holiday display every year. It has now earned her home an unusual nickname, \"The Poo Poo Pee Pee House.\" The report says the display is bringing some holiday levity to Minneapolis.",
+      "source": "UPI",
+      "url": "https://www.upi.com/Odd_News/2026/12/24/minneapolis-christmas-poo-poo-pee-pee-house/3521798129845/",
+      "publishedAt": "2026-12-24T16:41:08.000Z",
+      "absurdity": 3,
+      "india": false,
+      "emoji": "🎄"
     },
     {
       "id": "39tqb",
@@ -349,21 +361,153 @@
       "absurdity": 1,
       "india": false,
       "emoji": "🎟️"
-    },
-    {
-      "id": "o5c9sn",
-      "feed": "stupid",
-      "headline": "Missouri neighbourhood's 'Magic Potty' Christmas tradition returns for 10th year",
-      "summary": "A neighbourhood in Missouri has brought back its unusual \"Magic Potty\" Christmas tradition for a tenth year. According to the report, the custom began after a portable toilet was left forgotten in the area. Details of what the tradition involves were not provided in the text, but residents have clearly kept it going for a decade.",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/21/lees-summit-missouri-magic-potty/6381797873163/",
-      "publishedAt": "2026-12-21T17:20:28.000Z",
-      "absurdity": 3,
-      "india": false,
-      "emoji": "🚽"
     }
   ],
   "serious": [
+    {
+      "id": "1jjth4k",
+      "feed": "serious",
+      "headline": "PM Surya Ghar: new rule and deadline for Rs 78,000 subsidy",
+      "summary": "A report talks about a new rule under the PM Surya Ghar scheme, which offers 300 units of free electricity. It mentions a deadline linked to the subsidy of Rs 78,000 under the scheme. The available text gives no further details on the rule or the deadline.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/business/utility/story/pm-surya-ghar-4-january-new-rule-300-unit-free-bijli-78000-rupee-subsidy-check-its-deadline-tutc-dskc-2730059-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T17:15:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "☀️"
+    },
+    {
+      "id": "rh8q67",
+      "feed": "serious",
+      "headline": "4.8 magnitude earthquake hits Himachal Pradesh, tremors felt up to Chandigarh",
+      "summary": "An earthquake of 4.8 magnitude struck Himachal Pradesh, according to the report. Panicked residents rushed out of their homes. The tremors were also felt as far as Chandigarh. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/himachal-pradesh-kangra-earthquake-4-8-magnitude-chandigarh-tremors-ntc-pvzs-rpti-2730058-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T17:15:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌍"
+    },
+    {
+      "id": "1vhhgp2",
+      "feed": "serious",
+      "headline": "Kuki man killed in ambush in Manipur on Christmas Eve",
+      "summary": "A Kuki man was killed in an ambush in Manipur on Christmas Eve. The killing undermines an appeal made in November by Kuki and Naga church leaders for restraint during the festive season. It also raises concerns over the safety of residents living along the Myanmar border.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/manipur/kuki-man-killed-in-manipur-ambush/article71853748.ece",
+      "publishedAt": "2026-12-24T17:07:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "11l9lct",
+      "feed": "serious",
+      "headline": "SP leader tells Rahul Gandhi to learn from BJP on handling allies",
+      "summary": "A Samajwadi Party leader has advised Rahul Gandhi to learn from the BJP on how to handle alliance partners better. The available text offers no further details about the remarks or the context in which they were made.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/elections/assembly/story/rahul-gandhi-india-bloc-sp-leader-manish-jagan-agarwal-congress-allies-3068473-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T17:07:23.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🤝"
+    },
+    {
+      "id": "uwoytw",
+      "feed": "serious",
+      "headline": "Protests erupt over conduct of CLAT 2027 exam after results",
+      "summary": "Protests against the way the CLAT 2027 exam was conducted erupted shortly after the results were declared on December 18, 2026. The report explains the controversy surrounding the test.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/clat-2027-controversy-explained-unfair-exam-faulty-answer-key-ai-doubts-court-petitions-exam-reforms/article71852227.ece",
+      "publishedAt": "2026-12-24T17:07:15.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📝"
+    },
+    {
+      "id": "1ek306a",
+      "feed": "serious",
+      "headline": "Lok Sabha passes three GST Bills ending officials' arrest powers",
+      "summary": "The Lok Sabha has cleared three GST Bills that remove officials' power to arrest and raise the prosecution ceiling. Finance Minister Nirmala Sitharaman said the Bills, along with last year's GST 2.0 rate cuts, have completely simplified rates and processes. She said the revamped regime has averted cascading or overlapping taxes on consumers.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece",
+      "publishedAt": "2026-12-24T17:01:32.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "ybxaer",
+      "feed": "serious",
+      "headline": "Charan Singh's contributions transcend politics, says Rajnath Singh",
+      "summary": "Defence Minister Rajnath Singh said former Prime Minister Charan Singh's contributions go beyond politics. He said the leader made a longstanding impact on his own views and values. Singh added that he considers Charan Singh an ideal politician.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/charan-singhs-contributions-transcend-politics-says-rajnath-singh/article71853658.ece",
+      "publishedAt": "2026-12-24T16:55:23.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎙️"
+    },
+    {
+      "id": "1quqzh9",
+      "feed": "serious",
+      "headline": "Tamil Nadu begins converting farm loans in 24 drought-hit districts",
+      "summary": "The Tamil Nadu government has begun the process of converting short-term farm loans into medium-term loans in 24 drought-hit districts. No further details were available in the text provided.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-begins-process-to-convert-short-term-farm-loans-into-medium-term-loans-in-24-drought-hit-districts/article71853889.ece",
+      "publishedAt": "2026-12-24T16:46:31.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌾"
+    },
+    {
+      "id": "1cirm3",
+      "feed": "serious",
+      "headline": "Delhi to let people sponsor Rs 5 meals at Atal Canteens",
+      "summary": "From January 1, people in Delhi will be able to sponsor Rs 5 meals for the needy at Atal Canteens. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-atal-canteens-online-portal-meal-sponsorship-january-1-ptag-3068389-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T16:44:44.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🍛"
+    },
+    {
+      "id": "1ua4okg",
+      "feed": "serious",
+      "headline": "Karnataka says OTS scheme is voluntary, quarry leases safe if not joined",
+      "summary": "Karnataka's Mines Division has clarified that the One Time Settlement scheme is voluntary. It said quarry leases will not be cancelled for non-participation. The clarification came as quarry owners went on an indefinite strike over the OTS scheme.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/bangalore/one-time-settlement-scheme-voluntary-quarry-leases-wont-be-cancelled-for-non-participation-karnataka-mines-division/article71853511.ece",
+      "publishedAt": "2026-12-24T16:43:41.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "1vhrjyj",
+      "feed": "serious",
+      "headline": "CSIR-NIIST in Keralam ranks second among R&D laboratories in national assessment",
+      "summary": "The CSIR-National Institute for Interdisciplinary Science and Technology (NIIST) in Keralam has won recognition in a national-level assessment. It ranks second among R&D laboratories in the NITI Aayog-FAST India Institutional Research Translation Score assessment.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/csir-niist-in-keralam-bags-honours-in-national-level-assessment/article71854041.ece",
+      "publishedAt": "2026-12-24T16:42:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔬"
+    },
+    {
+      "id": "kl22c1",
+      "feed": "serious",
+      "headline": "Lalu's daughter Rohini echoes Rahul's 'traitor' remark",
+      "summary": "Rohini, daughter of Lalu, has echoed Rahul's 'traitor' remark. She said that those who surrender to the ruling party while sitting in the Opposition can never be forgiven. The available text does not give further details on who she was referring to or the context of the remark.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/lalus-daughter-rohini-echoes-rahuls-traitor-remark/article71853036.ece",
+      "publishedAt": "2026-12-24T16:40:59.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗣️"
+    },
     {
       "id": "yx6p0t",
       "feed": "serious",
@@ -399,126 +543,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🎵"
-    },
-    {
-      "id": "4z1xe0",
-      "feed": "serious",
-      "headline": "Future City records 4% fall in crime in first year",
-      "summary": "Future City recorded a 4% fall in overall crime in its first year, though crimes against women and children rose. POCSO cases increased 19% and offences under the SC/ST Act rose 56%. Cybercrime declined 17%. The commissionerate reports progress in setting up its policing infrastructure.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/future-city-records-4-fall-in-crime-in-first-year-crimes-against-women-and-children-rise/article71852626.ece",
-      "publishedAt": "2026-12-24T16:30:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚓"
-    },
-    {
-      "id": "q41ren",
-      "feed": "serious",
-      "headline": "Amit Shah says Rahul Gandhi calls everyone a traitor",
-      "summary": "Union Home Minister Amit Shah has criticised Rahul Gandhi, saying Rahul thinks insults sound better in English and calls everyone a traitor. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/amit-shah-attacks-rahul-gandhi-traitor-remarks-delimitation-bill-pakistan-3068452-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T16:26:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗣️"
-    },
-    {
-      "id": "1r3yh2t",
-      "feed": "serious",
-      "headline": "Young woman's decapitated body found near Coimbatore graveyard; police seek estranged boyfriend",
-      "summary": "The decapitated body of a young woman was found near a graveyard in Coimbatore. City police have launched a search for her estranged boyfriend. A partially cut cake, two knives and a helmet were found close to the spot. Police suspect the accused brought her to the secluded spot intending to commit the crime.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Coimbatore/decapitated-body-of-young-woman-found-near-graveyard-in-coimbatore-city-police-launch-a-search-for-estranged-boyfriend/article71853803.ece",
-      "publishedAt": "2026-12-24T16:24:27.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "1lgm96f",
-      "feed": "serious",
-      "headline": "GST Bills will cut compliance costs and ease business, says Sitharaman",
-      "summary": "Finance Minister Nirmala Sitharaman says the GST Bills will reduce compliance costs, give certainty and further ease of doing business. The provisions remove GST officers' power to arrest, raise the prosecution threshold to ₹5 crore, and abolish tax notices where the sum involved is below ₹10,000 crore.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
-      "publishedAt": "2026-12-24T16:20:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🧾"
-    },
-    {
-      "id": "17xyk67",
-      "feed": "serious",
-      "headline": "High Court pauses Punjab's Rs 1,500 aid scheme for women ahead of polls",
-      "summary": "The High Court has paused the Bhagwant Mann government's scheme offering Rs 1,500 in aid to women. The order comes ahead of elections. No further details on the court's reasoning or the scheme's terms were given in the text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/elections/assembly/story/punjab-women-schemes-high-court-pause-retired-employees-unpaid-dues-3068442-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T16:15:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "7xyph",
-      "feed": "serious",
-      "headline": "IT Ministry releases online safety consultation paper, mooting VPN registration and WhatsApp interoperability",
-      "summary": "The IT Ministry has published a consultation paper on online safety and is seeking public inputs. The issues covered include child sexual exploitation and abuse material, online harassment, cyber frauds and VPN use. The paper also moots VPN registration and WhatsApp interoperability.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/technology/it-ministry-publishes-online-safety-consultation-paper-mooting-vpn-registration-whatsapp-interoperability/article71853571.ece",
-      "publishedAt": "2026-12-24T16:11:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔐"
-    },
-    {
-      "id": "urnqiu",
-      "feed": "serious",
-      "headline": "Akhilesh Yadav softens stand on Rahul Gandhi's 'Gaddar' remark",
-      "summary": "Samajwadi Party chief Akhilesh Yadav has softened his stand on Rahul Gandhi's 'Gaddar' remark. He said there is no villain greater than circumstances. No further details of the remark or the context were given in the text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-traitor-remark-akhilesh-yadav-congress-sp-up-seat-sharing-3068439-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T16:08:32.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗣️"
-    },
-    {
-      "id": "1qmwsqu",
-      "feed": "serious",
-      "headline": "Centre floats draft paper on new online harms, seeks public feedback",
-      "summary": "The Centre has released a draft paper outlining new online harms and invited public feedback. Union Minister Ashwini Vaishnaw said online services had become an integral part of everyday life. He added that citizens needed an effective mechanism to report abuse.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/centre-floats-draft-paper-outlining-new-online-harms-seeks-public-feedback-12509775#publisher=newsstand",
-      "publishedAt": "2026-12-24T16:05:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📱"
-    },
-    {
-      "id": "1v6rrsg",
-      "feed": "serious",
-      "headline": "Two Indian crew missing after tankers struck off Oman coast",
-      "summary": "Two Indian crew members are missing after tankers were struck off the coast of Oman. Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday. No further details were provided in the text.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-      "publishedAt": "2026-12-24T16:04:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚢"
-    },
-    {
-      "id": "odzmcu",
-      "feed": "serious",
-      "headline": "Elephant blamed for 16 deaths in six months kills child in Chhattisgarh",
-      "summary": "An elephant blamed for 16 deaths over the past six months entered a village in Chhattisgarh and killed a child. The text gives no further details about the location, the child or any steps taken by authorities.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/chhattisgarh-elephant-attack-four-year-old-girl-killed-surguja-village-ptag-3068420-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T16:02:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🐘"
     },
     {
       "id": "12fr1kb",
@@ -567,30 +591,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🍽️"
-    },
-    {
-      "id": "aticlg",
-      "feed": "serious",
-      "headline": "Delhi DTC bus crash: new CCTV footage emerges, driver sent to judicial custody",
-      "summary": "New CCTV footage of the Delhi DTC bus accident has emerged, and the driver has been sent to judicial custody. The accident killed eight people and injured 36 others. A detailed technical examination of the bus is still pending.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/delhi-dtc-bus-crash-new-cctv-footage-of-accident-emerges-driver-sent-to-14-day-judicial-custody-12509022",
-      "publishedAt": "2026-12-24T13:00:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
-      "id": "146m9mw",
-      "feed": "serious",
-      "headline": "flydubai Captain Smit Machchhar says he is happy to be home",
-      "summary": "Captain Smit Machchhar of flydubai, described as a hero, told NDTV he is very happy to be back home in India. He called the feeling amazing and said he was grateful for the support he received. He spoke when asked how it felt to return to India.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/grateful-for-the-support-i-got-flydubai-hero-captain-smit-machchhar-to-ndtv-12508272",
-      "publishedAt": "2026-12-24T11:52:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
     }
   ],
   "drop": {
@@ -1357,18 +1357,6 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.55
-    },
-    {
-      "id": "1kwmfr",
-      "feed": "serious",
-      "headline": "'मेरा प्रमोशन क्यों टला?', फेयरवेल पर HC के जज ने कॉलेजियम पर उठाए सवाल",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/delhi/story/delhi-hc-justice-manoj-jain-collegium-system-transparency-promotion-ntc-dtc-rpti-2730028-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T16:30:15.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     }
   ]
 }
