@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T01:26:20.653Z",
+  "generatedAt": "2026-12-24T01:37:34.409Z",
   "stupid": [
     {
       "id": "n8aitw",
@@ -281,6 +281,114 @@
   ],
   "serious": [
     {
+      "id": "1e7khal",
+      "feed": "serious",
+      "headline": "NHRC issues notices over coal mine tragedy, seeks reports within one week",
+      "summary": "The National Human Rights Commission has issued notices to the Coal Ministry, the West Bengal government, the ECL CMD and the DG Mines Safety over a coal mine tragedy. Calling it a \"serious issue\" of human rights violation, the rights body sought detailed reports from the authorities within one week.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/coal-mine-tragedy-nhrc-issues-notices-to-coal-ministry-west-bengal-government-ecl-cmd-dg-mines-safety/article71850259.ece",
+      "publishedAt": "2026-12-24T01:30:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚠️"
+    },
+    {
+      "id": "o6dqgp",
+      "feed": "serious",
+      "headline": "Around 11,000 Indians in Canada face deportation, says report",
+      "summary": "About 11,000 Indians in Canada are reported to be facing deportation. The headline says nearly 5,000 people have been forcibly removed from the country in the last 10 months. No further details were provided in the available text, so the reasons and timeline of the removals are not known.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/canada-deportation-indians-10883-facing-removal-4970-deported-2026-ntc-vhrw-dskc-2729264-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T01:30:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "1k53em1",
+      "feed": "serious",
+      "headline": "India to test hair follicle grafts for diabetic wound healing",
+      "summary": "India is set to test hair follicle grafts as a way to help heal wounds in people with diabetes. The available text gives no further details, such as who will conduct the trials, where they will be held or when they will begin.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/health/story/diabetic-foot-ulcers-india-120-patient-hair-follicle-graft-trial-3067614-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T01:30:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🩹"
+    },
+    {
+      "id": "1y4pk6t",
+      "feed": "serious",
+      "headline": "Police stop Rahul Gandhi's convoy from reaching Chinakuri mine blast site",
+      "summary": "Police stopped Rahul Gandhi's convoy from reaching the blast-hit Chinakuri mine site. Chief Minister Suvendu Adhikari had welcomed Mr. Gandhi's visit to Asansol but made it clear he would not be allowed inside the colliery premises, citing security restrictions and the ongoing rescue efforts.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/rahul-gandhi-west-bengal-visit-blast-hit-chinakuri-mine/article71848149.ece",
+      "publishedAt": "2026-12-24T01:22:48.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "16u0nk0",
+      "feed": "serious",
+      "headline": "Allahabad High Court grants bail to activists in Noida workers' protest cases",
+      "summary": "The Allahabad High Court has granted bail to seven activists in their 24 pending applications after eight months in jail. Another activist was granted bail in all cases earlier this month. Uttar Pradesh Police had charged them with 'Pakistan links' and conspiracy for violence during the April 13 protests for better wages.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-high-court-grants-bail-to-activists-incarcerated-for-eight-months-in-noida-workers-protest-cases/article71849949.ece",
+      "publishedAt": "2026-12-24T01:19:22.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "h8srzl",
+      "feed": "serious",
+      "headline": "Could Bank of Maharashtra have prevented the cyber-attack?",
+      "summary": "The police investigation into the cyber-attack on the Bank of Maharashtra will take time to fully establish how it was carried out. Meanwhile, the episode raises questions about how banking security is put in place and whether this particular attack could have been prevented.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
+      "publishedAt": "2026-12-24T01:18:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
+      "id": "yqy65e",
+      "feed": "serious",
+      "headline": "Apple growers fear harm from proposed India-U.S. trade deal",
+      "summary": "Apple growers in Himachal Pradesh, Jammu and Kashmir, and Uttarakhand have voiced concern over the India-U.S. trade deal. They say that if it is implemented on the terms now under discussion, without adequate safeguards for Indian growers, it could prove to be an economic death warrant for the sector.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/apple-growers-foresee-a-bitter-future-under-india-us-trade-deal/article71848738.ece",
+      "publishedAt": "2026-12-24T01:09:13.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🍎"
+    },
+    {
+      "id": "139zl22",
+      "feed": "serious",
+      "headline": "Firm director and general manager arrested over Bengal mine blast",
+      "summary": "Alok Agarwal, director of Innovative Mining Projects Private Limited, and its general manager Soumen Chatterjee were arrested on Wednesday. Both are named as accused in the FIR. The Chief Minister's Office announced the arrests in a post on X. The headline says 10 people are accused in the case.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/west-bengal-chinakuri-coal-mine-blast-firm-director-general-manager-among-10-accused-arrested-12506152#publisher=newsstand",
+      "publishedAt": "2026-12-24T01:09:13.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "7xs039",
+      "feed": "serious",
+      "headline": "House panel asks Panchayati Raj Ministry to be proactive on PESA",
+      "summary": "As the Centre places the onus of implementing PESA on the States, a House panel has urged the Panchayati Raj Ministry to take a more proactive role. The Panchayats (Extension to Scheduled Areas) Act, 1996, is meant to strengthen self-governance in Fifth Schedule tribal areas and protect the land rights of Scheduled Tribe communities.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/as-centre-puts-pesa-onus-on-states-house-panel-urges-panchayati-raj-ministry-to-be-proactive/article71849564.ece",
+      "publishedAt": "2026-12-24T01:03:26.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
       "id": "1peu7d4",
       "feed": "serious",
       "headline": "Haryana's paddy stubble finds buyers as Rajasthan, Gujarat face fodder shortage",
@@ -317,30 +425,6 @@
       "emoji": "❄️"
     },
     {
-      "id": "p31qgf",
-      "feed": "serious",
-      "headline": "Chandigarh Municipal Corporation polls: 75.3% turnout recorded across 35 wards",
-      "summary": "Polling for 35 wards of the Chandigarh Municipal Corporation recorded a turnout of 75.3%, according to officials. More than 4.7 lakh voters were eligible to vote. A total of 576 polling stations were set up for the election, of which 276 were identified as sensitive.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/chandigarh-news/75-3-polling-recorded-for-35-wards-of-chandigarh-municipal-corporation-12506398#publisher=newsstand",
-      "publishedAt": "2026-12-23T23:57:26.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1sg8vbq",
-      "feed": "serious",
-      "headline": "Two students arrested after firing during clash at Gurugram university",
-      "summary": "Two students have been arrested after firing during a clash at a university in Gurugram, police said. Officers from the Sector-56 police station reached the spot after receiving information about the incident and opened an investigation. No further details about the clash were given in the text provided.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/gurgaon-news/2-students-arrested-after-firing-during-clash-at-gurugram-university-12506392#publisher=newsstand",
-      "publishedAt": "2026-12-23T23:47:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚓"
-    },
-    {
       "id": "1pom0eu",
       "feed": "serious",
       "headline": "NSE introduces MCP servers so AI assistants can access market data",
@@ -353,16 +437,28 @@
       "emoji": "🤖"
     },
     {
-      "id": "1ota8mk",
+      "id": "d4d9io",
       "feed": "serious",
-      "headline": "Afghanistan claims attack in Khyber Pakhtunkhwa after Pakistan air strike",
-      "summary": "Afghanistan has said it carried out an attack in Pakistan's Khyber Pakhtunkhwa province in retaliation for a Pakistani air strike. It claimed that several secret agents were killed. No further details were given in the available text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/pakistan-afghanistan-tensions-afghan-retaliatory-airstrike-khyber-pakhtunkhwa-ntc-vhrw-dskc-2729262-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T01:15:04.000Z",
+      "headline": "Sam Altman calls for US oversight of AI to prevent serious harm",
+      "summary": "OpenAI's Sam Altman wants US oversight of AI systems to prevent catastrophic harm. He outlined five guiding principles for a proposed regulator. He said it should have a dual mandate: protecting the public from serious AI harms while ensuring abundant access to the technology and its benefits.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/openais-sam-altman-wants-us-oversight-of-ai-systems-to-prevent-catastrophic-harm-12506457#publisher=newsstand",
+      "publishedAt": "2026-12-24T01:16:34.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "⚠️"
+      "emoji": "🤖"
+    },
+    {
+      "id": "d3qmo1",
+      "feed": "serious",
+      "headline": "US judge halts Trump administration's move to expel Somali refugees",
+      "summary": "A US judge has halted the Trump administration's attempt to expel Somali refugees by issuing a stay order. Campaigners welcomed the order and described the administration's effort as a 'baseless attack'. The available text gives no further details about the case.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+      "publishedAt": "2026-12-24T01:12:41.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚖️"
     },
     {
       "id": "1sjv9nk",
@@ -375,6 +471,18 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🇧🇩"
+    },
+    {
+      "id": "14etpbj",
+      "feed": "serious",
+      "headline": "Ukraine-Russia Christmas ceasefire begins; Trump expects both sides to honour it",
+      "summary": "A Christmas ceasefire between Russia and Ukraine began on Wednesday. US President Donald Trump said he expects both sides to \"fully honor\" the truce, which started hours earlier. He said he hopes the pause in fighting will mark progress toward ending the war.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/ukraine-russia-christmas-truce-begins-donald-trump-expects-both-sides-to-fully-honour-it-12506414#publisher=newsstand",
+      "publishedAt": "2026-12-24T00:46:23.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕊️"
     },
     {
       "id": "md4709",
@@ -401,18 +509,6 @@
       "emoji": "🤝"
     },
     {
-      "id": "14etpbj",
-      "feed": "serious",
-      "headline": "Ukraine-Russia Christmas ceasefire begins; Trump expects both sides to honour it",
-      "summary": "A Christmas ceasefire between Russia and Ukraine began on Wednesday. US President Donald Trump said he expects both sides to \"fully honor\" the truce, which started hours earlier. He said he hopes the pause in fighting will mark progress toward ending the war.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/ukraine-russia-christmas-truce-begins-donald-trump-expects-both-sides-to-fully-honour-it-12506414#publisher=newsstand",
-      "publishedAt": "2026-12-24T00:31:01.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕊️"
-    },
-    {
       "id": "6kcs3o",
       "feed": "serious",
       "headline": "Malaysia's Anwar survives Barisan Nasional exit but faces tough months ahead",
@@ -423,102 +519,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🇲🇾"
-    },
-    {
-      "id": "d43ck6",
-      "feed": "serious",
-      "headline": "Houthi drones target Riyadh; four tankers hit sea mines in Hormuz",
-      "summary": "The Saudi-led coalition says it shot down four Houthi drones launched at Riyadh. Separately, Iran says four oil tankers hit sea mines in the Strait of Hormuz. The developments were reported in a live blog on the Iran war.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛢️"
-    },
-    {
-      "id": "1fxmh7i",
-      "feed": "serious",
-      "headline": "SpaceX says it restricted Starlink in Ukraine over drone use",
-      "summary": "SpaceX has said it restricted Starlink service in Ukraine. In a statement, the company justified the decision by claiming that Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T23:54:02.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛰️"
-    },
-    {
-      "id": "39dm5v",
-      "feed": "serious",
-      "headline": "Ahmedabad, Kolkata, Pune named India's most affordable cities to buy a home in 2026",
-      "summary": "Ahmedabad has emerged as India's most affordable major housing market in 2026, with home loan EMIs accounting for 23% of household income. Kolkata and Pune follow at 25% and 28% respectively, according to the report.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/ahmedabad-kolkata-pune-india-s-most-affordable-cities-to-buy-a-home-in-2026-12504100",
-      "publishedAt": "2026-12-23T11:39:53.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏠"
-    },
-    {
-      "id": "1lb4cg3",
-      "feed": "serious",
-      "headline": "Myanmar to pause offensives over Christmas as air strikes continue",
-      "summary": "Myanmar's President Min Aung Hlaing has said offensives will stop from December 24 to 26 for Christmas. Air strikes are continuing, however. The opposition has called the move untrustworthy.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-      "publishedAt": "2026-12-23T23:37:15.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🎄"
-    },
-    {
-      "id": "1nokcxc",
-      "feed": "serious",
-      "headline": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-      "summary": "The UN General Assembly has unanimously approved Catherine Pollard as caretaker UN chief. She takes charge while the Security Council remains split over who should be the successor.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-      "publishedAt": "2026-12-23T23:36:16.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1vah2tl",
-      "feed": "serious",
-      "headline": "Severe weather hits US on busiest travel day before Christmas",
-      "summary": "Severe weather is sweeping across the United States on the busiest travel day before Christmas. Blizzard warnings are in place across large parts of the central US. In the south, there is a threat of flash flooding and tornadoes. The text provides no further details on travel disruptions or affected areas.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T23:35:36.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌨️"
-    },
-    {
-      "id": "z6zf0d",
-      "feed": "serious",
-      "headline": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-      "summary": "Ukrainian President Volodymyr Zelenskyy has condemned Russian missile and drone strikes carried out ahead of the agreed ceasefire for Christmas.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-      "publishedAt": "2026-12-23T23:23:27.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕊️"
-    },
-    {
-      "id": "1qrh8jy",
-      "feed": "serious",
-      "headline": "Idaho's 1921 mercury mine still contaminates insects and bull trout",
-      "summary": "A mercury mine in Idaho that began operating in 1921 is still contaminating insects and bull trout, according to the title. No further details were provided.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/nature/a-historic-1921-mercury-mine-in-idaho-is-still-contaminating-insects-and-bull-trout-scientists-found-mercury-levels-in-aquatic-insects-up-to-1778-times-higher-downstream/articleshow/136952124.cms",
-      "publishedAt": "2026-12-23T23:10:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🐟"
     }
   ],
   "drop": {
@@ -1323,15 +1323,15 @@
       "confidence": 0.55
     },
     {
-      "id": "1nwj6ed",
+      "id": "1cgktc7",
       "feed": "serious",
-      "headline": "Brazil's Rio de Janeiro To Introduce Tourist Tax In 2027",
+      "headline": "Flydubai Captain 'HERO' Smit Machchhar meets PM Modi along with family",
       "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/r-o-de-janeiro-to-introduce-tourist-tax-in-2027-12506360#publisher=newsstand",
-      "publishedAt": "2026-12-23T23:31:45.000Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/flydubai-captain-hero-smit-machchhar-meets-pm-modi-along-with-family/article71851281.ece",
+      "publishedAt": "2026-12-24T01:26:22.000Z",
       "absurdity": 0,
-      "india": false,
+      "india": true,
       "confidence": 0.7
     }
   ]
