@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T08:27:08.885Z",
+  "generatedAt": "2026-12-24T09:02:42.467Z",
   "stupid": [
+    {
+      "id": "fdnfz",
+      "feed": "stupid",
+      "headline": "Noida customer orders 21 phones on Zepto in one transaction, spends ₹3.46 lakh",
+      "summary": "A customer in Noida placed a single order for 21 mobile phones through quick commerce platform Zepto in 2026. The total spend came to ₹3.46 lakh in that one transaction. The report gives no further details about the buyer or the phone models ordered.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/noida-customer-ordered-21-phones-through-zepto-this-year-spending-3-46-lakh-in-one-go-101798100936893.html",
+      "publishedAt": "2026-12-24T08:43:21.000Z",
+      "absurdity": 3,
+      "india": true,
+      "emoji": "📱"
+    },
     {
       "id": "ptwers",
       "feed": "stupid",
@@ -293,112 +305,172 @@
   ],
   "serious": [
     {
-      "id": "1nbpczd",
+      "id": "oy73cg",
       "feed": "serious",
-      "headline": "Over 3 crore women register for UP's CM Kamal Yojana",
-      "summary": "More than 3 crore women have registered for Uttar Pradesh's CM Kamal Yojana. According to the report, the registrations have reached 103% of the target set for the scheme. No further details about the scheme's benefits or eligibility were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/cm-kamal-yojana-registrations-cross-309-crore-in-uttar-pradesh-reaches-103-of-target-utrith-3068058-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T08:22:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "👩"
-    },
-    {
-      "id": "2mu9el",
-      "feed": "serious",
-      "headline": "SpiceJet may lose all six Boeing planes as owners seek to repossess them",
-      "summary": "SpiceJet could lose all six of its Boeing aircraft as the owners of the planes move to take them back. The available text does not give further details on the reasons, the timeline or how the airline's operations might be affected.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/spicejet-six-boeing-aircraft-loss-crisis-deepens-repossession-lessors-unpaid-dues-3068055-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T08:21:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "v870bl",
-      "feed": "serious",
-      "headline": "Revocation of ADGP Ajith Kumar's suspension sparks dissent in Kerala Congress",
-      "summary": "Deepthi Mary Varghese says she has written to the KPCC president seeking the party's intervention to revoke the decision. Home Minister Ramesh Chennithala's office maintains that the reinstatement is a procedural step under Civil Services rules, and that the government has not assigned Ajith Kumar a new post.",
+      "headline": "Woman's decapitated body found by roadside in Coimbatore; police search for head",
+      "summary": "The decapitated body of a woman was found by a roadside in Coimbatore. Police are searching for the missing head. Marks of severe injuries on the hands indicated that the woman had been tortured, according to the report.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/revocation-of-keralam-adgp-ajith-kumars-suspension-sparks-dissent-in-congress/article71852070.ece",
-      "publishedAt": "2026-12-24T08:14:31.000Z",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/decapitated-body-of-woman-found-by-the-roadside-in-coimbatore/article71851698.ece",
+      "publishedAt": "2026-12-24T08:54:22.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚓"
+    },
+    {
+      "id": "1bon8qu",
+      "feed": "serious",
+      "headline": "Ladakh-Centre talks unlikely until MHA committee is reconstituted with elected CECs",
+      "summary": "Talks between Ladakh and the Centre appear unlikely until the Home Ministry's committee is reconstituted with elected CECs as members. The Ladakh administration has extended the election of CECs by 15 days, as the process could not be completed within two weeks of the results being declared on December 6, 2026.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/ladakh/ladakh-centre-talks-unlikely-till-re-constitution-of-mhas-committee-with-elected-cecs-as-members/article71852135.ece",
+      "publishedAt": "2026-12-24T08:53:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏔️"
+    },
+    {
+      "id": "r9fto6",
+      "feed": "serious",
+      "headline": "Winter Session Day 4: Lok Sabha to continue GST Bills debate",
+      "summary": "On Day 4 of Parliament's Winter Session, the Lok Sabha is set to continue its debate on the GST Bills. The House is likely to adjourn early on Christmas Eve. Before the day's proceedings, NDA parliamentary leaders are scheduled to hold a meeting.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
+      "publishedAt": "2026-12-24T08:49:52.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "156zqgi",
+      "id": "206unc",
       "feed": "serious",
-      "headline": "NCERT revamps Class 10 language textbooks with river-themed titles",
-      "summary": "The NCERT has revamped its Class 10 language textbooks and introduced river-themed titles for the books. The available text does not provide further details on which languages are covered, the specific titles or when the new books will be used in classrooms.",
+      "headline": "CPI(M)'s Govindan says Kerala CM Satheesan silent on Lakshadweep crisis",
+      "summary": "CPI(M) State secretary M.V. Govindan has said Keralam Chief Minister Satheesan is keeping silent on the Lakshadweep crisis. He alleged that island residents are facing one of the greatest racial assaults in their history. The party organised a protest gathering outside the Lakshadweep administration office at Beypore in Kozhikode.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/keralam-cm-satheesan-keeping-mum-on-lakshadweep-crisis-says-mv-govindan/article71851955.ece",
+      "publishedAt": "2026-12-24T08:47:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✊"
+    },
+    {
+      "id": "g7jal2",
+      "feed": "serious",
+      "headline": "Why young graduates are struggling to find first jobs, beyond layoffs",
+      "summary": "A report argues that the first-job crisis facing young graduates is bigger than layoffs, and looks at why they are losing out today. The available text gives only the headline and no further details, figures or sources.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/education-today/news/story/ncert-revamps-class-10-language-textbooks-ganga-kaveri-sharda-jamuna-2027-28-curriculum-change-3068035-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T08:12:55.000Z",
+      "url": "https://www.indiatoday.in/jobs/deep-dive/story/fresher-hiring-crisis-in-india-why-entry-level-it-jobs-are-becoming-harder-to-find-educ-3068071-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T08:45:53.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📚"
+      "emoji": "🎓"
     },
     {
-      "id": "10a6zq7",
+      "id": "1idflvs",
       "feed": "serious",
-      "headline": "Supreme Court stays Madras High Court order on Kolathur encroachment demolition",
-      "summary": "The Supreme Court has stayed a Madras High Court order concerning the demolition of encroachments in Kolathur. The case is tentatively posted for hearing again on February 8, 2027. No further details about the order or the parties involved were given in the available text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/demolition-of-encroachments-in-kolathur-supreme-court-stays-madras-high-court-order/article71852083.ece",
-      "publishedAt": "2026-12-24T08:09:42.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "1kpr8uv",
-      "feed": "serious",
-      "headline": "MNS workers vandalise BJP MLA's office over remarks on Raj Thackeray",
-      "summary": "MNS workers vandalised the office of BJP MLA Mr. Satam over his comments on Raj Thackeray, pelting coconuts at it. The police detained the MNS workers. The available text does not say how many people were detained or whether any case has been registered.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/mns-workers-vandalise-mumbai-bjp-chiefs-office-after-his-comments-against-raj-thackeray/article71851844.ece",
-      "publishedAt": "2026-12-24T08:08:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏢"
-    },
-    {
-      "id": "1vsq5ur",
-      "feed": "serious",
-      "headline": "Calcutta High Court calls absconding murder accused 'Mr India'",
-      "summary": "The Calcutta High Court has called a murder accused who has been on the run for over a year 'Mr India'. The suspended BDO, Prashanta Barman, is the main accused in the murder of a gold trader, whose body was recovered from a canal-side area near Kolkata on October 29 last year.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/murder-accused-prashanta-barman-on-the-run-for-over-1-year-calcutta-high-court-calls-him-mr-india-of-anil-kapoor-film-12507622#publisher=newsstand",
-      "publishedAt": "2026-12-24T08:03:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "1fc2jgi",
-      "feed": "serious",
-      "headline": "Finance Minister introduces banking reforms bill in Lok Sabha; sent to Standing Committee",
-      "summary": "The Finance Minister introduced a banking reforms bill in the Lok Sabha to raise FDI in public sector banks. The bill has been referred to the Standing Committee. Opposition members strongly opposed it at the introduction stage, saying it would adversely impact public sector banks.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece",
-      "publishedAt": "2026-12-24T07:59:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
-    },
-    {
-      "id": "17edd1j",
-      "feed": "serious",
-      "headline": "New 6-lane Delhi-Haridwar highway to begin trials tomorrow",
-      "summary": "Trials on a new six-lane highway between Delhi and Haridwar are set to begin tomorrow. The report suggests the stretch could cut the travel time between the two cities to about two hours. The available text gives no further details on the route, opening date or tolls.",
+      "headline": "Mizoram signs five-year pact with NBCC to boost disaster resilience",
+      "summary": "Mizoram has signed a five-year agreement with NBCC to strengthen its disaster resilience. No further details of the pact, such as projects, costs or timelines, were given in the available text.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/delhi-haridwar-highway-six-lane-spur-to-cut-travel-time-to-25-hours-trials-from-december-25-3068041-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T07:55:56.000Z",
+      "url": "https://www.indiatoday.in/business/story/mizoram-nbcc-mou-five-year-disaster-resilience-landslide-mitigation-3068068-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T08:44:48.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛣️"
+      "emoji": "🏗️"
+    },
+    {
+      "id": "pjir6d",
+      "feed": "serious",
+      "headline": "DSC exams in Kurnool from December 26 for 404 teacher posts",
+      "summary": "District Selection Committee examinations in Kurnool will begin on December 26 at nine centres, with 19,812 candidates appearing. The tests, meant to fill 404 teacher posts, will be held in two sessions a day over 14 days.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/dsc-examinations-in-kurnool-from-december-26-at-nine-centres-for-19812-candidates/article71852076.ece",
+      "publishedAt": "2026-12-24T08:43:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📝"
+    },
+    {
+      "id": "1s3uj0u",
+      "feed": "serious",
+      "headline": "Rahul Gandhi says he will call those who bow down 'traitors'",
+      "summary": "Rahul Gandhi said he will call those who bow down 'traitors' and does not care if anyone takes offence. During recent seat-sharing discussions for the Uttar Pradesh Assembly elections, Akhilesh Yadav had told the Congress leadership that it was inappropriate to label members of the Opposition as 'traitors'.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/will-call-those-who-bow-down-traitors-dont-care-if-anyone-takes-offence-rahul/article71852106.ece",
+      "publishedAt": "2026-12-24T08:38:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗣️"
+    },
+    {
+      "id": "la3tv1",
+      "feed": "serious",
+      "headline": "MNS workers vandalise Mumbai BJP chief's office after row with Raj Thackeray",
+      "summary": "Workers of the Maharashtra Navnirman Sena vandalised the office of the Mumbai BJP chief following a row involving MNS leader Raj Thackeray. The available text gives no further details on the cause of the dispute, any arrests or the extent of the damage.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/mumbai/story/mns-workers-vandalise-mumbai-bjp-chief-ameet-satam-office-raj-thackeray-row-ptag-3067994-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T08:36:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "rg8ba5",
+      "feed": "serious",
+      "headline": "28 Andhra Pradesh institutions selected for AI Data Labs under IndiaAI Mission",
+      "summary": "Twenty-eight institutions in Andhra Pradesh have been selected for AI Data Labs under the IndiaAI Mission. The available text does not name the institutions or give details on funding, timelines or how the labs will function.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/education-today/news/story/andhra-pradesh-ai-data-labs-28-institutes-rs-6-72-crore-3068061-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T08:35:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🤖"
+    },
+    {
+      "id": "1hk37f0",
+      "feed": "serious",
+      "headline": "Army jawan stabbed to death in clash after road rage in Bhojpur, Bihar",
+      "summary": "An Army jawan was stabbed to death in a clash that followed a road rage incident in Bihar's Bhojpur district. The deceased was identified as Pradyuman Kumar, a resident of neighbouring Bhimpur village. No further details on arrests or the circumstances of the clash were given.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-in-clash-after-road-rage-incident-in-bihars-bhojpur/article71852124.ece",
+      "publishedAt": "2026-12-24T08:34:58.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
+      "id": "1ei9jhx",
+      "feed": "serious",
+      "headline": "Why Air India is betting big on Mumbai amid Pakistan airspace ban",
+      "summary": "The story asks why Air India is making a big bet on Mumbai at a time when Pakistan's airspace ban is in place. The available text gives only the question in the headline and no further details, reasons, figures or official statements, so no additional facts can be reported here.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/business/story/why-is-air-india-betting-big-on-mumbai-amid-pakistans-airspace-ban-3068059-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T08:33:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "y57yym",
+      "feed": "serious",
+      "headline": "Congress attacks UP government over unspent budget, citing CAG report",
+      "summary": "Congress general secretary in-charge communications Jairam Ramesh cited a CAG report to say that, out of a budget exceeding ₹8 lakh crore, about ₹1.78 lakh crore remained unspent in Uttar Pradesh. Slamming the state government, the party used the slogan 'Yogi-Modi jodi, vikas ki kamar todi' to criticise the Yogi Adityanath and Narendra Modi leadership.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-modi-jodi-vikas-ki-kamar-todi-congress-slams-up-government-on-unspent-budget/article71851823.ece",
+      "publishedAt": "2026-12-24T08:24:56.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📊"
+    },
+    {
+      "id": "2frs9t",
+      "feed": "serious",
+      "headline": "Air India to shift major operational hub back to Mumbai, says Fadnavis",
+      "summary": "Maharashtra Chief Minister Devendra Fadnavis said Air India will shift its major operational hub back to Mumbai from New Delhi. He was addressing a press conference attended by Tata Sons Chairman N. Chandrasekaran and top Air India management. Fadnavis noted that the airline had moved its headquarters to New Delhi a few years ago, before it was sold to the Tata Group.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/air-india-to-shift-back-its-major-operational-hub-to-mumbai-from-new-delhi-maharashtra-cm-fadnavis/article71852104.ece",
+      "publishedAt": "2026-12-24T08:23:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛫"
     },
     {
       "id": "16o6bdt",
@@ -413,16 +485,40 @@
       "emoji": "🚓"
     },
     {
-      "id": "geu1td",
+      "id": "sxpmd4",
       "feed": "serious",
-      "headline": "South Korean students protest chief justice's impeachment as president's ratings fall",
-      "summary": "Students in South Korea have protested against the impeachment of the country's chief justice. The president's popularity ratings have fallen in the wake of the impeachment. No further details on the protests, such as their size or location, were provided in the available text.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
-      "publishedAt": "2026-12-24T08:07:24.000Z",
+      "headline": "Raine Island conservation helps six million more turtle hatchlings reach ocean",
+      "summary": "Twelve years of conservation at Raine Island have helped an estimated six million more green turtle hatchlings reach the ocean. Teams reshaped beaches to create nesting space and limit losses from high tides, installed fencing that prevented over 1,000 deaths, and rescued 850 turtles from rocky areas. Traditional Owners and researchers guided monitoring, and new government funding will support protection at the island and beyond.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/conservationists-reshaped-more-than-40000-cubic-metres-of-sand-on-an-australian-island-to-give-green-turtles-more-room-to-nest-12-years-on-an-estimated-six-million-extra-hatchlings-have-reached-the-ocean/articleshow/137001587.cms",
+      "publishedAt": "2026-12-24T08:45:04.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "✊"
+      "emoji": "🐢"
+    },
+    {
+      "id": "1nw8c1h",
+      "feed": "serious",
+      "headline": "Two-day Christmas ceasefire between Ukraine and Russia comes into force",
+      "summary": "A two-day Christmas ceasefire between Ukraine and Russia is now in force, following heavy bombardment. It is the first nationwide truce since the spring. Ukrainians are hoping it will bring some relief at the end of another year of war.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T08:44:03.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕊️"
+    },
+    {
+      "id": "1hdtz7g",
+      "feed": "serious",
+      "headline": "Zelenskyy praises Ukraine's first indigenously produced ballistic missile, the FP-7",
+      "summary": "President Volodymyr Zelenskyy has praised the success of Ukraine's FP-7 missile, describing it as a pivotal advancement in the country's defence capabilities. The FP-7 is Ukraine's first indigenously produced ballistic missile. The available text offers no further details on its specifications, range or deployment.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+      "publishedAt": "2026-12-24T08:25:13.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚀"
     },
     {
       "id": "1nuv50i",
@@ -447,54 +543,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🐟"
-    },
-    {
-      "id": "emoxez",
-      "feed": "serious",
-      "headline": "Trial finds no clear survival benefit from Tamiflu in severely ill flu patients",
-      "summary": "The international REMAP-CAP trial found no established survival benefit from oseltamivir (Tamiflu) among influenza patients needing intensive care organ support. It covered 442 patients at 139 hospitals in 18 countries, given five days, ten days or no treatment. Deaths were 17, 32 and 30 respectively. The findings do not prove harm, and further research is warranted.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/discovery/tamiflu-is-one-of-the-worlds-most-used-flu-drugs-but-in-a-trial-of-flu-patients-sick-enough-for-intensive-care-it-did-not-improve-survival-and-20-of-those-who-got-it-died-within-90-days-against-14-who-did-not/articleshow/136949843.cms",
-      "publishedAt": "2026-12-23T22:27:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💊"
-    },
-    {
-      "id": "cle27t",
-      "feed": "serious",
-      "headline": "Earth microbes on Martian rock may have survived nine months in space",
-      "summary": "Microbes from Earth on a Martian rock may have survived nine months in space, according to the headline. No further details were available in the text provided.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/space/earth-microbes-spent-nine-months-on-a-piece-of-mars-outside-the-international-space-station-tests-suggest-some-survived/articleshow/136980333.cms",
-      "publishedAt": "2026-12-23T19:45:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🦠"
-    },
-    {
-      "id": "f4sngc",
-      "feed": "serious",
-      "headline": "National Farmers' Day 2026: How government is using AI and technology in agriculture",
-      "summary": "On National Farmers' Day 2026, a report looks at how the Government of India is using artificial intelligence, drones, satellite technology and digital platforms to modernise agriculture. It examines whether such tools can transform Indian farming. The text provided does not detail specific schemes, figures or outcomes.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/national-farmers-day-2026-can-ai-and-technology-transform-indian-agriculture-12501852#publisher=newsstand",
-      "publishedAt": "2026-12-23T02:56:38.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌾"
-    },
-    {
-      "id": "ott9e4",
-      "feed": "serious",
-      "headline": "North Carolina sanctuary euthanises Saber, a 16-year-old white tiger bred for magic shows",
-      "summary": "Saber, a white tiger bred for a Las Vegas magician, was euthanised at Carolina Tiger Rescue in 2026 after a prolonged decline in health. He was rescued in 2016 and had earlier had his teeth filed and claws removed. Staff remembered him as sociable. They noted white tigers are not a subspecies and inbreeding can cause health problems.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/a-white-tiger-named-saber-was-rescued-in-2016-when-a-colorado-animal-facility-closed-after-its-owner-fell-ill-he-spent-his-last-10-years-at-a-north-carolina-sanctuary-and-has-died-at-16/articleshow/136941806.cms",
-      "publishedAt": "2026-12-23T09:49:20.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🐅"
     }
   ],
   "drop": {
@@ -1167,18 +1215,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1tv862r",
-      "feed": "serious",
-      "headline": "GPS study reveals the surprising urban habits of endangered Hawaiian owls",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/in-2021-researchers-fitted-five-endangered-hawaiian-pueo-owls-on-oahu-with-gps-trackers-more-than-3150-location-records-reveal-where-they-roost-by-day-and-how-they-use-urban-areas-at-night/articleshow/136949079.cms",
-      "publishedAt": "2026-12-22T20:15:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.55
-    },
-    {
       "id": "11c2gnm",
       "feed": "serious",
       "headline": "Singapore jails Indian man for punching co-passenger over seat reclining dispute on Scoot flight",
@@ -1213,18 +1249,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.55
-    },
-    {
-      "id": "1930205",
-      "feed": "serious",
-      "headline": "From engineering to storytelling: IIT Madras professor E Hemaprabha wins two literary awards for Tamil science fiction",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/from-engineering-to-storytelling-iit-madras-professor-e-hemaprabha-wins-two-literary-awards-for-tamil-science-fiction-101797926954684.html",
-      "publishedAt": "2026-12-22T08:22:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
     },
     {
       "id": "mcyi0h",
@@ -1275,28 +1299,28 @@
       "confidence": 0.55
     },
     {
-      "id": "yf4ssw",
+      "id": "kfxqij",
       "feed": "serious",
-      "headline": "How a UP couple built an all-girls agricultural school after quitting corporate jobs",
+      "headline": "6 महीने की उम्र के बाद बच्चे को दें ये डाइट, प्रोटीन और विटामिन की नहीं होगी कमी, AIIMS के डॉक्टर ने बताया",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/education-today/news/story/how-a-up-couple-built-an-all-girls-agricultural-school-after-quitting-corporate-jobs-3067992-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T08:02:03.000Z",
+      "url": "https://www.aajtak.in/health/story/sattu-diet-to-your-kid-for-protein-and-vitamin-aiims-doctor-bacche-ke-liye-diet-tvisa-dskc-2729674-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T08:57:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
+      "id": "khlr86",
+      "feed": "serious",
+      "headline": "Tata Motors' 2027 launch plan: Safari EV, next-gen Nexon and Avinya and more",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/auto/cars/story/tata-motors-2027-launch-plan-safari-ev-next-gen-nexon-and-avinya-and-more-3068066-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T08:36:47.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "skqhqe",
-      "feed": "stupid",
-      "headline": "Siberian children head to kindergarten as temperatures plunge to -50°C",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/trending-news/story/siberian-children-head-to-kindergarten-as-temperatures-plunge-to-50degc-3068028-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T07:57:41.000Z",
-      "absurdity": 2,
-      "india": false,
-      "confidence": 0.5
     }
   ]
 }
