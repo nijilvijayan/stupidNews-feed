@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T21:26:41.562Z",
+  "generatedAt": "2026-12-24T22:05:24.849Z",
   "stupid": [
     {
       "id": "17ua8ub",
@@ -371,7 +371,7 @@
       "summary": "Bank of India has reportedly stopped online fund transfers, triggering alarm over a possible cyber attack. The available report does not give further details on the nature of the suspected attack, how long the restriction will last, or how customers have been affected.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/bank-of-india-cyber-attacks-digital-banking-services-suspended-security-measures-ntc-acwi-dskc-2730265-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-24T21:15:09.000Z",
+      "publishedAt": "2026-12-24T21:57:03.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏦"
@@ -383,10 +383,34 @@
       "summary": "A report talks about a new rule under the PM Surya Ghar scheme, which offers 300 units of free electricity. It mentions a deadline linked to the subsidy of Rs 78,000 under the scheme. The available text gives no further details on the rule or the deadline.",
       "source": "India Today",
       "url": "https://www.aajtak.in/business/utility/story/pm-surya-ghar-4-january-new-rule-300-unit-free-bijli-78000-rupee-subsidy-check-its-deadline-tutc-dskc-2730059-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T21:15:09.000Z",
+      "publishedAt": "2026-12-24T21:57:03.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "☀️"
+    },
+    {
+      "id": "1cuw6ss",
+      "feed": "serious",
+      "headline": "Beed observes bandh as Jarange's hunger strike enters sixth day",
+      "summary": "Beed observed a bandh as Maratha quota activist Manoj Jarange's hunger strike entered its sixth day, with doctors warning that his health is deteriorating. The activist demands that Radhakrishna Vikhe Patil be removed as chairman of the Cabinet subcommittee on Maratha reservation. His supporters have also called for a Jalna district bandh on December 26.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece",
+      "publishedAt": "2026-12-24T21:22:37.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✊"
+    },
+    {
+      "id": "1hk37f0",
+      "feed": "serious",
+      "headline": "Army jawan stabbed to death in clash after road rage in Bhojpur, Bihar",
+      "summary": "An Army jawan was stabbed to death in a clash that followed a road rage incident in Bihar's Bhojpur district. The deceased was identified as Pradyuman Kumar, a resident of neighbouring Bhimpur village. No further details on arrests or the circumstances of the clash were given.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-in-clash-after-road-rage-incident-in-bihars-bhojpur/article71852124.ece",
+      "publishedAt": "2026-12-24T21:13:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
     },
     {
       "id": "fsnur6",
@@ -497,42 +521,6 @@
       "emoji": "🚨"
     },
     {
-      "id": "icjtso",
-      "feed": "serious",
-      "headline": "Traffic restrictions in central Delhi for Christmas celebrations",
-      "summary": "Delhi has announced traffic restrictions in the central part of the city for Christmas celebrations. Those planning to visit India Gate and Central Vista have been asked to allow extra travel time, park only in designated parking lots, and avoid stopping their vehicles on approach roads, the advisory said.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/delhi-news/traffic-restrictions-in-central-delhi-for-christmas-celebrations-12510442#publisher=newsstand",
-      "publishedAt": "2026-12-24T19:47:12.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚦"
-    },
-    {
-      "id": "105wcqz",
-      "feed": "serious",
-      "headline": "Delhi SIR: Only 857 forms submitted by ASDD electors in a week",
-      "summary": "Only 857 forms were submitted by ASDD electors in Delhi in the week after the deadline was extended. The extension followed a special verification exercise, which ended on December 7. That exercise saw more than 46.6 lakh enumeration forms marked as \"uncollectable\".",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece",
-      "publishedAt": "2026-12-24T19:46:46.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📝"
-    },
-    {
-      "id": "1h1a853",
-      "feed": "serious",
-      "headline": "Sundaram-Clayton director quits, citing promoter differences diverting MD's focus",
-      "summary": "A director of Sundaram-Clayton has resigned, citing differences among the company's promoters that have persisted for some time. In his statement, he said he believes the time and attention of Managing Director Dr Lakshmi Venu have been diverted because of the rift.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/sundaram-clayton-director-r-anandakrishnan-quits-says-promoter-rift-diverted-md-lakshmi-venus-focus-12510104",
-      "publishedAt": "2026-12-24T17:36:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💼"
-    },
-    {
       "id": "7ryyu9",
       "feed": "serious",
       "headline": "NASA astronauts begin emergency spacewalk to repair ISS cooling system",
@@ -545,28 +533,28 @@
       "emoji": "🧑‍🚀"
     },
     {
-      "id": "zrks0a",
+      "id": "1lqse5m",
       "feed": "serious",
-      "headline": "Magnitude 4.8 earthquake hits Himachal; tremors felt up to Chandigarh",
-      "summary": "An earthquake measuring 4.8 on the Richter scale struck Himachal Pradesh on Wednesday, Christmas Eve, at around 9:53 pm. Its epicentre was in Kangra district. Tremors were felt as far as Chandigarh. No information on damage or casualties was given in the report.",
+      "headline": "FDA suspends licences of Bodhi Café and Juhu Vile Parle Gymkhana Club",
+      "summary": "Maharashtra's Food and Drug Administration has suspended the licences of Bodhi Café and the Juhu Vile Parle Gymkhana Club in Mumbai over violations. The action was part of a statewide enforcement drive on December 23 and 24, during which the FDA carried out 102 inspections across hotels, restaurants and other establishments.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/earthquake-of-magnitude-4-8-hits-himachal-on-christmas-eve-tremors-felt-up-to-chandigarh-12510159",
-      "publishedAt": "2026-12-24T17:22:57.000Z",
+      "url": "https://www.ndtvprofit.com/india/tukaram-mundhe-led-maharashtra-fda-suspends-licences-of-bodhi-caf-juhu-vile-parle-gymkhana-club-over-food-safety-violations-12509258",
+      "publishedAt": "2026-12-24T13:58:13.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🌍"
+      "emoji": "🍽️"
     },
     {
-      "id": "7qz4p4",
+      "id": "1xr9n0p",
       "feed": "serious",
-      "headline": "Budget 2027: When gifts from non-relatives become taxable",
-      "summary": "If gifts received from non-relatives cross Rs 50,000 in a year, the entire amount is added to the receiver's taxable income under Income from Other Sources. It is then taxed at the person's applicable slab rate, rather than only the amount above the Rs 50,000 limit.",
+      "headline": "Budget 2027: Speculation over tax relief on salary and freelance income",
+      "summary": "Ahead of Budget 2027, there is widespread speculation about whether taxpayers can expect major relief on salary and freelance income. The report looks at taking up freelance work alongside a regular job, what is allowed and how such income is taxed. The provided text does not detail any specific proposals or rules.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-when-does-a-gift-become-taxable-the-rs-50-000-rule-explained-12508944",
-      "publishedAt": "2026-12-24T14:26:27.000Z",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-freelancing-on-the-side-of-your-job-whats-allowed-and-how-its-taxed-12508673",
+      "publishedAt": "2026-12-24T12:47:42.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🎁"
+      "emoji": "💼"
     },
     {
       "id": "kkoks8",
@@ -581,28 +569,40 @@
       "emoji": "🚕"
     },
     {
-      "id": "13tywr5",
+      "id": "qno3gh",
       "feed": "serious",
-      "headline": "Palestinians mark a muted Christmas Eve under occupation",
-      "summary": "Palestinians are marking a muted Christmas Eve under occupation, according to the Jerusalem Daily report. No further details were provided in the available text.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-      "publishedAt": "2026-12-24T20:30:39.000Z",
+      "headline": "Trump to sign AI chip curbs on China; Beijing warns of countermeasures",
+      "summary": "US President Donald Trump is set to sign curbs on AI chips aimed at China, according to the report. Beijing has warned that it will take countermeasures in response. No further details about the restrictions or the possible Chinese response were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-countermeasures-3068541-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-24T21:53:53.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🕊️"
+      "emoji": "💻"
     },
     {
-      "id": "1b87h4q",
+      "id": "ev50if",
       "feed": "serious",
-      "headline": "Winter storm leaves over 250,000 US homes without power before Christmas",
-      "summary": "A massive cross-country winter storm has hammered the US power grid, leaving more than 250,000 homes without power just before Christmas. The storm has also grounded flights and snarled holiday travel across the nation.",
+      "headline": "Global South countries are the top contributors to UN peacekeeping missions",
+      "summary": "The top ten contributors to United Nations peacekeeping missions are all countries from the Global South. The report looks at who risks their lives as the UN's blue helmets to keep the peace in conflict areas around the world.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-      "publishedAt": "2026-12-24T20:24:59.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+      "publishedAt": "2026-12-24T21:29:16.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "❄️"
+      "emoji": "🪖"
+    },
+    {
+      "id": "1wzxh3w",
+      "feed": "serious",
+      "headline": "Christmas Eve storms cause flight chaos and flood warnings in US",
+      "summary": "Storms on Christmas Eve caused travel disruption across the United States, with flights affected. Flood warnings were also in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T21:22:33.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⛈️"
     }
   ],
   "drop": {
@@ -972,6 +972,30 @@
       "publishedAt": "2026-12-24T17:45:38.000Z",
       "absurdity": 3,
       "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1cbmi7h",
+      "feed": "serious",
+      "headline": "Gold, Silver Rate: Silver Prices Gain 2%, Gold 1%; City-wise Rates Here",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-silver-live-updates-on-december-24-check-18k-24k-22k-gold-prices-in-maharashtra-mumbai-delhi-chennai-bengaluru-and-other-cities-commod-12506434",
+      "publishedAt": "2026-12-24T17:34:40.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
+      "id": "khzh0y",
+      "feed": "serious",
+      "headline": "Harsh Goenka Applauds Bengaluru Hospital's 'Work From Hospital' Concept, Calls It Empathy",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/trending/harsh-goenka-applauds-bengaluru-hospitals-work-from-hospital-concept-calls-it-empathy-meeting-innovation-12509996",
+      "publishedAt": "2026-12-24T16:37:53.000Z",
+      "absurdity": 0,
+      "india": true,
       "confidence": 0.6
     },
     {
