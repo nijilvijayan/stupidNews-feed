@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T22:05:24.849Z",
+  "generatedAt": "2026-12-24T22:26:17.846Z",
   "stupid": [
     {
       "id": "17ua8ub",
@@ -371,7 +371,7 @@
       "summary": "Bank of India has reportedly stopped online fund transfers, triggering alarm over a possible cyber attack. The available report does not give further details on the nature of the suspected attack, how long the restriction will last, or how customers have been affected.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/bank-of-india-cyber-attacks-digital-banking-services-suspended-security-measures-ntc-acwi-dskc-2730265-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-24T21:57:03.000Z",
+      "publishedAt": "2026-12-24T22:15:07.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏦"
@@ -383,7 +383,7 @@
       "summary": "A report talks about a new rule under the PM Surya Ghar scheme, which offers 300 units of free electricity. It mentions a deadline linked to the subsidy of Rs 78,000 under the scheme. The available text gives no further details on the rule or the deadline.",
       "source": "India Today",
       "url": "https://www.aajtak.in/business/utility/story/pm-surya-ghar-4-january-new-rule-300-unit-free-bijli-78000-rupee-subsidy-check-its-deadline-tutc-dskc-2730059-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T21:57:03.000Z",
+      "publishedAt": "2026-12-24T22:15:07.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "☀️"
@@ -509,18 +509,6 @@
       "emoji": "🌫️"
     },
     {
-      "id": "wjkp0z",
-      "feed": "serious",
-      "headline": "Waris Punjab De candidate alleges death threats on Facebook, seeks security",
-      "summary": "A candidate of Waris Punjab De has alleged receiving death threats on Facebook and has sought security. The available text does not specify who made the threats, which constituency the candidate is contesting from, or whether authorities have responded to the request.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/elections/story/waris-punjab-de-candidate-seeks-police-protection-over-alleged-facebook-death-threats-3068538-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-24T19:57:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
       "id": "7ryyu9",
       "feed": "serious",
       "headline": "NASA astronauts begin emergency spacewalk to repair ISS cooling system",
@@ -567,6 +555,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚕"
+    },
+    {
+      "id": "116iirb",
+      "feed": "serious",
+      "headline": "US holiday spending hits record $1 trillion, up 5 percent",
+      "summary": "Spending in the United States has risen 5 percent this holiday season, reaching a record $1 trillion. The surge comes even as concerns about affordability and inflation persist among consumers. The available report does not detail what is driving the spending, though the headline asks what lies behind the record figure.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+      "publishedAt": "2026-12-24T22:08:21.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛍️"
     },
     {
       "id": "qno3gh",
