@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T19:27:01.352Z",
+  "generatedAt": "2026-12-24T19:41:41.882Z",
   "stupid": [
     {
       "id": "17ua8ub",
@@ -371,10 +371,46 @@
       "summary": "A report talks about a new rule under the PM Surya Ghar scheme, which offers 300 units of free electricity. It mentions a deadline linked to the subsidy of Rs 78,000 under the scheme. The available text gives no further details on the rule or the deadline.",
       "source": "India Today",
       "url": "https://www.aajtak.in/business/utility/story/pm-surya-ghar-4-january-new-rule-300-unit-free-bijli-78000-rupee-subsidy-check-its-deadline-tutc-dskc-2730059-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T19:15:06.000Z",
+      "publishedAt": "2026-12-24T19:30:16.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "☀️"
+    },
+    {
+      "id": "1vhhgp2",
+      "feed": "serious",
+      "headline": "Kuki man killed in ambush in Manipur on Christmas Eve",
+      "summary": "A Kuki man was killed in an ambush in Manipur on Christmas Eve. The killing undermines an appeal made in November by Kuki and Naga church leaders for restraint during the festive season. It also raises concerns over the safety of residents living along the Myanmar border.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/manipur/kuki-man-killed-in-manipur-ambush/article71853748.ece",
+      "publishedAt": "2026-12-24T19:26:18.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "17zqr01",
+      "feed": "serious",
+      "headline": "Army and J&K Police bust terror hideout in Poonch",
+      "summary": "The Army and Jammu and Kashmir Police have busted a terror hideout in Poonch. Grenades and ammunition were recovered during the operation. No further details, such as the exact location of the hideout or any arrests, were given in the available report.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/army-jk-police-recover-3-grenades-ak-magazine-from-suspected-hideout-in-poonch-3068531-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-24T19:25:37.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🪖"
+    },
+    {
+      "id": "i6gxzj",
+      "feed": "serious",
+      "headline": "UP woman found hanging at in-laws' home 21 days after marriage",
+      "summary": "A woman in Uttar Pradesh was found hanging at her matrimonial home just 21 days after her marriage. Police said she had locked herself in a room at the house in Bhothiyahi village, under Kothibhar police station limits. Her body was later found hanging from a ceiling hook.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/21-days-into-marriage-up-woman-found-hanging-at-in-laws-home-12510425#publisher=newsstand",
+      "publishedAt": "2026-12-24T19:24:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
     },
     {
       "id": "1iyrg2x",
@@ -389,6 +425,42 @@
       "emoji": "🔥"
     },
     {
+      "id": "1n2pz4p",
+      "feed": "serious",
+      "headline": "Court scraps petition by KT Rama Rao's wife in egg donation case",
+      "summary": "Kalvakuntla Shailima, wife of BRS leader KT Rama Rao, had approached the High Court against the police move to name her as an accused in a human egg donation racket. The court has scrapped her petition. Further details of the case were not given.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/ktrs-wife-named-in-human-egg-donation-racket-court-scraps-her-petition-12510401#publisher=newsstand",
+      "publishedAt": "2026-12-24T19:13:57.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "1o3vxsv",
+      "feed": "serious",
+      "headline": "NIA finds Pakistan-based handler links in Sangrur BJP office attack",
+      "summary": "The National Investigation Agency has found links between the accused in the petrol bomb attack on the BJP district office in Sangrur, Punjab, and handlers connected to Pakistani gangster Shahzad Bhatti. The probe points to the presence of Pakistan-based handlers behind the attack.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/probe-points-to-presence-of-pak-based-handlers-in-sangrur-bjp-office-attack-12510341#publisher=newsstand",
+      "publishedAt": "2026-12-24T19:12:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔍"
+    },
+    {
+      "id": "mt37fo",
+      "feed": "serious",
+      "headline": "Akhilesh Yadav calls circumstances the greatest villains amid Rahul Gandhi's 'gaddar' jibes",
+      "summary": "Samajwadi Party chief Akhilesh Yadav made a cryptic remark amid Rahul Gandhi's \"gaddar\" jibes. Speaking to reporters, he said circumstances are the greatest villains and that everyone has their own experiences. He added that he would say only this much and did not elaborate further.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/akhilesh-yadavs-cryptic-villain-remark-amid-rahul-gandhis-gaddar-jibes-12509563#publisher=newsstand",
+      "publishedAt": "2026-12-24T19:11:46.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗣️"
+    },
+    {
       "id": "186borm",
       "feed": "serious",
       "headline": "Part of 500-year-old structure collapses at Hampi's Virupaksha temple",
@@ -399,6 +471,30 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🛕"
+    },
+    {
+      "id": "6p0i6r",
+      "feed": "serious",
+      "headline": "Delhi wakes to foggy Christmas Day; IMD issues yellow alert",
+      "summary": "Delhi saw foggy conditions on Christmas Day, Friday, and the India Meteorological Department has issued a yellow alert. The weather body warned that the fog might affect road traffic and advised drivers to exercise caution while travelling.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/foggy-christmas-day-for-delhi-weather-body-issues-yellow-alert-12510412#publisher=newsstand",
+      "publishedAt": "2026-12-24T19:07:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌫️"
+    },
+    {
+      "id": "zfb3hu",
+      "feed": "serious",
+      "headline": "Assam CM says no crackdown on farmers over fertiliser use",
+      "summary": "Assam Chief Minister Himanta Sarma said a crackdown on farmers over fertiliser use is not possible, adding that farmers and agriculture cannot be targeted. He reiterated that the government's approach is to encourage people towards healthier and more sustainable agricultural practices.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/guwahati-news/no-crackdown-on-farmers-over-fertiliser-use-says-assam-cm-12510403#publisher=newsstand",
+      "publishedAt": "2026-12-24T19:03:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌾"
     },
     {
       "id": "148ltyc",
@@ -425,73 +521,13 @@
       "emoji": "🏪"
     },
     {
-      "id": "xhj7vu",
+      "id": "1paytag",
       "feed": "serious",
-      "headline": "Rajam municipal chairperson asks YSRCP to accept poll defeat gracefully",
-      "summary": "A municipal chairperson in Rajam has said the YSRCP must accept its defeat in the local body polls with grace. According to the report, YSRCP leaders are unable to accept the result and are resorting to mudslinging against leaders of the NDA.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-must-accept-poll-defeat-with-grace-in-rajam-says-municipal-chairperson/article71852477.ece",
-      "publishedAt": "2026-12-24T18:57:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1jf1sb0",
-      "feed": "serious",
-      "headline": "Purandeswari seeks crop-specific aid from Centre for cyclone-hit Andhra farmers",
-      "summary": "BJP MP Purandeswari has sought crop-specific restoration assistance from the Centre for farmers hit by the cyclone in Andhra Pradesh. She appealed to the Centre to consider changes in the existing norms for SDRF and NDRF aid for input subsidy on damaged horticultural crops.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-mp-purandeswari-seeks-crop-specific-restoration-assistance-from-centre-for-cyclone-hit-ryots-in-andhra-pradesh/article71852887.ece",
-      "publishedAt": "2026-12-24T18:54:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌪️"
-    },
-    {
-      "id": "105wcqz",
-      "feed": "serious",
-      "headline": "Delhi SIR: Only 857 forms submitted by ASDD electors in a week",
-      "summary": "Only 857 forms were submitted by ASDD electors in Delhi in the week after the deadline was extended. The extension followed a special verification exercise, which ended on December 7. That exercise saw more than 46.6 lakh enumeration forms marked as \"uncollectable\".",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece",
-      "publishedAt": "2026-12-24T18:50:46.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📝"
-    },
-    {
-      "id": "aqw5y8",
-      "feed": "serious",
-      "headline": "PM Modi hails Cabinet nod for rail and highway projects",
-      "summary": "Prime Minister Narendra Modi has welcomed the Cabinet's approval of railway projects in Odisha and highway expansion in Andhra Pradesh and Telangana. He also praised the approval of six-laning of a highway between Hyderabad and Vijayawada, saying it will make travel between the two cities faster and more convenient.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/pm-modi-hails-cabinets-approval-of-railway-projects-in-odisha-highways-expansion-in-andhra-pradesh-telangana/article71854359.ece",
-      "publishedAt": "2026-12-24T18:41:12.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛣️"
-    },
-    {
-      "id": "efhs0x",
-      "feed": "serious",
-      "headline": "Displaced Manipur families brace for another muted Christmas in relief camps",
-      "summary": "Displaced families living in relief camps in Manipur are preparing for another subdued Christmas. Commercial activity is at its peak just outside the camp walls, while those inside are readying themselves for a muted holiday.",
+      "headline": "Gurugram: Mother's live-in partner arrested for raping 15-year-old girl",
+      "summary": "A man has been arrested in Gurugram for allegedly raping a 15-year-old girl, the daughter of his live-in partner. Police said the girl had been withdrawn for some time. When her mother questioned her, the girl allegedly broke down and recounted her ordeal.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/manipurs-displaced-families-to-see-another-muted-christmas-in-relief-camps-12510360#publisher=newsstand",
-      "publishedAt": "2026-12-24T18:32:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎄"
-    },
-    {
-      "id": "1uc5h7a",
-      "feed": "serious",
-      "headline": "Alwar firing linked to Rs 7 crore crypto fraud; main accused held in Haryana",
-      "summary": "A firing incident in Alwar has been linked to a Rs 7 crore cryptocurrency fraud. The main accused has been arrested in Haryana. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/alwar-shooting-usdt-transaction-fraud-hisar-police-action-3068517-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T18:26:29.000Z",
+      "url": "https://www.ndtv.com/gurgaon-news/gurugram-girl-15-raped-by-mothers-live-in-partner-accused-arrested-12510404#publisher=newsstand",
+      "publishedAt": "2026-12-24T19:00:20.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚔"
@@ -509,6 +545,54 @@
       "emoji": "🧑‍🚀"
     },
     {
+      "id": "zrks0a",
+      "feed": "serious",
+      "headline": "Magnitude 4.8 earthquake hits Himachal; tremors felt up to Chandigarh",
+      "summary": "An earthquake measuring 4.8 on the Richter scale struck Himachal Pradesh on Wednesday, Christmas Eve, at around 9:53 pm. Its epicentre was in Kangra district. Tremors were felt as far as Chandigarh. No information on damage or casualties was given in the report.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/india/earthquake-of-magnitude-4-8-hits-himachal-on-christmas-eve-tremors-felt-up-to-chandigarh-12510159",
+      "publishedAt": "2026-12-24T17:22:57.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌍"
+    },
+    {
+      "id": "7qz4p4",
+      "feed": "serious",
+      "headline": "Budget 2027: When gifts from non-relatives become taxable",
+      "summary": "If gifts received from non-relatives cross Rs 50,000 in a year, the entire amount is added to the receiver's taxable income under Income from Other Sources. It is then taxed at the person's applicable slab rate, rather than only the amount above the Rs 50,000 limit.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-when-does-a-gift-become-taxable-the-rs-50-000-rule-explained-12508944",
+      "publishedAt": "2026-12-24T14:26:27.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎁"
+    },
+    {
+      "id": "1xr9n0p",
+      "feed": "serious",
+      "headline": "Budget 2027: Speculation over tax relief on salary and freelance income",
+      "summary": "Ahead of Budget 2027, there is widespread speculation about whether taxpayers can expect major relief on salary and freelance income. The report looks at taking up freelance work alongside a regular job, what is allowed and how such income is taxed. The provided text does not detail any specific proposals or rules.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-freelancing-on-the-side-of-your-job-whats-allowed-and-how-its-taxed-12508673",
+      "publishedAt": "2026-12-24T12:47:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💼"
+    },
+    {
+      "id": "89s4bc",
+      "feed": "serious",
+      "headline": "New CCTV footage shows DTC bus crash in Sangam Vihar; driver jailed for two weeks",
+      "summary": "New CCTV footage has surfaced of a DTC bus accident at a busy intersection in Sangam Vihar, South Delhi. The video shows the bus charging down the intersection before it rams several vehicles and crashes into a wall. The driver has been sent to jail for two weeks. No further details were provided in the text.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/new-cctv-footage-of-delhi-bus-horror-surfaces-driver-sent-to-jail-for-2-weeks-12508654",
+      "publishedAt": "2026-12-24T12:44:30.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
+    },
+    {
       "id": "kkoks8",
       "feed": "serious",
       "headline": "Shoffr CEO confirms electric cab startup has shut down",
@@ -519,78 +603,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚕"
-    },
-    {
-      "id": "1hcb47q",
-      "feed": "serious",
-      "headline": "Trump says JD Vance endorsement for succession is 'a way off'",
-      "summary": "US President Donald Trump has said that endorsing JD Vance as his successor is \"a way off\". His remark came in response to the question of who will succeed him. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-withholds-jd-vance-endorsement-for-2028-amid-maga-succession-divide-3068530-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-24T19:16:21.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇺🇸"
-    },
-    {
-      "id": "16wqk7r",
-      "feed": "serious",
-      "headline": "Lebanon PM Nawaf Salam seeks stricter action on violent protesters",
-      "summary": "Hezbollah has paused its protests for Christmas, according to the report. Lebanon's Prime Minister Nawaf Salam condemned the rioters and called for stricter action against violent protesters after a Christmas tree was torched. No further details on the protests or any arrests were provided in the text.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-      "publishedAt": "2026-12-24T18:38:02.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🎄"
-    },
-    {
-      "id": "afyyzg",
-      "feed": "serious",
-      "headline": "16-year study looks at how loggerhead turtles adapt to magnetic field changes",
-      "summary": "A study spanning 16 years has revealed how loggerhead turtles adapt to changes in the Earth's magnetic field. The available text gives only the headline and no further details on the findings, the researchers or where the study was carried out.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/loggerhead-turtle-hatchlings-use-earths-magnetic-field-to-navigate-oceans-a-16-year-comparison-revealed-how-they-respond-when-the-planets-magnetic-signals-change/articleshow/137020593.cms",
-      "publishedAt": "2026-12-24T17:37:19.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🐢"
-    },
-    {
-      "id": "1p3pbim",
-      "feed": "serious",
-      "headline": "Pelita Air flight returns to Indonesian airport after cabin fire",
-      "summary": "A Pelita Air flight returned to an Indonesian airport 18 minutes after takeoff because of a fire in the cabin. The fire was reportedly caused by a lithium-battery-powered electronic device stored in an overhead baggage compartment. A video of the incident has been shared. No details on injuries were given.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/video-pelita-air-flight-returns-to-indonesian-airport-18-minutes-after-takeoff-due-to-cabin-fire-101798128554633.html",
-      "publishedAt": "2026-12-24T16:25:10.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "✈️"
-    },
-    {
-      "id": "kxwlvt",
-      "feed": "serious",
-      "headline": "Jefferies says 8th Pay Commission could lift home demand if 5% of staff buy",
-      "summary": "In an exclusive email interview with NDTV Profit, Jefferies' Sinha said that if just 5 per cent of central government employees lift their home demand by 20 per cent, it could help. The estimated employee base of around 5 million could provide a meaningful boost to residential demand, he said.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/8th-pay-commission-just-5-of-government-staff-buying-homes-may-lift-demand-20-says-jefferies-exclusive-employees-real-estate-stocks-realty-sector-12506649",
-      "publishedAt": "2026-12-24T04:01:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏠"
-    },
-    {
-      "id": "13i1od0",
-      "feed": "serious",
-      "headline": "Five zoo-raised Guam kingfishers released on Pacific island of Palmyra Atoll",
-      "summary": "Five Guam kingfishers, known as sihek, have been released on Palmyra Atoll in a renewed effort to restore the endangered species. Two came from Saint Louis Zoo and arrived with three others on November 14. The birds, extinct in the wild since 1988, are being monitored, and annual releases are planned to form breeding pairs.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/five-zoo-raised-guam-kingfishers-have-been-released-on-a-pacific-island-including-two-hatched-in-st-louis-in-2022-and-2026-the-species-was-wiped-out-in-the-wild-in-1988-and-fewer-than-150-survive-worldwide/articleshow/137004429.cms",
-      "publishedAt": "2026-12-24T12:31:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🐦"
     }
   ],
   "drop": {
@@ -1047,30 +1059,6 @@
       "confidence": 0.7
     },
     {
-      "id": "aga7sg",
-      "feed": "serious",
-      "headline": "'Goa Is Dead': Harsh Goenka Flags Goa's Tourism Problems, Offers 5 Solutions",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/feature/goa-is-dead-harsh-goenka-highlights-goas-tourism-problems-offers-5-solutions-12506833",
-      "publishedAt": "2026-12-24T04:22:46.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "zzazze",
-      "feed": "serious",
-      "headline": "Rs 93 Lakh To Rs 6 Crore: Nvidia Reveals Employee Salary Packages",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/nvidia-reveals-employee-salary-packages-software-engineers-researchers-earn-crores-12506831",
-      "publishedAt": "2026-12-24T04:20:15.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
-    },
-    {
       "id": "1fe6rzm",
       "feed": "stupid",
       "headline": "US police department scraps plan to auction off K9 dog after public outrage",
@@ -1081,6 +1069,18 @@
       "absurdity": 2,
       "india": false,
       "confidence": 0.6
+    },
+    {
+      "id": "1l1sxih",
+      "feed": "serious",
+      "headline": "Eicher, TMPV, Hyundai: Goldman Sachs Revises Targets On 11 Auto Stocks | Check Full List",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/eicher-motors-sansera-tmpv-ashok-leyland-tata-motors-hyundai-endurance-technologies-craftsman-goldman-sachs-revises-targets-on-11-auto-stocks-today-si-12506590",
+      "publishedAt": "2026-12-24T02:49:23.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     },
     {
       "id": "1lrevz1",
@@ -1353,43 +1353,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/ashwini-vaishnaw-digital-security-big-tech-companies-accountability-india-ntc-drmt-rpti-2730212-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T19:15:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "1pyilan",
-      "feed": "serious",
-      "headline": "T.N. govt. reshuffles IAS officers",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-reshuffles-ias-officers/article71854324.ece",
-      "publishedAt": "2026-12-24T18:48:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "1d06yo3",
-      "feed": "serious",
-      "headline": "Mumbai mayor sends joker mask to Raj for opposing Bhagwat's 3-children remark",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/mumbai/story/raj-thackeray-joker-mask-row-mumbai-mayor-ritu-tawde-bjp-mns-feud-ptag-3068438-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-24T18:32:20.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "td9d2u",
-      "feed": "serious",
-      "headline": "\"Reveals Your Mindset\": Anupam Kher On Congress Protest Over His Remarks On Rahul Gandhi",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/dont-try-to-intimidate-me-i-am-a-self-made-person-says-anupam-kher-after-congress-workers-allegedly-vandalised-his-mumbai-office-12510323#publisher=newsstand",
-      "publishedAt": "2026-12-24T18:28:44.000Z",
+      "publishedAt": "2026-12-24T19:30:16.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
