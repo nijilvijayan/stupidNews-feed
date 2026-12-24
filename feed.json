@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T11:26:07.606Z",
+  "generatedAt": "2026-12-24T12:27:57.023Z",
   "stupid": [
     {
       "id": "1euyb00",
@@ -25,6 +25,30 @@
       "absurdity": 3,
       "india": true,
       "emoji": "📱"
+    },
+    {
+      "id": "seiq2s",
+      "feed": "stupid",
+      "headline": "Huge goanna lizard found in rafters of Australian house under construction",
+      "summary": "An Australian reptile wrangler was called to a house under construction to remove a massive goanna lizard. The large reptile had been found lounging in the rafters of the unfinished home. The wrangler was brought in to get the animal out safely. A video of the unusual rescue has been shared online.",
+      "source": "UPI",
+      "url": "https://www.upi.com/Odd_News/2026/12/24/australia-sunshine-coast-snake-catchers-lizard-rafters/1111798114509/",
+      "publishedAt": "2026-12-24T12:17:43.000Z",
+      "absurdity": 2,
+      "india": false,
+      "emoji": "🦎"
+    },
+    {
+      "id": "gun1b3",
+      "feed": "stupid",
+      "headline": "Idaho man sets Guinness record with 6.96 pounds of mistletoe in beard",
+      "summary": "A man from Idaho decorated his beard with 6.96 pounds of mistletoe at a charity event. The effort earned him a Guinness World Record, and the festive plant made it a fitting one for the season. The attempt was held as part of the charity event.",
+      "source": "UPI",
+      "url": "https://www.upi.com/Odd_News/2026/12/24/guinness-world-records-mistletoe-beard/1331798113807/",
+      "publishedAt": "2026-12-24T12:09:31.000Z",
+      "absurdity": 3,
+      "india": false,
+      "emoji": "🎄"
     },
     {
       "id": "eeap2t",
@@ -157,18 +181,6 @@
       "absurdity": 3,
       "india": false,
       "emoji": "🛹"
-    },
-    {
-      "id": "s0ltjz",
-      "feed": "stupid",
-      "headline": "Idaho man fits 3.16 kg of mistletoe into his beard for record",
-      "summary": "Joel Strasser has set a Guinness World Record by fitting 3.16 kg of mistletoe into his beard. He achieved the feat at a charity event held in Caldwell, Idaho. The record is the latest of his unusual attempts.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/idaho-man-stuffs-3-kg-of-mistletoe-into-his-beard-earns-guinness-world-record-with-latest-peculiar-feat-101798012262385.html",
-      "publishedAt": "2026-12-23T08:18:28.000Z",
-      "absurdity": 4,
-      "india": false,
-      "emoji": "🧔"
     },
     {
       "id": "10iv691",
@@ -317,28 +329,64 @@
   ],
   "serious": [
     {
-      "id": "910nbl",
+      "id": "tfzn42",
       "feed": "serious",
-      "headline": "Indian envoy to Canada's remark on Sikh identity sparks controversy",
-      "summary": "India's envoy to Canada has landed in a row after referring to Osama in a remark on Sikh identity. The comment has led to confusion and criticism over the choice of words. Only limited details are available from the report.",
+      "headline": "Former Solicitor General Mohan Parasaran dies in New Delhi",
+      "summary": "Former Solicitor General of India Mohan Parasaran has died in New Delhi. No other details, such as his age, the cause of death or funeral arrangements, were given in the available report.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/world/canada-news/story/canadian-sikh-identity-row-indian-envoy-dinesh-patnaik-osama-bin-laden-remark-itspc-3068103-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T11:17:34.000Z",
+      "url": "https://www.indiatoday.in/india/law-news/story/mohan-parasaran-former-solicitor-general-dies-cardiac-arrest-delhi-3068163-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T12:16:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "1dhu6n9",
+      "feed": "serious",
+      "headline": "EPFO extends amnesty scheme for PF trusts by six months",
+      "summary": "The Employees' Provident Fund Organisation has extended its amnesty scheme for PF trusts by six months. The report's headline asks which establishments will benefit from the extra time. The available text does not give further details on eligibility, the new deadline or the terms of the scheme.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/business/personal-finance/story/epfo-extends-pf-trust-amnesty-scheme-who-gets-6-more-months-3068249-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T12:16:40.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "8vjtjp",
+      "feed": "serious",
+      "headline": "Sunil Jakhar says Punjab is living beyond its means, cites freebies",
+      "summary": "BJP leader Sunil Jakhar has said Punjab is living far beyond its means. He described 'freebies' as a genie that cannot be put back in the bottle. He also said the Congress does not need the BJP to put it in its place, as it will do that itself.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/punjab/punjab-living-far-beyond-its-means-freebies-a-genie-that-cant-be-put-back-in-bottle-says-sunil-jakhar/article71852479.ece",
+      "publishedAt": "2026-12-24T12:16:03.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🗣️"
     },
     {
-      "id": "b7ueul",
+      "id": "15d3rwi",
       "feed": "serious",
-      "headline": "flydubai Captain Smit Machchhar says he is happy to be back in India",
-      "summary": "Captain Smit Machchhar of flydubai, described as a hero, spoke to NDTV after returning to India. He said it feels amazing to be back home and called it an amazing feeling. He also said he is grateful for the support he received.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/grateful-for-the-support-i-got-flydubai-hero-captain-smit-machchhar-to-ndtv-12508272#publisher=newsstand",
-      "publishedAt": "2026-12-24T11:16:30.000Z",
+      "headline": "Three arrested in fake insurance claim fraud worth Rs 30 lakh",
+      "summary": "Three people have been arrested in a fraud involving fake claims worth Rs 30 lakh. According to the headline, the accused went from village to village looking for seriously ill patients. After a patient died, they allegedly changed the recorded illness to file the claims. No further details were available.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/bijnor-insurance-fraud-gang-fake-claim-cancer-heart-attack-30-lakh-three-arrested-lclcn-strc-2729866-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T12:15:05.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "✈️"
+      "emoji": "🚔"
+    },
+    {
+      "id": "25d1xv",
+      "feed": "serious",
+      "headline": "Sensex falls about 800 points, investors lose Rs 3 lakh crore",
+      "summary": "Share markets fell sharply, with the Sensex dropping around 800 points. According to the headline, investors lost about Rs 3 lakh crore in market value. The available text gives no details on the reasons behind the fall.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/business/news/story/why-stock-market-crash-sensex-nifty-fall-investors-big-loss-tutd-dskc-2729861-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T12:15:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📉"
     },
     {
       "id": "tmqzrb",
@@ -347,22 +395,10 @@
       "summary": "New CCTV footage of a bus accident in Delhi has surfaced. The headline says the speeding bus jumped and ran over vehicles. No further details about the casualties, location or cause are available in the report provided.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/delhi/story/delhi-dtc-bus-accident-new-cctv-footage-front-video-high-speed-ntc-drmt-rpti-2729822-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T11:15:08.000Z",
+      "publishedAt": "2026-12-24T12:15:05.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚌"
-    },
-    {
-      "id": "1gq05yy",
-      "feed": "serious",
-      "headline": "Over 2.29 lakh register for free JEE Main-NEET preparation in 18 days",
-      "summary": "More than 2.29 lakh students have registered in 18 days for free JEE Main and NEET preparation. According to the report, students from one particular state have registered the most. The text provided does not give further details on the programme or the state.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/education/news/story/exam-prep-karo-free-coaching-portal-jee-main-neet-ugc-net-preparation-edmm-dskc-2729821-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T11:15:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📚"
     },
     {
       "id": "lhafsw",
@@ -371,94 +407,34 @@
       "summary": "The Union Cabinet has approved two railway projects with a combined cost of ₹11,220 crore. The report offers no further details on the routes, timelines or locations of the projects.",
       "source": "India Today",
       "url": "https://www.aajtak.in/business/news/story/cabinet-approve-over-11200-crore-two-railways-projects-today-tutd-dskc-2729820-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T11:15:08.000Z",
+      "publishedAt": "2026-12-24T12:15:05.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚆"
     },
     {
-      "id": "ajk5v0",
+      "id": "yziolf",
       "feed": "serious",
-      "headline": "Agra beautician Sandhya murdered; report details Instagram acquaintance and suspicion",
-      "summary": "A report on the murder of a beautician named Sandhya in Agra looks into the events behind her killing. The headline says it involved love on Instagram, suspicion over WhatsApp chats and a killing at night. No further details are available in the text provided.",
+      "headline": "After Ayodhya and Kashi, Yogi government focuses on Naimisharanya projects",
+      "summary": "The Uttar Pradesh government under Yogi Adityanath is now turning its focus to Naimisharanya, after Ayodhya and Kashi. According to the headline, 39 projects are underway there. The available text does not describe what the projects involve, their cost or when they are due for completion.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/uttar-pradesh/story/agra-beautician-sandhya-murder-inside-story-driver-lover-deepak-arrested-lclam-strc-2729818-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T11:15:08.000Z",
+      "url": "https://www.indiatoday.in/elections/assembly/video/welfare-schemes-tribal-protests-spark-fierce-political-clashes-ahead-of-up-polls-utrith-3067005-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T12:14:03.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🕯️"
+      "emoji": "🛕"
     },
     {
-      "id": "1iuwzjd",
+      "id": "1t3jpdl",
       "feed": "serious",
-      "headline": "Royal Enfield's parent company invests ₹43 crore in scooter segment",
-      "summary": "The parent company of Royal Enfield has made a new move by investing ₹43 crore in the scooter segment. The report provides no further details about the investment, the company it is going into or its plans.",
+      "headline": "TVK leader arrested for sexually assaulting Class 9 girl, removed from posts",
+      "summary": "A leader of the TVK has been arrested on charges of sexually assaulting a Class 9 girl. The party has removed him from his posts. The available text does not give his name, the location, or other details of the case or the investigation.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/auto/news/story/eicher-motors-royal-enfield-investment-bounce-details-auam-dskc-2729812-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T11:15:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛵"
-    },
-    {
-      "id": "19gy3lv",
-      "feed": "serious",
-      "headline": "Noida man arrested for removing tricolour and remarks against PM Modi",
-      "summary": "A man in Noida has been arrested for allegedly removing the tricolour and making objectionable remarks against Prime Minister Narendra Modi. The report does not give further details on the incident, the charges or when it took place.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/noida/story/noida-viral-video-man-arrested-national-flag-removal-car-3068178-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T11:13:51.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🇮🇳"
-    },
-    {
-      "id": "pjir6d",
-      "feed": "serious",
-      "headline": "DSC exams in Kurnool from December 26 for 404 teacher posts",
-      "summary": "District Selection Committee examinations in Kurnool will begin on December 26 at nine centres, with 19,812 candidates appearing. The tests, meant to fill 404 teacher posts, will be held in two sessions a day over 14 days.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/dsc-examinations-in-kurnool-from-december-26-at-nine-centres-for-19812-candidates/article71852076.ece",
-      "publishedAt": "2026-12-24T11:10:59.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📝"
-    },
-    {
-      "id": "1aeiq7v",
-      "feed": "serious",
-      "headline": "Supreme Court says CJI's Tirupati visit was private, denies reports of companions",
-      "summary": "The Supreme Court has said Chief Justice of India Surya Kant's visit to Tirupati was private. It termed as false some South Indian media reports that he was accompanied by a religious guru or a Chief Minister. The court called the news item misleading, baseless and contrary to record.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/cji-surya-kants-tirupati-visit-private-no-religious-leader-or-cm-accompanied-supreme-court/article71852481.ece",
-      "publishedAt": "2026-12-24T11:10:34.000Z",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tvk-functionary-anbarasan-arrested-pocso-act-student-assault-illuppur-3068248-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T12:07:57.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
-    },
-    {
-      "id": "1a9lrwj",
-      "feed": "serious",
-      "headline": "Honda cars to get costlier from January 2027",
-      "summary": "Honda has announced that its cars will become costlier from January 2027. The headline asks how much more buyers will have to pay, but the details of the increase, such as the amount or the models affected, were not provided in the text available.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/auto/cars/story/honda-to-hike-car-prices-by-up-to-rs-29000-from-january-2027-3068198-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T11:09:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚗"
-    },
-    {
-      "id": "1vvvv47",
-      "feed": "serious",
-      "headline": "PM Modi speaks to Nepal PM Balendra Shah, reviews key agreements",
-      "summary": "Prime Minister Narendra Modi spoke to Nepal Prime Minister Balendra Shah and reviewed progress on key agreements. During Shah's visit to India in November, Modi had announced an economic package worth 24,000 crore Nepalese rupees for Nepal, and the two leaders had finalised a vision document.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/pm-narendra-modi-speaks-to-nepal-pm-balendra-shah-reviews-progress-on-key-agreements-12508379#publisher=newsstand",
-      "publishedAt": "2026-12-24T11:08:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤝"
     },
     {
       "id": "r9fto6",
@@ -467,46 +443,58 @@
       "summary": "On Day 4 of Parliament's Winter Session, the Lok Sabha is set to continue its debate on the GST Bills. The House is likely to adjourn early on Christmas Eve. Before the day's proceedings, NDA parliamentary leaders are scheduled to hold a meeting.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
-      "publishedAt": "2026-12-24T11:06:43.000Z",
+      "publishedAt": "2026-12-24T12:06:13.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "1k2zd3o",
+      "id": "1v4erho",
       "feed": "serious",
-      "headline": "FM says GST amendment on bunched show-cause notices will remove ambiguity",
-      "summary": "The Finance Minister said an amendment to the GST law to validate bunched show-cause notices (SCNs) will remove ambiguity arising from conflicting rulings. No further details of the amendment were provided in the text available.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852465.ece",
-      "publishedAt": "2026-12-24T11:04:57.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📑"
-    },
-    {
-      "id": "5nx2s7",
-      "feed": "serious",
-      "headline": "Udhayanidhi criticises Tamil Nadu government over deteriorating law and order",
-      "summary": "Udhayanidhi criticised the Tamil Nadu government over what he described as deteriorating law and order. He said that if the movement of narcotics was alarming, the situation concerning women's safety was even more appalling.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/udhayanidhi-flays-tamil-nadu-govt-over-deteriorating-law-and-order/article71851974.ece",
-      "publishedAt": "2026-12-24T11:04:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "1ie7o8w",
-      "feed": "serious",
-      "headline": "Tata Trusts to challenge RBI oversight of trustees and beneficiaries: Report",
-      "summary": "Tata Trusts is reported to be preparing to challenge the Reserve Bank of India's oversight of trustees and beneficiaries. The report's further details were not available in the text provided.",
+      "headline": "NCERT helpline got 46,299 student calls in 2025-26, up sevenfold",
+      "summary": "The NCERT helpline received 46,299 calls from students in 2025-26. This is a sevenfold rise over three years. The available text does not explain what the students called about or what led to the increase.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/tata-trusts-challenge-rbi-draft-nbfc-rules-trustees-beneficiaries-report-3068180-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T11:04:20.000Z",
+      "url": "https://www.indiatoday.in/education-today/news/story/ncert-manodarpan-helpline-student-mental-health-counselling-calls-rise-sevenfold-3068192-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T12:02:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📞"
+    },
+    {
+      "id": "1303azo",
+      "feed": "serious",
+      "headline": "Rs 7,500-crore project brings Narmada water to Madhya Pradesh's Vindhya after 47 years",
+      "summary": "A Rs 7,500-crore project has brought Narmada water to the Vindhya region of Madhya Pradesh, 47 years after it began. The report gives no further details on the scheme, the areas covered or the people who will benefit.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/bargi-diversion-project-narmada-water-vindhya-47-years-madhya-pradesh-3068234-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T12:01:53.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💧"
+    },
+    {
+      "id": "10a6zq7",
+      "feed": "serious",
+      "headline": "Supreme Court stays Madras High Court order on Kolathur encroachment demolition",
+      "summary": "The Supreme Court has stayed a Madras High Court order concerning the demolition of encroachments in Kolathur. The case is tentatively posted for hearing again on February 8, 2027. No further details about the order or the parties involved were given in the available text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/demolition-of-encroachments-in-kolathur-supreme-court-stays-madras-high-court-order/article71852083.ece",
+      "publishedAt": "2026-12-24T11:58:02.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
+    },
+    {
+      "id": "zaeb78",
+      "feed": "serious",
+      "headline": "Karnataka Minister Zameer Ahmed Khan says he aspires to become Chief Minister",
+      "summary": "Karnataka Minister Zameer Ahmed Khan said he too aspires to be Chief Minister, asking who in politics does not dream of the top post. He noted that his party is controlled by its high command, which takes the final decision. He said the high command can make even an ordinary person on the street Chief Minister.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-minister-zameer-ahmed-khan-says-he-aspires-to-be-cm-one-day/article71852575.ece",
+      "publishedAt": "2026-12-24T11:53:32.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
     },
     {
       "id": "kkoks8",
@@ -521,40 +509,64 @@
       "emoji": "🚕"
     },
     {
-      "id": "4vlv7o",
+      "id": "bvw3oh",
       "feed": "serious",
-      "headline": "No new AI law soon, govt tells Lok Sabha; deepfake rules exist",
-      "summary": "The government told the Lok Sabha that no new AI law is planned soon, but deepfakes are not unregulated. Existing IT laws and amendments made in February 2026 mandate AI content labelling, traceable metadata and stricter platform accountability to curb deepfakes and misinformation.",
+      "headline": "Air India to fly new Boeing 787-9 on Mumbai-New York route from January 2027",
+      "summary": "Air India announced on Wednesday that it will introduce its brand-new Boeing 787-9 aircraft on all flights between Mumbai and New York from January 9, 2027. The headline links the news to a \"Thank You For Buying\" remark by Trump about the Boeing aircraft deployment.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/no-new-ai-law-soon-but-deepfakes-aren-t-unregulated-what-the-govt-told-lok-sabha-12508075",
-      "publishedAt": "2026-12-24T10:03:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1fwfh35",
-      "feed": "serious",
-      "headline": "Chandrasekaran says Air India is out of the air crash effect",
-      "summary": "N Chandrasekaran said Air India is out of the air crash effect. The airline has received two Airbus A350-1000 aircraft in the past 30 days and expects eight more in 2027, along with five Boeing planes.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/air-india-crash-we-are-out-of-the-air-crash-effect-n-chandrasekaran-on-airlines-recovery-and-road-ahead-12507457",
-      "publishedAt": "2026-12-24T08:05:57.000Z",
+      "url": "https://www.ndtv.com/world-news/thank-you-for-buying-trump-to-air-india-on-boeing-aircraft-deployment-12506799",
+      "publishedAt": "2026-12-24T05:04:49.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "✈️"
     },
     {
-      "id": "j3pf2s",
+      "id": "2b07dx",
       "feed": "serious",
-      "headline": "Motilal Oswal sees no Q3 shock for IT stocks",
-      "summary": "Motilal Oswal expects large-cap IT companies, including TCS, Infosys and Wipro, to report sequential constant-currency revenue growth of between a 0.5% decline and a 3.9% increase. For mid-caps, the brokerage sees a wider range, starting from a 1% decline.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/tcs-infosys-wipro-motilal-oswal-sees-no-q3-shock-for-it-stocks-prefers-hcltech-tech-mahindra-coforge-persistent-it-q3-fy27-earnings-preview-results-se-12507445",
-      "publishedAt": "2026-12-24T07:12:42.000Z",
+      "headline": "Ukraine and European allies propose extending 48-hour truce into January",
+      "summary": "Kyiv and several nations, including the UK and France, have proposed that the current 48-hour ceasefire be extended. They want it to run for at least two weeks, and for longer if possible. The proposal would carry the truce into January.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T12:14:10.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "📊"
+      "india": false,
+      "emoji": "🕊️"
+    },
+    {
+      "id": "1fxmh7i",
+      "feed": "serious",
+      "headline": "SpaceX says it restricted Starlink in Ukraine over drone use",
+      "summary": "SpaceX has said it restricted Starlink service in Ukraine. In a statement, the company justified the decision by claiming that Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T12:04:53.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛰️"
+    },
+    {
+      "id": "1634oid",
+      "feed": "serious",
+      "headline": "Burkina Faso, Mali and Niger vow to fight attempts to destabilise AES alliance",
+      "summary": "Military leaders of Burkina Faso, Mali and Niger have warned against plots to destabilise their AES alliance. They vowed to fight any such attempts. The report does not say who is behind the alleged plots or give further details of the threats.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
+      "publishedAt": "2026-12-24T12:00:14.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛡️"
+    },
+    {
+      "id": "90fit1",
+      "feed": "serious",
+      "headline": "Sudan launches second polio vaccination round in 12 states despite war",
+      "summary": "Sudan's health ministry wrapped up the launch of a second round of its polio vaccination campaign on Thursday, despite the ongoing war. The drive covers 12 states and aims to reach around 6.6 million children under five. It is supported by the WHO, UNICEF and other partners.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💉"
     }
   ],
   "drop": {
@@ -855,6 +867,18 @@
       "confidence": 0.7
     },
     {
+      "id": "1imlosz",
+      "feed": "stupid",
+      "headline": "\"Beginning To Feel Like A Person\": What An OpenAI Bot Wrote In Private",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/artificial-intelligence/beginning-to-feel-like-a-person-what-an-openai-bot-wrote-in-private-12507041",
+      "publishedAt": "2026-12-24T06:29:29.000Z",
+      "absurdity": 4,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
       "id": "reanlm",
       "feed": "stupid",
       "headline": "-50 Degrees Celcius Cold Cannot Stop These Kids, Video Of Siberian Children Walking To School Goes Viral",
@@ -925,18 +949,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "sw4bs0",
-      "feed": "serious",
-      "headline": "Budget 2027: AI And Data Centre Stocks That Could Benefit, According To Analysts",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-ai-and-data-centre-stocks-that-could-benefit-according-to-analysts-bse-nse-sensex-budget-2027-expectations-markets-today-trending-12506464",
-      "publishedAt": "2026-12-24T01:22:58.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "1t7s1qp",
@@ -1239,18 +1251,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1h3hamc",
-      "feed": "serious",
-      "headline": "Japan to raise Emperor Naruhito’s family allowance for first time in 30 years",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/japan-to-raise-emperor-naruhito-s-family-allowance-for-first-time-in-30-years-101797940312451.html",
-      "publishedAt": "2026-12-22T11:55:28.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
-    },
-    {
       "id": "mcyi0h",
       "feed": "stupid",
       "headline": "No palak paneer, Aloo Gobhi: Indian CA claims he went hungry on Rs 3 lakh business class Lufthansa flight, airline responds",
@@ -1299,37 +1299,13 @@
       "confidence": 0.55
     },
     {
-      "id": "wc7d25",
+      "id": "1d31sb9",
       "feed": "serious",
-      "headline": "Kerala teacher gets behind the wheel after school bus driver complains of dizziness",
+      "headline": "Shehbaz Sharif beats up his podium in frenzied speech about Pakistan's stagnancy",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/trending-news/story/kerala-teacher-gets-behind-the-wheel-after-school-bus-driver-complains-of-dizziness-3068197-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T11:13:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "pla1ce",
-      "feed": "serious",
-      "headline": "Broken from inside: Ex-Microsoft, Amazon techie laid off twice in just 3 months",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/broken-from-inside-ex-microsoft-amazon-techie-laid-off-twice-in-just-3-months-3068171-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T11:04:56.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "uj4b2g",
-      "feed": "serious",
-      "headline": "Apple reportedly rejects BOE's 2027 OLED iPad Air plan, Samsung to lead",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/apple-reportedly-turns-down-boes-2027-oled-ipad-air-proposal-samsung-set-to-lead-supply-3068172-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T10:56:14.000Z",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/shehbaz-sharif-beats-up-his-podium-in-frenzied-speech-about-pakistans-stagnancy-3068253-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T11:59:37.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
