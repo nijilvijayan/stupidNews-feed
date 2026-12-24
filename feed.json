@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T19:43:32.521Z",
+  "generatedAt": "2026-12-24T20:26:22.644Z",
   "stupid": [
     {
       "id": "17ua8ub",
@@ -365,16 +365,64 @@
   ],
   "serious": [
     {
+      "id": "ll5332",
+      "feed": "serious",
+      "headline": "Intellectually disabled woman raped in Palghar gives birth to baby girl",
+      "summary": "An intellectually disabled woman who was raped in Palghar has given birth to a baby girl, according to the report. The available text does not give further details such as the date, the accused, or any police action taken so far.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/29-year-old-intellectually-disabled-woman-raped-in-palghar-gives-birth-to-baby-girl-3068540-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-24T20:21:41.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
       "id": "1jjth4k",
       "feed": "serious",
       "headline": "PM Surya Ghar: new rule and deadline for Rs 78,000 subsidy",
       "summary": "A report talks about a new rule under the PM Surya Ghar scheme, which offers 300 units of free electricity. It mentions a deadline linked to the subsidy of Rs 78,000 under the scheme. The available text gives no further details on the rule or the deadline.",
       "source": "India Today",
       "url": "https://www.aajtak.in/business/utility/story/pm-surya-ghar-4-january-new-rule-300-unit-free-bijli-78000-rupee-subsidy-check-its-deadline-tutc-dskc-2730059-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T19:39:03.000Z",
+      "publishedAt": "2026-12-24T20:15:07.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "☀️"
+    },
+    {
+      "id": "1rry4mh",
+      "feed": "serious",
+      "headline": "Sangam Vihar bus crash: DTC driver sent to 14-day judicial custody",
+      "summary": "A DTC bus driver has been sent to 14-day judicial custody after the crash in Delhi's Sangam Vihar. The defence claims brake failure, while police question the driver's actions moments before the crash. Fresh frontal CCTV footage has emerged, and the court has ordered preservation of the complete bus cabin footage.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-sangam-vihar-bus-crash-dtc-driver-sent-to-14-day-judicial-custody-fresh-frontal-cctv-footage-emerges/article71853441.ece",
+      "publishedAt": "2026-12-24T20:09:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
+    },
+    {
+      "id": "wjkp0z",
+      "feed": "serious",
+      "headline": "Waris Punjab De candidate alleges death threats on Facebook, seeks security",
+      "summary": "A candidate of Waris Punjab De has alleged receiving death threats on Facebook and has sought security. The available text does not specify who made the threats, which constituency the candidate is contesting from, or whether authorities have responded to the request.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/elections/story/waris-punjab-de-candidate-seeks-police-protection-over-alleged-facebook-death-threats-3068538-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-24T19:57:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "105wcqz",
+      "feed": "serious",
+      "headline": "Delhi SIR: Only 857 forms submitted by ASDD electors in a week",
+      "summary": "Only 857 forms were submitted by ASDD electors in Delhi in the week after the deadline was extended. The extension followed a special verification exercise, which ended on December 7. That exercise saw more than 46.6 lakh enumeration forms marked as \"uncollectable\".",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece",
+      "publishedAt": "2026-12-24T19:46:46.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📝"
     },
     {
       "id": "1vhhgp2",
@@ -437,102 +485,6 @@
       "emoji": "⚖️"
     },
     {
-      "id": "1o3vxsv",
-      "feed": "serious",
-      "headline": "NIA finds Pakistan-based handler links in Sangrur BJP office attack",
-      "summary": "The National Investigation Agency has found links between the accused in the petrol bomb attack on the BJP district office in Sangrur, Punjab, and handlers connected to Pakistani gangster Shahzad Bhatti. The probe points to the presence of Pakistan-based handlers behind the attack.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/probe-points-to-presence-of-pak-based-handlers-in-sangrur-bjp-office-attack-12510341#publisher=newsstand",
-      "publishedAt": "2026-12-24T19:12:45.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔍"
-    },
-    {
-      "id": "mt37fo",
-      "feed": "serious",
-      "headline": "Akhilesh Yadav calls circumstances the greatest villains amid Rahul Gandhi's 'gaddar' jibes",
-      "summary": "Samajwadi Party chief Akhilesh Yadav made a cryptic remark amid Rahul Gandhi's \"gaddar\" jibes. Speaking to reporters, he said circumstances are the greatest villains and that everyone has their own experiences. He added that he would say only this much and did not elaborate further.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/akhilesh-yadavs-cryptic-villain-remark-amid-rahul-gandhis-gaddar-jibes-12509563#publisher=newsstand",
-      "publishedAt": "2026-12-24T19:11:46.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗣️"
-    },
-    {
-      "id": "186borm",
-      "feed": "serious",
-      "headline": "Part of 500-year-old structure collapses at Hampi's Virupaksha temple",
-      "summary": "A portion of a 500-year-old heritage structure at Hampi's Virupaksha temple in Karnataka has collapsed. Used as a kitchen in the Vijayanagara era, it has a stone foundation, with walls built using stones and a mixture of bricks and sand. Heritage enthusiasts are asking how the wall collapsed despite no rainfall.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
-      "publishedAt": "2026-12-24T19:08:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛕"
-    },
-    {
-      "id": "6p0i6r",
-      "feed": "serious",
-      "headline": "Delhi wakes to foggy Christmas Day; IMD issues yellow alert",
-      "summary": "Delhi saw foggy conditions on Christmas Day, Friday, and the India Meteorological Department has issued a yellow alert. The weather body warned that the fog might affect road traffic and advised drivers to exercise caution while travelling.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/foggy-christmas-day-for-delhi-weather-body-issues-yellow-alert-12510412#publisher=newsstand",
-      "publishedAt": "2026-12-24T19:07:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌫️"
-    },
-    {
-      "id": "zfb3hu",
-      "feed": "serious",
-      "headline": "Assam CM says no crackdown on farmers over fertiliser use",
-      "summary": "Assam Chief Minister Himanta Sarma said a crackdown on farmers over fertiliser use is not possible, adding that farmers and agriculture cannot be targeted. He reiterated that the government's approach is to encourage people towards healthier and more sustainable agricultural practices.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/guwahati-news/no-crackdown-on-farmers-over-fertiliser-use-says-assam-cm-12510403#publisher=newsstand",
-      "publishedAt": "2026-12-24T19:03:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌾"
-    },
-    {
-      "id": "148ltyc",
-      "feed": "serious",
-      "headline": "Karnataka sets up India's first Directorate of Consumer Affairs",
-      "summary": "Karnataka has set up India's first Directorate of Consumer Affairs. The new body will monitor misleading advertisements, hidden charges, dark patterns and unfair trade practices. The State has also adopted the 'Nambike' resolution.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-sets-up-indias-first-directorate-of-consumer-affairs/article71852318.ece",
-      "publishedAt": "2026-12-24T19:02:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛒"
-    },
-    {
-      "id": "1hmyhcf",
-      "feed": "serious",
-      "headline": "Karnataka Home Minister directs police to frame SOP for condiment shops",
-      "summary": "Home Minister Priyank Kharge has directed police to frame a standard operating procedure for the operation of condiment shops. He issued the directions after representatives of the Karnataka State Labour Council raised concerns about problems faced by owners of nearly 68,000 condiment shops and other small businesses, including bakeries, in Bengaluru.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/bangalore/home-minister-directs-police-to-frame-sop-for-operation-of-condiment-shops/article71853919.ece",
-      "publishedAt": "2026-12-24T19:01:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏪"
-    },
-    {
-      "id": "1paytag",
-      "feed": "serious",
-      "headline": "Gurugram: Mother's live-in partner arrested for raping 15-year-old girl",
-      "summary": "A man has been arrested in Gurugram for allegedly raping a 15-year-old girl, the daughter of his live-in partner. Police said the girl had been withdrawn for some time. When her mother questioned her, the girl allegedly broke down and recounted her ordeal.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/gurgaon-news/gurugram-girl-15-raped-by-mothers-live-in-partner-accused-arrested-12510404#publisher=newsstand",
-      "publishedAt": "2026-12-24T19:00:20.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
-    },
-    {
       "id": "7ryyu9",
       "feed": "serious",
       "headline": "NASA astronauts begin emergency spacewalk to repair ISS cooling system",
@@ -581,18 +533,6 @@
       "emoji": "💼"
     },
     {
-      "id": "89s4bc",
-      "feed": "serious",
-      "headline": "New CCTV footage shows DTC bus crash in Sangam Vihar; driver jailed for two weeks",
-      "summary": "New CCTV footage has surfaced of a DTC bus accident at a busy intersection in Sangam Vihar, South Delhi. The video shows the bus charging down the intersection before it rams several vehicles and crashes into a wall. The driver has been sent to jail for two weeks. No further details were provided in the text.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/new-cctv-footage-of-delhi-bus-horror-surfaces-driver-sent-to-jail-for-2-weeks-12508654",
-      "publishedAt": "2026-12-24T12:44:30.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
       "id": "kkoks8",
       "feed": "serious",
       "headline": "Shoffr CEO confirms electric cab startup has shut down",
@@ -603,6 +543,66 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚕"
+    },
+    {
+      "id": "1ivvx6j",
+      "feed": "serious",
+      "headline": "Severe US weather triggers Christmas travel chaos",
+      "summary": "Severe weather across the United States, including rain, blizzards and floods, has caused chaos for people travelling over Christmas. The available text does not give details on the regions affected, flight cancellations or road closures.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/us-news/story/us-winter-storm-disrupts-christmas-travel-as-flights-are-delayed-and-cancelled-3068539-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-24T20:07:42.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌨️"
+    },
+    {
+      "id": "1fwfh35",
+      "feed": "serious",
+      "headline": "Chandrasekaran says Air India is out of the air crash effect",
+      "summary": "N Chandrasekaran said Air India is out of the air crash effect. The airline has received two Airbus A350-1000 aircraft in the past 30 days and expects eight more in 2027, along with five Boeing planes.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/air-india-crash-we-are-out-of-the-air-crash-effect-n-chandrasekaran-on-airlines-recovery-and-road-ahead-12507457",
+      "publishedAt": "2026-12-24T08:05:57.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "1lcw04f",
+      "feed": "serious",
+      "headline": "Al Jazeera reporter reflects on Christmas Eve in hometown Bethlehem",
+      "summary": "Al Jazeera's Nida Ibrahim reflects on spending Christmas Eve in her hometown of Bethlehem, in the occupied West Bank. The available text offers no further detail on what she describes or how the occasion was marked this year.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+      "publishedAt": "2026-12-24T19:52:23.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🎄"
+    },
+    {
+      "id": "y5q8qf",
+      "feed": "serious",
+      "headline": "Bhopal man accused of raping neighbour, threatening to release her video",
+      "summary": "A man in Bhopal has been accused of raping his neighbour, threatening to release her video and offering her Rs 5 lakh. The incident took place on Monday night while the survivor was finishing household chores and her husband was sleeping in another room.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/bhopal-news/bhopal-woman-raped-filmed-threatened-offered-rs-5-lakh-to-settle-12507607",
+      "publishedAt": "2026-12-24T07:52:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "1lgzs3n",
+      "feed": "serious",
+      "headline": "Drone strikes hit vehicles in Iraq's Jurf al-Sakhar, a Kataib Hezbollah stronghold",
+      "summary": "Drone strikes have hit vehicles in Jurf al-Sakhar in Iraq, a former stronghold of Kataib Hezbollah. The Iraqi government has reported an explosion in the area, while security sources say members of Kataib Hezbollah were killed. No further details were given in the available text.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+      "publishedAt": "2026-12-24T19:36:19.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚁"
     }
   ],
   "drop": {
@@ -1353,7 +1353,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/ashwini-vaishnaw-digital-security-big-tech-companies-accountability-india-ntc-drmt-rpti-2730212-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T19:39:03.000Z",
+      "publishedAt": "2026-12-24T20:15:07.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
