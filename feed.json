@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T00:27:00.644Z",
+  "generatedAt": "2026-12-24T01:26:20.653Z",
   "stupid": [
     {
       "id": "n8aitw",
@@ -281,52 +281,64 @@
   ],
   "serious": [
     {
-      "id": "167r23z",
+      "id": "1peu7d4",
       "feed": "serious",
-      "headline": "Indian paediatrician becomes public figure by challenging pharmaceutical companies",
-      "summary": "An Indian paediatrician has gained a public profile by taking on powerful pharmaceutical companies. The story, titled as a doctor taking on India's healthcare giants to save children, focuses on his campaign. The text provided gives no further details on the specific companies, the issues involved or the outcomes of his efforts.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T22:54:43.000Z",
+      "headline": "Haryana's paddy stubble finds buyers as Rajasthan, Gujarat face fodder shortage",
+      "summary": "Paddy stubble in Haryana is gaining market value as parts of Rajasthan and Gujarat face a fodder shortage. The shortage is attributed to inadequate rainfall over the past few years. The growing demand gives Haryana farmers an alternative to burning crop residue, which was the usual way of clearing fields.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/haryana/once-burnt-now-sold-paddy-stubble-acquires-market-value-in-haryana/article71849058.ece",
+      "publishedAt": "2026-12-24T01:00:08.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🩺"
+      "emoji": "🌾"
     },
     {
-      "id": "j2hxcf",
+      "id": "mjwnjb",
       "feed": "serious",
-      "headline": "Bihar's Bathua Mango and Malbhog Rice receive GI tags",
-      "summary": "Bihar's Bathua Mango and Malbhog Rice have received Geographical Indication (GI) tags. According to the headline, Chief Minister Samrat thanked Prime Minister Narendra Modi for the recognition. No further details about the products, the GI process or the regions involved were provided in the text.",
+      "headline": "How DTC penalises drivers after accidents: unpaid days and Rs 400 training",
+      "summary": "A report examines how the Delhi Transport Corporation penalises drivers involved in accidents. The headline points to two days without pay and a Rs 400 charge for training. The text provided gives no further details, so other aspects of the policy and how it is applied are not covered here.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/bihar/story/bathua-mango-malbhog-rice-gi-tags-bihar-agricultural-heritage-3067843-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-23T22:30:58.000Z",
+      "url": "https://www.indiatoday.in/india/story/how-dtc-punishes-driver-accident-rules-refresher-training-lost-wages-rs-400-charge-itspc-3067575-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T01:00:00.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🥭"
+      "emoji": "🚌"
     },
     {
-      "id": "1oox5ar",
+      "id": "g1cqpg",
       "feed": "serious",
-      "headline": "Varanasi police rescue kidnapped 2-month-old baby within four days",
-      "summary": "Police in Varanasi have rescued a two-month-old baby who was kidnapped for a childless couple. The infant was recovered in four days. No further details were provided in the report.",
+      "headline": "India's winter turns intense, with snow, fog and a temperature dip expected",
+      "summary": "Winter weather in India is turning intense, according to the report. Snow, fog and a dip in temperatures are expected. The text provided does not mention specific regions, dates or temperature figures.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/varanasi-police-rescue-kidnapped-infant-arrest-four-accused-3067842-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-23T21:46:05.000Z",
+      "url": "https://www.indiatoday.in/science/story/north-india-weather-heavy-snowfall-himachal-kashmir-december-christmas-eve-imd-3067496-2026-12-24?utm_source=rss",
+      "publishedAt": "2026-12-24T01:00:00.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "👶"
+      "emoji": "❄️"
     },
     {
-      "id": "1ihlopa",
+      "id": "p31qgf",
       "feed": "serious",
-      "headline": "Dense fog hits Delhi airport: 12 flights cancelled, 140 delayed",
-      "summary": "Delhi and other parts of the NCR woke up to dense fog on Wednesday, with visibility low in areas near the airports. The poor visibility led to the cancellation of 12 flights and delays in 140 others at Delhi airport.",
+      "headline": "Chandigarh Municipal Corporation polls: 75.3% turnout recorded across 35 wards",
+      "summary": "Polling for 35 wards of the Chandigarh Municipal Corporation recorded a turnout of 75.3%, according to officials. More than 4.7 lakh voters were eligible to vote. A total of 576 polling stations were set up for the election, of which 276 were identified as sensitive.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/11-flights-cancelled-140-delayed-due-to-dense-fog-at-delhi-airport-12505180",
-      "publishedAt": "2026-12-23T19:03:25.000Z",
+      "url": "https://www.ndtv.com/chandigarh-news/75-3-polling-recorded-for-35-wards-of-chandigarh-municipal-corporation-12506398#publisher=newsstand",
+      "publishedAt": "2026-12-23T23:57:26.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🌫️"
+      "emoji": "🗳️"
+    },
+    {
+      "id": "1sg8vbq",
+      "feed": "serious",
+      "headline": "Two students arrested after firing during clash at Gurugram university",
+      "summary": "Two students have been arrested after firing during a clash at a university in Gurugram, police said. Officers from the Sector-56 police station reached the spot after receiving information about the incident and opened an investigation. No further details about the clash were given in the text provided.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/gurgaon-news/2-students-arrested-after-firing-during-clash-at-gurugram-university-12506392#publisher=newsstand",
+      "publishedAt": "2026-12-23T23:47:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚓"
     },
     {
       "id": "1pom0eu",
@@ -341,28 +353,64 @@
       "emoji": "🤖"
     },
     {
-      "id": "qntvxg",
-      "feed": "serious",
-      "headline": "UN appoints Catherine Pollard as caretaker chief, first woman to lead it",
-      "summary": "The United Nations has appointed Catherine Pollard as its caretaker chief. She is the first woman to lead the organisation.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/catherine-pollard-un-caretaker-chief-security-council-deadlock-3067847-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T00:15:42.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇺🇳"
-    },
-    {
       "id": "1ota8mk",
       "feed": "serious",
       "headline": "Afghanistan claims attack in Khyber Pakhtunkhwa after Pakistan air strike",
       "summary": "Afghanistan has said it carried out an attack in Pakistan's Khyber Pakhtunkhwa province in retaliation for a Pakistani air strike. It claimed that several secret agents were killed. No further details were given in the available text.",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/pakistan-afghanistan-tensions-afghan-retaliatory-airstrike-khyber-pakhtunkhwa-ntc-vhrw-dskc-2729262-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T00:15:02.000Z",
+      "publishedAt": "2026-12-24T01:15:04.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "⚠️"
+    },
+    {
+      "id": "1sjv9nk",
+      "feed": "serious",
+      "headline": "Looking back at Sheikh Hasina's 1981 return to Dhaka after exile",
+      "summary": "Sheikh Hasina returned to Dhaka on May 17, 1981, after six years in exile and took charge of a faction-ridden Awami League. Within days, a mutiny killed President Rahman, paving the way for Ershad. His rule ended in 1990 under a movement she led jointly with Khaleda Zia.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
+      "publishedAt": "2026-12-24T00:54:41.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇧🇩"
+    },
+    {
+      "id": "md4709",
+      "feed": "serious",
+      "headline": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general. She becomes the first woman to lead the world body on an interim basis.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+      "publishedAt": "2026-12-24T00:40:39.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇺🇳"
+    },
+    {
+      "id": "f4futy",
+      "feed": "serious",
+      "headline": "US-China trade truce extended by six months",
+      "summary": "The trade truce between the US and China has been extended by six months. The move comes as US President Trump considers tighter US restrictions on chips, a step that Beijing has criticised.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T00:39:29.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤝"
+    },
+    {
+      "id": "14etpbj",
+      "feed": "serious",
+      "headline": "Ukraine-Russia Christmas ceasefire begins; Trump expects both sides to honour it",
+      "summary": "A Christmas ceasefire between Russia and Ukraine began on Wednesday. US President Donald Trump said he expects both sides to \"fully honor\" the truce, which started hours earlier. He said he hopes the pause in fighting will mark progress toward ending the war.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/ukraine-russia-christmas-truce-begins-donald-trump-expects-both-sides-to-fully-honour-it-12506414#publisher=newsstand",
+      "publishedAt": "2026-12-24T00:31:01.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕊️"
     },
     {
       "id": "6kcs3o",
@@ -401,6 +449,18 @@
       "emoji": "🛰️"
     },
     {
+      "id": "39dm5v",
+      "feed": "serious",
+      "headline": "Ahmedabad, Kolkata, Pune named India's most affordable cities to buy a home in 2026",
+      "summary": "Ahmedabad has emerged as India's most affordable major housing market in 2026, with home loan EMIs accounting for 23% of household income. Kolkata and Pune follow at 25% and 28% respectively, according to the report.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/ahmedabad-kolkata-pune-india-s-most-affordable-cities-to-buy-a-home-in-2026-12504100",
+      "publishedAt": "2026-12-23T11:39:53.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏠"
+    },
+    {
       "id": "1lb4cg3",
       "feed": "serious",
       "headline": "Myanmar to pause offensives over Christmas as air strikes continue",
@@ -423,18 +483,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🏛️"
-    },
-    {
-      "id": "ubq39r",
-      "feed": "serious",
-      "headline": "US and China agree to extend trade truce by six months",
-      "summary": "The United States and China have agreed to extend their trade truce for six months. The truce followed a tariff war that Donald Trump waged against China in early 2025, which pushed tariffs on Chinese imports as high as 145%. The text provides no further details on the terms of the extension.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334#publisher=newsstand",
-      "publishedAt": "2026-12-23T23:35:47.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🤝"
     },
     {
       "id": "1vah2tl",
@@ -471,54 +519,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🐟"
-    },
-    {
-      "id": "zu0mzg",
-      "feed": "serious",
-      "headline": "Sheikh Hasina's vow to return is dividing Bangladesh",
-      "summary": "Sheikh Hasina has promised to return to Bangladesh, where she faces a death sentence. Her vow is dividing opinion in the country, according to the report. The text provided offers no further details on when or how she might return, or on who supports or opposes the move.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T23:00:48.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇧🇩"
-    },
-    {
-      "id": "1ws2ptp",
-      "feed": "serious",
-      "headline": "TCS crosses $3.1 billion in annualised AI revenue, says Chandrasekaran",
-      "summary": "TCS has crossed $3.1 billion in annualised AI revenue, which accounts for more than 10% of its total revenue for the first time. Tata Sons Chairman N Chandrasekaran shared the milestone in his New Year letter.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/tcs-now-earns-3-1-billion-from-ai-the-big-numbers-from-chandrasekaran-s-new-year-letter-12503855",
-      "publishedAt": "2026-12-23T10:48:20.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤖"
-    },
-    {
-      "id": "1dydkdn",
-      "feed": "serious",
-      "headline": "Chile shuts major copper mine amid environmental contamination crisis",
-      "summary": "Chile has shut down a major copper mine amid an environmental contamination crisis. Executives of Anglo American face legal scrutiny over what the report calls the country's 'greatest environmental tragedy'. The text provides no further details on the mine's name, the nature of the contamination or the legal proceedings.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-      "publishedAt": "2026-12-23T22:32:54.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⛏️"
-    },
-    {
-      "id": "e3vuub",
-      "feed": "serious",
-      "headline": "Pregnant woman in Uttar Pradesh gang-raped and beheaded; husband, father-in-law accused",
-      "summary": "A pregnant woman identified as Usha was gang-raped and beheaded in Uttar Pradesh, with her husband and father-in-law named as the accused. Her parents have demanded justice. They allege that they had approached the police earlier but no action was taken. No further details were given in the report.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/pregnant-up-woman-gang-raped-beheaded-by-husband-father-in-law-12503820",
-      "publishedAt": "2026-12-23T10:29:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
     }
   ],
   "drop": {
@@ -855,18 +855,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1tnop3i",
-      "feed": "serious",
-      "headline": "Trade Setup: Nifty Holds 25,400 As Bulls Eye Comeback; Buy The Dip Or Wait?",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-24-nifty-holds-25-400-as-bulls-prepare-comeback-buy-the-dip-or-wait-12505812",
-      "publishedAt": "2026-12-23T17:43:20.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
       "id": "yv8g1s",
       "feed": "serious",
       "headline": "Yale fossil held for 120 years linked to mysterious 66-million-year-old Mongolian bird",
@@ -891,16 +879,16 @@
       "confidence": 0.6
     },
     {
-      "id": "1irevr9",
+      "id": "9wfj67",
       "feed": "serious",
-      "headline": "Air India Brings Premium Economy To Mumbai-New York Flights From Jan 9",
+      "headline": "Sonamarg Buried Under 4 Feet Of Snow, Locals Dig Tunnels To Reach Shops",
       "summary": "",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/flying-mumbai-to-new-york-air-india-is-upgrading-flights-to-brand-new-boeing-787-9s-from-jan-9-check-benefits-schedule-12504647",
-      "publishedAt": "2026-12-23T13:00:08.000Z",
+      "url": "https://www.ndtv.com/india-news/heavy-snowfall-blankets-kashmirs-sonamarg-locals-dig-tunnels-to-access-shops-and-homes-12505030",
+      "publishedAt": "2026-12-23T14:43:18.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.6
+      "confidence": 0.7
     },
     {
       "id": "9xb9g5",
@@ -1345,30 +1333,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.7
-    },
-    {
-      "id": "1le68wr",
-      "feed": "serious",
-      "headline": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
-      "summary": "",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
-      "publishedAt": "2026-12-23T23:08:24.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "1n623to",
-      "feed": "stupid",
-      "headline": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-      "summary": "",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T23:00:52.000Z",
-      "absurdity": 1,
-      "india": false,
-      "confidence": 0.6
     }
   ]
 }
