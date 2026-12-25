@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T19:25:35.462Z",
+  "generatedAt": "2026-12-25T19:28:49.315Z",
   "stupid": [
     {
       "id": "32nw5m",
@@ -281,13 +281,49 @@
   ],
   "serious": [
     {
+      "id": "15ut6sh",
+      "feed": "serious",
+      "headline": "Viral video emerges in East Delhi teenager's death; police probe authenticity",
+      "summary": "A video related to the death of a teenager in East Delhi has gone viral on social media. Police are now examining whether the footage is authentic. No further details about the circumstances of the death or the contents of the video were available in the report.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/story/east-delhi-teenagers-death-police-examine-viral-footage-amid-familys-assault-claims-3068941-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-25T19:24:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔍"
+    },
+    {
+      "id": "hr9fr3",
+      "feed": "serious",
+      "headline": "Eight killed in Meghalaya mine blast; five labourers had gone for work",
+      "summary": "A blast in a mine in Meghalaya has killed eight people, according to the report's headline. It says five labourers had gone to the state in search of livelihood. No further details were provided in the text available.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/meghalaya-east-jaintia-hills-illegal-coal-mine-explosion-assam-laborers-death-ntc-acwi-dskc-2731173-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-25T19:24:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "qurx6t",
+      "feed": "serious",
+      "headline": "EESL and APEPDCL explore two battery storage projects in Andhra Pradesh",
+      "summary": "Energy Efficiency Services Limited and APEPDCL are exploring two battery-energy storage projects in Andhra Pradesh. Together they would have a capacity of 4 MW/16 MWh. The projects aim to show practical uses of battery storage in improving distribution network efficiency, supporting peak demand and replacing diesel-based temporary power generation.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
+      "publishedAt": "2026-12-25T19:22:16.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔋"
+    },
+    {
       "id": "1g4ijo2",
       "feed": "serious",
       "headline": "AP DSC-2026 exams to be held at 103 centres from December 26",
       "summary": "The Andhra Pradesh DSC-2026 exams will be held at 103 centres in five States from December 26. Nearly 98,000 candidates have submitted 1.24 lakh applications for 2,721 posts. Candidates can download their hall tickets from the official website, https://tet2dsc.apcfss.in.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece",
-      "publishedAt": "2026-12-25T19:19:29.000Z",
+      "publishedAt": "2026-12-25T19:20:04.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "📝"
@@ -303,18 +339,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🛕"
-    },
-    {
-      "id": "hr9fr3",
-      "feed": "serious",
-      "headline": "Eight killed in Meghalaya mine blast; five labourers had gone for work",
-      "summary": "A blast in a mine in Meghalaya has killed eight people, according to the report's headline. It says five labourers had gone to the state in search of livelihood. No further details were provided in the text available.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/meghalaya-east-jaintia-hills-illegal-coal-mine-explosion-assam-laborers-death-ntc-acwi-dskc-2731173-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-25T19:15:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
     },
     {
       "id": "15d3jgh",
@@ -425,30 +449,6 @@
       "emoji": "🛡️"
     },
     {
-      "id": "1wrcdbr",
-      "feed": "serious",
-      "headline": "Congress wins 22 deputy pradhan posts, BJP 7 in Rajasthan Panchayat polls",
-      "summary": "Congress has won 22 deputy pradhan posts in the Panchayat polls in Rajasthan, while the BJP has won 7. No further details on the seats, districts or the total number of posts contested were available in the report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/rajasthan-deputy-pradhan-election-results-congress-wins-22-of-38-posts-3068939-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T18:21:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1xiogij",
-      "feed": "serious",
-      "headline": "Court allows woman's abortion during divorce proceedings in special Christmas hearing",
-      "summary": "A court held a special hearing on Christmas and allowed a woman to go ahead with an abortion while she is going through divorce proceedings. No further details about the court, the case or the reasoning behind the order were available in the report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/law-news/story/bombay-high-court-allows-pregnancy-termination-amid-divorce-3068932-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T18:17:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
       "id": "i30khf",
       "feed": "serious",
       "headline": "Supreme Court lifts restraint on ethanol allocations, directs OMCs to follow capacity-linked formula",
@@ -473,6 +473,30 @@
       "emoji": "⚡"
     },
     {
+      "id": "diluuj",
+      "feed": "serious",
+      "headline": "Israeli strikes leave widespread destruction across Gaza",
+      "summary": "Israeli strikes have left widespread destruction across Gaza. The available report gives no further details on the locations affected, casualties or the circumstances of the strikes.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+      "publishedAt": "2026-12-25T19:15:44.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏚️"
+    },
+    {
+      "id": "1hziiv4",
+      "feed": "serious",
+      "headline": "Trump wishes 'Merry Christmas' while attacking criminals and immigration",
+      "summary": "US President Donald Trump wished people a 'MERRY CHRISTMAS' while criticising criminals and immigration. He spoke about his administration's record on crime and deportations. He also downplayed the Republicans' losses in the midterm elections.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+      "publishedAt": "2026-12-25T19:12:43.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇺🇸"
+    },
+    {
       "id": "13l6y2x",
       "feed": "serious",
       "headline": "Report: 74-year-old Palestinian woman assaulted at Israeli base",
@@ -495,30 +519,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "📺"
-    },
-    {
-      "id": "1crq91l",
-      "feed": "serious",
-      "headline": "How is Iran exporting oil despite the US naval blockade?",
-      "summary": "The United States asserts that its naval blockade has halted Iran's crude exports. Tehran, meanwhile, is exploring unofficial routes and diversifying its exports to keep selling oil. The available text offers no further details on the routes, buyers or volumes involved.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-      "publishedAt": "2026-12-25T18:18:20.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛢️"
-    },
-    {
-      "id": "1le7fv",
-      "feed": "serious",
-      "headline": "Centre announces Rs 11,000 crore scheme to boost construction equipment manufacturing",
-      "summary": "The Centre has announced the Construction and Infrastructure Equipment (CIE) Manufacturing Scheme, with an overall financial outlay of Rs 11,000 crore. Of this amount, Rs 10,515 crore has been earmarked for sales-based incentives. The available text does not give details on eligibility, duration or the remaining allocation.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/centre-announces-rs-11-000-crore-scheme-to-boost-construction-equipment-manufacturing-12511134",
-      "publishedAt": "2026-12-25T05:49:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏗️"
     }
   ],
   "drop": {
@@ -1245,7 +1245,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/entertainment/bollywood-news/story/anupam-kher-speaks-youth-congress-out-on-rahul-gandhi-how-become-good-indian-share-video-with-mother-dulari-tmovg-dskc-2731043-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T19:15:06.000Z",
+      "publishedAt": "2026-12-25T19:24:05.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
