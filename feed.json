@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T19:30:54.609Z",
+  "generatedAt": "2026-12-25T20:25:39.562Z",
   "stupid": [
     {
       "id": "32nw5m",
@@ -59,6 +59,18 @@
       "url": "https://www.hindustantimes.com/trending/canadian-police-serve-up-festive-mystery-with-investigation-into-santa-s-aircraft-101798176230408.html",
       "publishedAt": "2026-12-25T05:39:47.000Z",
       "absurdity": 2,
+      "india": false,
+      "emoji": "🎅"
+    },
+    {
+      "id": "1ur5mf7",
+      "feed": "stupid",
+      "headline": "Canadian police probe mysterious flying object; Santa and reindeer turn out to be the answer",
+      "summary": "What first looked like a possible UFO sighting in Canada led police to investigate reports of a mysterious flying object. The explanation turned out to be rather festive, with Santa Claus and his reindeer at the centre of the mystery. The story has made for a cheerful end to what began as a puzzling report.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/world/ufo-sighting-canadian-police-investigate-reports-of-mysterious-flying-object-12510984",
+      "publishedAt": "2026-12-25T05:06:37.000Z",
+      "absurdity": 3,
       "india": false,
       "emoji": "🎅"
     },
@@ -281,6 +293,42 @@
   ],
   "serious": [
     {
+      "id": "hr9fr3",
+      "feed": "serious",
+      "headline": "Eight killed in Meghalaya mine blast; five labourers had gone for work",
+      "summary": "A blast in a mine in Meghalaya has killed eight people, according to the report's headline. It says five labourers had gone to the state in search of livelihood. No further details were provided in the text available.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/meghalaya-east-jaintia-hills-illegal-coal-mine-explosion-assam-laborers-death-ntc-acwi-dskc-2731173-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-25T20:15:07.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "10lg5vk",
+      "feed": "serious",
+      "headline": "Punjab employees breach three barricades in protest outside CM Bhagwant Mann's residence",
+      "summary": "Employees in Punjab broke through three barricades during a protest outside Chief Minister Bhagwant Mann's residence. The available details are limited, and the text does not state the employees' demands or what action, if any, the authorities took after the barricades were breached.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/punjab-employees-breach-3-barricades-in-protest-outside-bhagwant-manns-sangrur-residence-3068942-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-25T19:58:17.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📢"
+    },
+    {
+      "id": "167ktmi",
+      "feed": "serious",
+      "headline": "Mehbooba says national interest cannot be subservient to foreign policy",
+      "summary": "Former Chief Minister Mehbooba Mufti said national interest and protection of local industries cannot be subservient to foreign policy. She criticised the Centre over what she described as the \"sacrifice\" of Jammu and Kashmir's horticulture sector for geopolitical gains.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece",
+      "publishedAt": "2026-12-25T19:32:15.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🍎"
+    },
+    {
       "id": "15ut6sh",
       "feed": "serious",
       "headline": "Viral video emerges in East Delhi teenager's death; police probe authenticity",
@@ -305,18 +353,6 @@
       "emoji": "❄️"
     },
     {
-      "id": "hr9fr3",
-      "feed": "serious",
-      "headline": "Eight killed in Meghalaya mine blast; five labourers had gone for work",
-      "summary": "A blast in a mine in Meghalaya has killed eight people, according to the report's headline. It says five labourers had gone to the state in search of livelihood. No further details were provided in the text available.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/meghalaya-east-jaintia-hills-illegal-coal-mine-explosion-assam-laborers-death-ntc-acwi-dskc-2731173-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-25T19:24:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
-    },
-    {
       "id": "qurx6t",
       "feed": "serious",
       "headline": "EESL and APEPDCL explore two battery storage projects in Andhra Pradesh",
@@ -327,6 +363,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🔋"
+    },
+    {
+      "id": "lt0ps5",
+      "feed": "serious",
+      "headline": "Rajasthan Roadways flags off 511 new buses in Jaipur",
+      "summary": "Rajasthan Roadways has added 511 new buses to its fleet, which were flagged off in Jaipur. The Chief Minister said the AC sleeper buses, introduced for the first time, would make long-distance journeys more comfortable for passengers travelling across the state.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/rajasthan/511-new-buses-of-rajasthan-roadways-flagged-off-in-jaipur/article71856671.ece",
+      "publishedAt": "2026-12-25T19:20:12.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
     },
     {
       "id": "1g4ijo2",
@@ -425,100 +473,64 @@
       "emoji": "⛏️"
     },
     {
-      "id": "1wqv12u",
+      "id": "nkgbmu",
       "feed": "serious",
-      "headline": "Cleaner accused of sexually assaulting woman on Unchahar Express; held at Ghaziabad",
-      "summary": "A cleaner on the Unchahar Express has been accused of dragging a woman into a train toilet and sexually assaulting her. When the train arrived at Ghaziabad, the Government Railway Police took the accused into custody.",
+      "headline": "Pune Police question 30 people, examine 60,000 accounts in Bank of Maharashtra cyber fraud",
+      "summary": "Pune Police have questioned 30 people and examined 60,000 accounts in the Bank of Maharashtra cyber fraud case. The alleged fraud involved 1,113 transactions across 57 banks, after cybercriminals tampered with the bank's maker-checker system and its OTP facility.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/cleaner-drags-woman-into-moving-trains-toilet-sexually-assaults-her-12513074#publisher=newsstand",
-      "publishedAt": "2026-12-25T18:52:11.000Z",
+      "url": "https://www.ndtvprofit.com/india/bank-of-maharashtra-cyber-fraud-pune-police-question-30-people-examine-60-000-accounts-12513057",
+      "publishedAt": "2026-12-25T16:00:33.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚆"
+      "emoji": "🏦"
     },
     {
-      "id": "11lsg00",
+      "id": "1jdjdw5",
       "feed": "serious",
-      "headline": "Congress' first candidate list favours old guard and dynasties, leaves big decisions for later",
-      "summary": "Congress has released its first list of candidates. The list shows that old guard leaders and dynasties feature prominently, and that turncoats have also benefited. While several prominent leaders have been accommodated, the party has chosen to keep some of its biggest political decisions for a later round of candidates.",
+      "headline": "Agency recovers 15 kg heroin from suspected Pakistan-linked drug network",
+      "summary": "An agency has recovered 15 kg of heroin from a suspected Pakistan-linked trafficking network. The network allegedly used drones to ferry narcotics across the border. The report's title refers to 24 heroin consignments and two cops in connection with the drug syndicate.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/old-guard-rules-turncoats-cash-in-political-dynasties-get-a-boost-big-guns-left-waiting-12513388#publisher=newsstand",
-      "publishedAt": "2026-12-25T18:43:53.000Z",
+      "url": "https://www.ndtv.com/india-news/2-cops-a-civil-service-aspirant-and-a-drone-trail-to-pakistans-drug-network-12512389",
+      "publishedAt": "2026-12-25T13:22:50.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗳️"
+      "emoji": "🚁"
     },
     {
-      "id": "i30khf",
+      "id": "t495z3",
       "feed": "serious",
-      "headline": "Supreme Court lifts restraint on ethanol allocations, directs OMCs to follow capacity-linked formula",
-      "summary": "The Supreme Court has lifted its restraint on ethanol allocations and directed oil marketing companies to follow a capacity-linked formula. Under the allocation framework, cooperative sugar mills and dedicated ethanol plants with long-term offtake agreements get priority, while the remaining procurement is distributed among other suppliers. The available text is cut off and gives no further details.",
+      "headline": "Al Jazeera calls Pakistan's ban a \"serious escalation\"",
+      "summary": "Qatari broadcaster Al Jazeera said it \"strongly condemns the decision\" by Pakistan to ban it. The network described the move as a \"serious escalation that undermines press freedom and the independence of journalism\".",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/supreme-court-lifts-restraint-on-ethanol-allocations-directs-omcs-to-follow-capacity-linked-formula-12512730",
-      "publishedAt": "2026-12-25T14:29:24.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "olffas",
-      "feed": "serious",
-      "headline": "Torrent Power's 3,000 MW pumped storage project faces PILs in Bombay High Court",
-      "summary": "Torrent Power's proposed 3,000 MW pumped storage project in Maharashtra faces two public interest litigations in the Bombay High Court. The court has scheduled a joint hearing of the petitions for February 9, 2027. The available text does not describe the grounds on which the petitions challenge the project.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/torrent-power-faces-bombay-high-court-pil-over-3-000-mw-pumped-storage-project-in-maharashtra-12512612",
-      "publishedAt": "2026-12-25T13:56:41.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚡"
-    },
-    {
-      "id": "diluuj",
-      "feed": "serious",
-      "headline": "Israeli strikes leave widespread destruction across Gaza",
-      "summary": "Israeli strikes have left widespread destruction across Gaza. The available report gives no further details on the locations affected, casualties or the circumstances of the strikes.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-      "publishedAt": "2026-12-25T19:15:44.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏚️"
-    },
-    {
-      "id": "1hziiv4",
-      "feed": "serious",
-      "headline": "Trump wishes 'Merry Christmas' while attacking criminals and immigration",
-      "summary": "US President Donald Trump wished people a 'MERRY CHRISTMAS' while criticising criminals and immigration. He spoke about his administration's record on crime and deportations. He also downplayed the Republicans' losses in the midterm elections.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-      "publishedAt": "2026-12-25T19:12:43.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇺🇸"
-    },
-    {
-      "id": "1xn37xi",
-      "feed": "serious",
-      "headline": "Trump targets 'illegal immigrants' in Christmas message, calls them 'sickos'",
-      "summary": "US President Donald Trump has targeted 'illegal immigrants' in his Christmas message, using the word 'sickos'. His latest remark focusses heavily on urban law enforcement and immigration controls.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/sickos-trump-targets-illegal-immigrants-in-christmas-message-12513398#publisher=newsstand",
-      "publishedAt": "2026-12-25T18:57:55.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇺🇸"
-    },
-    {
-      "id": "13l6y2x",
-      "feed": "serious",
-      "headline": "Report: 74-year-old Palestinian woman assaulted at Israeli base",
-      "summary": "Jerusalem Daily reports that a 74-year-old Palestinian woman was assaulted at an Israeli base. The available text carries no further details, including the location, who was involved, the circumstances of the incident or any response from authorities.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
-      "publishedAt": "2026-12-25T18:45:31.000Z",
+      "url": "https://www.ndtv.com/world-news/al-jazeera-slams-pakistan-ban-as-serious-escalation-12513446#publisher=newsstand",
+      "publishedAt": "2026-12-25T20:04:10.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "📰"
+    },
+    {
+      "id": "noxups",
+      "feed": "serious",
+      "headline": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "summary": "Pakistan has shut the Islamabad bureau of Al Jazeera. CCTV footage captures security officials taking part in the closure of the broadcaster's office in the capital.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "publishedAt": "2026-12-25T19:45:43.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🎥"
+    },
+    {
+      "id": "3snov8",
+      "feed": "serious",
+      "headline": "Auto sales rise in December, but rural demand remains a concern",
+      "summary": "Auto sales have surged in December, though rural demand remains a concern. According to VAHAN data, vehicle registrations across categories reached 19.84 lakh units between December 1 and 23, compared with 16.62 lakh units in the corresponding period last year.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/december-auto-sales-hero-motocorp-maruti-suzuki-m-m-tata-motors-auto-sales-surge-19-percent-in-december-but-rural-demand-remains-a-concern-say-analyst-12511334",
+      "publishedAt": "2026-12-25T07:30:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚗"
     }
   ],
   "drop": {
@@ -831,6 +843,18 @@
   },
   "held": [
     {
+      "id": "15datll",
+      "feed": "serious",
+      "headline": "Wisconsin doctor restored farmland for endangered butterflies; land trust buys 230 acres",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/nature/a-wisconsin-eye-doctor-turned-old-farmland-into-habitat-for-endangered-butterflies-planting-the-wild-lupine-their-larvae-need-a-year-after-his-death-a-land-trust-reportedly-bought-230-acres-for-a-public-preserve/articleshow/137014127.cms",
+      "publishedAt": "2026-12-25T19:20:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
       "id": "atjd1c",
       "feed": "serious",
       "headline": "Veer Baal Diwas 2026: Date, History And Significance Of The Day",
@@ -865,6 +889,18 @@
       "absurdity": 2,
       "india": false,
       "confidence": 0.55
+    },
+    {
+      "id": "z8sfcx",
+      "feed": "serious",
+      "headline": "No Lottery, No Jackpot: How This Railway Ticket Checker Collected Rs 1 Crore In Fines",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/no-lottery-no-jackpot-how-this-railway-ticket-checker-collected-rs-1-crore-in-fines-12512903",
+      "publishedAt": "2026-12-25T16:12:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
     },
     {
       "id": "14z65j2",
@@ -913,18 +949,6 @@
       "absurdity": 2,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "1guvdj7",
-      "feed": "serious",
-      "headline": "Kendriya Vidyalaya Admissions 2027: Check Registration Dates, Documents Required",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/education/kendriya-vidyalaya-admissions-2027-check-registration-dates-documents-required-12511913",
-      "publishedAt": "2026-12-25T10:37:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "1yptu1m",
@@ -1019,30 +1043,6 @@
       "url": "https://www.ndtv.com/offbeat/railway-crorepati-bhusaval-ticket-checker-collects-over-rs-1-crore-in-fines-12510983#publisher=newsstand",
       "publishedAt": "2026-12-25T04:57:53.000Z",
       "absurdity": 1,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "abm36e",
-      "feed": "stupid",
-      "headline": "Pigeons can warn their flock of predators simply by looking at them",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/scientists-tracking-pigeons-discovered-that-one-bird-can-alert-others-to-a-predator-simply-by-looking-at-it-a-motion-capture-experiment-reveals-how-the-warning-spreads-through-a-flock/articleshow/137012377.cms",
-      "publishedAt": "2026-12-25T04:10:00.000Z",
-      "absurdity": 2,
-      "india": false,
-      "confidence": 0.55
-    },
-    {
-      "id": "1el4v2m",
-      "feed": "serious",
-      "headline": "Gold Rate Today: Coin Vs Gold Bar Vs Jewellery Prices In Bengaluru, Chennai, Mumbai & More",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-coin-vs-bar-vs-jewellery-prices-december-25-12510626",
-      "publishedAt": "2026-12-25T03:16:26.000Z",
-      "absurdity": 0,
       "india": true,
       "confidence": 0.6
     },
@@ -1245,7 +1245,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/entertainment/bollywood-news/story/anupam-kher-speaks-youth-congress-out-on-rahul-gandhi-how-become-good-indian-share-video-with-mother-dulari-tmovg-dskc-2731043-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T19:24:05.000Z",
+      "publishedAt": "2026-12-25T20:15:07.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
