@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T09:02:11.585Z",
+  "generatedAt": "2026-12-25T11:17:03.642Z",
   "stupid": [
     {
       "id": "1ubkwvm",
@@ -267,30 +267,6 @@
       "emoji": "🔺"
     },
     {
-      "id": "6g2bgh",
-      "feed": "stupid",
-      "headline": "American man skateboards from California to Florida in 38 days, sets record",
-      "summary": "Chad Caruso has bagged a world record for travelling across the United States on a skateboard. He went from Venice Beach in California to Neptune Beach in Florida. The journey took 38 days, from May 1 to June 8, 2026.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/california-to-florida-on-a-skateboard-in-38-days-american-man-bags-world-record-101798014700804.html",
-      "publishedAt": "2026-12-23T08:37:21.000Z",
-      "absurdity": 3,
-      "india": false,
-      "emoji": "🛹"
-    },
-    {
-      "id": "a2514a",
-      "feed": "stupid",
-      "headline": "Six-year-old's flight selfie request leads to chat with FDA chief Tukaram Mundhe",
-      "summary": "A six-year-old boy met Maharashtra Food and Drug Administration chief Tukaram Mundhe on a Pune-Bengaluru flight. What began as a request for a photograph turned into a light-hearted, candid conversation about food safety. The boy's mother recalls sending him over for the selfie, calling it a 'big mistake' in a playful way.",
-      "source": "India.com",
-      "url": "https://www.india.com/viral/big-mistake-mother-recalls-sending-son-advik-for-selfie-with-ias-tukaram-mundhe-8555736/",
-      "publishedAt": "2026-12-22T10:38:24.000Z",
-      "absurdity": 2,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
       "id": "18vyrb1",
       "feed": "stupid",
       "headline": "Owl tries to grab chihuahua, ends up stuck in car grille",
@@ -353,136 +329,184 @@
   ],
   "serious": [
     {
-      "id": "1ry9utd",
+      "id": "w6p5h4",
       "feed": "serious",
-      "headline": "DRDO's HEAUV completes deep dive trial in Arabian Sea",
-      "summary": "The Defence Research and Development Organisation's HEAUV has reportedly completed a deep dive trial in the Arabian Sea. The headline describes it as a new strength for India in the depths of the ocean. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/defence-news/story/drdo-heauv-successful-deep-dive-trials-arabian-sea-indigenous-underwater-drone-indian-navy-rptc-2730572-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T08:39:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌊"
-    },
-    {
-      "id": "80ckcy",
-      "feed": "serious",
-      "headline": "Bank of India hit by cyber attack; some services shut",
-      "summary": "Bank of India has reportedly faced a cyber attack. Some of its services have been shut, and fund transfers have also been halted, according to the report. Customers are concerned about the safety of their deposits. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/business/news/story/bank-of-india-cyber-attack-qr-code-fund-mobile-banking-service-stop-tutd-dskc-2730569-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T08:39:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
-    },
-    {
-      "id": "1lwn48v",
-      "feed": "serious",
-      "headline": "Gang kills Tamil Nadu man over shop rivalry, report says",
-      "summary": "A gang in Tamil Nadu hacked a man to death over a rivalry linked to shops, according to the report. The attackers also beheaded him and amputated his leg. No further details about the victim, the location or any arrests were given in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/kanyakumari-flower-seller-murder-six-accused-absconding-shop-rivalry-suspected-3068684-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T08:34:47.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "nj23mq",
-      "feed": "serious",
-      "headline": "Former UP RLD chief Ramashish Rai joins Congress",
-      "summary": "Ramashish Rai, a former Uttar Pradesh chief of the RLD, has joined the Congress. He was inducted into the party at its 24, Akbar Road office in Delhi. Congress' Uttar Pradesh in-charge Rajendra Pal Gautam and co-in-charge Abhishek Dutt were present at the event.",
+      "headline": "Congress asks Yogi Adityanath to answer CAG report on MGNREGA in Uttar Pradesh",
+      "summary": "The Congress has said MGNREGA has been left in disarray in Uttar Pradesh and that Chief Minister Yogi Adityanath must answer. The party said poor labourers do not need empty propaganda but require the right to work. It demanded answers to questions raised in a report by the Comptroller and Auditor General (CAG).",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/former-uttar-pradesh-rld-chief-ramashish-rai-joins-congress/article71855916.ece",
-      "publishedAt": "2026-12-25T08:26:27.000Z",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/mgnrega-left-in-disarray-in-uttar-pradesh-cm-must-answer-congress/article71855777.ece",
+      "publishedAt": "2026-12-25T11:07:32.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗳️"
+      "emoji": "🏗️"
     },
     {
-      "id": "r4r56c",
+      "id": "l1i5j3",
       "feed": "serious",
-      "headline": "UP school children sit on mats in winter despite Rs 1,200 crore budget",
-      "summary": "Schoolchildren in Uttar Pradesh are braving winter while sitting on classroom mats because of a lack of desks, a report says. This comes despite a budget of Rs 1,200 crore mentioned in the headline. No further details were available in the text provided.",
+      "headline": "Karnataka farmers protest private lenders over evictions amid debt crisis",
+      "summary": "Farmers in Karnataka have protested against private lenders amid a debt crisis. They alleged that finance company staff, who had been pressing constantly for repayment, evicted six members of a family, including an infant, and locked the house. The family was reportedly left with no choice but to live on the street in the biting cold.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/farmers-protest-against-private-lenders-over-evictions-amid-debt-crisis/article71855849.ece",
+      "publishedAt": "2026-12-25T11:06:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌾"
+    },
+    {
+      "id": "1317f9e",
+      "feed": "serious",
+      "headline": "Mathura residents face civic woes as temple dispute heats up before 2027 polls",
+      "summary": "Ahead of the 2027 Uttar Pradesh election, the Krishna Janmabhoomi-Shahi Idgah dispute is gaining political currency in Mathura. Beyond the temple politics, residents are grappling with civic neglect, tourism pressures, and fears over their homes and livelihoods, according to a report by Ishita Mishra.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/between-temple-bells-and-election-drums/article71850176.ece",
+      "publishedAt": "2026-12-25T11:06:18.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛕"
+    },
+    {
+      "id": "1dcbmpk",
+      "feed": "serious",
+      "headline": "Rajapaksa praises India's stand on Sheikh Hasina, makes remark on Bangladesh",
+      "summary": "Rajapaksa has praised India's stand on Sheikh Hasina and made a significant remark directed at Bangladesh, according to the headline. No further details were provided in the available text.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/education-today/news/story/up-government-schools-children-continue-to-sit-on-floors-despite-rs-1200-crore-budget-3068648-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T08:19:57.000Z",
+      "url": "https://www.aajtak.in/world/story/sheikh-hasina-india-protection-sri-lanka-praise-asks-bangladesh-tarique-rahman-ntc-mnrd-smsr-2730820-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T11:06:05.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏫"
+      "emoji": "🇮🇳"
     },
     {
-      "id": "1dl2ynp",
+      "id": "78lozb",
       "feed": "serious",
-      "headline": "Mangaluru fisherfolk seek 'outer port' on three islands near Malpe",
-      "summary": "Fisherfolk in Mangaluru have urged the government to develop three islands near Malpe as an 'outer port'. Seers of the Udupi Admar and Sode Mutt have also asked the government to cancel the tender notification issued for developing the islands for tourism purposes.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Mangalore/fisherfolk-in-mangaluru-urge-government-to-develop-three-islands-near-malpe-as-an-outer-port/article71855837.ece",
-      "publishedAt": "2026-12-25T08:16:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚓"
-    },
-    {
-      "id": "1qb5hby",
-      "feed": "serious",
-      "headline": "Explained: How Goa's taxi problem is driving tourists away",
-      "summary": "Ride-hailing apps such as Uber and Ola do not operate in Goa. Private taxis dominate the state, and their volatile pricing is driving tourists away, according to the explainer. It examines how what is described as a 'taxi mafia' affects visitors to the popular destination.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/goa/how-the-taxi-mafia-in-goa-is-driving-tourists-away-explained/article71852087.ece",
-      "publishedAt": "2026-12-25T08:15:53.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚕"
-    },
-    {
-      "id": "nqkuzt",
-      "feed": "serious",
-      "headline": "Tamil Nadu to give sports jerseys to Classes IX-XII, blue uniforms to VI-VIII",
-      "summary": "The Tamil Nadu government has announced sports jerseys for students of Classes IX to XII and blue uniforms for Classes VI to VIII. Minister Rajmohan said the aim of providing sports uniforms to government school students is to encourage young talent and motivate them to participate in the Olympics.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-govt-announces-sports-jerseys-for-classes-ix-to-xii-blue-uniforms-for-classes-vi-viii/article71855764.ece",
-      "publishedAt": "2026-12-25T08:13:43.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎽"
-    },
-    {
-      "id": "wo44gw",
-      "feed": "serious",
-      "headline": "Woman loses arm after nurse's repeated injections into blocked vein at UP hospital",
-      "summary": "A woman in Uttar Pradesh has lost an arm after a nurse at a hospital repeatedly gave her injections into a blocked vein, according to the report. The available text gives no further details on the hospital, the woman, or any action taken so far.",
+      "headline": "India short by 13.5 squadrons amid three-front air threat; J-10CE questioned",
+      "summary": "A report points to India having 13.5 fewer fighter squadrons than required while facing possible air threats on three fronts. It raises the question of whether the J-10CE aircraft will add to the challenge. No further details were provided in the available text.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/lucknow/story/lucknow-kgmu-inquiry-woman-arm-amputated-after-hip-replacement-surgery-hospital-uttar-pradesh-3068668-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T08:13:27.000Z",
+      "url": "https://www.aajtak.in/defence-news/story/india-three-front-air-war-iaf-fighter-squadron-shortage-bangladesh-china-j10ce-tejas-amca-dskc-2730818-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T11:06:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "192bsm4",
+      "feed": "serious",
+      "headline": "AIIMS doctor explains whether thyroid medicine is needed for life",
+      "summary": "An AIIMS doctor has addressed the common question of whether thyroid medication has to be taken for a lifetime. The doctor also explained ways in which the condition can be kept under control. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/health/story/thyroid-medicine-dose-and-treatment-aiims-doctor-explains-tvisa-dskc-2730790-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T11:06:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🩺"
+    },
+    {
+      "id": "1kkz0tm",
+      "feed": "serious",
+      "headline": "Shivakumar says Karnataka committed to protecting its pluralistic ethos",
+      "summary": "Karnataka Chief Minister D.K. Shivakumar said the government is committed to protecting the state's pluralistic ethos. He said the Christian community should not consider itself a minority. He also highlighted the community's contribution to education and healthcare in the state.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/we-are-committed-to-protecting-karnatakas-pluralistic-ethos-dk-shivakumar/article71855881.ece",
+      "publishedAt": "2026-12-25T11:05:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🤝"
+    },
+    {
+      "id": "ka57pw",
+      "feed": "serious",
+      "headline": "Sena MP introduces private member's bill to repeal Places of Worship Act",
+      "summary": "A Sena MP has introduced a private bill seeking to repeal the Places of Worship Act. The 1991 law was enacted by the P.V. Narasimha Rao government at the height of the Ram Janmabhoomi-Babri Masjid dispute. That dispute was settled in court, while other disputes had been kept out of its purview until now.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/sena-mp-introduces-private-bill-to-repeal-places-of-worship-act/article71855819.ece",
+      "publishedAt": "2026-12-25T11:01:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📜"
+    },
+    {
+      "id": "1oqt39i",
+      "feed": "serious",
+      "headline": "Badal claims ED probe will show CM Bhagwant Mann looted Punjab",
+      "summary": "Shiromani Akali Dal leader Badal claimed an ED probe would prove Chief Minister Bhagwant Mann looted Punjab. Speaking before a meeting of the SAD working committee, he alleged that money taken from Punjab was sent abroad. He alleged the Chief Minister's wife, mother and other relatives were the conduits.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/ed-probe-would-prove-cm-bhagwant-mann-looted-punjab-badal/article71854116.ece",
+      "publishedAt": "2026-12-25T10:55:41.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "b8wogo",
+      "feed": "serious",
+      "headline": "Karnataka orders statewide inspection of IVF centres after Telangana egg harvesting racket",
+      "summary": "Karnataka's Health Department has directed district health officers to inspect registered and unauthorised ART clinics, IVF centres and surrogacy facilities across the state. The move follows an illegal egg harvesting racket in Telangana. The department warned that violators could face cancellation of licences and criminal action.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-orders-state-wide-inspections-of-ivf-centres-over-illegal-egg-harvesting-racket-in-telangana/article71855835.ece",
+      "publishedAt": "2026-12-25T10:54:51.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏥"
     },
     {
-      "id": "tlwn4c",
+      "id": "167ktmi",
       "feed": "serious",
-      "headline": "12 children injured as school bus overturns in Madhya Pradesh",
-      "summary": "Twelve children were injured when a school bus overturned in Madhya Pradesh. Eyewitnesses said local villagers acted with great presence of mind and promptness, and successfully rescued the children who were trapped inside the bus. The available text does not say where exactly the accident happened, what caused it, or how serious the injuries are.",
+      "headline": "Mehbooba says national interest cannot be subservient to foreign policy",
+      "summary": "Former Chief Minister Mehbooba Mufti said national interest and protection of local industries cannot be subservient to foreign policy. She criticised the Centre over what she described as the \"sacrifice\" of Jammu and Kashmir's horticulture sector for geopolitical gains.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/madhya-pradesh/school-children-injured-as-bus-overturns-in-madhya-pradesh/article71855882.ece",
-      "publishedAt": "2026-12-25T08:09:37.000Z",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece",
+      "publishedAt": "2026-12-25T10:53:33.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚌"
+      "emoji": "🍎"
     },
     {
-      "id": "1gu9yra",
+      "id": "1vq0n6n",
       "feed": "serious",
-      "headline": "Supreme Court uses Article 142 to appoint Scheduled Caste woman as Delhi district judge",
-      "summary": "The Supreme Court has invoked its powers under Article 142 of the Constitution to appoint a Scheduled Caste woman as a district judge in Delhi. The article empowers the court to pass any order necessary for doing \"complete justice\" in any cause pending before it. Further details of the case were not provided.",
+      "headline": "Anti-drug committee coordinator killed in attack in Punjab's Sangrur village",
+      "summary": "A village-level coordinator of the anti-drug committee was killed in an attack in a Sangrur village in Punjab. Identified as Singh, he worked under the state's \"Yudh Nashian Virudh\" campaign, according to Superintendent of Police Davinder Attri. No further details about the attack were provided in the available text.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/supreme-court-invokes-article-142-powers-to-appoint-scheduled-caste-woman-as-delhi-district-judge/article71855887.ece",
-      "publishedAt": "2026-12-25T08:08:11.000Z",
+      "url": "https://www.thehindu.com/news/national/punjab/punjab-anti-drug-committee-coordinator-killed-in-attack-in-sangrur-village/article71856198.ece",
+      "publishedAt": "2026-12-25T10:53:12.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⚖️"
+      "emoji": "🕯️"
+    },
+    {
+      "id": "1b6n0q",
+      "feed": "serious",
+      "headline": "Several feared trapped in illegal rat-hole coal mine in Meghalaya",
+      "summary": "Several workers are feared trapped in an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills. The accident happened on Christmas Eve. Some of the workers are from Assam's Barak Valley. No other details on rescue efforts or the number of people trapped were available in the given text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
+      "publishedAt": "2026-12-25T10:51:26.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "kj34qm",
+      "feed": "serious",
+      "headline": "Fire at Srinagar's Dal Lake damages 7 houseboats and 9 sheds",
+      "summary": "A major fire at Dal Lake in Srinagar damaged seven houseboats and nine sheds. Tourists were evacuated from the area. No further details about the cause of the fire, injuries or the extent of the damage were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/srinagar/story/kashmir-dal-lake-fire-seven-houseboats-nine-sheds-damaged-tourists-evacuated-3068774-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T10:50:48.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔥"
+    },
+    {
+      "id": "y79459",
+      "feed": "serious",
+      "headline": "Sri Lankan Tamil refugees in Tamil Nadu not eligible for Indian citizenship, Foreign Secretary says",
+      "summary": "Foreign Secretary Vikram Misri told the Parliamentary Committee on External Affairs that none of the Sri Lankan Tamil refugees living in India are eligible for citizenship, as there is no provision for it. He also informed the parliamentarians that the government is not imposing the visa penalty on them.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/no-provision-for-sri-lankan-tamil-refugees-in-tn-to-acquire-indian-citizenship-foreign-secretary-tells-parliamentary-panel/article71856109.ece",
+      "publishedAt": "2026-12-25T10:50:28.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📄"
     },
     {
       "id": "vnshpx",
@@ -491,22 +515,10 @@
       "summary": "Canada has warned its citizens and OCI cardholders against taking part in anti-government protests in India. A travel advisory says participation could be treated as a visa or immigration violation and could lead to deportation. The text provided does not mention which protests the advisory refers to.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece",
-      "publishedAt": "2026-12-25T08:06:01.000Z",
+      "publishedAt": "2026-12-25T10:49:44.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "✈️"
-    },
-    {
-      "id": "11fxa4s",
-      "feed": "serious",
-      "headline": "Budget 2027: Could a tax cut boost AC and fridge sales?",
-      "summary": "The story looks at whether a tax cut in Budget 2027 could lift sales of air conditioners and refrigerators, and which consumer durables stocks to watch. It notes that better incomes, wider availability of financing options and growing aspirations among consumers in smaller towns are supporting demand for such products.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-will-a-tax-cut-fuel-ac-and-fridge-sales-consumer-durables-stocks-to-watch-12508924",
-      "publishedAt": "2026-12-25T06:58:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "❄️"
     },
     {
       "id": "8017ao",
@@ -533,64 +545,28 @@
       "emoji": "🧑‍🚀"
     },
     {
-      "id": "1thut7z",
+      "id": "dfh4ud",
       "feed": "serious",
-      "headline": "Pune auto driver in focus in Bank of Maharashtra Rs 92 crore heist probe",
-      "summary": "Pune Police are following the money trail across several states in the Rs 92 crore Bank of Maharashtra heist. An unlikely connection has emerged: an auto-rickshaw driver who was allegedly offered money in exchange for access to his bank account. The text does not give further details of the case or any arrests.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/bank-of-maharashtra-rs-92-crore-cyber-fraud-pune-auto-driver-account-under-scanner-12510780",
-      "publishedAt": "2026-12-25T03:20:40.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
-    },
-    {
-      "id": "1npu36d",
-      "feed": "serious",
-      "headline": "Sunni-Shia divide is among extremists, not moderates, says Muslim World League chief",
-      "summary": "The head of the Muslim World League has said the Sunni-Shia divide exists among extremists and not among moderates. The available text carries only the headline statement and gives no further details about where or when the remarks were made.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/muslim-world-league-chief-al-issa-sunni-shia-divide-polarisation-ai-growth-3068685-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T08:23:19.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕌"
-    },
-    {
-      "id": "zkofzp",
-      "feed": "serious",
-      "headline": "Christmas becoming a luxury for many Africans despite economic growth",
-      "summary": "Despite economic growth in Africa, many families are struggling to put food on the table and to reunite with loved ones for Christmas. The report describes the festival as becoming a luxury for too many people on the continent. The text provided gives no further figures or country-level details.",
+      "headline": "Bangladesh reinforces border security over possible return of Sheikh Hasina",
+      "summary": "Bangladesh is on alert over the possible return of ousted Prime Minister Hasina from India. Authorities have reinforced border security as tensions mount. The report describes the preparations as a mix of sandbags and diplomacy. No further details were available in the given text.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
-      "publishedAt": "2026-12-25T08:06:18.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+      "publishedAt": "2026-12-25T10:48:41.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🎄"
+      "emoji": "🛡️"
     },
     {
-      "id": "13q1tw1",
+      "id": "6tc5od",
       "feed": "serious",
-      "headline": "Anupam Kher responds to Congress 'Gaddar' protest, says he won't be threatened",
-      "summary": "Actor Anupam Kher has reacted to a protest by the Congress in which he was called a 'Gaddar', saying he will not be threatened. According to the report, Kher had earlier said he wondered whether Rahul Gandhi could even sing the national anthem, Jana Gana Mana. No further details were provided in the text.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/dont-try-to-intimidate-me-i-am-a-self-made-person-says-anupam-kher-after-congress-workers-allegedly-vandalised-his-mumbai-office-12510323",
-      "publishedAt": "2026-12-24T18:36:26.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗣️"
-    },
-    {
-      "id": "m11t0s",
-      "feed": "serious",
-      "headline": "Stranger spots hand signal for help; abusive boyfriend jailed for 11 years",
-      "summary": "A British woman who suffered months of physical and psychological abuse by her boyfriend was rescued after a stranger noticed her making a hand signal for help. The man has since been sentenced to 11 years in jail. The text does not give further details of the case.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/british-woman-s-secret-hand-signal-for-help-gets-abusive-boyfriend-11-years-in-jail-101798170718269.html",
-      "publishedAt": "2026-12-25T03:57:08.000Z",
+      "headline": "Canada's last Arctic lake vanishes after ice shelf collapse",
+      "summary": "Canada's last Arctic lake has vanished for good following the collapse of an ice shelf, according to the headline. No further details were available in the given text.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/earth/canadas-last-arctic-freshwater-lake-vanishes-permanently-after-ice-shelf-collapse-scientists-reveal-the-loss-of-the-milne-ice-shelf-devastated-a-rare-ecosystem-that-had-survived-for-thousands-of-years-in-the-last-ice-area/articleshow/137006640.cms",
+      "publishedAt": "2026-12-25T09:33:44.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🤚"
+      "emoji": "🧊"
     }
   ],
   "drop": {
@@ -939,6 +915,66 @@
   },
   "held": [
     {
+      "id": "1yptu1m",
+      "feed": "serious",
+      "headline": "IITian founder recalls Mumbai slum roots while thanking Anand Mahindra for hailing his clean-tech startup",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/iitian-founder-recalls-mumbai-slum-roots-while-thanking-anand-mahindra-for-hailing-his-clean-tech-startup-101798194371445.html",
+      "publishedAt": "2026-12-25T10:36:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "qn00xp",
+      "feed": "stupid",
+      "headline": "Wisdom Returns To Nesting Grounds: Wisdom prepares nest with new companion; egg-laying remains uncertain",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/nature/a-wild-albatross-banded-in-1956-after-she-had-laid-an-egg-is-now-at-least-75-and-believed-to-be-the-worlds-oldest-wild-bird-this-month-she-was-seen-building-a-nest-on-a-remote-pacific-atoll-with-a-new-partner/articleshow/137036136.cms",
+      "publishedAt": "2026-12-25T10:25:00.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.5
+    },
+    {
+      "id": "5zc2ij",
+      "feed": "serious",
+      "headline": "Robinhood CEO wants employees to be ‘24/7 employees’ with AI help: ‘You can do this while still sleeping’",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/robinhood-ceo-wants-employees-to-be-24-7-employees-with-ai-help-you-can-do-this-while-still-sleeping-101798193513864.html",
+      "publishedAt": "2026-12-25T10:23:35.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1auxooo",
+      "feed": "stupid",
+      "headline": "From white to red: Gutkha stains in Gulmarg’s snow leaves internet angry | Viral",
+      "summary": "",
+      "source": "India.com",
+      "url": "https://www.india.com/viral/from-white-to-red-gutkha-stains-in-gulmargs-snow-leaves-internet-angry-viral-8556778/",
+      "publishedAt": "2026-12-25T10:14:03.000Z",
+      "absurdity": 2,
+      "india": true,
+      "confidence": 0.4
+    },
+    {
+      "id": "1pdp52d",
+      "feed": "stupid",
+      "headline": "Elon Musk's X Gives Like Button A Christmas Makeover With Reindeer Animation",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/elon-musks-x-gives-like-button-a-christmas-makeover-with-reindeer-animation-12511824#publisher=newsstand",
+      "publishedAt": "2026-12-25T10:08:07.000Z",
+      "absurdity": 1,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
       "id": "10jyeqf",
       "feed": "serious",
       "headline": "China exam authority faces backlash for asking students to trim their eyelashes",
@@ -1131,18 +1167,6 @@
       "confidence": 0.6
     },
     {
-      "id": "t8n8w1",
-      "feed": "serious",
-      "headline": "Christmas Eve Supermoon: Full Moon nears Earth after sunset; skywatchers can view it unaided",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/space/christmas-supermoon-2026-how-to-watch-the-closest-full-moon-since-january-2018-tonight-as-it-rises-in-the-east-around-sunset-on-christmas-eve-with-no-telescope-needed-and-it-wont-be-this-close-again-until-2028/articleshow/137001646.cms",
-      "publishedAt": "2026-12-24T05:34:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
       "id": "1fe6rzm",
       "feed": "stupid",
       "headline": "US police department scraps plan to auction off K9 dog after public outrage",
@@ -1227,18 +1251,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1paoa7g",
-      "feed": "stupid",
-      "headline": "Fear of AI taking your job has a new name in Japan: ‘Gyurareru’",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/fear-of-ai-taking-your-job-has-a-new-name-in-japan-gyurareru-101798014386199.html",
-      "publishedAt": "2026-12-23T08:38:32.000Z",
-      "absurdity": 2,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "1llzwpg",
       "feed": "stupid",
       "headline": "Bengaluru Hospital Creates 'Work From Hospital' Desk, Leaves Social Media Divided",
@@ -1273,18 +1285,6 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.55
-    },
-    {
-      "id": "4af3n1",
-      "feed": "serious",
-      "headline": "Why Anand Mahindra believes AI could be the next smartphone moment in 2027",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/why-anand-mahindra-believes-ai-could-be-the-next-smartphone-moment-in-2027-new-year-vision-message-3068666-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T08:00:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     }
   ]
 }
