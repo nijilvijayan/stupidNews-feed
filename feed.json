@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T23:05:44.154Z",
+  "generatedAt": "2026-12-25T23:26:43.313Z",
   "stupid": [
     {
       "id": "32nw5m",
@@ -293,6 +293,18 @@
   ],
   "serious": [
     {
+      "id": "1m8jxui",
+      "feed": "serious",
+      "headline": "Indian-origin man charged with wife's murder in US; 13-year-old daughter unharmed",
+      "summary": "An Indian-origin man has been charged with murdering his wife in the United States. His 13-year-old daughter was unharmed. The available report gives no further details about the circumstances of the case, the location, or the legal proceedings.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/indian-origin-man-charged-with-killing-wife-at-home-13-year-old-daughter-found-unharmed-3068943-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-25T23:20:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
       "id": "dr6h25",
       "feed": "serious",
       "headline": "UP man kills wife over affair suspicion, then son who witnessed it",
@@ -389,30 +401,6 @@
       "emoji": "❄️"
     },
     {
-      "id": "qurx6t",
-      "feed": "serious",
-      "headline": "EESL and APEPDCL explore two battery storage projects in Andhra Pradesh",
-      "summary": "Energy Efficiency Services Limited and APEPDCL are exploring two battery-energy storage projects in Andhra Pradesh. Together they would have a capacity of 4 MW/16 MWh. The projects aim to show practical uses of battery storage in improving distribution network efficiency, supporting peak demand and replacing diesel-based temporary power generation.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
-      "publishedAt": "2026-12-25T19:22:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔋"
-    },
-    {
-      "id": "lt0ps5",
-      "feed": "serious",
-      "headline": "Rajasthan Roadways flags off 511 new buses in Jaipur",
-      "summary": "Rajasthan Roadways has added 511 new buses to its fleet, which were flagged off in Jaipur. The Chief Minister said the AC sleeper buses, introduced for the first time, would make long-distance journeys more comfortable for passengers travelling across the state.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/rajasthan/511-new-buses-of-rajasthan-roadways-flagged-off-in-jaipur/article71856671.ece",
-      "publishedAt": "2026-12-25T19:20:12.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
       "id": "14qm6gg",
       "feed": "serious",
       "headline": "Accused in Coimbatore techie beheading arrested in Goa, a day later",
@@ -431,10 +419,22 @@
       "summary": "The Christmas truce between Russia and Ukraine has ended, with no reports of major strikes. The short ceasefire was the first of three brokered by the US earlier this month, covering Christmas, the New Year and the Orthodox Christmas.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T22:23:34.000Z",
+      "publishedAt": "2026-12-25T23:21:36.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🕊️"
+    },
+    {
+      "id": "6xqsvz",
+      "feed": "serious",
+      "headline": "Brazil swelters on Christmas Day as Rio reaches highest heat alert",
+      "summary": "Brazil endured intense heat on Christmas Day, with Rio de Janeiro reaching its highest heat alert level. Sao Paulo, the country's most populous city, is also under a heat alert. The city recorded its highest temperature in three years, according to the report.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+      "publishedAt": "2026-12-25T23:08:46.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌡️"
     },
     {
       "id": "ou0thu",
@@ -1095,18 +1095,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1m96htn",
-      "feed": "serious",
-      "headline": "Forgotten Greek school may reveal where Alexander the Great studied under Aristotle",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-forgotten-school-in-greece-may-reveal-where-alexander-the-great-studied-under-aristotle-archaeologists-uncover-nearly-2400-year-old-classrooms-and-a-sprawling-complex-built-under-his-fathers-reign/articleshow/137008373.cms",
-      "publishedAt": "2026-12-24T14:43:48.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "1ej4rlf",
       "feed": "serious",
       "headline": "Child-Free Couples Could Hurt India's Economy By Reducing Spending, Housing Demand, Says Entrepreneur",
@@ -1233,7 +1221,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/entertainment/bollywood-news/story/anupam-kher-speaks-youth-congress-out-on-rahul-gandhi-how-become-good-indian-share-video-with-mother-dulari-tmovg-dskc-2731043-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T22:57:02.000Z",
+      "publishedAt": "2026-12-25T23:15:06.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
