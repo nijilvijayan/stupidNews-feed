@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T21:26:41.917Z",
+  "generatedAt": "2026-12-25T22:26:23.582Z",
   "stupid": [
     {
       "id": "32nw5m",
@@ -25,6 +25,18 @@
       "absurdity": 2,
       "india": true,
       "emoji": "🎟️"
+    },
+    {
+      "id": "fh5e8y",
+      "feed": "stupid",
+      "headline": "Roman pit in Colchester suggests fossil collecting began far earlier than thought",
+      "summary": "Archaeologists excavating a hospital site in Colchester found an ichthyosaur vertebra in a second-century pit. The fossil is around 100 million years old, far older than the pit. Researchers think it was brought from Kent, kept, then buried. The study, published in Britannia, suggests intentional fossil collecting began about 1,600 years before Mary Anning, though its purpose remains unknown.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-100-million-year-old-ichthyosaur-fossil-was-found-in-a-roman-rubbish-pit-in-england-the-1900-year-old-discovery-provides-the-earliest-evidence-of-deliberate-fossil-collecting-1600-years-before-mary-anning/articleshow/136922158.cms",
+      "publishedAt": "2026-12-25T22:00:00.000Z",
+      "absurdity": 2,
+      "india": false,
+      "emoji": "🦴"
     },
     {
       "id": "1jvysyx",
@@ -281,16 +293,16 @@
   ],
   "serious": [
     {
-      "id": "hr9fr3",
+      "id": "dr6h25",
       "feed": "serious",
-      "headline": "Eight killed in Meghalaya mine blast; five labourers had gone for work",
-      "summary": "A blast in a mine in Meghalaya has killed eight people, according to the report's headline. It says five labourers had gone to the state in search of livelihood. No further details were provided in the text available.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/meghalaya-east-jaintia-hills-illegal-coal-mine-explosion-assam-laborers-death-ntc-acwi-dskc-2731173-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-25T21:15:05.000Z",
+      "headline": "UP man kills wife over affair suspicion, then son who witnessed it",
+      "summary": "A man in Uttar Pradesh allegedly killed his wife on suspicion of an affair and then killed their son, who had witnessed the murder. According to police, the bodies were found on Thursday morning. Post-mortem reports indicate that both the woman and the child died due to strangulation.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/up-man-kills-wife-over-affair-suspicion-then-kills-son-who-witnessed-murder-12513471#publisher=newsstand",
+      "publishedAt": "2026-12-25T21:49:14.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⛏️"
+      "emoji": "🚔"
     },
     {
       "id": "1o0vi5m",
@@ -317,18 +329,6 @@
       "emoji": "🤝"
     },
     {
-      "id": "dr6h25",
-      "feed": "serious",
-      "headline": "UP man kills wife over affair suspicion, then son who witnessed it",
-      "summary": "A man in Uttar Pradesh allegedly killed his wife on suspicion of an affair and then killed their son, who had witnessed the murder. According to police, the bodies were found on Thursday morning. Post-mortem reports indicate that both the woman and the child died due to strangulation.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/up-man-kills-wife-over-affair-suspicion-then-kills-son-who-witnessed-murder-12513471#publisher=newsstand",
-      "publishedAt": "2026-12-25T20:36:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
-    },
-    {
       "id": "10lg5vk",
       "feed": "serious",
       "headline": "Punjab employees breach three barricades in protest outside CM Bhagwant Mann's residence",
@@ -339,6 +339,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "📢"
+    },
+    {
+      "id": "1451k64",
+      "feed": "serious",
+      "headline": "Mirwaiz links 33.5% fall in Muslim enrolment in J&K to financial distress",
+      "summary": "The Mirwaiz referred to recent Parliament figures showing a sharp 33.5% decline in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24. He said financial distress could be behind the decline.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece",
+      "publishedAt": "2026-12-25T19:51:22.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎓"
     },
     {
       "id": "167ktmi",
@@ -437,16 +449,40 @@
       "emoji": "🚓"
     },
     {
-      "id": "1xb6ixy",
+      "id": "1xia704",
       "feed": "serious",
-      "headline": "Man enters woman's Bengaluru home, attempts to sexually assault her",
-      "summary": "A man entered a woman's home in Bengaluru and attempted to sexually assault her. The woman reportedly resisted for nearly 20 minutes and screamed for help. As her screams grew louder, the accused stepped out of the house, locked the door from outside and fled.",
+      "headline": "Explosion reported at illegal rat-hole coal mine in Meghalaya; search under way",
+      "summary": "A search operation is under way at an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills after reports of an explosion on Thursday. Authorities are yet to confirm whether anyone is trapped inside the mine. The headline of the report says at least eight people were killed.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/man-enters-womans-bengaluru-home-to-ask-about-rent-then-attempts-to-sexually-assault-her-12512011",
-      "publishedAt": "2026-12-25T13:27:34.000Z",
+      "url": "https://www.ndtv.com/india-news/explosion-at-illegal-coal-mine-in-meghalaya-rescue-teams-called-in-12512417",
+      "publishedAt": "2026-12-25T16:55:33.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚨"
+      "emoji": "⛏️"
+    },
+    {
+      "id": "3vioza",
+      "feed": "serious",
+      "headline": "Bharat Forge-led consortium selected L1 bidder for India's AMCA fighter jet",
+      "summary": "India's indigenous fifth-generation fighter jet programme has received a major private-sector boost. A consortium led by Bharat Forge has been selected as the L1 bidder for the AMCA project.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/bharat-forge-led-consortium-wins-l1-bid-for-indias-indigenous-fifth-generation-fighter-jet-amca-12511877",
+      "publishedAt": "2026-12-25T10:12:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "8cuag9",
+      "feed": "serious",
+      "headline": "19 killed, 12 injured in Nigeria stampede over rumoured rice distribution",
+      "summary": "A stampede in Nigeria over a rumoured Christmas rice distribution has killed 19 people and injured 12 others, according to the report. No further details were provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/19-killed-12-injured-in-stampede-over-rumoured-christmas-rice-distribution-in-nigeria-3068945-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-25T21:44:19.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇳🇬"
     },
     {
       "id": "12aayqc",
@@ -495,30 +531,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🎁"
-    },
-    {
-      "id": "el4q7i",
-      "feed": "serious",
-      "headline": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine's major cities. With the ceasefire now over, Ukrainians fear that attacks may begin again.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-      "publishedAt": "2026-12-25T20:18:38.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🎄"
-    },
-    {
-      "id": "18b1rj4",
-      "feed": "serious",
-      "headline": "As Trump again threatens Iran, what are the war's prospects in 2027?",
-      "summary": "As Donald Trump again threatens Iran, the story looks ahead to the prospects of the war in 2027. Predictions include a likely breakthrough in diplomacy, as well as more negative impacts on global energy trade.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-      "publishedAt": "2026-12-25T20:12:52.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛢️"
     }
   ],
   "drop": {
@@ -879,18 +891,6 @@
       "confidence": 0.6
     },
     {
-      "id": "uh8su5",
-      "feed": "serious",
-      "headline": "Gold, Silver Rate: Check City-wise 18K, 24K, 22K Gold Price In Jodhpur, Mysore",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-gold-and-silver-live-updates-today-december-25-check-18k-24k-22k-gold-prices-in-mumbai-delhi-chennai-bengaluru-and-othe-12510619",
-      "publishedAt": "2026-12-25T17:20:58.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
       "id": "iia6ce",
       "feed": "stupid",
       "headline": "Michigan man skips work and drives 80 km to find stranger's missing dog after its owner suffers a stroke",
@@ -1245,7 +1245,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/entertainment/bollywood-news/story/anupam-kher-speaks-youth-congress-out-on-rahul-gandhi-how-become-good-indian-share-video-with-mother-dulari-tmovg-dskc-2731043-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T21:15:05.000Z",
+      "publishedAt": "2026-12-25T22:15:06.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
