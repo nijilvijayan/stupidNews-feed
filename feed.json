@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T01:27:02.308Z",
+  "generatedAt": "2026-12-25T03:32:32.291Z",
   "stupid": [
     {
       "id": "17ua8ub",
@@ -25,18 +25,6 @@
       "absurdity": 2,
       "india": true,
       "emoji": "💍"
-    },
-    {
-      "id": "1s8idxz",
-      "feed": "stupid",
-      "headline": "Trump answers children's calls to Norad Santa tracker",
-      "summary": "Donald Trump took children's calls to the Norad Santa tracker, a tradition that began 71 years ago. It started when a child accidentally dialled a military hotline after seeing a misprinted department store advertisement for Santa. The annual service has since grown into a festive habit for many families.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T22:55:49.000Z",
-      "absurdity": 2,
-      "india": false,
-      "emoji": "🎅"
     },
     {
       "id": "1euyb00",
@@ -73,6 +61,18 @@
       "absurdity": 3,
       "india": false,
       "emoji": "🦕"
+    },
+    {
+      "id": "2mzcmk",
+      "feed": "stupid",
+      "headline": "OpenAI shares pictures of virtual wedding organised by 17 AI agents",
+      "summary": "OpenAI has shared pictures of a virtual wedding organised by 17 AI agents. According to the report, the bots exchanged vows, composed a Chinese-language opera and invited OpenAI employees to attend the ceremony. No further details about the event were given in the text.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/technology/ai-agents-find-love-openai-shares-pictures-of-virtual-wedding-organised-by-17-bots-12510109",
+      "publishedAt": "2026-12-24T17:06:48.000Z",
+      "absurdity": 4,
+      "india": false,
+      "emoji": "💒"
     },
     {
       "id": "18l2xak",
@@ -365,124 +365,172 @@
   ],
   "serious": [
     {
-      "id": "1jjth4k",
+      "id": "1qyteme",
       "feed": "serious",
-      "headline": "PM Surya Ghar: new rule and deadline for Rs 78,000 subsidy",
-      "summary": "A report talks about a new rule under the PM Surya Ghar scheme, which offers 300 units of free electricity. It mentions a deadline linked to the subsidy of Rs 78,000 under the scheme. The available text gives no further details on the rule or the deadline.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/business/utility/story/pm-surya-ghar-4-january-new-rule-300-unit-free-bijli-78000-rupee-subsidy-check-its-deadline-tutc-dskc-2730059-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-25T01:15:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "☀️"
-    },
-    {
-      "id": "sabkek",
-      "feed": "serious",
-      "headline": "Swami Shraddhanand was killed over Shuddhi campaign; Gandhi called killer a brother",
-      "summary": "Swami Shraddhanand was killed over his Shuddhi campaign. The title notes that Mahatma Gandhi referred to the man who killed him as a brother. No further details about the killing, the date or the circumstances are given in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/history-of-it/story/swami-shraddhanand-assassination-100-years-ghar-wapsi-shuddhi-movement-gandhi-history-itspc-3068187-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T01:00:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕊️"
-    },
-    {
-      "id": "1pvv6yn",
-      "feed": "serious",
-      "headline": "Christmas brings rain and snow in hills, fog and cold wave in plains",
-      "summary": "Christmas arrived with rain and snow in the hills, while the plains faced dense fog and a cold wave. The text gives no further details on specific places, temperatures or how travel and daily life were affected.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/science/story/christmas-arrives-with-rain-snow-in-hills-dense-fog-cold-wave-in-plains-delhi-3068375-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T00:30:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌫️"
-    },
-    {
-      "id": "lkcwyj",
-      "feed": "serious",
-      "headline": "President Murmu meets Chenchus from Amrabad Tiger Reserve at Rashtrapati Nilayam",
-      "summary": "President Droupadi Murmu met a small group of Chenchus from the Amrabad Tiger Reserve in the Nallamala forests at the Rashtrapati Nilayam on Thursday. She inquired about their well-being and also asked how others in their villages were doing.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/president-droupadi-murmu-meets-nallamala-forest-chenchus-from-amrabad-tiger-reserve-12510593#publisher=newsstand",
-      "publishedAt": "2026-12-25T00:09:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌳"
-    },
-    {
-      "id": "5n2sg3",
-      "feed": "serious",
-      "headline": "Rajnath Singh praises Chaudhary Charan Singh as mentor at awards ceremony",
-      "summary": "Rajnath Singh praised Charan Singh for a rare blend of a farmer's sensitivity, a lawyer's analytical mind and a thinker's foresight. He likened Charan Singh to Mahatma Gandhi in moral conviction and simplicity, and to Sardar Vallabhbhai Patel in resolve. The remarks came at an awards ceremony.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/rajnath-singh-praises-chaudhary-charan-singh-as-mentor-at-awards-ceremony-12510587#publisher=newsstand",
-      "publishedAt": "2026-12-24T23:56:38.000Z",
+      "headline": "Haryana farmers to continue agitation after talks with CM on sugarcane SAP fail",
+      "summary": "Talks between Haryana farmers and the Chief Minister on a hike in the sugarcane State Advised Price (SAP) failed to produce a breakthrough. Farmers' representatives said they would hold a meeting at the protest site to decide the future course of the agitation, which will continue for now.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/haryana/haryana-farmers-to-continue-stir-as-talks-with-cm-on-sugarcane-sap-hike-fail/article71854150.ece",
+      "publishedAt": "2026-12-25T02:22:20.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🌾"
     },
     {
-      "id": "6p0i6r",
+      "id": "1p9xx19",
       "feed": "serious",
-      "headline": "Delhi wakes to foggy Christmas Day; IMD issues yellow alert",
-      "summary": "Delhi saw foggy conditions on Christmas Day, Friday, and the India Meteorological Department has issued a yellow alert. The weather body warned that the fog might affect road traffic and advised drivers to exercise caution while travelling.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/foggy-christmas-day-for-delhi-weather-body-issues-yellow-alert-12510412#publisher=newsstand",
-      "publishedAt": "2026-12-24T23:47:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌫️"
-    },
-    {
-      "id": "16a2wo4",
-      "feed": "serious",
-      "headline": "Air India to launch direct Mumbai-Tel Aviv flights from April 2027",
-      "summary": "Air India will start a new direct Mumbai-Tel Aviv route from April 2027. According to the release, the route will make Israel more accessible to travellers from Mumbai and western India, a significant market for leisure, business, incentive and luxury travel, and will expand connectivity options from other Indian cities.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/air-india-to-launch-new-direct-mumbai-tel-aviv-route-from-april-2027-12510578#publisher=newsstand",
-      "publishedAt": "2026-12-24T23:27:58.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "1317f9e",
-      "feed": "serious",
-      "headline": "Mathura residents face civic woes as temple dispute heats up before 2027 polls",
-      "summary": "Ahead of the 2027 Uttar Pradesh election, the Krishna Janmabhoomi-Shahi Idgah dispute is gaining political currency in Mathura. Beyond the temple politics, residents are grappling with civic neglect, tourism pressures, and fears over their homes and livelihoods, according to a report by Ishita Mishra.",
+      "headline": "Chhattisgarh Opposition leader seeks special Assembly session on tribal issues",
+      "summary": "Chhattisgarh Leader of Opposition Charan Das Mahant has written to the Speaker seeking a special session of the Assembly to discuss tribal issues. He said all political parties should deliberate on the matter and find a way forward to prevent a recurrence.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/between-temple-bells-and-election-drums/article71850176.ece",
-      "publishedAt": "2026-12-24T23:20:15.000Z",
+      "url": "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-lop-writes-to-speaker-seeks-special-assembly-special-session-to-discuss-tribal-issues/article71853636.ece",
+      "publishedAt": "2026-12-25T02:18:42.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛕"
+      "emoji": "🏛️"
     },
     {
-      "id": "rpf619",
+      "id": "1304gke",
       "feed": "serious",
-      "headline": "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
-      "summary": "Congress MPs from Haryana have introduced a Bill seeking a legal guarantee for minimum support price (MSP). No further details were available in the report.",
+      "headline": "Coimbatore techie seen with accused boyfriend on CCTV hours before beheading",
+      "summary": "CCTV footage shows a techie in Coimbatore with her boyfriend, who is the accused, hours before she was beheaded. No other details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/coimbatore/story/coimbatore-beheading-case-cctv-shows-boyfriend-riding-with-it-professional-swathi-3068555-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T02:18:26.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📹"
+    },
+    {
+      "id": "1gtcgjh",
+      "feed": "serious",
+      "headline": "Former bank clerk looted Rs 1.85 crore over six years, routed it to family",
+      "summary": "A former bank clerk allegedly looted Rs 1.85 crore and routed the money to the accounts of family members over a period of six years. The report looks at how the alleged fraud was carried out. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/madhya-pradesh-panna-bank-fraud-former-clerk-arrested-rs-1-85-crore-embezzlement-routed-money-to-family-accounts-in-6-years-3068552-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T02:12:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
+      "id": "1yorlf3",
+      "feed": "serious",
+      "headline": "Video shows Bhopal sisters fighting back after assault, chasing armed men",
+      "summary": "A video from Bhopal shows two sisters fighting back after being assaulted. They are seen chasing the armed men and thrashing them. No other details about the incident were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/bhopal/story/bhopal-sisters-chase-five-armed-accused-help-police-arrest-them-madhya-pradesh-3068550-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T02:10:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📹"
+    },
+    {
+      "id": "snp4jy",
+      "feed": "serious",
+      "headline": "Assam launches drive to clear encroachments from over 1,150 acres",
+      "summary": "The Assam government has launched an operation in the Sarthebari Revenue Circle to clear encroachments from more than 1,150 acres of land.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/haryana/haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71854327.ece",
-      "publishedAt": "2026-12-24T22:20:21.000Z",
+      "url": "https://www.thehindu.com/news/national/assam/assam-govt-launches-drive-to-clear-over-1150-acres-of-land/article71853620.ece",
+      "publishedAt": "2026-12-25T02:10:25.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🌾"
+      "emoji": "🚜"
     },
     {
-      "id": "1h1a853",
+      "id": "kfpc9y",
       "feed": "serious",
-      "headline": "Sundaram-Clayton director quits, citing promoter differences diverting MD's focus",
-      "summary": "A director of Sundaram-Clayton has resigned, citing differences among the company's promoters that have persisted for some time. In his statement, he said he believes the time and attention of Managing Director Dr Lakshmi Venu have been diverted because of the rift.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/sundaram-clayton-director-r-anandakrishnan-quits-says-promoter-rift-diverted-md-lakshmi-venus-focus-12510104",
-      "publishedAt": "2026-12-24T17:36:06.000Z",
+      "headline": "Visakhapatnam's 'Operation LUNGS' drives hit small vendors, GVMC at odds with them",
+      "summary": "The GVMC is at loggerheads with traditional vendors and young entrepreneurs after repeated drives to clear encroachments and reoccupy roadside stall areas. Affected owners report a severe drop in footfall and income and want a lasting solution. The civic body has proposed 21 designated vending zones, with the first three to become operational soon.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/operation-lungs-stifles-small-vendors-in-visakhapatnam/article71854334.ece",
+      "publishedAt": "2026-12-25T02:04:35.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💼"
+      "emoji": "🛒"
+    },
+    {
+      "id": "wbrwy7",
+      "feed": "serious",
+      "headline": "Bihar cracks down on VIP culture; ministers, officials remove hooters and sirens",
+      "summary": "Bihar has begun a crackdown on VIP culture, with ministers and officials removing hooters and sirens from their vehicles. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/bihar-cracks-down-on-vip-culture-ministers-officials-remove-hooters-and-sirens-rohtas-3068549-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T02:03:43.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "xf7b9k",
+      "feed": "serious",
+      "headline": "Centre notifies 2001 Census Scheduled Tribe figures for Goa at 9.9%",
+      "summary": "The Centre has notified the 2001 Census figures of Scheduled Tribes in Goa, putting them at 9.9% of the total population. According to the notification, Goa had a population of 13,47,668 in the 2001 Census, of which 1,33,156 belonged to Scheduled Tribes.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/goa/centre-notifies-2001-census-figures-of-scheduled-tribes-in-goa-at-99-of-total-population/article71855440.ece",
+      "publishedAt": "2026-12-25T02:02:36.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📊"
+    },
+    {
+      "id": "1jjwwem",
+      "feed": "serious",
+      "headline": "Hyderabad's farmers stuck with restricted land despite real-estate boom",
+      "summary": "As Hyderabad's real-estate boom pushes land prices up, an estimated 50,000 farmers across 700 villages cannot build on or fully use their properties because of conservation-zone restrictions under HMDA's 2013 Master Plan. The report highlights their struggle to unlock the value of land worth crores, alleged disparity in development permissions, and their demand for a review of the zoning rules.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/hyderabad-a-city-soaring-skywards-its-farmers-kept-grounded/article71852450.ece",
+      "publishedAt": "2026-12-25T02:00:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏗️"
+    },
+    {
+      "id": "cwwizc",
+      "feed": "serious",
+      "headline": "Dimple's Uttarakhand role and Akhilesh's two-state strategy amid Congress UP seat talks",
+      "summary": "A report looks at the role Dimple Yadav may play in Uttarakhand and Akhilesh Yadav's two-state strategy, as seat-sharing talks with the Congress in Uttar Pradesh continue. Only the headline was available, so further details are not known.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/elections/assembly/story/dimple-yadav-iqra-hasan-uttarakhand-polls-akhilesh-yadav-solution-congress-seat-talks-uttar-pradesh-elections-itspc-3068328-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T02:00:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "zhe8w0",
+      "feed": "serious",
+      "headline": "Housing Board tells Madras High Court CM Vijay's Porur land needs no NOC",
+      "summary": "The issue caused a political storm in Tamil Nadu, with accusations that Chief Minister C. Joseph Vijay's 2017 application was expedited by the Tamil Nadu Housing Board only after he assumed office. The board has now told the Madras High Court that the property does not require its NOC at all.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/chief-minister-vijays-porur-land-does-not-require-noc-at-all-asserts-tamil-nadu-housing-board-but-how-explained/article71852694.ece",
+      "publishedAt": "2026-12-25T01:43:48.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "gug4i6",
+      "feed": "serious",
+      "headline": "Speeding auto-rickshaw hits two women in Bihar, flips over; CCTV captures incident",
+      "summary": "CCTV footage from Bihar shows a speeding auto-rickshaw running over two women before it flips over. No further details, such as the location, the women's condition or any action taken, were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/bihar/story/bihar-munger-road-accident-cctv-shows-auto-rickshaw-hitting-two-women-three-wheeler-flips-over-tarapur-3068547-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T01:42:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "ftmjza",
+      "feed": "serious",
+      "headline": "Only 857 respond as Delhi gets 15-day extension to verify 47.56 lakh voters",
+      "summary": "Delhi has been given a 15-day extension to verify 47.56 lakh voters, but only 857 have responded so far. No further details were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-electoral-roll-only-857-excluded-voters-submit-forms-after-15-day-extension-to-verify-4756-lakh-voters-ptag-3068524-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T01:30:22.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
     },
     {
       "id": "7ryyu9",
@@ -497,6 +545,54 @@
       "emoji": "🧑‍🚀"
     },
     {
+      "id": "7qz4p4",
+      "feed": "serious",
+      "headline": "Budget 2027: When gifts from non-relatives become taxable",
+      "summary": "If gifts received from non-relatives cross Rs 50,000 in a year, the entire amount is added to the receiver's taxable income under Income from Other Sources. It is then taxed at the person's applicable slab rate, rather than only the amount above the Rs 50,000 limit.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-when-does-a-gift-become-taxable-the-rs-50-000-rule-explained-12508944",
+      "publishedAt": "2026-12-24T14:26:27.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎁"
+    },
+    {
+      "id": "11ipl7o",
+      "feed": "serious",
+      "headline": "Bangladesh: 48-hour shutdown announced before Sheikh Hasina's return; Awami League supporters to protest",
+      "summary": "A 48-hour shutdown has been announced in Bangladesh ahead of Sheikh Hasina's return, and Awami League supporters are set to take to the streets. No further details were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-bangladesh-awami-league-48-hour-lockdown-ntc-aktw-rptc-2730279-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T02:15:07.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇧🇩"
+    },
+    {
+      "id": "1lj38q5",
+      "feed": "serious",
+      "headline": "Floods in Congo's capital kill 115, affect 5,600 families",
+      "summary": "Floods in the capital of Congo have killed 115 people and hit 5,600 families, according to the headline. No further details were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/congo-kinshasa-floods-many-killed-thousands-families-affected-heavy-rainfall-ntc-ksrj-dskc-2730278-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T02:15:07.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌊"
+    },
+    {
+      "id": "1lqse5m",
+      "feed": "serious",
+      "headline": "FDA suspends licences of Bodhi Café and Juhu Vile Parle Gymkhana Club",
+      "summary": "Maharashtra's Food and Drug Administration has suspended the licences of Bodhi Café and the Juhu Vile Parle Gymkhana Club in Mumbai over violations. The action was part of a statewide enforcement drive on December 23 and 24, during which the FDA carried out 102 inspections across hotels, restaurants and other establishments.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/india/tukaram-mundhe-led-maharashtra-fda-suspends-licences-of-bodhi-caf-juhu-vile-parle-gymkhana-club-over-food-safety-violations-12509258",
+      "publishedAt": "2026-12-24T13:58:13.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🍽️"
+    },
+    {
       "id": "1wzxh3w",
       "feed": "serious",
       "headline": "Christmas Eve storms cause flight chaos and flood warnings in US",
@@ -507,102 +603,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "⛈️"
-    },
-    {
-      "id": "1jfx5ry",
-      "feed": "serious",
-      "headline": "Trump says Rubio is speaking to Cuba as US pressure on Havana mounts",
-      "summary": "US President Donald Trump said Secretary of State Marco Rubio is speaking to Cuba, as American pressure on Havana mounts. The text provided gives no further details on the nature of the talks, their timing or what the United States is seeking from Cuba.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/trump-says-rubio-in-talks-with-cuba-warns-havana-against-military-threat-3068545-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T00:37:45.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇨🇺"
-    },
-    {
-      "id": "kd6jwp",
-      "feed": "serious",
-      "headline": "SCSS, FD or Post Office MIS: choosing for seniors after rate hike",
-      "summary": "A Budget 2027 piece compares three options for senior citizens: bank fixed deposits, the Senior Citizens Savings Scheme (SCSS) and the Post Office Monthly Income Scheme. It notes that all three are distinct financial products with different features. The text given does not include rates or a specific recommendation.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-scss-fd-or-post-office-mis-the-best-pick-for-seniors-after-the-rate-hike-12508505",
-      "publishedAt": "2026-12-24T12:32:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💰"
-    },
-    {
-      "id": "1kt9gwp",
-      "feed": "serious",
-      "headline": "Trump says Rubio talks to Cuba 'a lot', calls island 'failed nation'",
-      "summary": "US President Donald Trump said Secretary of State Marco Rubio talks to Cuba 'a lot' and called the island a 'failed nation'. Speaking on Christmas Eve, he did not rule out seeking regime change. The text provides no further detail on any planned US action.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-      "publishedAt": "2026-12-25T00:21:25.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇺🇸"
-    },
-    {
-      "id": "10lpqbz",
-      "feed": "serious",
-      "headline": "Libya reopens Tripoli airport after 12 years, targets 20 million passengers",
-      "summary": "Libya has reopened its Tripoli airport after 12 years. Authorities are aiming to handle 20 million passengers annually.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/libya-reopens-tripoli-international-airport-after-12-years-begins-expansion-plan-3068543-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T00:17:17.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "✈️"
-    },
-    {
-      "id": "167bnfc",
-      "feed": "serious",
-      "headline": "Iran says 14 tankers hit mines near Hormuz; US calls reports false",
-      "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in the past two days. The United States has rejected the claim, calling the reports false and accusing Iran of lying.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-      "publishedAt": "2026-12-25T00:00:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚢"
-    },
-    {
-      "id": "5j9v27",
-      "feed": "serious",
-      "headline": "Maharashtra Bill may let Tata Trust pick trustees by majority; RBI may have say",
-      "summary": "A proposed Maharashtra amendment could allow trustees at the Sir Dorabji Tata Trust to be appointed by majority vote. The trust's deed provides for majority decision-making. The headline adds that the Reserve Bank of India may still have a say, though the text gives no further details.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/maharashtra-bill-could-let-tata-trust-pick-trustees-by-majority-but-rbi-may-have-a-say-12508634",
-      "publishedAt": "2026-12-24T11:46:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1jhvcm3",
-      "feed": "serious",
-      "headline": "Trump says he will veto US chip export control bill",
-      "summary": "US President Donald Trump has said he will veto a bill on chip export controls. China has strongly opposed the new curbs. Its foreign ministry spokesman said on Thursday that the new bill 'severely damages' relations. The text does not give further details of the bill's provisions.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/donald-trump-wont-veto-us-chip-export-control-bill-report-12510449#publisher=newsstand",
-      "publishedAt": "2026-12-24T23:40:28.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💻"
-    },
-    {
-      "id": "1u2uwce",
-      "feed": "serious",
-      "headline": "Iran's president rejects cyberattack accusations in call with Macron",
-      "summary": "Iran's president has rejected accusations of cyberattacks during a call with French President Emmanuel Macron. Macron urged Tehran to stop what he called hostile actions, as Paris blames the IRGC for hacks on supermarket fridges.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-      "publishedAt": "2026-12-24T23:37:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💻"
     }
   ],
   "drop": {
@@ -1095,18 +1095,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1l1sxih",
-      "feed": "serious",
-      "headline": "Eicher, TMPV, Hyundai: Goldman Sachs Revises Targets On 11 Auto Stocks | Check Full List",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/eicher-motors-sansera-tmpv-ashok-leyland-tata-motors-hyundai-endurance-technologies-craftsman-goldman-sachs-revises-targets-on-11-auto-stocks-today-si-12506590",
-      "publishedAt": "2026-12-24T02:49:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
       "id": "1lrevz1",
       "feed": "serious",
       "headline": "McKinsey urges consultants to stop ‘mindless’ AI use as bills soar: report",
@@ -1335,40 +1323,28 @@
       "confidence": 0.55
     },
     {
-      "id": "iobj1m",
+      "id": "13v5kf9",
       "feed": "serious",
-      "headline": "कौन होगा ट्रंप का उत्तराधिकारी? वेंस को समर्थन देने पर अमेरिकी राष्ट्रपति बोले- अभी काफी समय है",
+      "headline": "Youth Congress workers deface Anupam Kher's office, he says won't be silenced",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/donald-trump-delays-2028-presidential-election-decision-republican-leadership-uncertain-ntc-acwi-dskc-2730273-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T01:15:06.000Z",
+      "url": "https://www.indiatoday.in/india/story/anupam-kher-office-acting-school-in-mumbai-defaced-by-indian-youth-congress-with-gaddar-bjp-dalal-graffiti-actor-says-wont-be-silenced-3068553-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T02:02:08.000Z",
       "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
+      "india": true,
+      "confidence": 0.75
     },
     {
-      "id": "15d416q",
-      "feed": "stupid",
-      "headline": "A Christmas message from the International Space Station",
-      "summary": "",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-      "publishedAt": "2026-12-25T00:36:09.000Z",
-      "absurdity": 1,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "1voi997",
+      "id": "s8scg9",
       "feed": "serious",
-      "headline": "Australian mainland set for first white Christmas in 20 years",
+      "headline": "Christmas 2026: Stock Markets, Banks Closed Today? Check Details",
       "summary": "",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T23:45:25.000Z",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/business-news/christmas-december-25-2026-stock-markets-banks-closed-today-check-details-12510634#publisher=newsstand",
+      "publishedAt": "2026-12-25T01:21:37.000Z",
       "absurdity": 0,
-      "india": false,
-      "confidence": 0.55
+      "india": true,
+      "confidence": 0.6
     }
   ]
 }
