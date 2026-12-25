@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T19:28:49.315Z",
+  "generatedAt": "2026-12-25T19:30:54.609Z",
   "stupid": [
     {
       "id": "32nw5m",
@@ -293,6 +293,18 @@
       "emoji": "🔍"
     },
     {
+      "id": "4ksrp",
+      "feed": "serious",
+      "headline": "Red alert issued for heavy snowfall in Himachal's Lahaul-Spiti and Kinnaur",
+      "summary": "A red alert has been issued for heavy snowfall in Himachal Pradesh's Lahaul-Spiti and Kinnaur districts. People have been urged to take the weather warning seriously and follow the directions issued by the authorities in case of any emergency.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/red-alert-issued-for-heavy-snowfall-in-himachals-lahaul-spiti-kinnaur-12513423#publisher=newsstand",
+      "publishedAt": "2026-12-25T19:24:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "❄️"
+    },
+    {
       "id": "hr9fr3",
       "feed": "serious",
       "headline": "Eight killed in Meghalaya mine blast; five labourers had gone for work",
@@ -377,6 +389,18 @@
       "emoji": "💡"
     },
     {
+      "id": "quisyp",
+      "feed": "serious",
+      "headline": "Four charred to death as Rajasthan Roadways bus drags car, hits transformer",
+      "summary": "Four people were charred to death after a Rajasthan Roadways bus dragged a car and hit a transformer. According to reports, three of the dead have been identified as Subhadra, her son Divyansh, and Suman. All three were in the car and were reportedly residents of Mathura.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/4-charred-to-death-as-rajasthan-roadways-bus-drags-car-hits-transformer-12513384#publisher=newsstand",
+      "publishedAt": "2026-12-25T18:56:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
+    },
+    {
       "id": "1mvz7j",
       "feed": "serious",
       "headline": "Police inspector among seven arrested in Vijayawada dacoity case",
@@ -389,64 +413,40 @@
       "emoji": "🚔"
     },
     {
-      "id": "quisyp",
+      "id": "8vx285",
       "feed": "serious",
-      "headline": "Four charred to death as Rajasthan Roadways bus drags car, hits transformer",
-      "summary": "Four people were charred to death after a Rajasthan Roadways bus dragged a car and hit a transformer. According to reports, three of the dead have been identified as Subhadra, her son Divyansh, and Suman. All three were in the car and were reportedly residents of Mathura.",
+      "headline": "Chinakuri mine workers fear for livelihoods after Bengal blast",
+      "summary": "Surviving workers at Chinakuri in Bengal, after a mine blast, face another crisis. They are worried about how they will provide for their families if the company's operations cease or if mining under this project does not resume.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/4-charred-to-death-as-rajasthan-roadways-bus-drags-car-hits-transformer-12513384#publisher=newsstand",
-      "publishedAt": "2026-12-25T18:36:58.000Z",
+      "url": "https://www.ndtv.com/india-news/in-bengal-mine-blast-workers-who-survive-face-another-existential-threat-12501096#publisher=newsstand",
+      "publishedAt": "2026-12-25T18:54:06.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚌"
+      "emoji": "⛏️"
     },
     {
-      "id": "129fekl",
+      "id": "1wqv12u",
       "feed": "serious",
-      "headline": "Devaswom Minister visits Sabarimala amid BJP protests and criticism over pilgrim woes",
-      "summary": "The Devaswom Minister visited Sabarimala amid BJP protests and criticism over difficulties faced by pilgrims. Mr. Muraleedharan told reporters that the situation at Sabarimala had returned to normal and that the pilgrimage was progressing smoothly.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/devaswom-minister-visits-sabarimala-amid-bjp-protests-pilgrim-woes-draws-flak/article71857401.ece",
-      "publishedAt": "2026-12-25T18:33:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🙏"
-    },
-    {
-      "id": "eblw7a",
-      "feed": "serious",
-      "headline": "Allahabad HC: Married persons cannot enter live-in relationships without divorce",
-      "summary": "The Allahabad High Court has held that married persons cannot enter live-in relationships without first obtaining a divorce.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/allahabad-high-court-married-adults-divorce-before-live-in-relationship-3068940-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T18:29:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "13jcnd2",
-      "feed": "serious",
-      "headline": "PM Modi urges BJP workers to practise positive politics ahead of polls",
-      "summary": "Prime Minister Narendra Modi asked BJP workers to practise positive politics ahead of the polls season. He was addressing a virtual webinar held after the conclusion of a massive nationwide grassroots-level outreach campaign.",
+      "headline": "Cleaner accused of sexually assaulting woman on Unchahar Express; held at Ghaziabad",
+      "summary": "A cleaner on the Unchahar Express has been accused of dragging a woman into a train toilet and sexually assaulting her. When the train arrived at Ghaziabad, the Government Railway Police took the accused into custody.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/practice-positive-politics-pm-modi-to-bjp-workers-ahead-of-polls-season-12513356#publisher=newsstand",
-      "publishedAt": "2026-12-25T18:25:58.000Z",
+      "url": "https://www.ndtv.com/india-news/cleaner-drags-woman-into-moving-trains-toilet-sexually-assaults-her-12513074#publisher=newsstand",
+      "publishedAt": "2026-12-25T18:52:11.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🎤"
+      "emoji": "🚆"
     },
     {
-      "id": "xv59sj",
+      "id": "11lsg00",
       "feed": "serious",
-      "headline": "No CRPF jawan killed in a year for first time in nearly 40 years: Amit Shah",
-      "summary": "Union Home Minister Amit Shah has said that, for the first time in nearly 40 years, no CRPF jawan was killed in a year. The text available gives no further details on the period covered, the regions involved or the circumstances behind the figure.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/amit-shah-no-crpf-deaths-2026-neemuch-centre-renamed-lachit-borphukan-3068936-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T18:21:56.000Z",
+      "headline": "Congress' first candidate list favours old guard and dynasties, leaves big decisions for later",
+      "summary": "Congress has released its first list of candidates. The list shows that old guard leaders and dynasties feature prominently, and that turncoats have also benefited. While several prominent leaders have been accommodated, the party has chosen to keep some of its biggest political decisions for a later round of candidates.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/old-guard-rules-turncoats-cash-in-political-dynasties-get-a-boost-big-guns-left-waiting-12513388#publisher=newsstand",
+      "publishedAt": "2026-12-25T18:43:53.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛡️"
+      "emoji": "🗳️"
     },
     {
       "id": "i30khf",
@@ -497,6 +497,18 @@
       "emoji": "🇺🇸"
     },
     {
+      "id": "1xn37xi",
+      "feed": "serious",
+      "headline": "Trump targets 'illegal immigrants' in Christmas message, calls them 'sickos'",
+      "summary": "US President Donald Trump has targeted 'illegal immigrants' in his Christmas message, using the word 'sickos'. His latest remark focusses heavily on urban law enforcement and immigration controls.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/sickos-trump-targets-illegal-immigrants-in-christmas-message-12513398#publisher=newsstand",
+      "publishedAt": "2026-12-25T18:57:55.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇺🇸"
+    },
+    {
       "id": "13l6y2x",
       "feed": "serious",
       "headline": "Report: 74-year-old Palestinian woman assaulted at Israeli base",
@@ -507,18 +519,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "📰"
-    },
-    {
-      "id": "1lvy6fu",
-      "feed": "serious",
-      "headline": "Pakistan revokes Al Jazeera office permits after its Balochistan mine attack coverage",
-      "summary": "Pakistan has revoked Al Jazeera's office permits, according to a letter dated Thursday from the country's Board of Investment. The letter told the network that permits issued in 2016 and 2017 had expired and that it had not secured approval to continue operating out of Islamabad. The headline links the move to its coverage of a Balochistan mine attack.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/pakistan-revokes-al-jazeera-office-permits-over-coverage-of-balochistan-mine-attack-12513387#publisher=newsstand",
-      "publishedAt": "2026-12-25T18:39:21.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "📺"
     }
   ],
   "drop": {
@@ -1258,30 +1258,6 @@
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece",
       "publishedAt": "2026-12-25T19:10:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "1n5u9fd",
-      "feed": "serious",
-      "headline": "Anupam Kher's \"Be A Nice Indian\" Advice To Rahul Gandhi After Congress Protest",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/anupam-khers-be-a-nice-indian-advice-to-rahul-gandhi-after-congress-protest-12513367#publisher=newsstand",
-      "publishedAt": "2026-12-25T18:27:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "4q3dz",
-      "feed": "serious",
-      "headline": "Christmas Rush Slows Down Delhi Traffic, Parking Lots Packed Around Saket Malls",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/christmas-rush-slows-down-delhi-traffic-parking-lots-packed-around-saket-malls-12513363#publisher=newsstand",
-      "publishedAt": "2026-12-25T18:22:34.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
