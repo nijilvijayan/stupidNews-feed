@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T22:26:17.846Z",
+  "generatedAt": "2026-12-25T00:01:20.294Z",
   "stupid": [
     {
       "id": "17ua8ub",
@@ -25,6 +25,18 @@
       "absurdity": 2,
       "india": true,
       "emoji": "💍"
+    },
+    {
+      "id": "1s8idxz",
+      "feed": "stupid",
+      "headline": "Trump answers children's calls to Norad Santa tracker",
+      "summary": "Donald Trump took children's calls to the Norad Santa tracker, a tradition that began 71 years ago. It started when a child accidentally dialled a military hotline after seeing a misprinted department store advertisement for Santa. The annual service has since grown into a festive habit for many families.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T22:55:49.000Z",
+      "absurdity": 2,
+      "india": false,
+      "emoji": "🎅"
     },
     {
       "id": "1euyb00",
@@ -349,33 +361,9 @@
       "absurdity": 1,
       "india": false,
       "emoji": "🐕"
-    },
-    {
-      "id": "18m8n1s",
-      "feed": "stupid",
-      "headline": "Deaf cat Donut officially the world's loudest at 82.7 decibels",
-      "summary": "A deaf cat named Donut, owned by a British couple, has been officially recognised as the loudest cat in the world. Her meow was measured at 82.7 decibels. The announcement comes with a video, so Donut's mighty voice can be heard by everyone who is able to listen.",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/22/guinness-world-records-loudest-cat/8321797948063/",
-      "publishedAt": "2026-12-22T14:03:49.000Z",
-      "absurdity": 2,
-      "india": false,
-      "emoji": "🐱"
     }
   ],
   "serious": [
-    {
-      "id": "k4b1lb",
-      "feed": "serious",
-      "headline": "Bank of India halts online fund transfers amid suspected cyber attack",
-      "summary": "Bank of India has reportedly stopped online fund transfers, triggering alarm over a possible cyber attack. The available report does not give further details on the nature of the suspected attack, how long the restriction will last, or how customers have been affected.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/bank-of-india-cyber-attacks-digital-banking-services-suspended-security-measures-ntc-acwi-dskc-2730265-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-24T22:15:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
-    },
     {
       "id": "1jjth4k",
       "feed": "serious",
@@ -383,10 +371,46 @@
       "summary": "A report talks about a new rule under the PM Surya Ghar scheme, which offers 300 units of free electricity. It mentions a deadline linked to the subsidy of Rs 78,000 under the scheme. The available text gives no further details on the rule or the deadline.",
       "source": "India Today",
       "url": "https://www.aajtak.in/business/utility/story/pm-surya-ghar-4-january-new-rule-300-unit-free-bijli-78000-rupee-subsidy-check-its-deadline-tutc-dskc-2730059-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T22:15:07.000Z",
+      "publishedAt": "2026-12-24T23:15:08.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "☀️"
+    },
+    {
+      "id": "rpf619",
+      "feed": "serious",
+      "headline": "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
+      "summary": "Congress MPs from Haryana have introduced a Bill seeking a legal guarantee for minimum support price (MSP). No further details were available in the report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/haryana/haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71854327.ece",
+      "publishedAt": "2026-12-24T22:20:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌾"
+    },
+    {
+      "id": "1ndq354",
+      "feed": "serious",
+      "headline": "Woman and two children die in house fire in UP; dowry-death case filed",
+      "summary": "A woman and her two children died in a fire at a house in Uttar Pradesh. Police and fire brigade personnel reached the spot after being informed, but the three died of burn injuries before the blaze could be brought under control. A dowry-death case has been filed.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/woman-2-kids-die-in-fire-at-house-in-up-dowry-death-case-filed-12510544#publisher=newsstand",
+      "publishedAt": "2026-12-24T22:18:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔥"
+    },
+    {
+      "id": "reimu5",
+      "feed": "serious",
+      "headline": "IndiGo extends suspension of Riyadh flights till January 15",
+      "summary": "IndiGo has extended the suspension of its flights to Riyadh till January 15. In a post on X, the airline said the operational adjustments were made in view of the prevailing situation in Saudi Arabia. Cities there have faced heightened security concerns amid ongoing attacks by Yemen's Iran-backed Houthi rebels.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/indigo-extends-saudi-arabia-flight-suspension-till-january-15-12510543#publisher=newsstand",
+      "publishedAt": "2026-12-24T22:07:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
     },
     {
       "id": "1cuw6ss",
@@ -473,42 +497,6 @@
       "emoji": "⚖️"
     },
     {
-      "id": "1rry4mh",
-      "feed": "serious",
-      "headline": "Sangam Vihar bus crash: DTC driver sent to 14-day judicial custody",
-      "summary": "A DTC bus driver has been sent to 14-day judicial custody after the crash in Delhi's Sangam Vihar. The defence claims brake failure, while police question the driver's actions moments before the crash. Fresh frontal CCTV footage has emerged, and the court has ordered preservation of the complete bus cabin footage.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-sangam-vihar-bus-crash-dtc-driver-sent-to-14-day-judicial-custody-fresh-frontal-cctv-footage-emerges/article71853441.ece",
-      "publishedAt": "2026-12-24T20:09:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
-      "id": "g2hp3u",
-      "feed": "serious",
-      "headline": "Coimbatore techie seen with boyfriend hours before beheading; police probe",
-      "summary": "A Coimbatore techie, identified as Swathi, was seen with her boyfriend, now a suspect, hours before she was beheaded. Police found portions of a birthday cake, two knives, a helmet and gift items near her body in the early hours of Thursday.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/hours-before-she-was-beheaded-coimbatore-techie-seen-with-suspect-boyfriend-12510327#publisher=newsstand",
-      "publishedAt": "2026-12-24T20:07:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "6p0i6r",
-      "feed": "serious",
-      "headline": "Delhi wakes to foggy Christmas Day; IMD issues yellow alert",
-      "summary": "Delhi saw foggy conditions on Christmas Day, Friday, and the India Meteorological Department has issued a yellow alert. The weather body warned that the fog might affect road traffic and advised drivers to exercise caution while travelling.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/foggy-christmas-day-for-delhi-weather-body-issues-yellow-alert-12510412#publisher=newsstand",
-      "publishedAt": "2026-12-24T20:02:27.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌫️"
-    },
-    {
       "id": "7ryyu9",
       "feed": "serious",
       "headline": "NASA astronauts begin emergency spacewalk to repair ISS cooling system",
@@ -521,28 +509,40 @@
       "emoji": "🧑‍🚀"
     },
     {
-      "id": "1lqse5m",
+      "id": "89s4bc",
       "feed": "serious",
-      "headline": "FDA suspends licences of Bodhi Café and Juhu Vile Parle Gymkhana Club",
-      "summary": "Maharashtra's Food and Drug Administration has suspended the licences of Bodhi Café and the Juhu Vile Parle Gymkhana Club in Mumbai over violations. The action was part of a statewide enforcement drive on December 23 and 24, during which the FDA carried out 102 inspections across hotels, restaurants and other establishments.",
+      "headline": "New CCTV footage shows DTC bus crash in Sangam Vihar; driver jailed for two weeks",
+      "summary": "New CCTV footage has surfaced of a DTC bus accident at a busy intersection in Sangam Vihar, South Delhi. The video shows the bus charging down the intersection before it rams several vehicles and crashes into a wall. The driver has been sent to jail for two weeks. No further details were provided in the text.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/tukaram-mundhe-led-maharashtra-fda-suspends-licences-of-bodhi-caf-juhu-vile-parle-gymkhana-club-over-food-safety-violations-12509258",
-      "publishedAt": "2026-12-24T13:58:13.000Z",
+      "url": "https://www.ndtv.com/india-news/new-cctv-footage-of-delhi-bus-horror-surfaces-driver-sent-to-jail-for-2-weeks-12508654",
+      "publishedAt": "2026-12-24T12:44:30.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🍽️"
+      "emoji": "🚌"
     },
     {
-      "id": "1xr9n0p",
+      "id": "f0fdir",
       "feed": "serious",
-      "headline": "Budget 2027: Speculation over tax relief on salary and freelance income",
-      "summary": "Ahead of Budget 2027, there is widespread speculation about whether taxpayers can expect major relief on salary and freelance income. The report looks at taking up freelance work alongside a regular job, what is allowed and how such income is taxed. The provided text does not detail any specific proposals or rules.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-freelancing-on-the-side-of-your-job-whats-allowed-and-how-its-taxed-12508673",
-      "publishedAt": "2026-12-24T12:47:42.000Z",
+      "headline": "Christmas truce begins, but Ukraine and Russia accuse each other of violations",
+      "summary": "A Christmas truce has begun in the war between Ukraine and Russia. However, the two sides have traded accusations of violations of the truce.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/ukraine-russia-trade-ceasefire-violation-charges-as-christmas-truce-begins-3068542-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-24T23:18:58.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "💼"
+      "india": false,
+      "emoji": "🕊️"
+    },
+    {
+      "id": "1wzxh3w",
+      "feed": "serious",
+      "headline": "Christmas Eve storms cause flight chaos and flood warnings in US",
+      "summary": "Storms on Christmas Eve caused travel disruption across the United States, with flights affected. Flood warnings were also in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T23:14:29.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⛈️"
     },
     {
       "id": "kkoks8",
@@ -555,6 +555,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚕"
+    },
+    {
+      "id": "373517",
+      "feed": "serious",
+      "headline": "Pope hopes the peace of Christmas will spread around the world",
+      "summary": "The Pope expressed hope that the peace of Christmas will spread around the world. Christmas has also brought a pause in fighting in Ukraine, as Moscow and Kyiv abided by the first of three short ceasefires during the holiday period.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/pope-hopes-peace-of-christmas-will-spread-around-the-world-12510549#publisher=newsstand",
+      "publishedAt": "2026-12-24T22:25:41.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🎄"
     },
     {
       "id": "116iirb",
@@ -591,18 +603,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🪖"
-    },
-    {
-      "id": "1wzxh3w",
-      "feed": "serious",
-      "headline": "Christmas Eve storms cause flight chaos and flood warnings in US",
-      "summary": "Storms on Christmas Eve caused travel disruption across the United States, with flights affected. Flood warnings were also in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T21:22:33.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⛈️"
     }
   ],
   "drop": {
@@ -975,30 +975,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1cbmi7h",
-      "feed": "serious",
-      "headline": "Gold, Silver Rate: Silver Prices Gain 2%, Gold 1%; City-wise Rates Here",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-silver-live-updates-on-december-24-check-18k-24k-22k-gold-prices-in-maharashtra-mumbai-delhi-chennai-bengaluru-and-other-cities-commod-12506434",
-      "publishedAt": "2026-12-24T17:34:40.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "khzh0y",
-      "feed": "serious",
-      "headline": "Harsh Goenka Applauds Bengaluru Hospital's 'Work From Hospital' Concept, Calls It Empathy",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/trending/harsh-goenka-applauds-bengaluru-hospitals-work-from-hospital-concept-calls-it-empathy-meeting-innovation-12509996",
-      "publishedAt": "2026-12-24T16:37:53.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
       "id": "1m96htn",
       "feed": "serious",
       "headline": "Forgotten Greek school may reveal where Alexander the Great studied under Aristotle",
@@ -1357,6 +1333,18 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.55
+    },
+    {
+      "id": "iobj1m",
+      "feed": "serious",
+      "headline": "कौन होगा ट्रंप का उत्तराधिकारी? वेंस को समर्थन देने पर अमेरिकी राष्ट्रपति बोले- अभी काफी समय है",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/donald-trump-delays-2028-presidential-election-decision-republican-leadership-uncertain-ntc-acwi-dskc-2730273-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-24T23:15:08.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
     }
   ]
 }
