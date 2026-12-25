@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T00:01:20.294Z",
+  "generatedAt": "2026-12-25T00:27:17.699Z",
   "stupid": [
     {
-      "id": "17ua8ub",
+      "id": "br1hb2",
       "feed": "stupid",
-      "headline": "Baghpat students' winter break appeals to DM charm the internet",
-      "summary": "A video from Baghpat showing students appealing to the District Magistrate for a winter break because of the cold has gained traction online. Users enjoyed the student's candid request and distinctive way of speaking. The clip has left many viewers smiling as the cold weather continues.",
+      "headline": "Baghpat students' plea to DM for winter break goes viral",
+      "summary": "A video from Baghpat in which students appeal to the district magistrate for a winter break because of the cold has gained traction online. Users enjoyed the student's candid appeal and distinctive way of speaking. The clip has charmed viewers with its innocence.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/viral-video-dm-sahab-its-too-cold-baghpat-students-innocent-appeals-for-winter-break-12509964#publisher=newsstand",
+      "url": "https://www.ndtv.com/offbeat/viral-video-dm-sahab-its-too-cold-baghpat-students-innocent-appeals-for-winter-break-12509964",
       "publishedAt": "2026-12-24T16:43:38.000Z",
       "absurdity": 2,
       "india": true,
@@ -371,10 +371,22 @@
       "summary": "A report talks about a new rule under the PM Surya Ghar scheme, which offers 300 units of free electricity. It mentions a deadline linked to the subsidy of Rs 78,000 under the scheme. The available text gives no further details on the rule or the deadline.",
       "source": "India Today",
       "url": "https://www.aajtak.in/business/utility/story/pm-surya-ghar-4-january-new-rule-300-unit-free-bijli-78000-rupee-subsidy-check-its-deadline-tutc-dskc-2730059-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-24T23:15:08.000Z",
+      "publishedAt": "2026-12-25T00:15:06.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "☀️"
+    },
+    {
+      "id": "1317f9e",
+      "feed": "serious",
+      "headline": "Mathura residents face civic woes as temple dispute heats up before 2027 polls",
+      "summary": "Ahead of the 2027 Uttar Pradesh election, the Krishna Janmabhoomi-Shahi Idgah dispute is gaining political currency in Mathura. Beyond the temple politics, residents are grappling with civic neglect, tourism pressures, and fears over their homes and livelihoods, according to a report by Ishita Mishra.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/between-temple-bells-and-election-drums/article71850176.ece",
+      "publishedAt": "2026-12-24T23:20:15.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛕"
     },
     {
       "id": "rpf619",
@@ -461,42 +473,6 @@
       "emoji": "🚔"
     },
     {
-      "id": "1izdv5u",
-      "feed": "serious",
-      "headline": "Modi says India and Nepal committed to taking ties to new heights",
-      "summary": "Prime Minister Narendra Modi spoke over the phone with his Nepalese counterpart Balendra Shah. Modi said India and Nepal are committed to taking their ties to new heights. No other details of the conversation were provided in the available report.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
-      "publishedAt": "2026-12-24T20:45:20.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤝"
-    },
-    {
-      "id": "iyztb",
-      "feed": "serious",
-      "headline": "Pumps brought to drain water from Asansol mine; all 10 accused arrested",
-      "summary": "Pumps have been brought to drain water from a mine in West Bengal's Asansol. All 10 accused in the case have been arrested. They include Alok Agarwal, director of Innovative Mining Projects Private Limited, which was carrying out the mining operations, and its general manager Soumen Chatterjee.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/pumps-brought-to-drain-water-from-west-bengals-asansol-mine/article71853882.ece",
-      "publishedAt": "2026-12-24T20:29:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
-    },
-    {
-      "id": "ll5332",
-      "feed": "serious",
-      "headline": "Intellectually disabled woman raped in Palghar gives birth to baby girl",
-      "summary": "An intellectually disabled woman who was raped in Palghar has given birth to a baby girl, according to the report. The available text does not give further details such as the date, the accused, or any police action taken so far.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/29-year-old-intellectually-disabled-woman-raped-in-palghar-gives-birth-to-baby-girl-3068540-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-24T20:21:41.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
       "id": "7ryyu9",
       "feed": "serious",
       "headline": "NASA astronauts begin emergency spacewalk to repair ISS cooling system",
@@ -509,16 +485,100 @@
       "emoji": "🧑‍🚀"
     },
     {
-      "id": "89s4bc",
+      "id": "eygl92",
       "feed": "serious",
-      "headline": "New CCTV footage shows DTC bus crash in Sangam Vihar; driver jailed for two weeks",
-      "summary": "New CCTV footage has surfaced of a DTC bus accident at a busy intersection in Sangam Vihar, South Delhi. The video shows the bus charging down the intersection before it rams several vehicles and crashes into a wall. The driver has been sent to jail for two weeks. No further details were provided in the text.",
+      "headline": "CSB Bank flags unauthorised transactions in customer accounts after suspected cyber incident",
+      "summary": "Kerala-based private lender CSB Bank has flagged unauthorised transactions in some customer accounts following a suspected cyber incident. The bank said it promptly took precautionary and remedial measures after spotting the transactions.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/new-cctv-footage-of-delhi-bus-horror-surfaces-driver-sent-to-jail-for-2-weeks-12508654",
-      "publishedAt": "2026-12-24T12:44:30.000Z",
+      "url": "https://www.ndtvprofit.com/business/csb-bank-flags-unauthorised-transactions-in-customer-accounts-after-suspected-cyber-incident-12510022",
+      "publishedAt": "2026-12-24T16:42:26.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
+      "id": "1mtz0hm",
+      "feed": "serious",
+      "headline": "Budget 2027: What taxpayers and experts expect on income tax relief",
+      "summary": "Expectations are building around Budget 2027, with the key question being whether the middle class will get income tax relief. Taxpayer demands and expert views are being tracked, including on the new tax regime and the standard deduction.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/union-budget-2027-income-tax-relief-expectations-live-updates-december-24-12506542",
+      "publishedAt": "2026-12-24T16:40:07.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💰"
+    },
+    {
+      "id": "8r89rr",
+      "feed": "serious",
+      "headline": "Singapore Police explain events leading to shooting of Indian bus driver",
+      "summary": "Singapore Police have explained how an incident involving an Indian bus driver unfolded, ending with the driver being shot after a long standoff on a highway. The account was posted on X in response to media queries and traces events from the moment the vehicle was first flagged.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/world/what-led-singapore-police-to-shoot-indian-bus-driver-after-long-highway-standoff-12509621",
+      "publishedAt": "2026-12-24T15:23:36.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚌"
+    },
+    {
+      "id": "10lpqbz",
+      "feed": "serious",
+      "headline": "Libya reopens Tripoli airport after 12 years, targets 20 million passengers",
+      "summary": "Libya has reopened its Tripoli airport after 12 years. Authorities are aiming to handle 20 million passengers annually.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/libya-reopens-tripoli-international-airport-after-12-years-begins-expansion-plan-3068543-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T00:17:17.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "✈️"
+    },
+    {
+      "id": "167bnfc",
+      "feed": "serious",
+      "headline": "Iran says 14 tankers hit mines near Hormuz; US calls reports false",
+      "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in the past two days. The United States has rejected the claim, calling the reports false and accusing Iran of lying.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚢"
+    },
+    {
+      "id": "146m9mw",
+      "feed": "serious",
+      "headline": "flydubai Captain Smit Machchhar says he is happy to be home",
+      "summary": "Captain Smit Machchhar of flydubai, described as a hero, told NDTV he is very happy to be back home in India. He called the feeling amazing and said he was grateful for the support he received. He spoke when asked how it felt to return to India.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/grateful-for-the-support-i-got-flydubai-hero-captain-smit-machchhar-to-ndtv-12508272",
+      "publishedAt": "2026-12-24T11:52:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "1u2uwce",
+      "feed": "serious",
+      "headline": "Iran's president rejects cyberattack accusations in call with Macron",
+      "summary": "Iran's president has rejected accusations of cyberattacks during a call with French President Emmanuel Macron. Macron urged Tehran to stop what he called hostile actions, as Paris blames the IRGC for hacks on supermarket fridges.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+      "publishedAt": "2026-12-24T23:37:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💻"
+    },
+    {
+      "id": "1ab4sl7",
+      "feed": "serious",
+      "headline": "Khalifa Haftar hands eastern Libya's military command to son Saddam",
+      "summary": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar, in a succession move.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "publishedAt": "2026-12-24T23:28:18.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🪖"
     },
     {
       "id": "f0fdir",
@@ -533,76 +593,16 @@
       "emoji": "🕊️"
     },
     {
-      "id": "1wzxh3w",
+      "id": "7256se",
       "feed": "serious",
-      "headline": "Christmas Eve storms cause flight chaos and flood warnings in US",
-      "summary": "Storms on Christmas Eve caused travel disruption across the United States, with flights affected. Flood warnings were also in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T23:14:29.000Z",
+      "headline": "45,000-year-old Neanderthal genome hints ancient groups were more connected",
+      "summary": "A genome from a Neanderthal who lived about 45,000 years ago suggests ancient groups were more connected than previously thought.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-45000-year-old-neanderthal-womans-genome-reveals-no-signs-of-inbreeding-ancient-communities-may-have-been-more-connected-than-previously-thought/articleshow/137008343.cms",
+      "publishedAt": "2026-12-24T23:15:00.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "⛈️"
-    },
-    {
-      "id": "kkoks8",
-      "feed": "serious",
-      "headline": "Shoffr CEO confirms electric cab startup has shut down",
-      "summary": "Shoffr CEO Vikas Bardia has confirmed that the electric cab startup has ceased operations. He said a failed expansion and a cash crunch led to the shutdown, and called it heartbreaking.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/shoffr-ceo-says-failed-expansion-cash-crunch-led-to-cab-firm-s-shutdown-calls-it-heartbreaking-101798108289373.html",
-      "publishedAt": "2026-12-24T10:55:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚕"
-    },
-    {
-      "id": "373517",
-      "feed": "serious",
-      "headline": "Pope hopes the peace of Christmas will spread around the world",
-      "summary": "The Pope expressed hope that the peace of Christmas will spread around the world. Christmas has also brought a pause in fighting in Ukraine, as Moscow and Kyiv abided by the first of three short ceasefires during the holiday period.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/pope-hopes-peace-of-christmas-will-spread-around-the-world-12510549#publisher=newsstand",
-      "publishedAt": "2026-12-24T22:25:41.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🎄"
-    },
-    {
-      "id": "116iirb",
-      "feed": "serious",
-      "headline": "US holiday spending hits record $1 trillion, up 5 percent",
-      "summary": "Spending in the United States has risen 5 percent this holiday season, reaching a record $1 trillion. The surge comes even as concerns about affordability and inflation persist among consumers. The available report does not detail what is driving the spending, though the headline asks what lies behind the record figure.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-      "publishedAt": "2026-12-24T22:08:21.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛍️"
-    },
-    {
-      "id": "qno3gh",
-      "feed": "serious",
-      "headline": "Trump to sign AI chip curbs on China; Beijing warns of countermeasures",
-      "summary": "US President Donald Trump is set to sign curbs on AI chips aimed at China, according to the report. Beijing has warned that it will take countermeasures in response. No further details about the restrictions or the possible Chinese response were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-countermeasures-3068541-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-24T21:53:53.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💻"
-    },
-    {
-      "id": "ev50if",
-      "feed": "serious",
-      "headline": "Global South countries are the top contributors to UN peacekeeping missions",
-      "summary": "The top ten contributors to United Nations peacekeeping missions are all countries from the Global South. The report looks at who risks their lives as the UN's blue helmets to keep the peace in conflict areas around the world.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
-      "publishedAt": "2026-12-24T21:29:16.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🪖"
+      "emoji": "🧬"
     }
   ],
   "drop": {
@@ -951,6 +951,18 @@
   },
   "held": [
     {
+      "id": "qoc42p",
+      "feed": "serious",
+      "headline": "European mistletoe sets genome sequencing record with 94 billion DNA letters",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/european-mistletoe-breaks-genome-sequencing-world-record-with-94-billion-dna-letters-the-christmas-plant-has-30-times-as-much-dna-as-humans/articleshow/137005994.cms",
+      "publishedAt": "2026-12-25T00:15:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
       "id": "7vw51d",
       "feed": "stupid",
       "headline": "4,000-year-old handprint found beneath ancient Egyptian clay soul house",
@@ -973,6 +985,18 @@
       "absurdity": 3,
       "india": false,
       "confidence": 0.6
+    },
+    {
+      "id": "1cbmi7h",
+      "feed": "serious",
+      "headline": "Gold, Silver Rate: Silver Prices Gain 2%, Gold 1%; City-wise Rates Here",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-silver-live-updates-on-december-24-check-18k-24k-22k-gold-prices-in-maharashtra-mumbai-delhi-chennai-bengaluru-and-other-cities-commod-12506434",
+      "publishedAt": "2026-12-24T17:34:40.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     },
     {
       "id": "1m96htn",
@@ -1107,18 +1131,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1t7s1qp",
-      "feed": "stupid",
-      "headline": "Florida python spotted 33 feet up a palm leads scientists to unexpected discovery",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/a-young-burmese-python-kept-appearing-33-feet-up-a-florida-palm-leaving-researchers-curious-scientists-tracking-356-invasive-snakes-eventually-uncovered-a-surprising-winter-pattern-behind-their-unusual-tree-climbing-behaviour/articleshow/136983717.cms",
-      "publishedAt": "2026-12-23T22:00:00.000Z",
-      "absurdity": 3,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "19ecmlm",
       "feed": "serious",
       "headline": "Scientists solve a century-old mystery surrounding China's sealed Silk Road cave",
@@ -1153,18 +1165,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "yv8g1s",
-      "feed": "serious",
-      "headline": "Yale fossil held for 120 years linked to mysterious 66-million-year-old Mongolian bird",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-66-million-year-old-bird-bone-sat-in-yales-museum-collections-for-nearly-120-years-a-princeton-researcher-has-helped-link-it-and-other-north-american-fossils-to-a-mysterious-bird-from-mongolia/articleshow/136989074.cms",
-      "publishedAt": "2026-12-23T16:51:28.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
     },
     {
       "id": "15082so",
@@ -1341,10 +1341,22 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/donald-trump-delays-2028-presidential-election-decision-republican-leadership-uncertain-ntc-acwi-dskc-2730273-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-24T23:15:08.000Z",
+      "publishedAt": "2026-12-25T00:15:06.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.7
+    },
+    {
+      "id": "1voi997",
+      "feed": "serious",
+      "headline": "Australian mainland set for first white Christmas in 20 years",
+      "summary": "",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T23:45:25.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.55
     }
   ]
 }
