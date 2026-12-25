@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T17:54:32.414Z",
+  "generatedAt": "2026-12-25T18:26:57.378Z",
   "stupid": [
     {
       "id": "32nw5m",
@@ -281,28 +281,64 @@
   ],
   "serious": [
     {
-      "id": "14y7ehr",
+      "id": "1wrcdbr",
       "feed": "serious",
-      "headline": "Model and actor Arnab Sharma found dead on apartment stairs in Lucknow",
-      "summary": "Model and actor Arnab Sharma has died in Lucknow under suspicious circumstances. His body was found on the stairs of an apartment building. The circumstances of the death remain unclear and the case is being described as a puzzle. No further details were available in the report.",
+      "headline": "Congress wins 22 deputy pradhan posts, BJP 7 in Rajasthan Panchayat polls",
+      "summary": "Congress has won 22 deputy pradhan posts in the Panchayat polls in Rajasthan, while the BJP has won 7. No further details on the seats, districts or the total number of posts contested were available in the report.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/lucknow-model-actor-arnab-sharma-found-dead-rohtas-plumeria-apartment-ntc-pvzs-rpti-2731133-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T17:48:04.000Z",
+      "url": "https://www.indiatoday.in/india/story/rajasthan-deputy-pradhan-election-results-congress-wins-22-of-38-posts-3068939-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T18:21:16.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🕯️"
+      "emoji": "🗳️"
     },
     {
-      "id": "1mmrdwf",
+      "id": "1xiogij",
       "feed": "serious",
-      "headline": "IMD issues orange alert for rain and snow in Uttarakhand till December 28",
-      "summary": "The India Meteorological Department has issued an orange alert for several districts of Uttarakhand. Rain and snowfall are expected in many districts from December 26 to 28.",
+      "headline": "Court allows woman's abortion during divorce proceedings in special Christmas hearing",
+      "summary": "A court held a special hearing on Christmas and allowed a woman to go ahead with an abortion while she is going through divorce proceedings. No further details about the court, the case or the reasoning behind the order were available in the report.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/uttarakhand/story/uttarakhand-weather-update-rain-snowfall-forecast-imd-alert-mausam-ntc-vdot-rptc-2731020-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T17:48:04.000Z",
+      "url": "https://www.indiatoday.in/india/law-news/story/bombay-high-court-allows-pregnancy-termination-amid-divorce-3068932-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T18:17:03.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🌨️"
+      "emoji": "⚖️"
+    },
+    {
+      "id": "488r1a",
+      "feed": "serious",
+      "headline": "Snowfall disrupts travel in Kashmir on Christmas; 9 flights cancelled in Srinagar",
+      "summary": "Snowfall disrupted travel in Kashmir on Christmas Day. Nine flights were cancelled at Srinagar. The report gives no further details on road closures, the amount of snowfall or how many passengers were affected.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/kashmir-snowfall-srinagar-flights-cancelled-roads-zojila-tunnel-3068933-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T18:08:44.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "❄️"
+    },
+    {
+      "id": "8i0fv1",
+      "feed": "serious",
+      "headline": "Russian woman alleges harassment at hotel; FIR registered against three people",
+      "summary": "A Russian woman has claimed she was harassed at a hotel, where she was allegedly asked whether she was a sex worker. An FIR has been registered against three people. The report does not say where the incident took place or whether anyone has been arrested.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/ghaziabad-hotel-staff-booked-russian-woman-humiliation-room-denial-3068928-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T17:58:22.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏨"
+    },
+    {
+      "id": "1qpm8fe",
+      "feed": "serious",
+      "headline": "AIMIM's Waris Pathan hits back at Congress over Rahul Gandhi's 'gaddar' remark",
+      "summary": "AIMIM leader Waris Pathan said Congress could not \"hand out certificates of loyalty and treason\". He wrote on X, \"We also don't care,\" referring to Rahul Gandhi's terse reply to Akhilesh Yadav, who had disagreed with the use of harsh words.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/rahul-gandhis-gaddar-tirade-gets-anaap-shanaap-retort-from-asaduddin-owaisis-party-12513298",
+      "publishedAt": "2026-12-25T17:51:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗣️"
     },
     {
       "id": "1l60epb",
@@ -413,18 +449,6 @@
       "emoji": "🇮🇳"
     },
     {
-      "id": "onnmy9",
-      "feed": "serious",
-      "headline": "Heavy snowfall hits Kashmir; highways shut, Srinagar flights suspended",
-      "summary": "Kashmir has been hit by heavy snowfall, leading to the closure of highways. Air traffic was also suspended on Friday, and no flights could land or take off from the Srinagar airport.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/jammu-and-kashmir-hit-by-heavy-snowfall-highways-shut-flights-suspended-nh-1-national-12513098#publisher=newsstand",
-      "publishedAt": "2026-12-25T17:26:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "❄️"
-    },
-    {
       "id": "iggkao",
       "feed": "serious",
       "headline": "NRC should not be rushed, says BJP ally in Manipur",
@@ -461,64 +485,16 @@
       "emoji": "🚨"
     },
     {
-      "id": "1mf5s7p",
+      "id": "1vjlktf",
       "feed": "serious",
-      "headline": "Survivor of Bengal coal mine explosion recounts being thrown 15 feet away",
-      "summary": "A survivor of the coal mine tragedy in Bengal has described the horror of the blast, saying he was thrown 15 feet away. The explosion struck the mine on the evening of December 13 and has so far claimed 42 lives.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/was-thrown-15-feet-away-bengal-coal-mine-tragedy-survivor-recounts-horror-12513222#publisher=newsstand",
-      "publishedAt": "2026-12-25T17:11:50.000Z",
+      "headline": "Nigeria: 19 killed, 12 injured in stampede at Christmas event",
+      "summary": "A stampede broke out at a Christmas event in Nigeria when a crowd surged to get food. The incident left 19 people dead and 12 injured. No further details were provided in the report.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/nigeria-christmas-charity-event-calabar-stampede-19-people-killed-ntc-vdot-dskc-2731130-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T18:15:07.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
-    },
-    {
-      "id": "13aaemf",
-      "feed": "serious",
-      "headline": "Punjab CM Mann vows legal route after High Court stays women assistance scheme",
-      "summary": "Punjab Chief Minister Bhagwant Mann says he will pursue every possible legal and constitutional route to restore the women assistance scheme, after the High Court stayed it. He assured beneficiaries that they need not worry.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/punjab/after-high-court-stay-on-women-assistance-scheme-punjab-cm-mann-says-he-would-pursue-legal-constitutional-route-to-restore-it/article71856572.ece",
-      "publishedAt": "2026-12-25T17:07:27.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "1b6n0q",
-      "feed": "serious",
-      "headline": "Several feared trapped in illegal rat-hole coal mine in Meghalaya",
-      "summary": "Several workers are feared trapped in an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills. The accident happened on Christmas Eve. Some of the workers are from Assam's Barak Valley. No other details on rescue efforts or the number of people trapped were available in the given text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
-      "publishedAt": "2026-12-25T17:06:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
-    },
-    {
-      "id": "1o2ycvl",
-      "feed": "serious",
-      "headline": "Allahabad High Court: Married persons cannot start live-in relationships without divorce",
-      "summary": "The Allahabad High Court has said that married persons cannot enter live-in relationships without a divorce. The court said that those who want to enter into such relationships must first obtain a divorce decree from the competent court.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/allahabad-high-court-says-married-persons-cannot-enter-live-in-relationships-without-divorce-12513192#publisher=newsstand",
-      "publishedAt": "2026-12-25T17:03:32.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "7z13n9",
-      "feed": "serious",
-      "headline": "Goa police arrest accused in Coimbatore IT woman's murder at Colva beach",
-      "summary": "Goa police arrested the accused, identified as Sanjay, in the murder of an IT woman from Coimbatore. He was arrested around 4 p.m. at Colva beach after police received information about his presence in the coastal area and tracked him down, a senior police officer said.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-woman-it-professionals-murder-goa-police-arrest-accused-from-colva-beach/article71857005.ece",
-      "publishedAt": "2026-12-25T17:03:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
+      "india": false,
+      "emoji": "🕯️"
     }
   ],
   "drop": {
@@ -903,18 +879,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1p5m6qk",
-      "feed": "stupid",
-      "headline": "Man Shares Rapido Driver's Bizarre Response, Company Apologises",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/man-questions-rapido-drivers-behaviour-after-he-refuses-to-take-ride-company-responds-12511988",
-      "publishedAt": "2026-12-25T11:02:11.000Z",
-      "absurdity": 2,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
       "id": "1yptu1m",
       "feed": "serious",
       "headline": "IITian founder recalls Mumbai slum roots while thanking Anand Mahindra for hailing his clean-tech startup",
@@ -973,6 +937,18 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.6
+    },
+    {
+      "id": "1mnh8bj",
+      "feed": "serious",
+      "headline": "Want Better AI Results? Google Shares 70 Prompts Worth Trying",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/technology/want-better-ai-results-google-shares-70-prompts-worth-trying-12511823",
+      "publishedAt": "2026-12-25T09:52:30.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.55
     },
     {
       "id": "10jyeqf",
@@ -1212,6 +1188,18 @@
       "publishedAt": "2026-12-23T19:24:41.000Z",
       "absurdity": 1,
       "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "10icu4a",
+      "feed": "serious",
+      "headline": "Anupam Kher Statement on Rahul Gandhi: 'दुलारी का बेटा हूं, डरने वाला नहीं', जब अनुपम खेर ने मां को बताया यूथ कांग्रेस के प्रोटेस्ट का किस्सा",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/entertainment/bollywood-news/story/anupam-kher-speaks-youth-congress-out-on-rahul-gandhi-how-become-good-indian-share-video-with-mother-dulari-tmovg-dskc-2731043-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T18:15:07.000Z",
+      "absurdity": 0,
+      "india": true,
       "confidence": 0.6
     },
     {
