@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T12:56:59.739Z",
+  "generatedAt": "2026-12-25T13:27:43.863Z",
   "stupid": [
     {
       "id": "1jvysyx",
@@ -341,6 +341,162 @@
   ],
   "serious": [
     {
+      "id": "i36mb4",
+      "feed": "serious",
+      "headline": "Hyderabad students' communication satellite 'ANANTHA COM-SAT' launched",
+      "summary": "A communication satellite named ANANTHA COM-SAT, built by students from Hyderabad, has been launched. It is described as Telangana's first CubeSat in under 15 years. No other details about the mission, the institution involved or the launch were given in the available text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/hyderabad-students-communication-satellite-anantha-com-sat-launched/article71856431.ece",
+      "publishedAt": "2026-12-25T13:18:56.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛰️"
+    },
+    {
+      "id": "1fgjdw7",
+      "feed": "serious",
+      "headline": "Rahul Gandhi hits back at BJP leader Udaybhan Karwariya over reservation remark",
+      "summary": "Congress leader Rahul Gandhi has responded to a statement by BJP leader Udaybhan Karwariya on reservation. Gandhi said reservation is not charity but a constitutional right. The available text gives no further details of Karwariya's original remark or the context in which it was made.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/elections/assembly-chunav/story/rahul-gandhi-attacks-udaybhan-karvariya-reservation-remark-up-bjp-ntc-dhrj-dskc-2730909-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T13:15:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗣️"
+    },
+    {
+      "id": "7mtg89",
+      "feed": "serious",
+      "headline": "Bharat Forge-led group to build five prototypes of India's AMCA stealth fighter",
+      "summary": "India's indigenous stealth fighter programme, the AMCA, has gained fresh momentum. A group led by Bharat Forge will build five prototypes of the aircraft. The available text does not give further details on timelines, costs or the other members of the group.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/defence-news/story/bharat-forge-amca-stealth-fighter-prototype-bid-15000-crore-first-flight-2029-dskc-2730877-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T13:15:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "1ra8e2z",
+      "feed": "serious",
+      "headline": "Karnataka to use SIR final list for Panchayat polls, no fresh enumeration",
+      "summary": "Karnataka's State Election Commission will not hold a fresh enumeration for Panchayat polls and will use the SIR final list as the mother roll. A circular says village enumerators and revenue inspectors must verify all entries. Tahsildars must check at least 25% at random, and Sub-Divisional Officers at least 15%. Action may be recommended against officials if voters are left out due to errors.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/no-fresh-enumeration-for-panchayat-polls-in-karnataka-sec-to-use-sir-final-list-as-mother-roll/article71856222.ece",
+      "publishedAt": "2026-12-25T13:15:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "taiub4",
+      "feed": "serious",
+      "headline": "Global realty players explore $2 billion investments in Bengaluru and other Indian locations",
+      "summary": "Global real estate players are exploring investments of about $2 billion in India, including Bengaluru. The enquiries span retail, hospitality, medical and healthcare, and senior living assets. They are at various stages of discussion and involve projects ranging from five acres to as much as 200 acres.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/global-realty-players-explore-2-billion-investments-for-200-acre-real-estate-push-in-bengaluru-other-parts-of-india/article71805100.ece",
+      "publishedAt": "2026-12-25T13:15:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏗️"
+    },
+    {
+      "id": "uq53l8",
+      "feed": "serious",
+      "headline": "Buildings up to 100 floors to be allowed in Bihar, says CM Samrat Choudhary",
+      "summary": "Bihar Chief Minister Samrat Choudhary has said buildings of up to 100 floors will be permitted in the state. He also announced that the state government has set a target of 30,000 MW of power generation by 2030, keeping in mind future needs, especially industrial development.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/bihar/buildings-of-up-to-100-floors-will-be-permitted-in-bihar-cm-samrat-choudhary/article71856339.ece",
+      "publishedAt": "2026-12-25T13:14:29.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏢"
+    },
+    {
+      "id": "1b6n0q",
+      "feed": "serious",
+      "headline": "Several feared trapped in illegal rat-hole coal mine in Meghalaya",
+      "summary": "Several workers are feared trapped in an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills. The accident happened on Christmas Eve. Some of the workers are from Assam's Barak Valley. No other details on rescue efforts or the number of people trapped were available in the given text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
+      "publishedAt": "2026-12-25T13:13:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "1s9y2km",
+      "feed": "serious",
+      "headline": "Bengaluru man arrested for spreading fake news of Pakistani flag near religious place",
+      "summary": "A man in Bengaluru has been held for spreading fake news about a Pakistani flag near a religious place. Police said the rumour began circulating on social media and other platforms around midnight on Wednesday, December 23. It claimed a Pakistani flag had been hoisted in the Seegehalli area of East Bengaluru.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-man-held-for-spreading-fake-news-of-pakistani-flag-near-religious-place/article71855993.ece",
+      "publishedAt": "2026-12-25T13:12:31.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
+      "id": "17xyd2k",
+      "feed": "serious",
+      "headline": "Search continues for missing boy across Telangana-Chhattisgarh forest belt",
+      "summary": "Six teams are continuing the search for a missing boy across the forest belt between Telangana and Chhattisgarh. Concerns are growing about the conditions in which the child may be surviving. Night temperatures fell to as low as 14°C last week, and foxes are reported to be roaming the forest.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/search-for-missing-boy-continues-across-telangana-chhattisgarh-forest-belt/article71855810.ece",
+      "publishedAt": "2026-12-25T13:12:16.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔍"
+    },
+    {
+      "id": "oh0udv",
+      "feed": "serious",
+      "headline": "All 36 bodies from Bengal's Chinakuri mine blast identified and handed to families",
+      "summary": "All 36 bodies recovered from the Chinakuri mine in Bengal after the blast have been identified and handed over to families. At least 20 workers are still feared trapped. Confusion persists over how many workers were inside during the explosion, as the mine operator's lists differ from accounts by workers and their families.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece",
+      "publishedAt": "2026-12-25T13:12:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "eggymi",
+      "feed": "serious",
+      "headline": "Interstate marijuana transporter held with 9.6 kg consignment in Mangalhat",
+      "summary": "Police in Mangalhat have arrested an interstate transporter of marijuana and seized a 9.6 kg consignment. Police estimate the seized contraband at ₹5 lakh. The supplier, based in Odisha, and the intended receiver in Dhoolpet are absconding.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/interstate-marijuana-transporter-held-with-96-kg-consignment-in-mangalhat/article71856403.ece",
+      "publishedAt": "2026-12-25T13:07:13.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "11wyt4t",
+      "feed": "serious",
+      "headline": "DRDO completes deep-dive trials of indigenous autonomous underwater vehicle in Arabian Sea",
+      "summary": "The DRDO has successfully completed deep-dive trials of an indigenous autonomous underwater vehicle, the HEAUV, in the Arabian Sea. According to the Ministry of Defence, the three-day trials in December 2026 saw it make multiple dives, demonstrating autonomous navigation, guidance and control systems, along with an indigenously developed autopilot.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece",
+      "publishedAt": "2026-12-25T13:04:53.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌊"
+    },
+    {
+      "id": "1o7axds",
+      "feed": "serious",
+      "headline": "Anbumani criticises Tamil Nadu government as firm shifts ₹52,474-crore project to Odisha",
+      "summary": "Anbumani has criticised the Tamil Nadu government after a private firm moved a project worth ₹52,474 crore to Odisha. According to the report, the firm had signed an MoU with the State government in 2022 to set up a green ammonia plant in Thoothukudi. The text provides no further details on the reasons for the shift.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-flays-tn-govt-over-private-firm-shifting-52474-crore-project-to-odisha/article71855987.ece",
+      "publishedAt": "2026-12-25T12:54:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏭"
+    },
+    {
       "id": "1c5gjrh",
       "feed": "serious",
       "headline": "Yogi Adityanath gifts scooters to 10 topper girls on Christmas, criticises SP",
@@ -377,126 +533,6 @@
       "emoji": "🚓"
     },
     {
-      "id": "wftrtf",
-      "feed": "serious",
-      "headline": "Coimbatore techie's boyfriend caught in Goa after her murder; head dumped in lake",
-      "summary": "A woman techie from Coimbatore was murdered, and her head was dumped in a lake. Her boyfriend has been caught in Goa after the killing. The available text gives no further details about the case or the investigation.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/boyfriend-of-murdered-coimbatore-techie-caught-in-goa-cops-say-he-threw-victims-head-into-a-lake-3068823-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T12:21:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
-    },
-    {
-      "id": "nqkuzt",
-      "feed": "serious",
-      "headline": "Tamil Nadu to give sports jerseys to Classes IX-XII, blue uniforms to VI-VIII",
-      "summary": "The Tamil Nadu government has announced sports jerseys for students of Classes IX to XII and blue uniforms for Classes VI to VIII. Minister Rajmohan said the aim of providing sports uniforms to government school students is to encourage young talent and motivate them to participate in the Olympics.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-govt-announces-sports-jerseys-for-classes-ix-to-xii-blue-uniforms-for-classes-vi-viii/article71855764.ece",
-      "publishedAt": "2026-12-25T12:19:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎽"
-    },
-    {
-      "id": "1uyp089",
-      "feed": "serious",
-      "headline": "Man dragged 4 km by car after dispute over spilled tea, caught on camera",
-      "summary": "A man was dragged for about 4 km by a car after a dispute over spilled tea. The incident was caught on camera, and he could be heard shouting for help. The available text does not give further details on his condition or any action taken.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/bhopal/story/bhopal-man-dragged-4-km-by-car-after-tea-spill-row-four-accused-booked-madhya-pradesh-3068799-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T12:18:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚗"
-    },
-    {
-      "id": "3tqhcn",
-      "feed": "serious",
-      "headline": "Several workers feared trapped after Meghalaya mine blast, second incident in 10 months",
-      "summary": "Several workers are feared trapped after a blast at a mine in Meghalaya. It is the second such incident in 10 months. The available text does not provide further details on the location, the number of workers or rescue efforts.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/several-workers-feared-trapped-after-blast-at-illegal-rat-hole-mine-in-meghalayas-east-jaintia-hills-ani-3068820-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T12:16:09.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "um9bk9",
-      "feed": "serious",
-      "headline": "Three Bangladeshi nationals detained in Bengaluru for illegal stay, handed to FRRO",
-      "summary": "Three people were detained in Bengaluru and handed over to the Foreigners Regional Registration Office. During questioning, they failed to give satisfactory details about their identities and the legal status of their stay in India. Police then established that they were Bangladeshi nationals living in the country illegally.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/three-bangladeshi-nationals-detained-for-illegal-stay-in-bengaluru-handed-over-to-frro/article71855974.ece",
-      "publishedAt": "2026-12-25T12:14:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛂"
-    },
-    {
-      "id": "wuhe4h",
-      "feed": "serious",
-      "headline": "Bombay High Court asks lawyers to stop seeking pass-overs",
-      "summary": "The Bombay High Court has asked lawyers to refrain from seeking pass-overs. Justice Abhay Ahuja said requests to defer matters disrupt court proceedings. He also noted that they prejudice litigants and lawyers who are waiting for their turn.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-asks-lawyers-to-refrain-from-seeking-pass-overs/article71853614.ece",
-      "publishedAt": "2026-12-25T12:01:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "13fhiuz",
-      "feed": "serious",
-      "headline": "Akhilesh Yadav says Gujarat gained Lok Sabha seats while Uttar Pradesh got raw deal",
-      "summary": "Akhilesh Yadav said Gujarat gained more Lok Sabha seats and Uttar Pradesh got a raw deal in delimitation. Earlier this month, both Houses of Parliament passed the Constitution (132nd Amendment) Bill. It provides for a uniform 50% increase in Lok Sabha seats for each state and Union territory, and a corresponding expansion of their assemblies.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/gujarat-gained-more-lok-sabha-seats-up-got-raw-deal-in-delimitation-akhilesh-yadav/article71855997.ece",
-      "publishedAt": "2026-12-25T11:54:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1ra8e2z",
-      "feed": "serious",
-      "headline": "Karnataka to use SIR final list for Panchayat polls, no fresh enumeration",
-      "summary": "Karnataka's State Election Commission will not hold a fresh enumeration for Panchayat polls and will use the SIR final list as the mother roll. A circular says village enumerators and revenue inspectors must verify all entries. Tahsildars must check at least 25% at random, and Sub-Divisional Officers at least 15%. Action may be recommended against officials if voters are left out due to errors.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/no-fresh-enumeration-for-panchayat-polls-in-karnataka-sec-to-use-sir-final-list-as-mother-roll/article71856222.ece",
-      "publishedAt": "2026-12-25T11:53:30.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "15evrb8",
-      "feed": "serious",
-      "headline": "Kharge accuses Modi government of weakening democracy, warns delimitation will hurt SCs and STs",
-      "summary": "Congress president Mallikarjun Kharge accused the Modi government of weakening democracy and said delimitation will hurt Scheduled Castes and Scheduled Tribes. He criticised Prime Minister Narendra Modi for travelling abroad during Parliament sessions, alleging that the Prime Minister neither attends the House nor listens to the Opposition's concerns.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kharge-accuses-modi-government-of-weakening-democracy-says-delimitation-will-hurt-scs-sts/article71856261.ece",
-      "publishedAt": "2026-12-25T11:53:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "fho922",
-      "feed": "serious",
-      "headline": "DTC to hold surprise inspections at bus depots to enforce safety rules",
-      "summary": "The Delhi Transport Corporation will conduct surprise inspections at its bus depots to enforce safety rules. The move follows the accident at Sangam Vihar, in which a DTC bus ran over eight people and injured at least 36 others.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/dtc-to-conduct-surprise-inspections-at-bus-depots-to-enforce-safety-rules/article71855967.ece",
-      "publishedAt": "2026-12-25T11:51:44.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
       "id": "9doybj",
       "feed": "serious",
       "headline": "PwC report finds gap in advanced AI maturity despite India's AI push",
@@ -531,54 +567,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "👨‍✈️"
-    },
-    {
-      "id": "1m1v3k4",
-      "feed": "serious",
-      "headline": "Indian-origin astronaut Anil Menon joins Christmas Eve spacewalk to repair ISS",
-      "summary": "NASA astronaut Anil Menon, of Indian origin, took part in a Christmas Eve spacewalk at the International Space Station. With Kutryk, he replaced a pump module. His career spans disaster medicine, military service in Afghanistan, flying F-15s and air transport of patients. NASA selected him in 2021, and he reached the station in July 2026.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/discovery/indian-origin-nasa-astronaut-anil-menon-worked-as-an-emergency-doctor-before-going-into-space-on-christmas-eve-he-stepped-outside-the-iss-on-a-seven-hour-mission-to-help-restore-its-failed-cooling-system/articleshow/137031994.cms",
-      "publishedAt": "2026-12-25T03:52:24.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🧑‍🚀"
-    },
-    {
-      "id": "wpuunn",
-      "feed": "serious",
-      "headline": "Trump announces new tariff of 100% on an item on Christmas Day",
-      "summary": "US President Donald Trump has announced another tariff move on Christmas Day, with a 100 per cent tax to be imposed on a particular item. The text provided gives no further details on which product is affected or when the tariff will take effect.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/business/news/story/donald-trump-100-percent-tariff-on-anthracite-coal-import-tutd-dskc-2730863-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T12:39:02.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "📦"
-    },
-    {
-      "id": "n3yxll",
-      "feed": "serious",
-      "headline": "Somali refugees can seek other legal relief against deportation, says US lawyer",
-      "summary": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees facing deportation can still pursue other forms of legal relief. No further details were given in the text provided.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-      "publishedAt": "2026-12-25T12:20:19.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "r97spy",
-      "feed": "serious",
-      "headline": "Russia-Ukraine Christmas truce holds, but Kremlin resists calls to extend it",
-      "summary": "A Christmas truce between Russia and Ukraine has held through the second of three short ceasefires. Both sides accused each other of violations, but neither reported major strikes. The Kremlin is resisting calls to extend the truce.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T12:09:52.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕊️"
     }
   ],
   "drop": {
@@ -1321,42 +1309,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "1acahuf",
-      "feed": "serious",
-      "headline": "Cyberlaw expert warns of rising cyber disruptions targeting banking and utilities",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/video/cyberlaw-expert-warns-of-imminent-cyber-disruptions-and-banking-vulnerabilities-ytvd-3068829-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T12:28:12.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "1156ohu",
-      "feed": "serious",
-      "headline": "Cybersecurity expert highlights rising cyber threats to banks and urges personal finance safety",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/video/cybersecurity-expert-warns-of-growing-cyber-threats-to-financial-institutions-ytvd-3068827-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T12:25:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "nbmvye",
-      "feed": "serious",
-      "headline": "65,000 in queues, 2-day wait for darshan at Tirumala amid Christmas rush",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/andhra-pradesh/story/tirumala-tirupati-darshan-wait-48-hours-ttd-devotees-visit-advisory-3068814-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T12:05:15.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     }
   ]
 }
