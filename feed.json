@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T22:26:23.582Z",
+  "generatedAt": "2026-12-25T23:05:44.154Z",
   "stupid": [
     {
       "id": "32nw5m",
@@ -413,30 +413,6 @@
       "emoji": "🚌"
     },
     {
-      "id": "1g4ijo2",
-      "feed": "serious",
-      "headline": "AP DSC-2026 exams to be held at 103 centres from December 26",
-      "summary": "The Andhra Pradesh DSC-2026 exams will be held at 103 centres in five States from December 26. Nearly 98,000 candidates have submitted 1.24 lakh applications for 2,721 posts. Candidates can download their hall tickets from the official website, https://tet2dsc.apcfss.in.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece",
-      "publishedAt": "2026-12-25T19:20:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📝"
-    },
-    {
-      "id": "k1gjsr",
-      "feed": "serious",
-      "headline": "Tirumala devotee rush stretches darshan waiting time up to 48 hours",
-      "summary": "A surge of devotees at Tirumala has stretched the waiting time for darshan to up to 48 hours. The Vaikuntam Queue Complexes and Narayanadri Sheds remain full, and the queue line extends nearly 5 km. TTD has suspended VIP break darshan from December 27 to 29. The Alipiri security checkpost was closed for two hours.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
-      "publishedAt": "2026-12-25T19:17:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛕"
-    },
-    {
       "id": "14qm6gg",
       "feed": "serious",
       "headline": "Accused in Coimbatore techie beheading arrested in Goa, a day later",
@@ -449,16 +425,28 @@
       "emoji": "🚓"
     },
     {
-      "id": "1xia704",
+      "id": "hywu3r",
       "feed": "serious",
-      "headline": "Explosion reported at illegal rat-hole coal mine in Meghalaya; search under way",
-      "summary": "A search operation is under way at an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills after reports of an explosion on Thursday. Authorities are yet to confirm whether anyone is trapped inside the mine. The headline of the report says at least eight people were killed.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/explosion-at-illegal-coal-mine-in-meghalaya-rescue-teams-called-in-12512417",
-      "publishedAt": "2026-12-25T16:55:33.000Z",
+      "headline": "Russia-Ukraine Christmas truce ends with no reports of major strikes",
+      "summary": "The Christmas truce between Russia and Ukraine has ended, with no reports of major strikes. The short ceasefire was the first of three brokered by the US earlier this month, covering Christmas, the New Year and the Orthodox Christmas.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T22:23:34.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
+      "india": false,
+      "emoji": "🕊️"
+    },
+    {
+      "id": "ou0thu",
+      "feed": "serious",
+      "headline": "Iran threatens US-linked AI infrastructure in Gulf if war resumes",
+      "summary": "Iran's spokesman has threatened US-linked artificial intelligence infrastructure across the Gulf region. The warning came as Tehran cautioned against renewed military action. The report, titled \"What is at stake?\", examines the possible consequences of such a threat. Further details were not provided in the available text.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "publishedAt": "2026-12-25T22:13:39.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚠️"
     },
     {
       "id": "3vioza",
@@ -497,18 +485,6 @@
       "emoji": "⛈️"
     },
     {
-      "id": "hywu3r",
-      "feed": "serious",
-      "headline": "Russia-Ukraine Christmas truce ends with no reports of major strikes",
-      "summary": "The Christmas truce between Russia and Ukraine has ended, with no reports of major strikes. The short ceasefire was the first of three brokered by the US earlier this month, covering Christmas, the New Year and the Orthodox Christmas.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T21:14:34.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕊️"
-    },
-    {
       "id": "l13mne",
       "feed": "serious",
       "headline": "People still sleeping rough in UK despite PM's Christmas pledge",
@@ -531,6 +507,30 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🎁"
+    },
+    {
+      "id": "el4q7i",
+      "feed": "serious",
+      "headline": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine's major cities. With the ceasefire now over, Ukrainians fear that attacks may begin again.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "publishedAt": "2026-12-25T20:18:38.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🎄"
+    },
+    {
+      "id": "t495z3",
+      "feed": "serious",
+      "headline": "Al Jazeera calls Pakistan's ban a \"serious escalation\"",
+      "summary": "Qatari broadcaster Al Jazeera said it \"strongly condemns the decision\" by Pakistan to ban it. The network described the move as a \"serious escalation that undermines press freedom and the independence of journalism\".",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/al-jazeera-slams-pakistan-ban-as-serious-escalation-12513446#publisher=newsstand",
+      "publishedAt": "2026-12-25T20:04:10.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "📰"
     }
   ],
   "drop": {
@@ -903,18 +903,6 @@
       "confidence": 0.55
     },
     {
-      "id": "z8sfcx",
-      "feed": "serious",
-      "headline": "No Lottery, No Jackpot: How This Railway Ticket Checker Collected Rs 1 Crore In Fines",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/no-lottery-no-jackpot-how-this-railway-ticket-checker-collected-rs-1-crore-in-fines-12512903",
-      "publishedAt": "2026-12-25T16:12:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
       "id": "14z65j2",
       "feed": "serious",
       "headline": "United Airlines co-pilot becomes 'incapacitated' mid-air, flight attendant steps in to assist with landing in Denver",
@@ -1245,7 +1233,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/entertainment/bollywood-news/story/anupam-kher-speaks-youth-congress-out-on-rahul-gandhi-how-become-good-indian-share-video-with-mother-dulari-tmovg-dskc-2731043-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T22:15:06.000Z",
+      "publishedAt": "2026-12-25T22:57:02.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
