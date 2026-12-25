@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T03:36:24.135Z",
+  "generatedAt": "2026-12-25T06:48:46.575Z",
   "stupid": [
     {
       "id": "17ua8ub",
@@ -365,16 +365,112 @@
   ],
   "serious": [
     {
-      "id": "13x93dj",
+      "id": "1is0q8v",
       "feed": "serious",
-      "headline": "UP: Newly married woman found hanging at in-laws' home 21 days after wedding",
-      "summary": "A woman named Kavita was found hanging at her in-laws' home in Uttar Pradesh, just 21 days after her wedding. According to the headline, her husband, brother-in-law and mother-in-law were in the house at the time. No further details on the circumstances or any police findings were provided.",
+      "headline": "NTA drops 43 non-language papers from CUET PG 2027, adds LLB test",
+      "summary": "The National Testing Agency has dropped 43 non-language papers from CUET PG 2027. It has also added a new test for the three-year LLB programme. The available text gives no further details on the changes, such as the exam dates, the structure of the new test or the papers that remain.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/uttar-pradesh/story/21-days-after-wedding-dulhan-kavita-chauhan-dead-body-found-hanging-in-sasural-maharajganj-lclam-dskc-2730336-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T03:30:14.000Z",
+      "url": "https://www.indiatoday.in/education-today/news/story/cuet-pg-2027-nta-scraps-43-non-language-question-papers-introduces-new-test-for-3-year-llb-3068583-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T04:19:44.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🕯️"
+      "emoji": "📝"
+    },
+    {
+      "id": "18bfpp5",
+      "feed": "serious",
+      "headline": "PM Modi pays tributes to Vajpayee on his birth anniversary",
+      "summary": "Prime Minister Narendra Modi paid tributes to former Prime Minister Atal Bihari Vajpayee on his birth anniversary. The government observes the day as Good Governance Day.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/leaders-pay-tribute-former-pm-vajpayee-birth-annivesary/article71855572.ece",
+      "publishedAt": "2026-12-25T04:03:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🙏"
+    },
+    {
+      "id": "vg0mjq",
+      "feed": "serious",
+      "headline": "Bengaluru's 7 lakes to get Rs 1,200 crore makeover under CM's 100-day plan",
+      "summary": "Seven lakes in Bengaluru are set to get a makeover costing Rs 1,200 crore. The project comes under the Chief Minister's 100-day plan. The available text does not say which lakes are included or what work will be carried out.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/karnataka-rs-1200-crore-development-seven-lakes-bengaluru-3068580-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T03:56:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏞️"
+    },
+    {
+      "id": "rrfotd",
+      "feed": "serious",
+      "headline": "Govt warns iPhone users about App Store utility apps hiding loan, gaming traps",
+      "summary": "The government has warned iPhone users that some utility apps on the App Store may hide loan and gaming traps. Users are being urged to be careful about such apps. The available text does not name the apps or give details of the warning.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/iphone-users-alert-as-govt-warns-app-store-utility-apps-hide-loan-and-gaming-traps-3068581-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T03:54:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📱"
+    },
+    {
+      "id": "1ib0vgd",
+      "feed": "serious",
+      "headline": "Robots to crawl inside Delhi water pipes to detect leaks without digging",
+      "summary": "Robots will be used inside Delhi's water pipes to detect leaks. The method is meant to find leaks without digging up roads. The available text does not give details on timelines, costs or the areas where the robots will be deployed.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-water-pipeline-inspection-robots-to-detect-hidden-leaks-and-contamination-without-digging-roads-ptag-3068535-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T03:53:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🤖"
+    },
+    {
+      "id": "1jfqocq",
+      "feed": "serious",
+      "headline": "Stalin questions CM Vijay's 'silence' on Tamil Nadu's rights",
+      "summary": "DMK president M K Stalin questioned Chief Minister Vijay's silence on issues concerning the rights of Tamil Nadu. He said the DMK would continue to fight. He added that only his party would continue to set the agenda for Tamil Nadu politics, whether or not it was in power.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-questions-cm-vijays-silence-on-issues-concerning-rights-of-tamil-nadu/article71855525.ece",
+      "publishedAt": "2026-12-25T03:41:12.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗣️"
+    },
+    {
+      "id": "1bnehkw",
+      "feed": "serious",
+      "headline": "Several houseboats and huts catch fire on Dal Lake; no casualties",
+      "summary": "Several houseboats and huts caught fire on Dal Lake in Jammu and Kashmir. No casualties were reported. Multiple LPG cylinder explosions, along with inadequate fire separation gaps between adjoining houseboats and sheds, contributed to the rapid spread of the blaze.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/several-houseboats-huts-catch-fire-on-jks-dal-lake-no-casualties/article71855545.ece",
+      "publishedAt": "2026-12-25T03:41:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔥"
+    },
+    {
+      "id": "nwb32e",
+      "feed": "serious",
+      "headline": "Sridhar Vembu names AI era's top commodity, says he stopped hand-coding",
+      "summary": "Sridhar Vembu has spoken about what he sees as the top commodity in the AI era. He also said he has stopped coding by hand. The available text does not say what commodity he named or give further details of his remarks.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/sridhar-vembu-reveals-most-precious-commodity-of-ai-era-says-he-has-stopped-coding-by-hand-3068577-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T03:35:22.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💻"
+    },
+    {
+      "id": "1qkmhwz",
+      "feed": "serious",
+      "headline": "Hasina eyes Bangladesh return from Kolkata on Dec 27, with backup plan",
+      "summary": "Sheikh Hasina is reportedly eyeing a return to Bangladesh from Kolkata on December 27. A backup plan is already said to be in place. The available text does not give further details on the plan or the circumstances of the proposed return.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-to-reach-kolkata-on-december-26-enter-dhaka-by-air-or-land-later-says-awami-league-leader-3068578-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T03:33:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
     },
     {
       "id": "z1vjfz",
@@ -425,138 +521,6 @@
       "emoji": "🔫"
     },
     {
-      "id": "kkn3ap",
-      "feed": "serious",
-      "headline": "Central Delhi to see traffic diversions for Christmas church gatherings",
-      "summary": "Traffic diversions have been planned in Central Delhi for Christmas gatherings at churches. Commuters in the area may need to plan their travel accordingly. The available text does not specify the routes affected, the timings or the churches involved.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/story/delhi-christmas-traffic-advisory-diversions-churches-india-gate-central-vista-ptag-3068527-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T03:17:44.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚦"
-    },
-    {
-      "id": "1p9xx19",
-      "feed": "serious",
-      "headline": "Chhattisgarh Opposition leader seeks special Assembly session on tribal issues",
-      "summary": "Chhattisgarh Leader of Opposition Charan Das Mahant has written to the Speaker seeking a special session of the Assembly to discuss tribal issues. He said all political parties should deliberate on the matter and find a way forward to prevent a recurrence.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-lop-writes-to-speaker-seeks-special-assembly-special-session-to-discuss-tribal-issues/article71853636.ece",
-      "publishedAt": "2026-12-25T03:16:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1w7vawu",
-      "feed": "serious",
-      "headline": "Arrangements complete for DSC examinations in Nandyal district",
-      "summary": "All arrangements are in place for the DSC examinations in Nandyal district. Police have put security measures in place, and prohibitory orders will be in force in the vicinity of the examination centres to maintain law and order during the tests.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/all-set-for-dsc-examinations-in-nandyal-district/article71855511.ece",
-      "publishedAt": "2026-12-25T03:15:15.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📝"
-    },
-    {
-      "id": "8ih1or",
-      "feed": "serious",
-      "headline": "Akilur Rahman Khan quits Samajwadi Party, hints at joining AIMIM",
-      "summary": "Akilur Rahman Khan has quit the Samajwadi Party and hinted at a switch to the AIMIM. He said he wants to be more than a vote bank. The available text does not give further details on his reasons or on when he might formally join another party.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/elections/assembly/story/akilur-rahman-khan-quits-samajwadi-party-eyes-aimim-2027-up-elections-akhilesh-yadav-3068570-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T03:13:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "17hhsu2",
-      "feed": "serious",
-      "headline": "Is the Indian stock market closed today for Christmas?",
-      "summary": "The report asks whether the NSE and BSE are closed today for Christmas, as the stock market holiday question comes up. The available text does not confirm the trading status or provide the exchanges' holiday schedule, so readers should check the official NSE and BSE holiday calendars.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/market/story/indian-stock-market-holiday-nse-bse-mcx-closed-christmas-reopen-december-28-3068572-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T03:12:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📈"
-    },
-    {
-      "id": "1391sy0",
-      "feed": "serious",
-      "headline": "Odisha government welcomes Union Cabinet nod for two key railway projects",
-      "summary": "The Odisha government has welcomed the Union Cabinet's approval of two key railway projects. The projects involve an estimated investment of ₹11,220 crore and link the Talcher coalfield, which is described as the country's largest power-grade coal reserve.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/odisha/odisha-govt-hails-union-cabinets-approval-of-two-key-railway-projects/article71852679.ece",
-      "publishedAt": "2026-12-25T03:10:24.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚆"
-    },
-    {
-      "id": "1k99nd2",
-      "feed": "serious",
-      "headline": "Retiring Delhi High Court judge alleges insult by Collegium",
-      "summary": "Justice Kathpalia, who is retiring from the Delhi High Court, has alleged he was insulted by the Collegium. He was elevated to the High Court from the district judicial service in May 2023. He said the Collegium \"slaughtered\" him with the \"dagger of injustice\" twice. He also spoke of having thought of killing himself.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/thought-of-killing-self-retiring-delhi-judge-justice-girish-kathpalia-alleges-insult-by-high-court-supreme-court-collegium-12510764#publisher=newsstand",
-      "publishedAt": "2026-12-25T03:10:17.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "mxhk78",
-      "feed": "serious",
-      "headline": "Suspended Gujarat cop arrested in Bihar for threatening three Maharashtra MLAs",
-      "summary": "A suspended Gujarat police officer, Akash Lalitbhai Patel, has been arrested in Bihar for allegedly threatening three Maharashtra MLAs. According to an official, he warned of ending their political careers if they did not meet his demands. Further details about the demands and the investigation were not given in the available text.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/suspended-gujarat-cop-arrested-in-bihar-for-threatening-3-maharashtra-mlas-12509710#publisher=newsstand",
-      "publishedAt": "2026-12-25T03:02:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
-    },
-    {
-      "id": "u918r6",
-      "feed": "serious",
-      "headline": "Army jawan stabbed to death in Bihar road rage, brother injured",
-      "summary": "A 27-year-old Army jawan was stabbed to death and his brother injured in a road rage incident in Bhimpur, Bihar. Police said the preliminary investigation shows a dispute arose over a minor collision caused by serpentine bike riding. Further details about the accused or any arrests were not provided.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/army-jawan-27-stabbed-to-death-brother-injured-in-bihar-road-rage-bhojpur-12510743#publisher=newsstand",
-      "publishedAt": "2026-12-25T03:01:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "jb5s53",
-      "feed": "serious",
-      "headline": "Gurugram high-rise fire victim's rings go missing; brother files complaint",
-      "summary": "The brother of a victim of a fire in a Gurugram high-rise has filed a police complaint after the victim's rings went missing. No other details about the fire, the victim or the circumstances of the missing jewellery were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/gurugram/story/gurugram-high-rise-fire-victims-four-rings-go-missing-brother-files-police-complaint-ptag-3068525-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T02:59:30.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔥"
-    },
-    {
-      "id": "xf7b9k",
-      "feed": "serious",
-      "headline": "Centre notifies 2001 Census Scheduled Tribe figures for Goa at 9.9%",
-      "summary": "The Centre has notified the 2001 Census figures of Scheduled Tribes in Goa, putting them at 9.9% of the total population. According to the notification, Goa had a population of 13,47,668 in the 2001 Census, of which 1,33,156 belonged to Scheduled Tribes.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/goa/centre-notifies-2001-census-figures-of-scheduled-tribes-in-goa-at-99-of-total-population/article71855440.ece",
-      "publishedAt": "2026-12-25T02:46:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📊"
-    },
-    {
       "id": "7ryyu9",
       "feed": "serious",
       "headline": "NASA astronauts begin emergency spacewalk to repair ISS cooling system",
@@ -581,28 +545,52 @@
       "emoji": "🚨"
     },
     {
-      "id": "1umd5hb",
+      "id": "127vya8",
       "feed": "serious",
-      "headline": "Bangladesh Awami League calls 48-hour lockdown amid row over Sheikh Hasina's return",
-      "summary": "The Awami League in Bangladesh has called a 48-hour lockdown amid a row over the return of Sheikh Hasina. No further details on the dispute, the reasons for the shutdown or the government's response were available in the given text.",
+      "headline": "Maldives bans public Christmas festivities, including Santa and revealing clothes",
+      "summary": "The Maldives has banned public Christmas festivities. The restrictions cover Santa figures and revealing clothes. The available text does not give further details on how the ban will be enforced or which authority announced it.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/bangladesh-lockdown-awami-league-itspc-48-hour-shutdown-sheikh-hasina-return-yunus-bangabandhus-daughter-3068569-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T03:25:31.000Z",
+      "url": "https://www.indiatoday.in/world/story/maldives-christmas-celebrations-authorities-order-crackdown-at-resorts-and-islands-no-christmas-trees-santa-or-revealing-clothes-3068588-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T04:11:28.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇧🇩"
+      "emoji": "🎄"
     },
     {
-      "id": "1csdkr1",
+      "id": "2a8tbk",
       "feed": "serious",
-      "headline": "Sheikh Hasina's earlier homecoming bids to Dhaka recalled, including 1981",
-      "summary": "This is not Sheikh Hasina's first attempt to return home and reclaim her family's political legacy. The first came in 1981. On May 17 that year, she reached Dhaka as the exiled daughter of Bangabandhu Sheikh Mujibur Rahman, the late founder of Bangladesh. The headline also points to another homecoming in 2007.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/sheikh-hasina-knows-dhakas-homecoming-playbook-she-did-it-in-1981-2007-12507434#publisher=newsstand",
-      "publishedAt": "2026-12-25T03:10:12.000Z",
+      "headline": "Trump welcomes Russia-Ukraine Christmas ceasefire after speaking to both leaders",
+      "summary": "US President Donald Trump has welcomed a Christmas ceasefire between Russia and Ukraine. He said he has spoken with the Ukrainian President and with Russian President Vladimir Putin. The available text gives no further details on the terms or duration of the ceasefire.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+      "publishedAt": "2026-12-25T03:58:01.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇧🇩"
+      "emoji": "🕊️"
+    },
+    {
+      "id": "m11t0s",
+      "feed": "serious",
+      "headline": "Stranger spots hand signal for help; abusive boyfriend jailed for 11 years",
+      "summary": "A British woman who suffered months of physical and psychological abuse by her boyfriend was rescued after a stranger noticed her making a hand signal for help. The man has since been sentenced to 11 years in jail. The text does not give further details of the case.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/british-woman-s-secret-hand-signal-for-help-gets-abusive-boyfriend-11-years-in-jail-101798170718269.html",
+      "publishedAt": "2026-12-25T03:57:08.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤚"
+    },
+    {
+      "id": "i7lukk",
+      "feed": "serious",
+      "headline": "Flash floods kill at least 115 in Kinshasa, DR Congo",
+      "summary": "Flash floods caused by torrential rain have killed at least 115 people in Kinshasa, the capital of the Democratic Republic of Congo. The title also reports that cars were swept away by the floodwaters. The text provided gives no further details on the damage or rescue efforts.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+      "publishedAt": "2026-12-25T03:45:37.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌊"
     }
   ],
   "drop": {
@@ -951,6 +939,18 @@
   },
   "held": [
     {
+      "id": "abm36e",
+      "feed": "stupid",
+      "headline": "Pigeons can warn their flock of predators simply by looking at them",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/scientists-tracking-pigeons-discovered-that-one-bird-can-alert-others-to-a-predator-simply-by-looking-at-it-a-motion-capture-experiment-reveals-how-the-warning-spreads-through-a-flock/articleshow/137012377.cms",
+      "publishedAt": "2026-12-25T04:10:00.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.55
+    },
+    {
       "id": "j73kz7",
       "feed": "serious",
       "headline": "South Korean billionaire ordered to pay $706 million to ex-wife in ‘divorce of the century’",
@@ -1167,18 +1167,6 @@
       "confidence": 0.55
     },
     {
-      "id": "1pvssdg",
-      "feed": "serious",
-      "headline": "Two of nine chimpanzees outsmart virtual prey by anticipating its movements",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/nine-chimpanzees-chased-virtual-prey-through-a-3d-world-on-a-touchscreen-seven-followed-it-but-two-worked-out-how-to-cut-it-off/articleshow/136981037.cms",
-      "publishedAt": "2026-12-23T20:00:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "15082so",
       "feed": "serious",
       "headline": "'No one is indispensable': Anthropic CEO Dario Amodei on powerful tech bosses",
@@ -1335,25 +1323,37 @@
       "confidence": 0.55
     },
     {
+      "id": "1f01zm3",
+      "feed": "serious",
+      "headline": "Fog Alert Driving Tips: कोहरा बन सकता है काल, इन बातों का रखना चाहिए ध्यान",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/auto/news/story/fog-alert-safe-driving-tips-low-visibility-winter-auam-dskc-2730339-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T04:15:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "1585lw",
       "feed": "stupid",
       "headline": "Instagram World Record: इंस्टाग्राम लाइव पर काजी का तूफान, दुनिया की तीसरी सबसे बड़ी व्यूअरशिप का रिकॉर्ड बनाया",
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/technology/tech-news/story/qazi-touqeer-instagram-live-third-highest-viewership-record-prym-dskc-2730328-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T03:30:14.000Z",
+      "publishedAt": "2026-12-25T04:15:06.000Z",
       "absurdity": 2,
       "india": true,
       "confidence": 0.6
     },
     {
-      "id": "337tdi",
+      "id": "x0vt53",
       "feed": "serious",
-      "headline": "Video Shows Gutkha Stains On Snow In J&K's Gulmarg, Sparks Outrage",
+      "headline": "The Marine Store’s 2027 calendar celebrates sea slugs and flatworms of India’s coastline",
       "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/tourists-spit-gutkha-on-snow-in-gulmarg-video-sparks-outrage-12509125#publisher=newsstand",
-      "publishedAt": "2026-12-25T03:01:49.000Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-marine-stores-2027-calendar-celebrates-sea-slugs-and-flatworms-of-indias-coastline/article71847813.ece",
+      "publishedAt": "2026-12-25T04:03:19.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
