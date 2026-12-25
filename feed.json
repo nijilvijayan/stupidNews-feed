@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:38:27.066Z",
+  "generatedAt": "2026-12-25T14:26:58.365Z",
   "stupid": [
+    {
+      "id": "axqwhm",
+      "feed": "stupid",
+      "headline": "Karnataka man who won Abu Dhabi lottery still works at Muscat shop",
+      "summary": "Shanthanu Shettigar, a Karnataka man, won the Dh20 million jackpot in Big Ticket Series 283 in Abu Dhabi on February 3, 2026. The prize is reported to be worth about ₹50 crore. He continues to work as a shop in-charge in Muscat, saying he is still keeping things simple.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/karnataka-man-who-won-rs-50-crore-lottery-in-abu-dhabi-continues-working-as-shop-in-charge-in-muscat-still-keeping-things-simple-101798205884579.html",
+      "publishedAt": "2026-12-25T13:46:43.000Z",
+      "absurdity": 2,
+      "india": true,
+      "emoji": "🎟️"
+    },
     {
       "id": "1jvysyx",
       "feed": "stupid",
@@ -267,18 +279,6 @@
       "emoji": "🐄"
     },
     {
-      "id": "alfi30",
-      "feed": "stupid",
-      "headline": "Italian content creator arrested and deported after night climb of Great Pyramid",
-      "summary": "An Italian content creator known as Dedelate was arrested and deported from Egypt. He had climbed the Great Pyramid of Giza at night without permission and shared footage of the climb on Instagram. No other details about the case, such as charges or the timing of the deportation, were given in the report.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/italian-youtuber-climbs-great-pyramid-of-giza-at-night-gets-arrested-and-deported-12503332#publisher=newsstand",
-      "publishedAt": "2026-12-23T08:51:35.000Z",
-      "absurdity": 3,
-      "india": false,
-      "emoji": "🔺"
-    },
-    {
       "id": "18vyrb1",
       "feed": "stupid",
       "headline": "Owl tries to grab chihuahua, ends up stuck in car grille",
@@ -313,224 +313,176 @@
       "absurdity": 1,
       "india": false,
       "emoji": "🐕"
-    },
-    {
-      "id": "18m8n1s",
-      "feed": "stupid",
-      "headline": "Deaf cat Donut officially the world's loudest at 82.7 decibels",
-      "summary": "A deaf cat named Donut, owned by a British couple, has been officially recognised as the loudest cat in the world. Her meow was measured at 82.7 decibels. The announcement comes with a video, so Donut's mighty voice can be heard by everyone who is able to listen.",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/22/guinness-world-records-loudest-cat/8321797948063/",
-      "publishedAt": "2026-12-22T14:03:49.000Z",
-      "absurdity": 2,
-      "india": false,
-      "emoji": "🐱"
-    },
-    {
-      "id": "loh04j",
-      "feed": "stupid",
-      "headline": "Loose emu captured in Kentucky town; officials look for owner",
-      "summary": "An emu that was seen wandering loose through a Kentucky town has been captured. The capture was carried out in a multi-agency operation. Officials say they are now trying to find the bird's owner.",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/22/murray-kentucky-loose-emu/4831797946853/",
-      "publishedAt": "2026-12-22T13:43:50.000Z",
-      "absurdity": 3,
-      "india": false,
-      "emoji": "🐦"
     }
   ],
   "serious": [
     {
-      "id": "6gv6ej",
+      "id": "c71ckz",
       "feed": "serious",
-      "headline": "Man arrested for sexually assaulting student who came to view rental house",
-      "summary": "A man has been arrested for sexually assaulting a student who had come to view a house for rent. The Subramanyanagar police registered a case and began an investigation. The accused was arrested within eight hours of the complaint being filed.",
+      "headline": "Four arrested over murder of 34-year-old man in Kanakapura",
+      "summary": "A 34-year-old man was murdered in Kanakapura over an illicit affair, according to the report. Four people have been arrested in connection with the killing. No further details about the victim, the accused or the circumstances of the crime were provided.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/man-held-for-sexually-assaulting-student-after-coming-to-view-house-for-rent/article71855986.ece",
-      "publishedAt": "2026-12-25T13:31:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚓"
-    },
-    {
-      "id": "knndur",
-      "feed": "serious",
-      "headline": "Akhilesh Yadav's 'Yadav Prime Minister' remark triggers row; RJD backs it, BJP attacks",
-      "summary": "A statement by Akhilesh Yadav about a 'Yadav Prime Minister' has set off a political row. The RJD has supported the remark, while the BJP has criticised it and targeted him over it. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/elections/assembly-chunav/story/akhilesh-yadav-ahir-community-prime-minister-political-controversy-bjp-rjd-ntc-pvp-rpti-2730912-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T13:30:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗣️"
-    },
-    {
-      "id": "1i99fq5",
-      "feed": "serious",
-      "headline": "PAC asks government for review report on National Highways toll framework within four months",
-      "summary": "The Public Accounts Committee has asked the government to submit a review report on the toll framework for National Highways within four months. The committee also repeated its recommendation for an automatic toll refund or waiver mechanism for commuters using incomplete, unfit or poorly maintained highway stretches.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/pac-asks-govt-to-submit-review-report-on-toll-framework-for-national-highways-within-four-months/article71856347.ece",
-      "publishedAt": "2026-12-25T13:28:41.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛣️"
-    },
-    {
-      "id": "14lhb7e",
-      "feed": "serious",
-      "headline": "15 kg heroin recovered from suspected Pakistan-linked drug network that used drones",
-      "summary": "An agency has recovered 15 kg of heroin from a suspected Pakistan-linked trafficking network. The network allegedly used drones to ferry narcotics across the border. The headline refers to 24 heroin consignments and two police personnel linked to the syndicate, but the text provided gives no further details.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/2-cops-a-civil-service-aspirant-and-a-drone-trail-to-pakistans-drug-network-12512389#publisher=newsstand",
-      "publishedAt": "2026-12-25T13:22:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚁"
-    },
-    {
-      "id": "yvmain",
-      "feed": "serious",
-      "headline": "SpiceJet employees write to Centre, accuse chairman of financial irregularities",
-      "summary": "SpiceJet employees have written to the Centre accusing the airline's chairman of financial irregularities. They claim the airline has accumulated around Rs 1,000 crore through advance bookings, but allege that there is no trace of the money. The text provided does not include any response to the allegations.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/spicejet-crisis-rs-210-crore-in-salary-dues-employees-warn-centre-of-ceos-exit-plan-12511648#publisher=newsstand",
-      "publishedAt": "2026-12-25T13:22:12.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "i36mb4",
-      "feed": "serious",
-      "headline": "Hyderabad students' communication satellite 'ANANTHA COM-SAT' launched",
-      "summary": "A communication satellite named ANANTHA COM-SAT, built by students from Hyderabad, has been launched. It is described as Telangana's first CubeSat in under 15 years. No other details about the mission, the institution involved or the launch were given in the available text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/hyderabad-students-communication-satellite-anantha-com-sat-launched/article71856431.ece",
-      "publishedAt": "2026-12-25T13:18:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛰️"
-    },
-    {
-      "id": "1ra8e2z",
-      "feed": "serious",
-      "headline": "Karnataka to use SIR final list for Panchayat polls, no fresh enumeration",
-      "summary": "Karnataka's State Election Commission will not hold a fresh enumeration for Panchayat polls and will use the SIR final list as the mother roll. A circular says village enumerators and revenue inspectors must verify all entries. Tahsildars must check at least 25% at random, and Sub-Divisional Officers at least 15%. Action may be recommended against officials if voters are left out due to errors.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/no-fresh-enumeration-for-panchayat-polls-in-karnataka-sec-to-use-sir-final-list-as-mother-roll/article71856222.ece",
-      "publishedAt": "2026-12-25T13:15:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "taiub4",
-      "feed": "serious",
-      "headline": "Global realty players explore $2 billion investments in Bengaluru and other Indian locations",
-      "summary": "Global real estate players are exploring investments of about $2 billion in India, including Bengaluru. The enquiries span retail, hospitality, medical and healthcare, and senior living assets. They are at various stages of discussion and involve projects ranging from five acres to as much as 200 acres.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/global-realty-players-explore-2-billion-investments-for-200-acre-real-estate-push-in-bengaluru-other-parts-of-india/article71805100.ece",
-      "publishedAt": "2026-12-25T13:15:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏗️"
-    },
-    {
-      "id": "uq53l8",
-      "feed": "serious",
-      "headline": "Buildings up to 100 floors to be allowed in Bihar, says CM Samrat Choudhary",
-      "summary": "Bihar Chief Minister Samrat Choudhary has said buildings of up to 100 floors will be permitted in the state. He also announced that the state government has set a target of 30,000 MW of power generation by 2030, keeping in mind future needs, especially industrial development.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/bihar/buildings-of-up-to-100-floors-will-be-permitted-in-bihar-cm-samrat-choudhary/article71856339.ece",
-      "publishedAt": "2026-12-25T13:14:29.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏢"
-    },
-    {
-      "id": "1b6n0q",
-      "feed": "serious",
-      "headline": "Several feared trapped in illegal rat-hole coal mine in Meghalaya",
-      "summary": "Several workers are feared trapped in an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills. The accident happened on Christmas Eve. Some of the workers are from Assam's Barak Valley. No other details on rescue efforts or the number of people trapped were available in the given text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
-      "publishedAt": "2026-12-25T13:13:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
-    },
-    {
-      "id": "1s9y2km",
-      "feed": "serious",
-      "headline": "Bengaluru man arrested for spreading fake news of Pakistani flag near religious place",
-      "summary": "A man in Bengaluru has been held for spreading fake news about a Pakistani flag near a religious place. Police said the rumour began circulating on social media and other platforms around midnight on Wednesday, December 23. It claimed a Pakistani flag had been hoisted in the Seegehalli area of East Bengaluru.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-man-held-for-spreading-fake-news-of-pakistani-flag-near-religious-place/article71855993.ece",
-      "publishedAt": "2026-12-25T13:12:31.000Z",
+      "url": "https://www.thehindu.com/news/national/karnataka/34-year-old-man-murdered-over-illicit-affair-four-arrested-in-kanakapura/article71856717.ece",
+      "publishedAt": "2026-12-25T14:15:35.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚔"
     },
     {
-      "id": "17xyd2k",
+      "id": "dig181",
       "feed": "serious",
-      "headline": "Search continues for missing boy across Telangana-Chhattisgarh forest belt",
-      "summary": "Six teams are continuing the search for a missing boy across the forest belt between Telangana and Chhattisgarh. Concerns are growing about the conditions in which the child may be surviving. Night temperatures fell to as low as 14°C last week, and foxes are reported to be roaming the forest.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/search-for-missing-boy-continues-across-telangana-chhattisgarh-forest-belt/article71855810.ece",
-      "publishedAt": "2026-12-25T13:12:16.000Z",
+      "headline": "Mahadev betting app case: Anil Agrawal in CBI custody after extradition from Dubai",
+      "summary": "In a major step in the Mahadev online betting app case, accused Anil Agrawal has been taken into CBI custody after being extradited from Dubai. No further details about the charges or the investigation were given in the report.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/mahadev-online-betting-scam-anil-agarwal-extradited-dubai-cbi-custody-ntc-pvzs-rpti-2730972-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T14:15:07.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🔍"
+      "emoji": "⚖️"
     },
     {
-      "id": "oh0udv",
+      "id": "1bs3nxv",
       "feed": "serious",
-      "headline": "All 36 bodies from Bengal's Chinakuri mine blast identified and handed to families",
-      "summary": "All 36 bodies recovered from the Chinakuri mine in Bengal after the blast have been identified and handed over to families. At least 20 workers are still feared trapped. Confusion persists over how many workers were inside during the explosion, as the mine operator's lists differ from accounts by workers and their families.",
+      "headline": "Union Minister says ₹400 crore NH-216 works in Narsapuram to begin in January",
+      "summary": "A Union Minister has said that National Highway 216 works worth ₹400 crore will begin in Narsapuram in January. No other details about the project, such as its scope or timeline for completion, were provided in the report.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece",
-      "publishedAt": "2026-12-25T13:12:09.000Z",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/union-minister-says-400-crore-worth-nh-216-works-to-begin-in-narsapuram-in-january/article71856497.ece",
+      "publishedAt": "2026-12-25T14:11:29.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🕯️"
+      "emoji": "🛣️"
     },
     {
-      "id": "eggymi",
+      "id": "gjrj7d",
       "feed": "serious",
-      "headline": "Interstate marijuana transporter held with 9.6 kg consignment in Mangalhat",
-      "summary": "Police in Mangalhat have arrested an interstate transporter of marijuana and seized a 9.6 kg consignment. Police estimate the seized contraband at ₹5 lakh. The supplier, based in Odisha, and the intended receiver in Dhoolpet are absconding.",
+      "headline": "Suspected tiger sightings cause alarm; police issue alert",
+      "summary": "Suspected sightings of a tiger have caused alarm, prompting police to issue an alert. The report gave no further details on the location, the number of sightings or any action taken by forest authorities.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/interstate-marijuana-transporter-held-with-96-kg-consignment-in-mangalhat/article71856403.ece",
-      "publishedAt": "2026-12-25T13:07:13.000Z",
+      "url": "https://www.thehindu.com/news/national/karnataka/suspected-tiger-sightings-trigger-alarm-police-issue-alert/article71856697.ece",
+      "publishedAt": "2026-12-25T14:10:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🐅"
+    },
+    {
+      "id": "o3srv3",
+      "feed": "serious",
+      "headline": "Farmer held in Vellore for possessing country-made explosives",
+      "summary": "Police in Vellore have arrested a farmer for possession of country-made explosives. Police identified him as G. Ayyappan, who has been cultivating paddy on his farmland in the village. No other details about the case were provided.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/farmer-held-for-possession-of-country-made-explosives-in-vellore/article71856398.ece",
+      "publishedAt": "2026-12-25T14:09:55.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚨"
     },
     {
-      "id": "9doybj",
+      "id": "1r47ugq",
       "feed": "serious",
-      "headline": "PwC report finds gap in advanced AI maturity despite India's AI push",
-      "summary": "The AI Readiness and Maturity Index 2026 from PwC found that 86% of surveyed organisations in India are scaling AI, and 76% have started seeing returns. The report points to a gap in advanced maturity, raising the question of whether the country's AI boom is fully delivering results.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/is-indias-ai-boom-delivering-results-pwc-report-reveals-a-gap-as-only-few-reach-advanced-maturity-12511115",
-      "publishedAt": "2026-12-25T05:42:06.000Z",
+      "headline": "VCK to appeal verdict denying reservation to BC, OBC Christian converts",
+      "summary": "The VCK plans to appeal against a verdict denying reservation for BC and OBC Christian converts. Terming the verdict a \"grave injustice\", the leader alleged that it is part of a planned effort by Sangh Parivar organisations to target religious minorities.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/vck-to-appeal-against-verdict-denying-reservation-for-bc-obc-christian-converts/article71856289.ece",
+      "publishedAt": "2026-12-25T14:07:24.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🤖"
+      "emoji": "⚖️"
     },
     {
-      "id": "4aiez4",
+      "id": "1btr8kl",
       "feed": "serious",
-      "headline": "Trump's offshoring review worries India's $100-billion outsourcing industry",
-      "summary": "Trump's review of offshoring has raised concerns for India's $100-billion industry. He cited supermarket giant Kroger's plans to cut 3,000 American jobs, which is 37 per cent of its corporate workforce, and to set up an overseas office in Bengaluru. This has put the spotlight on the Indian market.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/trumps-offshoring-review-rings-alarm-bells-for-indias-100-billion-global-capability-centre-gcc-industry-12510987",
-      "publishedAt": "2026-12-25T05:07:17.000Z",
+      "headline": "Lok Sabha sees record 154 private members' Bills introduced in a day",
+      "summary": "A record 154 private members' Bills were introduced in the Lok Sabha in a single day. The number surpassed the previous record of 145 Bills, which were introduced in December 2021 during the previous Lok Sabha.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/lok-sabha-sees-record-154-private-members-bills-introduced-in-a-day/article71856469.ece",
+      "publishedAt": "2026-12-25T14:05:40.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💼"
+      "emoji": "🏛️"
+    },
+    {
+      "id": "18drfsk",
+      "feed": "serious",
+      "headline": "Bharat Taxi, India's first cooperative ride-hailing app, gets 15,000 driver registrations",
+      "summary": "Bharat Taxi, described as India's first cooperative ride-hailing app, has seen 15,000 driver registrations. No further details about the service, its launch or its operations were provided in the report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/bharat-taxi-indias-first-cooperative-ride-hailing-app-sees-15000-driver-registrations/article71856636.ece",
+      "publishedAt": "2026-12-25T14:05:23.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚕"
+    },
+    {
+      "id": "1952dzg",
+      "feed": "serious",
+      "headline": "Two students killed, four injured as car hits median on Old Madras Road",
+      "summary": "Two students were killed and four others injured when a car crashed into the median on Old Madras Road in Bengaluru. The victims have been identified as Gowtham K., 20, and Madhu, 20. No other details about the accident were provided.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/two-students-killed-four-others-injured-as-car-crashes-into-median-on-old-madras-road-in-bengaluru/article71856692.ece",
+      "publishedAt": "2026-12-25T14:02:22.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚗"
+    },
+    {
+      "id": "1o7axds",
+      "feed": "serious",
+      "headline": "Anbumani criticises Tamil Nadu government as firm shifts ₹52,474-crore project to Odisha",
+      "summary": "Anbumani has criticised the Tamil Nadu government after a private firm moved a project worth ₹52,474 crore to Odisha. According to the report, the firm had signed an MoU with the State government in 2022 to set up a green ammonia plant in Thoothukudi. The text provides no further details on the reasons for the shift.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-flays-tn-govt-over-private-firm-shifting-52474-crore-project-to-odisha/article71855987.ece",
+      "publishedAt": "2026-12-25T13:55:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏭"
+    },
+    {
+      "id": "j2eqzh",
+      "feed": "serious",
+      "headline": "Karnataka CM asks Chief Secretary to issue notices to banks over forced farm loan recovery",
+      "summary": "Karnataka Chief Minister D.K. Shivakumar has asked State Chief Secretary Shalini Rajneesh to issue show-cause notices to banks and other financial institutions harassing farmers through forced loan recovery. The institutions are said to be violating the government's directive. The CM was responding to a petition submitted by Congress MLC Dinesh Gooligowda.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-dk-shivakumar-asks-state-chief-secretary-to-issue-show-cause-notices-to-banks-indulging-in-forced-farm-loan-recovery/article71856530.ece",
+      "publishedAt": "2026-12-25T13:51:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌾"
+    },
+    {
+      "id": "u1dhiu",
+      "feed": "serious",
+      "headline": "Tamil Nadu Medical Services Corporation invites tenders for 25-year healthcare infrastructure master plan",
+      "summary": "The Tamil Nadu Medical Services Corporation has floated a tender for preparing a 25-year master plan for healthcare infrastructure. The plan will cover 139 government healthcare institutions across the State.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-medical-services-corporation-floats-tender-for-25-year-master-plan-for-healthcare-infrastructure/article71849597.ece",
+      "publishedAt": "2026-12-25T13:50:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏥"
+    },
+    {
+      "id": "1l60epb",
+      "feed": "serious",
+      "headline": "Vijay invites southern Chief Ministers to Madurai festival; Shivakumar confirms he will attend",
+      "summary": "Vijay has invited the Chief Ministers of southern States to the Vettri Tamil Nadu Thiruvizha, and Karnataka's D.K. Shivakumar has confirmed his attendance. The three-day art and cultural festival will be held in Madurai from January 12 to 14, 2027. It will showcase Tamil Nadu's traditional arts and crafts and offer artisans, farmers and youth a platform to display their talent and enterprise.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/vijay-invites-southern-states-chief-ministers-to-vettri-tamil-nadu-thiruvizha-shivakumar-confirms-attendance/article71856613.ece",
+      "publishedAt": "2026-12-25T13:47:19.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎭"
+    },
+    {
+      "id": "11fxa4s",
+      "feed": "serious",
+      "headline": "Budget 2027: Could a tax cut boost AC and fridge sales?",
+      "summary": "The story looks at whether a tax cut in Budget 2027 could lift sales of air conditioners and refrigerators, and which consumer durables stocks to watch. It notes that better incomes, wider availability of financing options and growing aspirations among consumers in smaller towns are supporting demand for such products.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-will-a-tax-cut-fuel-ac-and-fridge-sales-consumer-durables-stocks-to-watch-12508924",
+      "publishedAt": "2026-12-25T06:58:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "❄️"
     },
     {
       "id": "8017ao",
@@ -557,28 +509,52 @@
       "emoji": "🧑‍🚀"
     },
     {
-      "id": "1t6519q",
+      "id": "187pn4f",
       "feed": "serious",
-      "headline": "Russia says ceasefire holding, but both sides report thousands of violations",
-      "summary": "Russia says the ceasefire is holding, even as both sides report thousands of violations. Ukraine reports 4,000 kamikaze drones in 24 hours. Russia, for its part, accuses Kyiv of more than 3,000 violations of the Christmas truce.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-      "publishedAt": "2026-12-25T13:23:27.000Z",
+      "headline": "China warns of global economic chaos over US chip law",
+      "summary": "China has warned that a US chip law could cause chaos in the global economy. Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T14:01:20.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🕊️"
+      "emoji": "💻"
     },
     {
-      "id": "1iua78p",
+      "id": "ouhg4n",
       "feed": "serious",
-      "headline": "Speedboat hits banana boat carrying tourists in Indonesia; woman killed",
-      "summary": "A video shows a speedboat ploughing into tourists riding a banana boat in Indonesia. A woman was killed in the incident. The text provided gives no further details about the location, the other people on board or the cause of the collision.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/indonesia-speedboat-crash-woman-killed-banana-boat-collision-zakat-beach-3068838-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T13:15:12.000Z",
+      "headline": "Voyager 1 sends data again after NASA engineers fix onboard fault",
+      "summary": "Voyager 1 is sending measurements to Earth again after engineers fixed an onboard fault. It had stopped returning science and engineering data on November 14, though its carrier signal remained detectable. Telemetry returned on December 8, followed by science transmissions on December 17, with the first measurements arriving two days later. Engineers are reviewing computer memory and spacecraft health, and assessing whether its clock needs resetting.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/space/nasa-engineers-turned-to-records-of-a-problem-from-45-years-ago-when-voyager-1-stopped-sending-data-in-november-the-spacecraft-launched-in-1977-is-once-again-transmitting-scientific-measurements-to-earth/articleshow/137019107.cms",
+      "publishedAt": "2026-12-25T13:38:00.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🚤"
+      "emoji": "🛰️"
+    },
+    {
+      "id": "6tc5od",
+      "feed": "serious",
+      "headline": "Canada's last Arctic lake vanishes after ice shelf collapse",
+      "summary": "Canada's last Arctic lake has vanished for good following the collapse of an ice shelf, according to the headline. No further details were available in the given text.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/earth/canadas-last-arctic-freshwater-lake-vanishes-permanently-after-ice-shelf-collapse-scientists-reveal-the-loss-of-the-milne-ice-shelf-devastated-a-rare-ecosystem-that-had-survived-for-thousands-of-years-in-the-last-ice-area/articleshow/137006640.cms",
+      "publishedAt": "2026-12-25T09:33:44.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🧊"
+    },
+    {
+      "id": "1h1a853",
+      "feed": "serious",
+      "headline": "Sundaram-Clayton director quits, citing promoter differences diverting MD's focus",
+      "summary": "A director of Sundaram-Clayton has resigned, citing differences among the company's promoters that have persisted for some time. In his statement, he said he believes the time and attention of Managing Director Dr Lakshmi Venu have been diverted because of the rift.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/sundaram-clayton-director-r-anandakrishnan-quits-says-promoter-rift-diverted-md-lakshmi-venus-focus-12510104",
+      "publishedAt": "2026-12-24T17:36:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💼"
     }
   ],
   "drop": {
@@ -891,6 +867,18 @@
   },
   "held": [
     {
+      "id": "6fqiov",
+      "feed": "serious",
+      "headline": "\"I Don't Write Any Code By Hand\": Zoho Founder Sridhar Vembu On Using AI Tools",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/i-dont-write-any-code-by-hand-zoho-founder-sridhar-vembu-on-using-ai-tools-12512381#publisher=newsstand",
+      "publishedAt": "2026-12-25T12:54:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "136blpf",
       "feed": "stupid",
       "headline": "Sand Artist Sudarsan Pattnaik Sets World Record With 130-Foot Santa Claus Sculpture",
@@ -961,18 +949,6 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "1mnh8bj",
-      "feed": "serious",
-      "headline": "Want Better AI Results? Google Shares 70 Prompts Worth Trying",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/technology/want-better-ai-results-google-shares-70-prompts-worth-trying-12511823",
-      "publishedAt": "2026-12-25T09:52:30.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.55
     },
     {
       "id": "10jyeqf",
@@ -1095,6 +1071,18 @@
       "confidence": 0.6
     },
     {
+      "id": "1cbmi7h",
+      "feed": "serious",
+      "headline": "Gold, Silver Rate: Silver Prices Gain 2%, Gold 1%; City-wise Rates Here",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-silver-live-updates-on-december-24-check-18k-24k-22k-gold-prices-in-maharashtra-mumbai-delhi-chennai-bengaluru-and-other-cities-commod-12506434",
+      "publishedAt": "2026-12-24T17:34:40.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
       "id": "1m96htn",
       "feed": "serious",
       "headline": "Forgotten Greek school may reveal where Alexander the Great studied under Aristotle",
@@ -1165,18 +1153,6 @@
       "absurdity": 2,
       "india": false,
       "confidence": 0.5
-    },
-    {
-      "id": "q6xppd",
-      "feed": "serious",
-      "headline": "Orphaned Florida panther cub who lost a leg finds a companion at zoo",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/meet-miccochoobe-the-orphaned-florida-panther-who-lost-her-front-left-leg-after-being-hit-by-a-car-the-five-month-old-survivor-has-now-been-introduced-to-peppercorn-another-rescued-cub-at-a-florida-zoo/articleshow/137003527.cms",
-      "publishedAt": "2026-12-24T05:36:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
     },
     {
       "id": "1fe6rzm",
@@ -1275,28 +1251,28 @@
       "confidence": 0.55
     },
     {
-      "id": "ef0mvb",
+      "id": "1r8xc05",
       "feed": "serious",
-      "headline": "43.92% of Jawahar Lift Irrigation Scheme completed, Deputy CM inspects project works in Khammam district",
+      "headline": "Man arrested for growing ganja in his house in Tirupattur",
       "summary": "",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/4392-of-jawahar-lift-irrigation-scheme-completed-deputy-cm-inspects-project-works-in-khammam-district/article71856346.ece",
-      "publishedAt": "2026-12-25T13:31:27.000Z",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/man-arrested-for-growing-ganja-in-his-house-in-tirupattur/article71856383.ece",
+      "publishedAt": "2026-12-25T14:00:53.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "jtymek",
+      "feed": "serious",
+      "headline": "Fake appliance service centre racket busted, two brothers held in Hyderabad",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/fake-appliance-service-centre-racket-busted-two-brothers-held-in-hyderabad/article71856552.ece",
+      "publishedAt": "2026-12-25T13:52:30.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
-    },
-    {
-      "id": "16ijkvn",
-      "feed": "serious",
-      "headline": "A Lakh Tourists Flock to Manali To Celebrate White Christmas",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/manali-flocked-by-tourists-this-year-1-lakh-arrive-for-white-christmas-12512003#publisher=newsstand",
-      "publishedAt": "2026-12-25T13:24:31.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.55
     }
   ]
 }
