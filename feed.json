@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T00:27:17.699Z",
+  "generatedAt": "2026-12-25T01:27:02.308Z",
   "stupid": [
     {
-      "id": "br1hb2",
+      "id": "17ua8ub",
       "feed": "stupid",
-      "headline": "Baghpat students' plea to DM for winter break goes viral",
-      "summary": "A video from Baghpat in which students appeal to the district magistrate for a winter break because of the cold has gained traction online. Users enjoyed the student's candid appeal and distinctive way of speaking. The clip has charmed viewers with its innocence.",
+      "headline": "Baghpat students' winter break appeals to DM charm the internet",
+      "summary": "A video from Baghpat showing students appealing to the District Magistrate for a winter break because of the cold has gained traction online. Users enjoyed the student's candid request and distinctive way of speaking. The clip has left many viewers smiling as the cold weather continues.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/viral-video-dm-sahab-its-too-cold-baghpat-students-innocent-appeals-for-winter-break-12509964",
+      "url": "https://www.ndtv.com/offbeat/viral-video-dm-sahab-its-too-cold-baghpat-students-innocent-appeals-for-winter-break-12509964#publisher=newsstand",
       "publishedAt": "2026-12-24T16:43:38.000Z",
       "absurdity": 2,
       "india": true,
@@ -371,10 +371,82 @@
       "summary": "A report talks about a new rule under the PM Surya Ghar scheme, which offers 300 units of free electricity. It mentions a deadline linked to the subsidy of Rs 78,000 under the scheme. The available text gives no further details on the rule or the deadline.",
       "source": "India Today",
       "url": "https://www.aajtak.in/business/utility/story/pm-surya-ghar-4-january-new-rule-300-unit-free-bijli-78000-rupee-subsidy-check-its-deadline-tutc-dskc-2730059-2026-12-24?utm_source=rss",
-      "publishedAt": "2026-12-25T00:15:06.000Z",
+      "publishedAt": "2026-12-25T01:15:06.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "☀️"
+    },
+    {
+      "id": "sabkek",
+      "feed": "serious",
+      "headline": "Swami Shraddhanand was killed over Shuddhi campaign; Gandhi called killer a brother",
+      "summary": "Swami Shraddhanand was killed over his Shuddhi campaign. The title notes that Mahatma Gandhi referred to the man who killed him as a brother. No further details about the killing, the date or the circumstances are given in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/history-of-it/story/swami-shraddhanand-assassination-100-years-ghar-wapsi-shuddhi-movement-gandhi-history-itspc-3068187-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T01:00:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕊️"
+    },
+    {
+      "id": "1pvv6yn",
+      "feed": "serious",
+      "headline": "Christmas brings rain and snow in hills, fog and cold wave in plains",
+      "summary": "Christmas arrived with rain and snow in the hills, while the plains faced dense fog and a cold wave. The text gives no further details on specific places, temperatures or how travel and daily life were affected.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/christmas-arrives-with-rain-snow-in-hills-dense-fog-cold-wave-in-plains-delhi-3068375-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T00:30:07.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌫️"
+    },
+    {
+      "id": "lkcwyj",
+      "feed": "serious",
+      "headline": "President Murmu meets Chenchus from Amrabad Tiger Reserve at Rashtrapati Nilayam",
+      "summary": "President Droupadi Murmu met a small group of Chenchus from the Amrabad Tiger Reserve in the Nallamala forests at the Rashtrapati Nilayam on Thursday. She inquired about their well-being and also asked how others in their villages were doing.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/president-droupadi-murmu-meets-nallamala-forest-chenchus-from-amrabad-tiger-reserve-12510593#publisher=newsstand",
+      "publishedAt": "2026-12-25T00:09:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌳"
+    },
+    {
+      "id": "5n2sg3",
+      "feed": "serious",
+      "headline": "Rajnath Singh praises Chaudhary Charan Singh as mentor at awards ceremony",
+      "summary": "Rajnath Singh praised Charan Singh for a rare blend of a farmer's sensitivity, a lawyer's analytical mind and a thinker's foresight. He likened Charan Singh to Mahatma Gandhi in moral conviction and simplicity, and to Sardar Vallabhbhai Patel in resolve. The remarks came at an awards ceremony.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/rajnath-singh-praises-chaudhary-charan-singh-as-mentor-at-awards-ceremony-12510587#publisher=newsstand",
+      "publishedAt": "2026-12-24T23:56:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌾"
+    },
+    {
+      "id": "6p0i6r",
+      "feed": "serious",
+      "headline": "Delhi wakes to foggy Christmas Day; IMD issues yellow alert",
+      "summary": "Delhi saw foggy conditions on Christmas Day, Friday, and the India Meteorological Department has issued a yellow alert. The weather body warned that the fog might affect road traffic and advised drivers to exercise caution while travelling.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/foggy-christmas-day-for-delhi-weather-body-issues-yellow-alert-12510412#publisher=newsstand",
+      "publishedAt": "2026-12-24T23:47:37.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌫️"
+    },
+    {
+      "id": "16a2wo4",
+      "feed": "serious",
+      "headline": "Air India to launch direct Mumbai-Tel Aviv flights from April 2027",
+      "summary": "Air India will start a new direct Mumbai-Tel Aviv route from April 2027. According to the release, the route will make Israel more accessible to travellers from Mumbai and western India, a significant market for leisure, business, incentive and luxury travel, and will expand connectivity options from other Indian cities.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/air-india-to-launch-new-direct-mumbai-tel-aviv-route-from-april-2027-12510578#publisher=newsstand",
+      "publishedAt": "2026-12-24T23:27:58.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
     },
     {
       "id": "1317f9e",
@@ -401,76 +473,16 @@
       "emoji": "🌾"
     },
     {
-      "id": "1ndq354",
+      "id": "1h1a853",
       "feed": "serious",
-      "headline": "Woman and two children die in house fire in UP; dowry-death case filed",
-      "summary": "A woman and her two children died in a fire at a house in Uttar Pradesh. Police and fire brigade personnel reached the spot after being informed, but the three died of burn injuries before the blaze could be brought under control. A dowry-death case has been filed.",
+      "headline": "Sundaram-Clayton director quits, citing promoter differences diverting MD's focus",
+      "summary": "A director of Sundaram-Clayton has resigned, citing differences among the company's promoters that have persisted for some time. In his statement, he said he believes the time and attention of Managing Director Dr Lakshmi Venu have been diverted because of the rift.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/woman-2-kids-die-in-fire-at-house-in-up-dowry-death-case-filed-12510544#publisher=newsstand",
-      "publishedAt": "2026-12-24T22:18:20.000Z",
+      "url": "https://www.ndtvprofit.com/business/sundaram-clayton-director-r-anandakrishnan-quits-says-promoter-rift-diverted-md-lakshmi-venus-focus-12510104",
+      "publishedAt": "2026-12-24T17:36:06.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🔥"
-    },
-    {
-      "id": "reimu5",
-      "feed": "serious",
-      "headline": "IndiGo extends suspension of Riyadh flights till January 15",
-      "summary": "IndiGo has extended the suspension of its flights to Riyadh till January 15. In a post on X, the airline said the operational adjustments were made in view of the prevailing situation in Saudi Arabia. Cities there have faced heightened security concerns amid ongoing attacks by Yemen's Iran-backed Houthi rebels.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/indigo-extends-saudi-arabia-flight-suspension-till-january-15-12510543#publisher=newsstand",
-      "publishedAt": "2026-12-24T22:07:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "1cuw6ss",
-      "feed": "serious",
-      "headline": "Beed observes bandh as Jarange's hunger strike enters sixth day",
-      "summary": "Beed observed a bandh as Maratha quota activist Manoj Jarange's hunger strike entered its sixth day, with doctors warning that his health is deteriorating. The activist demands that Radhakrishna Vikhe Patil be removed as chairman of the Cabinet subcommittee on Maratha reservation. His supporters have also called for a Jalna district bandh on December 26.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece",
-      "publishedAt": "2026-12-24T21:22:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✊"
-    },
-    {
-      "id": "1hk37f0",
-      "feed": "serious",
-      "headline": "Army jawan stabbed to death in clash after road rage in Bhojpur, Bihar",
-      "summary": "An Army jawan was stabbed to death in a clash that followed a road rage incident in Bihar's Bhojpur district. The deceased was identified as Pradyuman Kumar, a resident of neighbouring Bhimpur village. No further details on arrests or the circumstances of the clash were given.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-in-clash-after-road-rage-incident-in-bihars-bhojpur/article71852124.ece",
-      "publishedAt": "2026-12-24T21:13:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
-    },
-    {
-      "id": "fsnur6",
-      "feed": "serious",
-      "headline": "NHRC full bench sets aside order on parental consent for Christmas events",
-      "summary": "The full bench of the NHRC has set aside an order passed by its single bench. That earlier order had asked schools to obtain consent from children's parents for participation in Christmas celebrations. Christmas celebrations in West Bengal are described as muted.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
-      "publishedAt": "2026-12-24T21:07:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎄"
-    },
-    {
-      "id": "vwpgl4",
-      "feed": "serious",
-      "headline": "West Bengal Police arrest Tulu Mondal in fake receipt scam",
-      "summary": "West Bengal Police have arrested Tulu Mondal, described as the prime accused in a fake receipt scam linked to illegal stone quarrying. No further details about the case, the amount involved or the arrest were given in the available report.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-police-arrest-tulu-mondal-prime-accused-in-fake-receipt-scam-involving-illegal-stone-quarrying/article71853084.ece",
-      "publishedAt": "2026-12-24T20:58:53.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
+      "emoji": "💼"
     },
     {
       "id": "7ryyu9",
@@ -485,40 +497,52 @@
       "emoji": "🧑‍🚀"
     },
     {
-      "id": "eygl92",
+      "id": "1wzxh3w",
       "feed": "serious",
-      "headline": "CSB Bank flags unauthorised transactions in customer accounts after suspected cyber incident",
-      "summary": "Kerala-based private lender CSB Bank has flagged unauthorised transactions in some customer accounts following a suspected cyber incident. The bank said it promptly took precautionary and remedial measures after spotting the transactions.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/csb-bank-flags-unauthorised-transactions-in-customer-accounts-after-suspected-cyber-incident-12510022",
-      "publishedAt": "2026-12-24T16:42:26.000Z",
+      "headline": "Christmas Eve storms cause flight chaos and flood warnings in US",
+      "summary": "Storms on Christmas Eve caused travel disruption across the United States, with flights affected. Flood warnings were also in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T01:21:15.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
+      "india": false,
+      "emoji": "⛈️"
     },
     {
-      "id": "1mtz0hm",
+      "id": "1jfx5ry",
       "feed": "serious",
-      "headline": "Budget 2027: What taxpayers and experts expect on income tax relief",
-      "summary": "Expectations are building around Budget 2027, with the key question being whether the middle class will get income tax relief. Taxpayer demands and expert views are being tracked, including on the new tax regime and the standard deduction.",
+      "headline": "Trump says Rubio is speaking to Cuba as US pressure on Havana mounts",
+      "summary": "US President Donald Trump said Secretary of State Marco Rubio is speaking to Cuba, as American pressure on Havana mounts. The text provided gives no further details on the nature of the talks, their timing or what the United States is seeking from Cuba.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/trump-says-rubio-in-talks-with-cuba-warns-havana-against-military-threat-3068545-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T00:37:45.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇨🇺"
+    },
+    {
+      "id": "kd6jwp",
+      "feed": "serious",
+      "headline": "SCSS, FD or Post Office MIS: choosing for seniors after rate hike",
+      "summary": "A Budget 2027 piece compares three options for senior citizens: bank fixed deposits, the Senior Citizens Savings Scheme (SCSS) and the Post Office Monthly Income Scheme. It notes that all three are distinct financial products with different features. The text given does not include rates or a specific recommendation.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/union-budget-2027-income-tax-relief-expectations-live-updates-december-24-12506542",
-      "publishedAt": "2026-12-24T16:40:07.000Z",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-scss-fd-or-post-office-mis-the-best-pick-for-seniors-after-the-rate-hike-12508505",
+      "publishedAt": "2026-12-24T12:32:00.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "💰"
     },
     {
-      "id": "8r89rr",
+      "id": "1kt9gwp",
       "feed": "serious",
-      "headline": "Singapore Police explain events leading to shooting of Indian bus driver",
-      "summary": "Singapore Police have explained how an incident involving an Indian bus driver unfolded, ending with the driver being shot after a long standoff on a highway. The account was posted on X in response to media queries and traces events from the moment the vehicle was first flagged.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/world/what-led-singapore-police-to-shoot-indian-bus-driver-after-long-highway-standoff-12509621",
-      "publishedAt": "2026-12-24T15:23:36.000Z",
+      "headline": "Trump says Rubio talks to Cuba 'a lot', calls island 'failed nation'",
+      "summary": "US President Donald Trump said Secretary of State Marco Rubio talks to Cuba 'a lot' and called the island a 'failed nation'. Speaking on Christmas Eve, he did not rule out seeking regime change. The text provides no further detail on any planned US action.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+      "publishedAt": "2026-12-25T00:21:25.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
+      "india": false,
+      "emoji": "🇺🇸"
     },
     {
       "id": "10lpqbz",
@@ -545,16 +569,28 @@
       "emoji": "🚢"
     },
     {
-      "id": "146m9mw",
+      "id": "5j9v27",
       "feed": "serious",
-      "headline": "flydubai Captain Smit Machchhar says he is happy to be home",
-      "summary": "Captain Smit Machchhar of flydubai, described as a hero, told NDTV he is very happy to be back home in India. He called the feeling amazing and said he was grateful for the support he received. He spoke when asked how it felt to return to India.",
+      "headline": "Maharashtra Bill may let Tata Trust pick trustees by majority; RBI may have say",
+      "summary": "A proposed Maharashtra amendment could allow trustees at the Sir Dorabji Tata Trust to be appointed by majority vote. The trust's deed provides for majority decision-making. The headline adds that the Reserve Bank of India may still have a say, though the text gives no further details.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/grateful-for-the-support-i-got-flydubai-hero-captain-smit-machchhar-to-ndtv-12508272",
-      "publishedAt": "2026-12-24T11:52:52.000Z",
+      "url": "https://www.ndtvprofit.com/business/maharashtra-bill-could-let-tata-trust-pick-trustees-by-majority-but-rbi-may-have-a-say-12508634",
+      "publishedAt": "2026-12-24T11:46:11.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "✈️"
+      "emoji": "🏛️"
+    },
+    {
+      "id": "1jhvcm3",
+      "feed": "serious",
+      "headline": "Trump says he will veto US chip export control bill",
+      "summary": "US President Donald Trump has said he will veto a bill on chip export controls. China has strongly opposed the new curbs. Its foreign ministry spokesman said on Thursday that the new bill 'severely damages' relations. The text does not give further details of the bill's provisions.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/donald-trump-wont-veto-us-chip-export-control-bill-report-12510449#publisher=newsstand",
+      "publishedAt": "2026-12-24T23:40:28.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💻"
     },
     {
       "id": "1u2uwce",
@@ -567,42 +603,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "💻"
-    },
-    {
-      "id": "1ab4sl7",
-      "feed": "serious",
-      "headline": "Khalifa Haftar hands eastern Libya's military command to son Saddam",
-      "summary": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar, in a succession move.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-      "publishedAt": "2026-12-24T23:28:18.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🪖"
-    },
-    {
-      "id": "f0fdir",
-      "feed": "serious",
-      "headline": "Christmas truce begins, but Ukraine and Russia accuse each other of violations",
-      "summary": "A Christmas truce has begun in the war between Ukraine and Russia. However, the two sides have traded accusations of violations of the truce.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/ukraine-russia-trade-ceasefire-violation-charges-as-christmas-truce-begins-3068542-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-24T23:18:58.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕊️"
-    },
-    {
-      "id": "7256se",
-      "feed": "serious",
-      "headline": "45,000-year-old Neanderthal genome hints ancient groups were more connected",
-      "summary": "A genome from a Neanderthal who lived about 45,000 years ago suggests ancient groups were more connected than previously thought.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-45000-year-old-neanderthal-womans-genome-reveals-no-signs-of-inbreeding-ancient-communities-may-have-been-more-connected-than-previously-thought/articleshow/137008343.cms",
-      "publishedAt": "2026-12-24T23:15:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🧬"
     }
   ],
   "drop": {
@@ -987,18 +987,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1cbmi7h",
-      "feed": "serious",
-      "headline": "Gold, Silver Rate: Silver Prices Gain 2%, Gold 1%; City-wise Rates Here",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-silver-live-updates-on-december-24-check-18k-24k-22k-gold-prices-in-maharashtra-mumbai-delhi-chennai-bengaluru-and-other-cities-commod-12506434",
-      "publishedAt": "2026-12-24T17:34:40.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
       "id": "1m96htn",
       "feed": "serious",
       "headline": "Forgotten Greek school may reveal where Alexander the Great studied under Aristotle",
@@ -1105,6 +1093,18 @@
       "absurdity": 2,
       "india": false,
       "confidence": 0.6
+    },
+    {
+      "id": "1l1sxih",
+      "feed": "serious",
+      "headline": "Eicher, TMPV, Hyundai: Goldman Sachs Revises Targets On 11 Auto Stocks | Check Full List",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/eicher-motors-sansera-tmpv-ashok-leyland-tata-motors-hyundai-endurance-technologies-craftsman-goldman-sachs-revises-targets-on-11-auto-stocks-today-si-12506590",
+      "publishedAt": "2026-12-24T02:49:23.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     },
     {
       "id": "1lrevz1",
@@ -1341,10 +1341,22 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/donald-trump-delays-2028-presidential-election-decision-republican-leadership-uncertain-ntc-acwi-dskc-2730273-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T00:15:06.000Z",
+      "publishedAt": "2026-12-25T01:15:06.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.7
+    },
+    {
+      "id": "15d416q",
+      "feed": "stupid",
+      "headline": "A Christmas message from the International Space Station",
+      "summary": "",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+      "publishedAt": "2026-12-25T00:36:09.000Z",
+      "absurdity": 1,
+      "india": false,
+      "confidence": 0.6
     },
     {
       "id": "1voi997",
