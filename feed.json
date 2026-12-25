@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T15:27:10.700Z",
+  "generatedAt": "2026-12-25T16:25:57.935Z",
   "stupid": [
+    {
+      "id": "18gidut",
+      "feed": "stupid",
+      "headline": "Harsh Goenka shares smartphone addiction video; Himanta Sarma reacts with his screen time",
+      "summary": "Industrialist Harsh Goenka shared a video on smartphone addiction, and Assam Chief Minister Himanta Biswa Sarma reacted to it. Sarma also posted a screenshot showing his own screen time had reached 12 hours and 10 minutes on December 23.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/harsh-goenkas-video-on-smartphone-use-makes-himanta-biswa-sarma-rethink-screen-time-12512672",
+      "publishedAt": "2026-12-25T14:54:57.000Z",
+      "absurdity": 2,
+      "india": true,
+      "emoji": "📱"
+    },
     {
       "id": "axqwhm",
       "feed": "stupid",
@@ -277,21 +289,165 @@
       "absurdity": 2,
       "india": false,
       "emoji": "🐄"
-    },
-    {
-      "id": "18vyrb1",
-      "feed": "stupid",
-      "headline": "Owl tries to grab chihuahua, ends up stuck in car grille",
-      "summary": "Animal rescuers in Georgia were called out to help an owl that had tried to grab a chihuahua. The bird missed its target and wound up stuck in the front grille of a parked car. The report does not say what happened next, but the little dog appears to have had a lucky escape.",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/22/owl-chihuahua-front-grille-car-georgia/2041797954379/",
-      "publishedAt": "2026-12-22T15:48:36.000Z",
-      "absurdity": 3,
-      "india": false,
-      "emoji": "🦉"
     }
   ],
   "serious": [
+    {
+      "id": "7z13n9",
+      "feed": "serious",
+      "headline": "Goa police arrest accused in Coimbatore IT woman's murder at Colva beach",
+      "summary": "Goa police arrested the accused, identified as Sanjay, in the murder of an IT woman from Coimbatore. He was arrested around 4 p.m. at Colva beach after police received information about his presence in the coastal area and tracked him down, a senior police officer said.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-woman-it-professionals-murder-goa-police-arrest-accused-from-colva-beach/article71857005.ece",
+      "publishedAt": "2026-12-25T16:16:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
+      "id": "1pknebj",
+      "feed": "serious",
+      "headline": "Trinamool Congress leader beaten to death in Kolkata; party blames BJP",
+      "summary": "A Trinamool Congress leader has been beaten to death in Kolkata. The party led by Mamata Banerjee has blamed the BJP for the death, while the BJP has denied any involvement. No further details were given in the available text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/mamata-trinamool-congress-leader-beaten-to-death-in-kolkata/article71856538.ece",
+      "publishedAt": "2026-12-25T16:15:07.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "qlm612",
+      "feed": "serious",
+      "headline": "PM Modi says BJP works for the country, other parties for families",
+      "summary": "Addressing the Seva Doot campaign, Prime Minister Narendra Modi said the BJP works for the country while other parties work for their families. No further details of the address were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/pm-modi-seva-doot-abhiyan-speech-drugs-awareness-positive-politics-workers-ntc-dhrj-dskc-2731014-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T16:15:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎤"
+    },
+    {
+      "id": "470b32",
+      "feed": "serious",
+      "headline": "Stern action demanded over grabbing of Dalit lands in Vizianagaram district",
+      "summary": "Stern action has been demanded against those accused of grabbing Dalit lands in Vizianagaram district. No further details were available in the given text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/stern-action-demanded-for-grabbing-dalit-lands-in-vizianagaram-district/article71855566.ece",
+      "publishedAt": "2026-12-25T16:14:56.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📢"
+    },
+    {
+      "id": "n5ldia",
+      "feed": "serious",
+      "headline": "BJP launches Jan Ashirvaad Yatra in Uttar Pradesh ahead of Assembly polls",
+      "summary": "The BJP has launched the Jan Ashirvaad Yatra in Uttar Pradesh ahead of the Assembly elections. After flagging off the campaign, Chief Minister Yogi Adityanath said the state's transformation resulted from the public's blessings and the sustained efforts of the double-engine government.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/bjp-launches-jan-ashirvaad-yatra-in-up-ahead-of-assembly-polls/article71856818.ece",
+      "publishedAt": "2026-12-25T16:05:15.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚩"
+    },
+    {
+      "id": "1nq1e95",
+      "feed": "serious",
+      "headline": "Tamil Nadu raises stock limit for Ponni paddy to six months for millers",
+      "summary": "The Tamil Nadu government has raised the stock limit for fine and superfine grade Ponni paddy to six months for millers and processors. The relaxation follows a review by a committee set up by the State government after it received representations seeking higher stock limits.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-government-raises-fine-superfine-grade-ponni-paddys-stock-limit-to-six-months-for-millers-and-processors/article71857042.ece",
+      "publishedAt": "2026-12-25T15:56:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌾"
+    },
+    {
+      "id": "u4wq26",
+      "feed": "serious",
+      "headline": "Three dead as bus rams parked Alto in Jaipur, vehicles catch fire",
+      "summary": "Three people died in Jaipur after a bus rammed a parked Alto car. Both vehicles then hit a transformer and caught fire. No further details were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/jaipur/story/mother-son-among-3-dead-as-bus-rams-parked-alto-in-jaipur-both-vehicles-catch-fire-after-hitting-transformer-3068898-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T15:56:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
+    },
+    {
+      "id": "1lrhjzl",
+      "feed": "serious",
+      "headline": "ISI-linked agent arrested in Punjab for leaking sensitive information",
+      "summary": "An agent linked to Pakistan's ISI has been arrested in Punjab. He was reportedly paid Rs 60,000 for leaking sensitive information. No further details were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/punjab-jalandhar-isi-agent-arrest-mechanic-cctv-feeds-pakistan-3068895-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T15:53:44.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕵️"
+    },
+    {
+      "id": "emuex0",
+      "feed": "serious",
+      "headline": "Andhra Pradesh will be platform for future space projects, says Naidu",
+      "summary": "Andhra Pradesh Chief Minister Chandrababu Naidu said the state will become a platform for future space projects. He offered full support to startups and entrepreneurs in space research and said he would act as a facilitator to turn their ideas into viable projects.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-will-become-a-platform-for-future-space-projects-says-chief-minister-chandrababu-naidu/article71856807.ece",
+      "publishedAt": "2026-12-25T15:44:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚀"
+    },
+    {
+      "id": "ttbem7",
+      "feed": "serious",
+      "headline": "Srisailam sees huge influx of devotees from three States",
+      "summary": "Srisailam is seeing a large influx of devotees from three States. Authorities have made special arrangements for the crowds and have cautioned pilgrims against visiting over the weekend.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-sees-huge-influx-of-devotees-from-three-states/article71857029.ece",
+      "publishedAt": "2026-12-25T15:37:26.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛕"
+    },
+    {
+      "id": "1qgo4xo",
+      "feed": "serious",
+      "headline": "Congress names 51 nominees for Punjab polls, including Sonu Sood's sister and SS Khaira",
+      "summary": "The Congress has released its first list of 51 nominees for the Punjab elections. The list includes Sonu Sood's sister and SS Khaira. The available report gives no further details on the constituencies they will contest from or on the other names on the list.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/elections/assembly/story/congresss-1st-list-of-51-candidates-for-punjab-polls-sukhpal-khaira-sonu-soods-sister-malvika-in-fray-3068893-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T15:36:22.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "1ibr6cc",
+      "feed": "serious",
+      "headline": "Forest officials detect movement of 22 wild elephants in Khanapur",
+      "summary": "Forest officials have detected the movement of 22 wild elephants in Khanapur. Meanwhile, farmers in the area are complaining of crop destruction, which has left them facing losses. The available report does not give further details on where the herd is headed or on any compensation for the affected farmers.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/forest-officials-detect-movement-of-22-wild-elephants-in-khanapur/article71856838.ece",
+      "publishedAt": "2026-12-25T15:32:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🐘"
+    },
+    {
+      "id": "gssu8j",
+      "feed": "serious",
+      "headline": "Indian-origin man arrested in US for murdering his wife",
+      "summary": "An Indian-origin man has been arrested in the United States on charges of murdering his wife. Police said the couple's 13-year-old daughter discovered her mother's body before leaving for school. The available report does not give further details about the case or the circumstances of the death.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/indian-origin-man-arrested-in-us-for-murdering-wife/article71857063.ece",
+      "publishedAt": "2026-12-25T15:27:57.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
     {
       "id": "1cvawpv",
       "feed": "serious",
@@ -315,18 +471,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🤝"
-    },
-    {
-      "id": "16rkgz5",
-      "feed": "serious",
-      "headline": "Man posing as Amit Shah's PA held for seeking ₹65 lakh from Maharashtra MLAs",
-      "summary": "A man who allegedly called three Maharashtra MLAs claiming to be Union Home Minister Amit Shah's personal assistant and demanded ₹65 lakh has been arrested. Reports describe the alleged mastermind as a former Gujarat policeman. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/maharashtra/story/amit-shah-pa-impersonation-65-lakh-extortion-maharashtra-mlas-akash-patel-arrest-lclcn-strc-2730997-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T15:15:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📞"
     },
     {
       "id": "139pwhl",
@@ -353,184 +497,40 @@
       "emoji": "⛏️"
     },
     {
-      "id": "jj0w0",
+      "id": "4495ik",
       "feed": "serious",
-      "headline": "Burglars steal 30 sovereigns of gold jewellery and cash in Vellore",
-      "summary": "Burglars made off with 30 sovereigns of gold jewellery and cash in Vellore. Superintendent of Police N. U. Sivaraman inspected the spot and has formed special teams to nab the culprits.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/burglars-decamp-with-30-sovereigns-of-gold-jewellery-cash-in-vellore/article71856400.ece",
-      "publishedAt": "2026-12-25T15:13:24.000Z",
+      "headline": "Trump's review of overseas hiring puts India's GCC industry under scrutiny",
+      "summary": "US President Donald Trump's latest move to review overseas hiring has put India's Global Capability Centre industry under scrutiny. The sector is worth nearly $100 billion. The available report does not spell out what the review involves or what it could mean for the centres operating in India.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/world/trump-puts-india-s-100-billion-gcc-engine-in-the-crosshairs-what-s-next-for-hiring-and-salaries-12512613",
+      "publishedAt": "2026-12-25T14:21:26.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚨"
+      "emoji": "💼"
     },
     {
-      "id": "7z13n9",
+      "id": "8017ao",
       "feed": "serious",
-      "headline": "Goa police arrest accused in Coimbatore IT woman's murder at Colva beach",
-      "summary": "Goa police arrested the accused, identified as Sanjay, in the murder of an IT woman from Coimbatore. He was arrested around 4 p.m. at Colva beach after police received information about his presence in the coastal area and tracked him down, a senior police officer said.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-woman-it-professionals-murder-goa-police-arrest-accused-from-colva-beach/article71857005.ece",
-      "publishedAt": "2026-12-25T15:12:18.000Z",
+      "headline": "Captain Smit Machchhar's wife says she feels gratitude after he returns to India",
+      "summary": "Sonal, wife of Captain Smit Machchhar, said she feels a lot of gratitude after the pilot, described as a hero of a cockpit attack, returned to India. Prime Minister Narendra Modi praised his bravery during a conversation with the pilot's wife and parents. Further details of the incident were not given.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/i-feel-a-lot-of-gratitude-captain-smit-machchhar-s-wife-sonal-reacts-after-cockpit-attack-hero-returns-to-india-101798171710306.html",
+      "publishedAt": "2026-12-25T04:22:21.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚔"
+      "emoji": "👨‍✈️"
     },
     {
-      "id": "1fhdzj",
+      "id": "12aayqc",
       "feed": "serious",
-      "headline": "Andhra Pradesh to hold special village health camps on fourth Saturdays",
-      "summary": "The Andhra Pradesh government will organise special health camps in villages on the fourth Saturday of every month, up to November 2027. The first, on December 26, will focus on pregnancy and childbirth care. Chief Minister Chandrababu Naidu will launch it at B. Kondur in Kadapa district and distribute NTR Baby Kits to mothers.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/govt-to-organise-special-health-camps-in-villages-on-fourth-saturday-every-month-in-andhra-pradesh/article71856769.ece",
-      "publishedAt": "2026-12-25T15:09:50.000Z",
+      "headline": "US storms leave over 200,000 without power, disrupt Christmas Day travel",
+      "summary": "Storms in the United States have left more than 200,000 people without power and disrupted travel on Christmas Day. The northeast has been the hardest hit. So far, about 1,500 flights have been delayed and another 350 cancelled.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T16:19:14.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🏥"
-    },
-    {
-      "id": "1bnehkw",
-      "feed": "serious",
-      "headline": "Several houseboats and huts catch fire on Dal Lake; no casualties",
-      "summary": "Several houseboats and huts caught fire on Dal Lake in Jammu and Kashmir. No casualties were reported. Multiple LPG cylinder explosions, along with inadequate fire separation gaps between adjoining houseboats and sheds, contributed to the rapid spread of the blaze.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/several-houseboats-huts-catch-fire-on-jks-dal-lake-no-casualties/article71855545.ece",
-      "publishedAt": "2026-12-25T15:09:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔥"
-    },
-    {
-      "id": "1n4id1y",
-      "feed": "serious",
-      "headline": "PM Modi says BJP government taking India to new heights",
-      "summary": "Interacting with BJP workers who took part in the party's 25-day grassroots outreach campaign across the country, Prime Minister Narendra Modi said the BJP government is taking India to new heights of progress. He said the party works in the interest of 140 crore Indians.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/pm-modi-bjp-seva-doot-abhiyan-december-25-2026/article71856980.ece",
-      "publishedAt": "2026-12-25T15:08:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🇮🇳"
-    },
-    {
-      "id": "hejjpd",
-      "feed": "serious",
-      "headline": "Mysuru misses top spot in Swachh Survekshan amid low public participation",
-      "summary": "Mysuru missed the No. 1 spot in Swachh Survekshan amid a shortfall in public participation. The city also lost marks in the scientific processing of legacy waste.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/swachh-survekshan-mysuru-misses-no-1-spot-amid-shortfall-in-public-participation/article71856043.ece",
-      "publishedAt": "2026-12-25T15:07:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🧹"
-    },
-    {
-      "id": "bl0vyd",
-      "feed": "serious",
-      "headline": "Woman killed, three injured as car hits lorry near Tiruvannamalai",
-      "summary": "A woman was killed and three others were injured after a car collided with a lorry near Tiruvannamalai. No further details were available in the given text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/woman-killed-3-injured-after-car-collides-with-lorry-near-tiruvannamalai/article71856392.ece",
-      "publishedAt": "2026-12-25T15:03:31.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚗"
-    },
-    {
-      "id": "6el33d",
-      "feed": "serious",
-      "headline": "TDP legislator says government is taking up welfare measures for Christians",
-      "summary": "A Telugu Desam Party legislator has said the government is taking up welfare measures meant to benefit Christians. No further details of the measures, the legislator's name or the occasion were available in the provided text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/govt-taking-up-welfare-measures-to-benefit-christians-tdp-legislator/article71856292.ece",
-      "publishedAt": "2026-12-25T15:00:29.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤝"
-    },
-    {
-      "id": "15d3jgh",
-      "feed": "serious",
-      "headline": "Karnataka officials camp in Bengaluru without leave seeking transfers; CM warns of action",
-      "summary": "Officials from various districts in Karnataka are reportedly camping in Bengaluru without authorisation, seeking transfers or deputations. They visit the Vidhana Soudha and Vikasa Soudha asking for favours, without informing their headquarters or taking leave, which affects governance. The Chief Minister has warned of disciplinary action against them.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/officials-from-various-districts-in-karnataka-camping-in-bengaluru-unauthorisedly-for-transfers-or-deputations/article71853949.ece",
-      "publishedAt": "2026-12-25T14:59:38.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "822hcd",
-      "feed": "serious",
-      "headline": "Akhilesh Yadav plays down rift with Rahul Gandhi over 'gaddar' remark",
-      "summary": "Akhilesh Yadav has played down talk of a rift with Rahul over a remark involving the word 'gaddar'. He said neither of them is upset. The statement was made in response to questions about strain between the two leaders. No other details were provided in the text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/elections/assembly/story/akhilesh-yadav-gujarat-lord-krishna-congress-rahul-gandhi-uttar-pradesh-3068867-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T14:59:20.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤝"
-    },
-    {
-      "id": "1hqxx8g",
-      "feed": "serious",
-      "headline": "Chandrababu Naidu says near-space sector offers immense opportunities, launches two projects",
-      "summary": "Andhra Pradesh Chief Minister Chandrababu Naidu said the near-space sector offers immense opportunities. He launched two projects of Red Balloon Aerospace, ALTIS and VISTA. He called upon young people to upgrade their skills to keep pace with emerging technologies and help make Andhra Pradesh a hub of knowledge and innovation.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/near-space-sector-offers-immense-opportunities-says-andhra-pradesh-chief-minister-chandrababu-naidu/article71856363.ece",
-      "publishedAt": "2026-12-25T14:52:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎈"
-    },
-    {
-      "id": "1gyhlhj",
-      "feed": "serious",
-      "headline": "Karnataka drafts 'Ruthu Taare' policy focusing on midlife women's health",
-      "summary": "Karnataka has drafted a policy called 'Ruthu Taare' to bring midlife women's health into public focus. It proposes annual health checks for women aged 35 and above, health cards and specialist clinics. It also includes measures to curb avoidable hysterectomies.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-drafts-ruthu-taare-policy-to-put-midlife-womens-health-on-public-radar/article71856505.ece",
-      "publishedAt": "2026-12-25T14:51:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🩺"
-    },
-    {
-      "id": "1ptmrkl",
-      "feed": "serious",
-      "headline": "Parliamentary panel seeks clarity on National Museum demolition",
-      "summary": "A Rajya Sabha parliamentary panel has sought clarity on the demolition of the National Museum. The Committee on Government Assurances monitors whether Ministries fulfil the promises and assurances they made during House debates, questions and discussions.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Delhi/parliamentary-panel-seeks-clarity-on-national-museum-demolition/article71856612.ece",
-      "publishedAt": "2026-12-25T14:50:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "18dlkpx",
-      "feed": "serious",
-      "headline": "Karnataka to roll out comprehensive rain-fed agriculture policy",
-      "summary": "The state will roll out a comprehensive policy for rain-fed agriculture, which will cover 64 lakh hectares. According to the Agriculture Minister, a scheme named 'Negila Yogi' for small farmers will begin from April 2027.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/state-to-roll-out-comprehensive-rain-fed-agriculture-policy/article71856296.ece",
-      "publishedAt": "2026-12-25T14:50:01.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌾"
-    },
-    {
-      "id": "vo5750",
-      "feed": "serious",
-      "headline": "Congress and BJP spar over oath for nominated members in J&K Assembly",
-      "summary": "The Congress and the BJP have clashed over the oath-taking of nominees of the Lieutenant Governor in the Jammu and Kashmir Assembly. Tariq Hameed Karra urged the Speaker not to administer the oath to the nominated members.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/congress-bjp-spar-over-oath-taking-of-l-g-nominees-in-jkassembly/article71856619.ece",
-      "publishedAt": "2026-12-25T14:47:19.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
+      "india": false,
+      "emoji": "⛈️"
     }
   ],
   "drop": {
@@ -843,6 +843,30 @@
   },
   "held": [
     {
+      "id": "atjd1c",
+      "feed": "serious",
+      "headline": "Veer Bal Diwas 2026: Date, History And Significance Of The Day",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/veer-bal-diwas-2026-date-significance-and-history-of-the-day-honouring-young-sahibzadas-12512959#publisher=newsstand",
+      "publishedAt": "2026-12-25T15:59:19.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "14z65j2",
+      "feed": "serious",
+      "headline": "United Airlines co-pilot becomes 'incapacitated' mid-air, flight attendant steps in to assist with landing in Denver",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/us/united-airlines-co-pilot-becomes-incapacitated-mid-air-flight-attendant-steps-in-to-assist-with-landing-in-denver-101798212592669.html",
+      "publishedAt": "2026-12-25T15:45:16.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
+    },
+    {
       "id": "pwstvq",
       "feed": "serious",
       "headline": "Swallow-tailed Kite Route Highlights Habitat Needs: Range spans 118 square miles; forests need protection",
@@ -855,18 +879,6 @@
       "confidence": 0.6
     },
     {
-      "id": "uh8su5",
-      "feed": "serious",
-      "headline": "Gold, Silver Rate Live: Check City-wise 18K, 24K, 22K Gold Price In Chennai, Lucknow",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-gold-and-silver-live-updates-today-december-25-check-18k-24k-22k-gold-prices-in-mumbai-delhi-chennai-bengaluru-and-othe-12510619",
-      "publishedAt": "2026-12-25T13:56:27.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
       "id": "6fqiov",
       "feed": "serious",
       "headline": "\"I Don't Write Any Code By Hand\": Zoho Founder Sridhar Vembu On Using AI Tools",
@@ -877,18 +889,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "17amebe",
-      "feed": "serious",
-      "headline": "\"Bathua Aam\", \"Malbhog Rice\" From Bihar Get GI Tags, What Makes Them Special?",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://food.ndtv.com/food-drinks/bathua-aam-malbhog-rice-from-bihar-get-gi-tags-what-makes-them-special-12512209",
-      "publishedAt": "2026-12-25T11:49:59.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.75
     },
     {
       "id": "136blpf",
@@ -1030,18 +1030,6 @@
       "source": "Hindustan Times",
       "url": "https://www.hindustantimes.com/trending/assam-cm-himanta-biswa-sarma-reacts-to-harsh-goenka-s-post-on-smartphone-addiction-says-he-ll-cut-his-own-screentime-101798164710855.html",
       "publishedAt": "2026-12-25T02:23:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.5
-    },
-    {
-      "id": "10k2575",
-      "feed": "serious",
-      "headline": "10,519 Cases, Rs 1 Crore: Meet Indian Railways' First 'Crorepati Ticket Checker' Of FY27",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/10-519-cases-rs-1-crore-meet-indian-railways-first-crorepati-ticket-checker-of-fy27-12510656",
-      "publishedAt": "2026-12-25T01:50:45.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.5
@@ -1215,16 +1203,28 @@
       "confidence": 0.6
     },
     {
-      "id": "1wjn62r",
-      "feed": "stupid",
-      "headline": "Ohio woman's $100,000 lottery ticket was a birthday present",
+      "id": "1kbhh4j",
+      "feed": "serious",
+      "headline": "Irked by reckless disposal, residents dump waste back on hospital premises",
       "summary": "",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/22/lotto-ohio-lottery-birthday-present/8611797953970/",
-      "publishedAt": "2026-12-22T15:41:14.000Z",
-      "absurdity": 1,
-      "india": false,
-      "confidence": 0.55
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/irked-by-reckless-disposal-residents-dump-waste-back-on-hospital-premises/article71856899.ece",
+      "publishedAt": "2026-12-25T15:27:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "r7ewqm",
+      "feed": "serious",
+      "headline": "ABVP national conference: Rajnath Singh recalls youth’s role in separate State movement",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/abvp-national-conference-rajnath-singh-recalls-youths-role-in-separate-state-movement/article71856843.ece",
+      "publishedAt": "2026-12-25T15:24:12.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     }
   ]
 }
