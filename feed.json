@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T17:25:41.524Z",
+  "generatedAt": "2026-12-25T17:54:32.414Z",
   "stupid": [
     {
       "id": "32nw5m",
@@ -25,18 +25,6 @@
       "absurdity": 2,
       "india": true,
       "emoji": "🎟️"
-    },
-    {
-      "id": "2upovl",
-      "feed": "stupid",
-      "headline": "Trump asks 8-year-old boy if he has heard of Melania, gets blunt reply",
-      "summary": "US President Donald Trump asked an 8-year-old boy whether he had heard of Melania, and the boy gave a blunt reply. The available text gives no further details about where the exchange took place or what exactly the child said.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/us-news/story/donald-trump-santa-call-child-has-not-heard-of-melania-3068886-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T16:58:59.000Z",
-      "absurdity": 2,
-      "india": false,
-      "emoji": "🧒"
     },
     {
       "id": "1jvysyx",
@@ -267,18 +255,6 @@
       "emoji": "🦣"
     },
     {
-      "id": "n8aitw",
-      "feed": "stupid",
-      "headline": "CCTV shows thieves failing to kidnap cow as herd gathers",
-      "summary": "CCTV footage shows two men trying to kidnap a cow using a small car. The cow refused to cooperate, and other animals gathered around. With the herd closing in, the two men eventually gave up the attempt and drove away without the animal. The cow stayed put, apparently with some help from its friends.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/cctv-captures-bizarre-moment-thieves-try-to-kidnap-cow-in-car-in-siliguri-herd-chases-them-away-12504555#publisher=newsstand",
-      "publishedAt": "2026-12-23T12:56:43.000Z",
-      "absurdity": 4,
-      "india": true,
-      "emoji": "🐄"
-    },
-    {
       "id": "vx594v",
       "feed": "stupid",
       "headline": "Firefighters in England rescue kitten stranded in tree for over 24 hours",
@@ -305,6 +281,162 @@
   ],
   "serious": [
     {
+      "id": "14y7ehr",
+      "feed": "serious",
+      "headline": "Model and actor Arnab Sharma found dead on apartment stairs in Lucknow",
+      "summary": "Model and actor Arnab Sharma has died in Lucknow under suspicious circumstances. His body was found on the stairs of an apartment building. The circumstances of the death remain unclear and the case is being described as a puzzle. No further details were available in the report.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/lucknow-model-actor-arnab-sharma-found-dead-rohtas-plumeria-apartment-ntc-pvzs-rpti-2731133-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T17:48:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "1mmrdwf",
+      "feed": "serious",
+      "headline": "IMD issues orange alert for rain and snow in Uttarakhand till December 28",
+      "summary": "The India Meteorological Department has issued an orange alert for several districts of Uttarakhand. Rain and snowfall are expected in many districts from December 26 to 28.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/uttarakhand/story/uttarakhand-weather-update-rain-snowfall-forecast-imd-alert-mausam-ntc-vdot-rptc-2731020-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T17:48:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌨️"
+    },
+    {
+      "id": "1l60epb",
+      "feed": "serious",
+      "headline": "Vijay invites southern Chief Ministers to Madurai festival; Shivakumar confirms he will attend",
+      "summary": "Vijay has invited the Chief Ministers of southern States to the Vettri Tamil Nadu Thiruvizha, and Karnataka's D.K. Shivakumar has confirmed his attendance. The three-day art and cultural festival will be held in Madurai from January 12 to 14, 2027. It will showcase Tamil Nadu's traditional arts and crafts and offer artisans, farmers and youth a platform to display their talent and enterprise.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/vijay-invites-southern-states-chief-ministers-to-vettri-tamil-nadu-thiruvizha-shivakumar-confirms-attendance/article71856613.ece",
+      "publishedAt": "2026-12-25T17:47:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎭"
+    },
+    {
+      "id": "1jaqi2n",
+      "feed": "serious",
+      "headline": "Lok Sabha to take up JPC extension motions on December 28",
+      "summary": "The Lok Sabha will take up motions to extend the tenure of Joint Parliamentary Committees on the Bills on simultaneous elections and higher education on December 28. These Bills are unlikely to be moved in the Budget Session of Parliament.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/lok-sabha-to-take-up-jpc-extensions-motion-on-simultaneous-elections-higher-education-bills-on-december-28/article71856885.ece",
+      "publishedAt": "2026-12-25T17:46:07.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "1atvmjg",
+      "feed": "serious",
+      "headline": "Anti-drug force focuses on trains to catch drug peddlers",
+      "summary": "The newly formed anti-drug police force, the ANTF, is focusing on trains to bust drug peddlers. It has been mandated to check trains coming from North Eastern States with sniffer dogs every day.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/law-and-order-antf-focussing-on-trains-to-bust-drug-peddlers/article71857362.ece",
+      "publishedAt": "2026-12-25T17:44:32.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚆"
+    },
+    {
+      "id": "cywfus",
+      "feed": "serious",
+      "headline": "Congress releases first list of 51 candidates for Punjab Assembly polls",
+      "summary": "The Congress has released its first list of 51 candidates for the Punjab Assembly elections. The list retains several sitting MLAs. Punjab Congress president Pargat Singh does not figure in the list.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/punjab/congress-releases-first-list-of-51-candidates-for-punjab-assembly-polls/article71857206.ece",
+      "publishedAt": "2026-12-25T17:40:25.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "1io3rub",
+      "feed": "serious",
+      "headline": "Dewatering begins at Chinakuri mine; 36 bodies handed to families",
+      "summary": "Dewatering has begun at the Chinakuri mine. The identities of 36 workers whose bodies were recovered from the mine have been confirmed through DNA profiling. Their mortal remains have been handed over to their families, the District Magistrate said.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/dewatering-begins-at-chinakuri-mine-36-recovered-bodies-handed-over/article71857007.ece",
+      "publishedAt": "2026-12-25T17:39:13.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "9pzc8i",
+      "feed": "serious",
+      "headline": "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
+      "summary": "The Union Cabinet has approved a revamped model bilateral investment treaty meant to boost foreign investment. It will replace an older version that was approved by the Union Cabinet headed by Prime Minister Narendra Modi in 2015.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
+      "publishedAt": "2026-12-25T17:36:19.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📑"
+    },
+    {
+      "id": "111kbhp",
+      "feed": "serious",
+      "headline": "Congress faces tough task to head Ladakh hill councils after L-G's 13 nominations",
+      "summary": "Congress faces an uphill task in heading the Ladakh hill councils after the Lieutenant Governor made 13 nominations. Officials said the District Magistrates of Leh, Zanskar, Sham, Changthang and Sankoo were asked to arrange the first council meetings on December 28 and administer oaths to elected members.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/ladakh/congress-faces-uphill-task-to-head-ladakh-hill-councils-after-13-nominations-by-l-g/article71856983.ece",
+      "publishedAt": "2026-12-25T17:35:28.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏔️"
+    },
+    {
+      "id": "dt6i9n",
+      "feed": "serious",
+      "headline": "Bengal CM launches ₹1,610 crore scheme for 33 lakh farmers",
+      "summary": "The Bengal Chief Minister has launched the ₹1,610 crore Atal Krishak Samman Nidhi scheme for 33 lakh farmers. Farmers with over 40 decimals of land will get ₹6,000, while those with land below 40 decimals will get ₹4,000.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/bengal-cm-launches-scheme-for-financial-aid-to-farmers-1610-cr-to-be-transferred-to-33-lakh/article71855956.ece",
+      "publishedAt": "2026-12-25T17:30:48.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌾"
+    },
+    {
+      "id": "1n4id1y",
+      "feed": "serious",
+      "headline": "PM Modi says BJP government taking India to new heights",
+      "summary": "Interacting with BJP workers who took part in the party's 25-day grassroots outreach campaign across the country, Prime Minister Narendra Modi said the BJP government is taking India to new heights of progress. He said the party works in the interest of 140 crore Indians.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/pm-modi-bjp-seva-doot-abhiyan-december-25-2026/article71856980.ece",
+      "publishedAt": "2026-12-25T17:27:44.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🇮🇳"
+    },
+    {
+      "id": "onnmy9",
+      "feed": "serious",
+      "headline": "Heavy snowfall hits Kashmir; highways shut, Srinagar flights suspended",
+      "summary": "Kashmir has been hit by heavy snowfall, leading to the closure of highways. Air traffic was also suspended on Friday, and no flights could land or take off from the Srinagar airport.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/jammu-and-kashmir-hit-by-heavy-snowfall-highways-shut-flights-suspended-nh-1-national-12513098#publisher=newsstand",
+      "publishedAt": "2026-12-25T17:26:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "❄️"
+    },
+    {
+      "id": "iggkao",
+      "feed": "serious",
+      "headline": "NRC should not be rushed, says BJP ally in Manipur",
+      "summary": "Manipur Deputy Chief Minister and NPF leader Losii Dikho has said the NRC should not be rushed. He called for consensus on the cut-off year. His remarks came after BJP leader Sambit Patra announced that the NRC will be compiled and infiltrators deported.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/nrc-should-not-be-rushed-says-bjp-ally-in-manipur/article71857110.ece",
+      "publishedAt": "2026-12-25T17:25:24.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📋"
+    },
+    {
       "id": "kd7gl3",
       "feed": "serious",
       "headline": "Interpol issues Silver Notice against wanted drug trafficker Sandip Dhunay",
@@ -317,28 +449,28 @@
       "emoji": "🚨"
     },
     {
-      "id": "1hmkw07",
+      "id": "8lexz",
       "feed": "serious",
-      "headline": "Three die as out-of-control bus hits car in Jaipur",
-      "summary": "An out-of-control bus rammed into a car in Jaipur, and three people were burnt alive, according to the report's headline. The dead include a mother and her son. No further details were provided in the text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/rajasthan/story/jaipur-accident-chomu-bus-catches-fire-mother-son-burnt-alive-ntc-vdot-rptc-2731038-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T17:15:08.000Z",
+      "headline": "Fake cyber call centre busted at Noida's Supernova Tower; three arrested",
+      "summary": "Three people have been arrested after a fake cyber call centre was busted at Supernova Tower in Noida. Investigators have also recovered Excel sheets containing calling-related information and transaction histories. The seized material is expected to help in tracing how the operation worked.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/fake-cyber-call-centre-busted-at-noidas-supernova-tower-3-arrested-12513226#publisher=newsstand",
+      "publishedAt": "2026-12-25T17:16:24.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚌"
+      "emoji": "🚨"
     },
     {
-      "id": "1mmrdwf",
+      "id": "1mf5s7p",
       "feed": "serious",
-      "headline": "IMD issues orange alert for rain and snow in Uttarakhand till December 28",
-      "summary": "The India Meteorological Department has issued an orange alert for several districts of Uttarakhand. Rain and snowfall are expected in many districts from December 26 to 28.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/uttarakhand/story/uttarakhand-weather-update-rain-snowfall-forecast-imd-alert-mausam-ntc-vdot-rptc-2731020-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T17:15:08.000Z",
+      "headline": "Survivor of Bengal coal mine explosion recounts being thrown 15 feet away",
+      "summary": "A survivor of the coal mine tragedy in Bengal has described the horror of the blast, saying he was thrown 15 feet away. The explosion struck the mine on the evening of December 13 and has so far claimed 42 lives.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/was-thrown-15-feet-away-bengal-coal-mine-tragedy-survivor-recounts-horror-12513222#publisher=newsstand",
+      "publishedAt": "2026-12-25T17:11:50.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🌨️"
+      "emoji": "⛏️"
     },
     {
       "id": "13aaemf",
@@ -365,6 +497,18 @@
       "emoji": "⛏️"
     },
     {
+      "id": "1o2ycvl",
+      "feed": "serious",
+      "headline": "Allahabad High Court: Married persons cannot start live-in relationships without divorce",
+      "summary": "The Allahabad High Court has said that married persons cannot enter live-in relationships without a divorce. The court said that those who want to enter into such relationships must first obtain a divorce decree from the competent court.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/allahabad-high-court-says-married-persons-cannot-enter-live-in-relationships-without-divorce-12513192#publisher=newsstand",
+      "publishedAt": "2026-12-25T17:03:32.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
       "id": "7z13n9",
       "feed": "serious",
       "headline": "Goa police arrest accused in Coimbatore IT woman's murder at Colva beach",
@@ -375,174 +519,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚔"
-    },
-    {
-      "id": "776jnd",
-      "feed": "serious",
-      "headline": "Senior advocate alleges ₹50 lakh settlement attempt by Upparpet police; inquiry ordered",
-      "summary": "A senior advocate has alleged that Upparpet police personnel attempted a ₹50 lakh settlement. The Home Minister has ordered an inquiry into the allegation. No further details were given in the available text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/senior-advocate-alleges-50-lakh-settlement-attempt-by-upparpet-police-personnel-home-minister-orders-inquiry/article71856041.ece",
-      "publishedAt": "2026-12-25T16:59:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚓"
-    },
-    {
-      "id": "1tmnxtu",
-      "feed": "serious",
-      "headline": "Centre approves 2 lakh houses for Telangana; state seeks 9.42 lakh more",
-      "summary": "The Centre has approved 2 lakh houses for Telangana. The state government has sought another 9.42 lakh houses. No further details were available in the text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/centre-approves-2-lakh-houses-for-telangana-state-seeks-another-942-lakh/article71857185.ece",
-      "publishedAt": "2026-12-25T16:55:53.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏠"
-    },
-    {
-      "id": "167pfht",
-      "feed": "serious",
-      "headline": "No CRPF personnel killed this year for first time in decades: Amit Shah",
-      "summary": "Union Home Minister Amit Shah said that, for the first time in decades, no CRPF personnel was killed this year. He was speaking at the CRPF Group Centre in Neemuch, Madhya Pradesh, where he also unveiled a statue of Ahom commander Lachit Borphukan.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/for-first-time-in-decades-no-crpf-personnel-was-killed-this-year-says-union-minister-amit-shah/article71857024.ece",
-      "publishedAt": "2026-12-25T16:50:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛡️"
-    },
-    {
-      "id": "1622klc",
-      "feed": "serious",
-      "headline": "Uttam and Komatireddy call NH-65 six-laning a two-decade dream",
-      "summary": "Telangana ministers Uttam and Komatireddy have described the six-laning of National Highway 65 as a two-decade-old dream. No further details were provided in the available text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
-      "publishedAt": "2026-12-25T16:46:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛣️"
-    },
-    {
-      "id": "l1i5j3",
-      "feed": "serious",
-      "headline": "Karnataka farmers protest private lenders over evictions amid debt crisis",
-      "summary": "Farmers in Karnataka have protested against private lenders amid a debt crisis. They alleged that finance company staff, who had been pressing constantly for repayment, evicted six members of a family, including an infant, and locked the house. The family was reportedly left with no choice but to live on the street in the biting cold.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/farmers-protest-against-private-lenders-over-evictions-amid-debt-crisis/article71855849.ece",
-      "publishedAt": "2026-12-25T16:45:22.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌾"
-    },
-    {
-      "id": "18ql8ph",
-      "feed": "serious",
-      "headline": "KTR questions Revanth Reddy over 'Sunburn' permissions, alleges selective outrage",
-      "summary": "KTR has questioned Telangana Chief Minister Revanth Reddy over permissions given for the 'Sunburn' event. He alleged selective outrage. No further details were available in the provided text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/ktr-questions-revanth-reddy-over-sunburn-permissions-alleges-selective-outrage/article71857127.ece",
-      "publishedAt": "2026-12-25T16:42:54.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎤"
-    },
-    {
-      "id": "wwh6cu",
-      "feed": "serious",
-      "headline": "Rahul Gandhi accuses BJP of pushing agenda to dismantle reservations",
-      "summary": "The Leader of the Opposition, Rahul Gandhi, accused the BJP of promoting an agenda to dismantle reservations and weaken the Constitution. He said the BJP keeps dreaming of a 'reservation-free' India, but added that people will remove from power those who strip them of their rights.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/rahul-accuses-bjp-of-promoting-agenda-to-dismantle-reservations-weaken-constitution/article71856583.ece",
-      "publishedAt": "2026-12-25T16:38:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1riub37",
-      "feed": "serious",
-      "headline": "Delhi to add 49 fire stations in three years, recruit over 2,300 personnel",
-      "summary": "Delhi plans to add 49 fire stations over the next three years. It will also recruit more than 2,300 personnel. No other details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-fire-services-firefighter-bikes-quick-response-vehicles-120-fire-stations-3068909-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T16:37:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚒"
-    },
-    {
-      "id": "n5ldia",
-      "feed": "serious",
-      "headline": "BJP launches Jan Ashirvaad Yatra in Uttar Pradesh ahead of Assembly polls",
-      "summary": "The BJP has launched the Jan Ashirvaad Yatra in Uttar Pradesh ahead of the Assembly elections. After flagging off the campaign, Chief Minister Yogi Adityanath said the state's transformation resulted from the public's blessings and the sustained efforts of the double-engine government.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/bjp-launches-jan-ashirvaad-yatra-in-up-ahead-of-assembly-polls/article71856818.ece",
-      "publishedAt": "2026-12-25T16:34:57.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚩"
-    },
-    {
-      "id": "1kxfe5s",
-      "feed": "serious",
-      "headline": "69-year-old man dies after getting trapped beneath elevator at Marredpally home",
-      "summary": "A 69-year-old man died after getting trapped beneath an elevator at a home in East Marredpally. No further details were available in the provided text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/69-year-old-man-dies-after-getting-trapped-beneath-elevator-at-east-marredpally-home/article71857230.ece",
-      "publishedAt": "2026-12-25T16:33:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "1y4y6tp",
-      "feed": "serious",
-      "headline": "AI-morphed images of female MBBS students found on classmate's devices",
-      "summary": "AI-morphed images of female MBBS students have been found on a classmate's devices. No further details were available in the provided text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/ai-morphed-images-of-female-mbbs-students-found-on-classmates-devices/article71857204.ece",
-      "publishedAt": "2026-12-25T16:29:40.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚠️"
-    },
-    {
-      "id": "18884fd",
-      "feed": "serious",
-      "headline": "Telangana doctors oppose job notification allowing non-medical professionals to be hired",
-      "summary": "Doctors in Telangana have opposed a job notification that allows the hiring of non-medical professionals. No further details were available in the provided text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/doctors-oppose-job-notification-that-allows-hiring-of-non-medical-professionals/article71857207.ece",
-      "publishedAt": "2026-12-25T16:29:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🩺"
-    },
-    {
-      "id": "nt1obj",
-      "feed": "serious",
-      "headline": "Indian-origin CEO charged in $5.9 million H-1B visa and loan fraud",
-      "summary": "Namrata Patnaik, an Indian-origin CEO, has been charged in a $5.9 million H-1B visa and loan fraud case. Between 2011 and April 2017, she allegedly oversaw and directed around 85 fake H-1B visa applications for foreign workers sponsored by PerfectVIPs, and laundered the proceeds of the fraud.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/indian-origin-ceo-charged-in-5-9-million-h-1b-visa-loan-fraud-namrata-patnaik-perfectvips-visa-fraud-12511790",
-      "publishedAt": "2026-12-25T09:41:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "rsx5mw",
-      "feed": "serious",
-      "headline": "19 killed in Nigeria stampede over rumours of free Christmas rice",
-      "summary": "Nineteen people were killed in a stampede in Nigeria triggered by rumours of a free Christmas rice distribution. No further details were available in the provided text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/calabar-crush-19-killed-false-christmas-rice-distribution-information-3068913-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T17:10:39.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕯️"
     }
   ],
   "drop": {
@@ -867,18 +843,6 @@
       "confidence": 0.55
     },
     {
-      "id": "z8sfcx",
-      "feed": "serious",
-      "headline": "No Lottery, No Jackpot: How This Railway Ticket Checker Collected Rs 1 Crore In Fines",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/no-lottery-no-jackpot-how-this-railway-ticket-checker-collected-rs-1-crore-in-fines-12512903",
-      "publishedAt": "2026-12-25T16:12:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
       "id": "atjd1c",
       "feed": "serious",
       "headline": "Veer Baal Diwas 2026: Date, History And Significance Of The Day",
@@ -934,6 +898,18 @@
       "source": "NDTV",
       "url": "https://www.ndtv.com/offbeat/sudarsan-pattnaik-creates-25th-world-record-with-130-foot-santa-claus-sculpture-12512127#publisher=newsstand",
       "publishedAt": "2026-12-25T11:44:34.000Z",
+      "absurdity": 2,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "1p5m6qk",
+      "feed": "stupid",
+      "headline": "Man Shares Rapido Driver's Bizarre Response, Company Apologises",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/man-questions-rapido-drivers-behaviour-after-he-refuses-to-take-ride-company-responds-12511988",
+      "publishedAt": "2026-12-25T11:02:11.000Z",
       "absurdity": 2,
       "india": true,
       "confidence": 0.6
@@ -1093,18 +1069,6 @@
       "absurdity": 3,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "1cbmi7h",
-      "feed": "serious",
-      "headline": "Gold, Silver Rate: Silver Prices Gain 2%, Gold 1%; City-wise Rates Here",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-silver-live-updates-on-december-24-check-18k-24k-22k-gold-prices-in-maharashtra-mumbai-delhi-chennai-bengaluru-and-other-cities-commod-12506434",
-      "publishedAt": "2026-12-24T17:34:40.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "1m96htn",
