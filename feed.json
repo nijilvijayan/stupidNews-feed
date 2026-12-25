@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T11:17:03.642Z",
+  "generatedAt": "2026-12-25T12:45:26.392Z",
   "stupid": [
+    {
+      "id": "1jvysyx",
+      "feed": "stupid",
+      "headline": "US police arrest man in Santa suit for alleged drunk driving",
+      "summary": "Police in the US have arrested a man for allegedly driving under the influence while dressed as Santa Claus. According to the report, the driver in the Santa suit asked deputies after his arrest whether they wanted a photo with him. No further details about the incident were given in the available text.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/santa-claus-makes-it-to-naughty-list-us-police-arrests-man-for-allegedly-driving-under-influence-101798195991652.html",
+      "publishedAt": "2026-12-25T11:01:50.000Z",
+      "absurdity": 3,
+      "india": false,
+      "emoji": "🎅"
+    },
     {
       "id": "1ubkwvm",
       "feed": "stupid",
@@ -329,6 +341,30 @@
   ],
   "serious": [
     {
+      "id": "192bsm4",
+      "feed": "serious",
+      "headline": "AIIMS doctor explains whether thyroid medicine is needed for life",
+      "summary": "An AIIMS doctor has addressed the common question of whether thyroid medication has to be taken for a lifetime. The doctor also explained ways in which the condition can be kept under control. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/health/story/thyroid-medicine-dose-and-treatment-aiims-doctor-explains-tvisa-dskc-2730790-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T11:15:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🩺"
+    },
+    {
+      "id": "1uworvd",
+      "feed": "serious",
+      "headline": "Case filed against priest after Hanuman idol dressed as Santa Claus in Indore",
+      "summary": "A row has broken out in Indore after a Hanuman idol at a temple was dressed as Santa Claus. A case has been registered against the priest. The available text gives no further details on who complained, the charges involved or the current status of the matter.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/indore/story/indore-hanuman-idol-dressed-as-santa-claus-hindu-group-seeks-fir-against-priest-3068781-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-25T11:14:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛕"
+    },
+    {
       "id": "w6p5h4",
       "feed": "serious",
       "headline": "Congress asks Yogi Adityanath to answer CAG report on MGNREGA in Uttar Pradesh",
@@ -363,42 +399,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🛕"
-    },
-    {
-      "id": "1dcbmpk",
-      "feed": "serious",
-      "headline": "Rajapaksa praises India's stand on Sheikh Hasina, makes remark on Bangladesh",
-      "summary": "Rajapaksa has praised India's stand on Sheikh Hasina and made a significant remark directed at Bangladesh, according to the headline. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/sheikh-hasina-india-protection-sri-lanka-praise-asks-bangladesh-tarique-rahman-ntc-mnrd-smsr-2730820-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T11:06:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🇮🇳"
-    },
-    {
-      "id": "78lozb",
-      "feed": "serious",
-      "headline": "India short by 13.5 squadrons amid three-front air threat; J-10CE questioned",
-      "summary": "A report points to India having 13.5 fewer fighter squadrons than required while facing possible air threats on three fronts. It raises the question of whether the J-10CE aircraft will add to the challenge. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/defence-news/story/india-three-front-air-war-iaf-fighter-squadron-shortage-bangladesh-china-j10ce-tejas-amca-dskc-2730818-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T11:06:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "192bsm4",
-      "feed": "serious",
-      "headline": "AIIMS doctor explains whether thyroid medicine is needed for life",
-      "summary": "An AIIMS doctor has addressed the common question of whether thyroid medication has to be taken for a lifetime. The doctor also explained ways in which the condition can be kept under control. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/health/story/thyroid-medicine-dose-and-treatment-aiims-doctor-explains-tvisa-dskc-2730790-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T11:06:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🩺"
     },
     {
       "id": "1kkz0tm",
@@ -567,6 +567,18 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🧊"
+    },
+    {
+      "id": "13q1tw1",
+      "feed": "serious",
+      "headline": "Anupam Kher responds to Congress 'Gaddar' protest, says he won't be threatened",
+      "summary": "Actor Anupam Kher has reacted to a protest by the Congress in which he was called a 'Gaddar', saying he will not be threatened. According to the report, Kher had earlier said he wondered whether Rahul Gandhi could even sing the national anthem, Jana Gana Mana. No further details were provided in the text.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/dont-try-to-intimidate-me-i-am-a-self-made-person-says-anupam-kher-after-congress-workers-allegedly-vandalised-his-mumbai-office-12510323",
+      "publishedAt": "2026-12-24T18:36:26.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗣️"
     }
   ],
   "drop": {
