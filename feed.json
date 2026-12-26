@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T20:26:19.029Z",
+  "generatedAt": "2026-12-26T21:01:58.559Z",
   "stupid": [
+    {
+      "id": "16vgn59",
+      "feed": "stupid",
+      "headline": "TVK's office-bearers list names deceased ex-DMK MLA and a rival party functionary",
+      "summary": "Tamil Nadu's TVK has issued a revised list of office-bearers after other parties pointed out errors in the first one. The original list named C. Shanmugam, a former DMK MLA who had passed away, and R. Sundarraj, an AMMK functionary, as joint organisers. The party corrected the list after the mistakes were flagged.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvks-new-office-bearers-list-features-deceased-leader-and-an-office-bearer-from-rival-party/article71859347.ece",
+      "publishedAt": "2026-12-26T19:06:19.000Z",
+      "absurdity": 3,
+      "india": true,
+      "emoji": "📋"
+    },
     {
       "id": "147nby3",
       "feed": "stupid",
@@ -257,6 +269,42 @@
   ],
   "serious": [
     {
+      "id": "gj3o8l",
+      "feed": "serious",
+      "headline": "Firing in Pune pub parking lot leaves one man injured",
+      "summary": "Multiple rounds were reportedly fired in the parking area of a pub in Baner, Pune, according to the headline of the report. One man was injured in the firing. No further details on the attackers, the motive or the condition of the injured man were available.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/maharashtra/story/pune-ballr-club-firing-one-injured-police-investigation-ntc-acwi-dskc-2732031-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-26T20:57:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "bfyby5",
+      "feed": "serious",
+      "headline": "Delhi: Four arrested over firing at Greater Kailash-2 gym",
+      "summary": "Delhi Police have solved the case of firing at a gym in Greater Kailash-2 and arrested four accused. Around 200 CCTV cameras were scanned during the investigation. Two revolvers were recovered from the accused.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/delhi/story/delhi-gk2-sharx-gym-firing-case-four-accused-arrested-two-revolvers-recovered-lclcn-strc-2731801-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T20:57:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
+      "id": "qjal5d",
+      "feed": "serious",
+      "headline": "Man and daughter drown in Wayanad river",
+      "summary": "A man and his daughter drowned in a river in Wayanad, Kerala. No other details, such as their identities, the location of the river or how the incident happened, were available in the given text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/man-daughter-drown-in-wayanad-river/article71860105.ece",
+      "publishedAt": "2026-12-26T20:51:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌊"
+    },
+    {
       "id": "1yc64d1",
       "feed": "serious",
       "headline": "Meerut woman tells father 'they will kill me' before dying amid dowry dispute",
@@ -269,28 +317,16 @@
       "emoji": "⚖️"
     },
     {
-      "id": "gj3o8l",
+      "id": "qxs5tq",
       "feed": "serious",
-      "headline": "Firing in Pune pub parking lot leaves one man injured",
-      "summary": "Multiple rounds were reportedly fired in the parking area of a pub in Baner, Pune, according to the headline of the report. One man was injured in the firing. No further details on the attackers, the motive or the condition of the injured man were available.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/maharashtra/story/pune-ballr-club-firing-one-injured-police-investigation-ntc-acwi-dskc-2732031-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-26T20:15:06.000Z",
+      "headline": "Air Force officer jailed for disobeying orders during Op Sindoor denied bail",
+      "summary": "Squadron Leader Saharsh Sandesh, jailed after being convicted of disobeying orders during Operation Sindoor, has been denied bail. He was convicted on four charges under the Air Force Act, 1950, including disobeying orders, malingering and mutiny.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/no-bail-for-air-force-officer-jailed-for-disobeying-orders-during-op-sindoor-12514964#publisher=newsstand",
+      "publishedAt": "2026-12-26T20:19:07.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "bfyby5",
-      "feed": "serious",
-      "headline": "Delhi: Four arrested over firing at Greater Kailash-2 gym",
-      "summary": "Delhi Police have solved the case of firing at a gym in Greater Kailash-2 and arrested four accused. Around 200 CCTV cameras were scanned during the investigation. Two revolvers were recovered from the accused.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/delhi/story/delhi-gk2-sharx-gym-firing-case-four-accused-arrested-two-revolvers-recovered-lclcn-strc-2731801-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T20:15:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
+      "emoji": "⚖️"
     },
     {
       "id": "1rbtuh5",
@@ -303,6 +339,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚗"
+    },
+    {
+      "id": "qlhm94",
+      "feed": "serious",
+      "headline": "Several Rajasthan government websites inaccessible amid suspected ransomware threat",
+      "summary": "Several Rajasthan government websites remain inaccessible amid a suspected ransomware threat. All relevant system logs are being shared with the Indian Computer Emergency Response Team (CERT-In) for a detailed technical analysis. Necessary security measures will also be implemented. The report does not say when the websites are expected to be restored.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
+      "publishedAt": "2026-12-26T19:07:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💻"
     },
     {
       "id": "cpdfpo",
@@ -353,54 +401,6 @@
       "emoji": "🚔"
     },
     {
-      "id": "12j0bi8",
-      "feed": "serious",
-      "headline": "Over 120 Rajasthan government websites shut over cyberattack threat",
-      "summary": "More than 120 Rajasthan government websites were reportedly shut down on December 23. The move followed intelligence inputs about a possible ransomware attack. No further details on the source of the threat or when the sites will be restored were given.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/over-120-rajasthan-government-websites-shut-over-cyberattack-threat-12516289#publisher=newsstand",
-      "publishedAt": "2026-12-26T18:29:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔒"
-    },
-    {
-      "id": "1vcvpbg",
-      "feed": "serious",
-      "headline": "Samajwadi Party announces three candidates for UP Legislative Council polls",
-      "summary": "The Samajwadi Party has announced three candidates for the Uttar Pradesh Legislative Council elections. The report says the selection reflects an effort to recalibrate caste and regional representation in the state's Upper House as part of work to consolidate a social coalition in Uttar Pradesh.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/uttar-pradesh-samajwadi-party-announces-candidates-for-mlc-elections-12515583#publisher=newsstand",
-      "publishedAt": "2026-12-26T18:27:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1jkdw1o",
-      "feed": "serious",
-      "headline": "Veteran Congress leader V.S. Vijayaraghavan passes away",
-      "summary": "Veteran Congress leader V.S. Vijayaraghavan has died. He played a key role in building the party in Kerala's Palakkad district. He represented Palakkad in the Lok Sabha three times, in 1980, 1984 and 1991.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece",
-      "publishedAt": "2026-12-26T18:25:45.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "jjikhr",
-      "feed": "serious",
-      "headline": "Assam Police arrest key suspect in Kolkata in Rs 2,500-crore cyber fraud",
-      "summary": "Assam Police have arrested a key suspect in Kolkata in connection with a Rs 2,500-crore cyber fraud case. The man allegedly served as a critical financial conduit for the syndicate. He is accused of coordinating and operating a web of mule bank accounts spread across Kolkata and Murshidabad.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/assam-stf-arrests-key-suspect-in-kolkata-over-rs-2-500-crore-cross-border-cyber-fraud-syndicate-12516290#publisher=newsstand",
-      "publishedAt": "2026-12-26T18:25:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💻"
-    },
-    {
       "id": "a6o6bo",
       "feed": "serious",
       "headline": "Indian-origin teen found dead in New York after relationship with teacher emerges",
@@ -411,6 +411,42 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🕯️"
+    },
+    {
+      "id": "9tud6d",
+      "feed": "serious",
+      "headline": "India's capital goods output jumps 22.5% in October 2026",
+      "summary": "India's capital goods production rose 22.5% year-on-year in October 2026, the strongest growth among industrial use-based categories. The increase is linked to higher investment and an expansion of domestic manufacturing, according to the report.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/economy/india-s-factories-are-making-machines-at-a-record-pace-capital-goods-output-jumps-22-5-12515096",
+      "publishedAt": "2026-12-26T11:41:27.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏭"
+    },
+    {
+      "id": "1h70m1t",
+      "feed": "serious",
+      "headline": "Crowd crush kills 21 waiting for food and Christmas gifts in Nigeria",
+      "summary": "A crowd crush has killed 21 people who were waiting for food and Christmas gifts in Nigeria. The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T20:45:16.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "hpq101",
+      "feed": "serious",
+      "headline": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "summary": "Iraq has gone on high alert after the group Kataib Hezbollah threatened the US embassy. No further details on the nature of the threat or the security measures taken were available in the given text.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+      "publishedAt": "2026-12-26T20:22:46.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚨"
     },
     {
       "id": "1o7gd28",
@@ -471,30 +507,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🚀"
-    },
-    {
-      "id": "i6xmhf",
-      "feed": "serious",
-      "headline": "Mexico seizes 1,200 kg of cocaine floating in Pacific waters",
-      "summary": "Mexico has seized 1,200 kg of cocaine found floating in bundles in Pacific waters. The government of President Claudia Sheinbaum has stepped up drug seizures and arrests. This comes amid pressure from US President Donald Trump, who wants Mexico to crack down on drug smuggling into the United States.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/mexico-seizes-1-200-kg-of-cocaine-floating-in-bundles-in-pacific-waters-12516297#publisher=newsstand",
-      "publishedAt": "2026-12-26T18:27:48.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌊"
-    },
-    {
-      "id": "5d8bfc",
-      "feed": "serious",
-      "headline": "Hezbollah protests again disrupt Beirut airport after Christmas pause",
-      "summary": "Hezbollah protests have again hit Beirut airport after a pause over Christmas. Roads are blocked, and travellers once again have to drag their suitcases to reach the airport. The situation is described as the worst showdown between Hezbollah and the government in years.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T18:27:47.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "✈️"
     }
   ],
   "drop": {
@@ -818,6 +830,18 @@
     ]
   },
   "held": [
+    {
+      "id": "5euegb",
+      "feed": "serious",
+      "headline": "American ginseng leaves shrank 35% over 195 years of root harvesting",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/nature/scientists-measured-1000-preserved-american-ginseng-plants-collected-between-1820-and-2015-leaf-size-declined-by-35-and-centuries-of-medicinal-root-harvesting-may-be-behind-the-change/articleshow/136949219.cms",
+      "publishedAt": "2026-12-26T20:25:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
     {
       "id": "18y3ms",
       "feed": "serious",
@@ -1167,6 +1191,18 @@
       "confidence": 0.5
     },
     {
+      "id": "1j7gnm5",
+      "feed": "serious",
+      "headline": "Rare newspaper archives to go online by Ugadi",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/rare-newspaper-archives-to-go-online-by-ugadi/article71859786.ece",
+      "publishedAt": "2026-12-26T20:01:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "1g8rds9",
       "feed": "serious",
       "headline": "US Man Escapes From Police Van In Tamil Nadu, Caught After Drone Search",
@@ -1174,18 +1210,6 @@
       "source": "NDTV",
       "url": "https://www.ndtv.com/india-news/us-national-escapes-from-tn-police-arrested-in-cuddalore-12514944#publisher=newsstand",
       "publishedAt": "2026-12-26T18:44:44.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "1pvheo9",
-      "feed": "serious",
-      "headline": "From murders to gang threats: The crimes that shook India in 2026",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/video/from-murders-to-gang-threats-the-crimes-that-shook-india-in-2026-3069248-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T18:26:16.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
