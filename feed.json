@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T16:27:03.971Z",
+  "generatedAt": "2026-12-26T16:31:38.404Z",
   "stupid": [
     {
       "id": "147nby3",
@@ -257,6 +257,18 @@
   ],
   "serious": [
     {
+      "id": "1yw4eac",
+      "feed": "serious",
+      "headline": "Mastermind of ₹5 crore jewellery robbery arrested",
+      "summary": "The alleged mastermind of a jewellery robbery worth ₹5 crore has been arrested. According to the headline, he first rented a shop and then spent a month surveying the target before the robbery. No other details about the location, the police or other accused are available in the given text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/rajasthan/story/jaipur-jewellery-showroom-5-crore-robbery-mastermind-nagjiram-three-arrested-lclcn-strc-2731771-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T16:24:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💎"
+    },
+    {
       "id": "c37u5l",
       "feed": "serious",
       "headline": "BSF tightens Bangladesh border with barricades, drones and bunkers ahead of Hasina return",
@@ -303,18 +315,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "⛏️"
-    },
-    {
-      "id": "1yw4eac",
-      "feed": "serious",
-      "headline": "Mastermind of ₹5 crore jewellery robbery arrested",
-      "summary": "The alleged mastermind of a jewellery robbery worth ₹5 crore has been arrested. According to the headline, he first rented a shop and then spent a month surveying the target before the robbery. No other details about the location, the police or other accused are available in the given text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/rajasthan/story/jaipur-jewellery-showroom-5-crore-robbery-mastermind-nagjiram-three-arrested-lclcn-strc-2731771-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T16:15:09.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💎"
     },
     {
       "id": "1paui5r",
@@ -413,18 +413,6 @@
       "emoji": "🗳️"
     },
     {
-      "id": "g7nahc",
-      "feed": "serious",
-      "headline": "Mega clean-up drive planned to rejuvenate Poonoor river on December 27",
-      "summary": "A large clean-up drive to rejuvenate the Poonoor river will be held on December 27. The campaign will cover 63 wards across 11 local self-government institutions. No further details on the organisers or activities were provided in the available text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/mega-clean-up-drive-to-rejuvenate-poonoor-river-on-december-27/article71859638.ece",
-      "publishedAt": "2026-12-26T15:46:53.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌊"
-    },
-    {
       "id": "2nn64m",
       "feed": "serious",
       "headline": "Olectra Greentech arm wins Rs 800 crore order for 700 BMTC e-buses",
@@ -495,6 +483,18 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🏝️"
+    },
+    {
+      "id": "8017ao",
+      "feed": "serious",
+      "headline": "Captain Smit Machchhar's wife says she feels gratitude after he returns to India",
+      "summary": "Sonal, wife of Captain Smit Machchhar, said she feels a lot of gratitude after the pilot, described as a hero of a cockpit attack, returned to India. Prime Minister Narendra Modi praised his bravery during a conversation with the pilot's wife and parents. Further details of the incident were not given.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/i-feel-a-lot-of-gratitude-captain-smit-machchhar-s-wife-sonal-reacts-after-cockpit-attack-hero-returns-to-india-101798171710306.html",
+      "publishedAt": "2026-12-25T04:22:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "👨‍✈️"
     }
   ],
   "drop": {
