@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T10:29:25.131Z",
+  "generatedAt": "2026-12-26T10:32:34.612Z",
   "stupid": [
     {
       "id": "14bevnj",
@@ -269,16 +269,76 @@
   ],
   "serious": [
     {
-      "id": "1bv0aaq",
+      "id": "1k03ckb",
       "feed": "serious",
-      "headline": "BJP releases list of candidates for UP MLC elections",
-      "summary": "The BJP has released its list of candidates for the Uttar Pradesh Legislative Council (MLC) elections. The names mentioned in the headline include Dara Singh Chauhan and Pooja Pal. No further details are available in the given text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/elections/assembly-chunav/story/bjp-announces-9-candidates-up-mlc-election-2026-list-ntc-amkr-rpti-2731558-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T10:15:05.000Z",
+      "headline": "Jagga Reddy says insulting Rahul Gandhi amounts to insulting Ambedkar and people",
+      "summary": "Jagga Reddy said that insulting Rahul Gandhi tantamounts to insulting Ambedkar and the people. He alleged that the BJP had converted Hindu faith into a political instrument. He also claimed the party had come to power three times by exploiting religious sentiments. The text provided does not give further details of the occasion or the context of his remarks.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/insulting-rahul-gandhi-tantamounts-to-insulting-ambedkar-and-people-jagga-reddy/article71858800.ece",
+      "publishedAt": "2026-12-26T10:24:58.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗣️"
+    },
+    {
+      "id": "jhmahj",
+      "feed": "serious",
+      "headline": "Zimbabwean security officer with MP's delegation found dead at Hyderabad hotel",
+      "summary": "A Zimbabwean security officer who was part of an MP's delegation has been found dead at a hotel in Hyderabad. The deceased has been identified as Luckmore, a resident of Harare. He had arrived in Hyderabad on December 23 along with the delegation. The available details do not mention the cause of death.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/zimbabwean-security-officer-part-of-mps-delegation-found-dead-at-hyderabad-hotel/article71858751.ece",
+      "publishedAt": "2026-12-26T10:22:26.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏨"
+    },
+    {
+      "id": "pq81rb",
+      "feed": "serious",
+      "headline": "Why DRDO is developing a High Endurance Autonomous Underwater Vehicle",
+      "summary": "DRDO is developing a High Endurance Autonomous Underwater Vehicle, an indigenous underwater platform. It is designed to carry out prolonged surveillance, map the seabed and improve India's underwater domain awareness. The explainer looks at the reasons behind the development of the vehicle.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/why-is-drdo-developing-high-endurance-autonomous-underwater-vehicle-explained/article71858640.ece",
+      "publishedAt": "2026-12-26T10:22:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌊"
+    },
+    {
+      "id": "1kvpveo",
+      "feed": "serious",
+      "headline": "BJP wins 6 wards, Congress 2 in Chandigarh Municipal polls",
+      "summary": "In the Chandigarh Municipal polls, the BJP has won six wards and leads in two, while the Congress has bagged two, according to initial trends. The AAP has not secured any victory so far.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-poll-results-final-on-december-26-2026/article71858452.ece",
+      "publishedAt": "2026-12-26T10:21:32.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🗳️"
+    },
+    {
+      "id": "5b7otb",
+      "feed": "serious",
+      "headline": "Coimbatore police get transit warrant in Goa for suspect in girlfriend's beheading",
+      "summary": "Coimbatore police have obtained a transit warrant in Goa to bring back a suspect who fled there after beheading his girlfriend. The warrant will allow the police to take the suspect back to Coimbatore. No other details were given.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-police-obtain-transit-warrant-in-goa-to-bring-back-suspect-who-fled-there-after-beheading-girlfriend/article71858757.ece",
+      "publishedAt": "2026-12-26T10:21:19.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚓"
+    },
+    {
+      "id": "17up23i",
+      "feed": "serious",
+      "headline": "AIADMK invites MLAs, MPs and former ministers to Sunday's general council meeting",
+      "summary": "MLAs, MPs, former ministers and other legislators have been invited to the AIADMK general council meeting on Sunday, according to \"Agri\" Krishnamurthy. The meeting follows a rebellion against Edappadi Palaniswami's leadership in mid-May. After that, Palaniswami removed close to 30 district secretaries from their positions and replaced them with his own nominees.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/mlas-mps-former-ministers-legislators-invited-for-sundays-general-council-meeting-of-the-aiadmk-agri-krishnamurthy/article71858627.ece",
+      "publishedAt": "2026-12-26T10:16:32.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
     },
     {
       "id": "y745wq",
@@ -291,18 +351,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🎭"
-    },
-    {
-      "id": "5b7otb",
-      "feed": "serious",
-      "headline": "Coimbatore police get transit warrant in Goa for suspect in girlfriend's beheading",
-      "summary": "Coimbatore police have obtained a transit warrant in Goa to bring back a suspect who fled there after beheading his girlfriend. The warrant will allow the police to take the suspect back to Coimbatore. No other details were given.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-police-obtain-transit-warrant-in-goa-to-bring-back-suspect-who-fled-there-after-beheading-girlfriend/article71858757.ece",
-      "publishedAt": "2026-12-26T09:50:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚓"
     },
     {
       "id": "n4ngxl",
@@ -329,88 +377,16 @@
       "emoji": "🏔️"
     },
     {
-      "id": "o1n518",
+      "id": "576cd5",
       "feed": "serious",
-      "headline": "ED attaches properties of Punjab businessman over unlicensed guns, Rs 32 crore inflow",
-      "summary": "The Enforcement Directorate has attached properties of a Punjab businessman. The case involves unlicensed guns and an inflow of Rs 32 crore, according to the headline. No further details were provided in the given text.",
+      "headline": "Hasina says she gave up power to prevent bloodshed, alleges conspiracy",
+      "summary": "Sheikh Hasina has claimed that she gave up power to prevent bloodshed. She also alleged that a conspiracy was behind her ouster in 2024. The text provided is brief and does not give details of where she made the claims or what evidence, if any, she cited in support of the alleged conspiracy.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/unlicensed-guns-rs-32-crore-inflow-gulzarinder-singh-chahal-punjab-businessman-ed-enforcement-directorate-asset-attachment-fema-violations-fir-3069062-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T09:42:24.000Z",
+      "url": "https://www.indiatoday.in/world/story/gave-up-power-to-prevent-bloodshed-sheikh-hasina-claims-conspiracy-behind-2024-ouster-ahead-of-dec-28-return-3069076-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T10:19:26.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "r26ikq",
-      "feed": "serious",
-      "headline": "Chandrababu Naidu unveils Assembly calendar themed on Andhra Pradesh rivers",
-      "summary": "Chief Minister Naidu unveiled an Assembly calendar themed on the rivers of Andhra Pradesh. He described the emergence of Amaravati as a world-class people's capital on the banks of the Krishna as historically significant, given the river's association with the Satavahana dynasty and the spread of Buddhist culture.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-unveils-assembly-calender-themed-on-ap-rivers/article71858696.ece",
-      "publishedAt": "2026-12-26T09:40:53.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📅"
-    },
-    {
-      "id": "1w38ocr",
-      "feed": "serious",
-      "headline": "Naveen Patnaik says BJD will return to power in 2029",
-      "summary": "At the BJD's 30th foundation day celebrations, former Chief Minister Naveen Patnaik accused the BJP of compromising Odisha's interests. He alleged a lack of accountability in the State government and vowed to lead the BJD back to office in 2029.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/odisha/naveen-patnaik-accuses-bjp-of-compromising-odishas-interests-says-bjd-will-return-to-power-in-2029/article71858737.ece",
-      "publishedAt": "2026-12-26T09:39:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1vkf9ne",
-      "feed": "serious",
-      "headline": "Asansol mine blast survivor says those still stuck are probably dead",
-      "summary": "A survivor of the Asansol mine blast said it is impossible that anyone still trapped is alive, and that those stuck are probably dead. No further details of the incident were provided in the given text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/newsmo/short-videos/impossible-anyone-is-alive-those-still-stuck-are-probably-dead-asansol-mine-blast-survivor-3069067-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T09:37:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
-    },
-    {
-      "id": "1l4anhr",
-      "feed": "serious",
-      "headline": "Bus runs over people near Delhi's Lotus Temple, several injured",
-      "summary": "A bus ran over people near Delhi's Lotus Temple, leaving several injured. The incident comes just days after a Delhi Transport Corporation (DTC) bus rammed into multiple vehicles and pedestrians near the Hamdard red light in the national capital.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/delhi-news/kalkaji-bus-crash-bus-runs-over-people-outside-delhis-lotus-temple-several-injured-sangam-vihar-dtc-bus-crash-12514679#publisher=newsstand",
-      "publishedAt": "2026-12-26T09:36:40.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
-      "id": "5g8d6w",
-      "feed": "serious",
-      "headline": "Meghalaya still awaits end to illegal coal trade a decade on",
-      "summary": "A decade after the crisis began, Meghalaya is still waiting for illegal coal trade to end despite monitoring. The problem traces back to April 2014, when the National Green Tribunal banned unscientific rat-hole mining and the unregulated transportation of coal in the state.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/a-decade-on-meghalaya-awaits-end-of-illegal-coal-trade-despite-monitoring-12514675#publisher=newsstand",
-      "publishedAt": "2026-12-26T09:33:20.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
-    },
-    {
-      "id": "u4vo7b",
-      "feed": "serious",
-      "headline": "Blast at Meghalaya rat-hole mine kills at least 8 workers",
-      "summary": "A blast at a rat-hole mine in Meghalaya has killed at least eight workers. The headline says it came 11 days after a blast in Asansol. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/newsmo/short-videos/11-days-after-asansol-blast-at-a-rat-hole-mine-in-meghalaya-kills-at-least-8-workers-3069065-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T09:33:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚠️"
+      "india": false,
+      "emoji": "🇧🇩"
     },
     {
       "id": "by6jlk",
@@ -423,42 +399,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🌍"
-    },
-    {
-      "id": "se9es6",
-      "feed": "serious",
-      "headline": "US warship USS Hershel 'Woody' Williams seen near Cuban waters",
-      "summary": "The USS Hershel 'Woody' Williams has been seen near Cuban waters. The sighting comes days after reports of US military drills close to Guantanamo Bay, and follows what the headline describes as Donald Trump's latest threat.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-      "publishedAt": "2026-12-26T09:35:41.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚢"
-    },
-    {
-      "id": "hywu3r",
-      "feed": "serious",
-      "headline": "Russia-Ukraine Christmas truce ends with no reports of major strikes",
-      "summary": "The Christmas truce between Russia and Ukraine has ended, with no reports of major strikes. The short ceasefire was the first of three brokered by the US earlier this month, covering Christmas, the New Year and the Orthodox Christmas.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T09:35:19.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕊️"
-    },
-    {
-      "id": "i5m2cf",
-      "feed": "serious",
-      "headline": "Expert says slowing AI is naive, rejects call for federal oversight",
-      "summary": "Pedro Domingos has said that trying to slow down artificial intelligence is extremely naive and will never work. He also rejected OpenAI CEO Sam Altman's call for more comprehensive federal oversight of the AI industry, calling it a \"dangerous idea\".",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/artificial-intelligence/pedro-domingos-slowing-ai-is-extremely-naive-wont-ever-work-expert-on-rising-threats-12514610#publisher=newsstand",
-      "publishedAt": "2026-12-26T09:35:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🤖"
     },
     {
       "id": "x0skif",
@@ -507,6 +447,66 @@
       "absurdity": 0,
       "india": true,
       "emoji": "👨‍✈️"
+    },
+    {
+      "id": "1fl09h0",
+      "feed": "serious",
+      "headline": "White-footed dunnarts return to Mornington Peninsula after cat removal and conservation work",
+      "summary": "Parks Victoria says white-footed dunnarts are returning across Australia's Mornington Peninsula. Their presence had fallen from ten per cent of sites to one per cent in 2019. Rangers and Balirt Biik teams removed 22 cats in 50 nights. Foxes, feral cats, visitor disturbance and pets remain threats, so monitoring and resident support are needed.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/australias-mornington-peninsula-recorded-white-footed-dunnarts-at-just-1-of-survey-sites-in-2019-rangers-removed-22-feral-cats-and-many-foxes-and-the-tiny-native-mammals-are-now-found-at-most-surveyed-camera-sites/articleshow/137033956.cms",
+      "publishedAt": "2026-12-25T15:31:16.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🐭"
+    },
+    {
+      "id": "ouhg4n",
+      "feed": "serious",
+      "headline": "Voyager 1 sends data again after NASA engineers fix onboard fault",
+      "summary": "Voyager 1 is sending measurements to Earth again after engineers fixed an onboard fault. It had stopped returning science and engineering data on November 14, though its carrier signal remained detectable. Telemetry returned on December 8, followed by science transmissions on December 17, with the first measurements arriving two days later. Engineers are reviewing computer memory and spacecraft health, and assessing whether its clock needs resetting.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/space/nasa-engineers-turned-to-records-of-a-problem-from-45-years-ago-when-voyager-1-stopped-sending-data-in-november-the-spacecraft-launched-in-1977-is-once-again-transmitting-scientific-measurements-to-earth/articleshow/137019107.cms",
+      "publishedAt": "2026-12-25T13:38:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛰️"
+    },
+    {
+      "id": "6tc5od",
+      "feed": "serious",
+      "headline": "Canada's last Arctic lake vanishes after ice shelf collapse",
+      "summary": "Canada's last Arctic lake has vanished for good following the collapse of an ice shelf, according to the headline. No further details were available in the given text.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/earth/canadas-last-arctic-freshwater-lake-vanishes-permanently-after-ice-shelf-collapse-scientists-reveal-the-loss-of-the-milne-ice-shelf-devastated-a-rare-ecosystem-that-had-survived-for-thousands-of-years-in-the-last-ice-area/articleshow/137006640.cms",
+      "publishedAt": "2026-12-25T09:33:44.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🧊"
+    },
+    {
+      "id": "m11t0s",
+      "feed": "serious",
+      "headline": "Stranger spots hand signal for help; abusive boyfriend jailed for 11 years",
+      "summary": "A British woman who suffered months of physical and psychological abuse by her boyfriend was rescued after a stranger noticed her making a hand signal for help. The man has since been sentenced to 11 years in jail. The text does not give further details of the case.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/british-woman-s-secret-hand-signal-for-help-gets-abusive-boyfriend-11-years-in-jail-101798170718269.html",
+      "publishedAt": "2026-12-25T03:57:08.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤚"
+    },
+    {
+      "id": "kkoks8",
+      "feed": "serious",
+      "headline": "Shoffr CEO confirms electric cab startup has shut down",
+      "summary": "Shoffr CEO Vikas Bardia has confirmed that the electric cab startup has ceased operations. He said a failed expansion and a cash crunch led to the shutdown, and called it heartbreaking.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/shoffr-ceo-says-failed-expansion-cash-crunch-led-to-cab-firm-s-shutdown-calls-it-heartbreaking-101798108289373.html",
+      "publishedAt": "2026-12-24T10:55:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚕"
     }
   ],
   "drop": {
@@ -1239,26 +1239,50 @@
       "confidence": 0.6
     },
     {
-      "id": "rrtni3",
+      "id": "ie2g1w",
       "feed": "serious",
-      "headline": "Delhi Warm Winter: कश्मीर में बर्फबारी और यूपी-बिहार में कोहरा, फिर दिल्ली में क्यों महसूस हो रही गर्मी?",
+      "headline": "CM कमल योजना: ₹10000 नहीं आए? कहां फंसा है आपका आवेदन, दिखने लगा स्‍टेटस",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/science/story/delhi-winter-temperature-rise-el-nino-western-disturbance-north-india-weather-2026-dskc-2731559-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T10:15:05.000Z",
+      "url": "https://www.aajtak.in/business/utility/story/cm-kamal-yojana-10k-rupee-how-to-check-status-portal-tutd-dskc-2731497-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T10:24:01.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.7
+      "confidence": 0.6
     },
     {
-      "id": "1u6alkn",
-      "feed": "serious",
-      "headline": "King Durga Pandal Fight Scene Removed: 'किंग' पर चली कैंची, शाहरुख खान की फिल्म से हटाया गया विवादित दुर्गा पंडाल सीन",
+      "id": "199uxls",
+      "feed": "stupid",
+      "headline": "तमिलनाडु में कोर्ट ले जाते वक्त पुलिस वैन से फरार हुआ अमेरिकी नागरिक, ड्रोन से तलाश के बाद गिरफ्तार",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-king-movie-durga-pandal-fight-scene-removed-siddharth-anand-announced-200-crore-box-office-tmovf-dskc-2731556-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T10:15:05.000Z",
+      "url": "https://www.aajtak.in/india/news/story/us-man-lucifer-avery-lever-escapes-police-custody-caught-drone-search-tamil-nadu-ntc-aktw-rptc-2731563-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T10:24:01.000Z",
+      "absurdity": 2,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "de4ymx",
+      "feed": "serious",
+      "headline": "ग्रेटर नोएडा के NTPC प्लांट में फिर दिखा तेंदुआ, वीडियो वायरल होते ही मचा हड़कंप, वन टीम ने लगाया पिंजरा",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/greater-noida-ntpc-dadri-plant-leopard-spotted-video-viral-forest-department-lcla-strc-2731561-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T10:24:01.000Z",
       "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "rhxnyw",
+      "feed": "stupid",
+      "headline": "U.S. national arrested in visa case escapes T.N. police custody, nabbed in Cuddalore district",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/us-national-arrested-in-visa-case-escapes-tn-police-custody-nabbed-in-cuddalore-district/article71858450.ece",
+      "publishedAt": "2026-12-26T10:12:22.000Z",
+      "absurdity": 2,
       "india": true,
       "confidence": 0.6
     },
