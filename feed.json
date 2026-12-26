@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T22:25:40.215Z",
+  "generatedAt": "2026-12-26T23:26:40.432Z",
   "stupid": [
     {
       "id": "147nby3",
@@ -263,7 +263,7 @@
       "summary": "Delhi Police have solved the case of firing at a gym in Greater Kailash-2 and arrested four accused. Around 200 CCTV cameras were scanned during the investigation. Two revolvers were recovered from the accused.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/delhi/story/delhi-gk2-sharx-gym-firing-case-four-accused-arrested-two-revolvers-recovered-lclcn-strc-2731801-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T22:15:07.000Z",
+      "publishedAt": "2026-12-26T23:15:06.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚔"
@@ -341,18 +341,6 @@
       "emoji": "⚖️"
     },
     {
-      "id": "1rbtuh5",
-      "feed": "serious",
-      "headline": "Delhi man killed after SUV chases and rams his car over drinking row",
-      "summary": "A man in Delhi was killed after an SUV chased his car and rammed it over a distance of about five kilometres. The incident followed a row over drinking at a roadside spot. The available report gives no further details on arrests or the people involved.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/story/delhi-man-killed-in-5-km-road-rage-chase-after-objecting-to-roadside-drinking-3069257-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-26T19:49:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚗"
-    },
-    {
       "id": "1bm3wgw",
       "feed": "serious",
       "headline": "Gold prices rise as US dollar weakens, but weekly decline looms",
@@ -375,6 +363,42 @@
       "absurdity": 0,
       "india": true,
       "emoji": "📉"
+    },
+    {
+      "id": "qeqwix",
+      "feed": "serious",
+      "headline": "Last-minute Vienna compromise saves OSCE from institutional paralysis",
+      "summary": "A diplomatic compromise reached at the eleventh hour in Vienna has pulled the Organization for Security and Co-operation in Europe back from the brink of institutional paralysis. The deal helped Europe's security organisation narrowly avoid a breakdown. The text provided gives no further details on the terms of the agreement.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+      "publishedAt": "2026-12-26T23:05:52.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤝"
+    },
+    {
+      "id": "uujrmq",
+      "feed": "serious",
+      "headline": "13 police injured as pro-Netanyahu protesters clash with officers in Tel Aviv",
+      "summary": "Thirteen police officers were injured in Tel Aviv when pro-Netanyahu protesters clashed with officers. The available report gives no further details on what led to the confrontation, the number of protesters involved, or whether any arrests were made.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/13-police-personnel-injured-as-pro-netanyahu-protesters-clash-with-officers-in-tel-aviv-3069269-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-26T23:04:01.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚔"
+    },
+    {
+      "id": "5d8bfc",
+      "feed": "serious",
+      "headline": "Hezbollah protests again disrupt Beirut airport after Christmas pause",
+      "summary": "Hezbollah protests have again hit Beirut airport after a pause over Christmas. Roads are blocked, and travellers once again have to drag their suitcases to reach the airport. The situation is described as the worst showdown between Hezbollah and the government in years.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T23:03:13.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "✈️"
     },
     {
       "id": "13wlojm",
@@ -471,30 +495,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🕯️"
-    },
-    {
-      "id": "hl7jfv",
-      "feed": "serious",
-      "headline": "Landslide in Indonesia's Mandeh area caught on CCTV",
-      "summary": "A landslide in the Mandeh area of Indonesia was captured on CCTV. The landslide caused power outages and damaged roads and vehicles. No further details, such as casualties or the exact date, were provided in the report.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T20:33:37.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⛰️"
-    },
-    {
-      "id": "hpq101",
-      "feed": "serious",
-      "headline": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-      "summary": "Iraq has gone on high alert after the group Kataib Hezbollah threatened the US embassy. No further details on the nature of the threat or the security measures taken were available in the given text.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-      "publishedAt": "2026-12-26T20:22:46.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚨"
     }
   ],
   "drop": {
@@ -1197,7 +1197,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/devendra-fadnavis-honors-flydubai-pilot-smit-machar-for-saving-passengers-ntc-acwi-dskc-2732038-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-26T22:15:07.000Z",
+      "publishedAt": "2026-12-26T23:15:06.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
@@ -1213,18 +1213,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
-    },
-    {
-      "id": "1j7gnm5",
-      "feed": "serious",
-      "headline": "Rare newspaper archives to go online by Ugadi",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/rare-newspaper-archives-to-go-online-by-ugadi/article71859786.ece",
-      "publishedAt": "2026-12-26T20:01:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
     }
   ]
 }
