@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T01:26:01.713Z",
+  "generatedAt": "2026-12-26T02:26:59.906Z",
   "stupid": [
     {
       "id": "32nw5m",
@@ -243,18 +243,6 @@
       "emoji": "🗿"
     },
     {
-      "id": "2o4y3r",
-      "feed": "stupid",
-      "headline": "12-year-old's beach find in UK is a 700,000-year-old mammoth tooth",
-      "summary": "A 12-year-old girl found a fossil on a UK beach and nearly threw it into the sea. It has now turned out to be a mammoth tooth about 700,000 years old. Professor Ben Garrod and researcher Jean-Charles (Johnny) de Coriolis, from the university's School of Biological Sciences, studied the fossil.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/12yearolds-uk-beach-find-turns-out-to-be-700-000-year-old-mammoth-tooth-she-nearly-threw-in-the-sea-101798075783405.html",
-      "publishedAt": "2026-12-24T01:38:52.000Z",
-      "absurdity": 2,
-      "india": false,
-      "emoji": "🦣"
-    },
-    {
       "id": "vx594v",
       "feed": "stupid",
       "headline": "Firefighters in England rescue kitten stranded in tree for over 24 hours",
@@ -281,6 +269,114 @@
   ],
   "serious": [
     {
+      "id": "1uhni69",
+      "feed": "serious",
+      "headline": "Three killed, including a child, in Gurez avalanche in J&K",
+      "summary": "A massive avalanche in Gurez, Jammu and Kashmir, has killed three people, including a young child reported to be six years old. The avalanche buried them. No further details about the victims, the exact location or rescue efforts were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/three-people-including-a-6-year-old-child-killed-after-massive-avalanche-buried-them-in-jks-gurez-3068961-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T02:21:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏔️"
+    },
+    {
+      "id": "1hr0h9j",
+      "feed": "serious",
+      "headline": "Cleaner accused of sexually assaulting Kanpur woman on moving train",
+      "summary": "A cleaner has been accused of dragging a woman from Kanpur into a train toilet and sexually assaulting her while the train was moving. The available text gives no further details about the woman, the train, the timing or any action taken against the accused.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/unchahar-express-sexual-assault-housekeeping-worker-accused-passengers-intervene-3068955-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T02:17:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚆"
+    },
+    {
+      "id": "1xpb4d2",
+      "feed": "serious",
+      "headline": "Video shows men in saffron scarves chasing Santa Claus with sticks in Agra",
+      "summary": "A video from Agra shows a person dressed as Santa Claus being chased with sticks by men wearing saffron scarves. The available text does not say when the incident happened, who the men were, or whether police have taken any action.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/agra/story/video-shows-santa-claus-chased-with-sticks-by-men-in-saffron-scarves-in-agra-uttar-pradesh-police-cite-reel-as-hindu-mahasabha-leader-claims-responsibility-3068954-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T02:10:46.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎅"
+    },
+    {
+      "id": "xdqnx8",
+      "feed": "serious",
+      "headline": "70-year-old alleges forced surgery without anaesthesia or consent at Maharashtra hospital",
+      "summary": "A 70-year-old has alleged that surgery was carried out on them at a hospital in Maharashtra without anaesthesia and without their consent. The available text does not give details of the hospital, the procedure, or any response from the hospital or authorities.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/no-anaesthesia-no-consent-seventy-year-old-alleges-forced-surgery-chandrapur-maharashtra-hospital-3068951-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T01:52:31.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏥"
+    },
+    {
+      "id": "tvvhz7",
+      "feed": "serious",
+      "headline": "Madhya Pradesh teacher accused of harassing girls with exam-help promises",
+      "summary": "A teacher in Madhya Pradesh has been accused of harassing girls. According to the headline, he allegedly told them he would help them clear exams. The available text gives no further details about the school, the number of girls involved, or any police or administrative action.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/madhya-pradesh-maihar-teacher-booked-sexual-harassment-students-whatsapp-messages-pass-exam-3068950-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T01:37:19.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📚"
+    },
+    {
+      "id": "1dc1weq",
+      "feed": "serious",
+      "headline": "Illegal arms factory busted in Uttarakhand forest; criminal arrested",
+      "summary": "Police in Uttarakhand have busted an illegal arms factory and arrested a notorious criminal. Acting on a tip-off received on Friday, a team cordoned off forest land near Tukdi village under Nanakmatta police station, where the unit was reportedly operating.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/illegal-arms-unit-busted-in-uttarakhand-notorious-criminal-arrested-cops-12513569#publisher=newsstand",
+      "publishedAt": "2026-12-26T01:29:49.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
+      "id": "iggkao",
+      "feed": "serious",
+      "headline": "NRC should not be rushed, says BJP ally in Manipur",
+      "summary": "Manipur Deputy Chief Minister and NPF leader Losii Dikho has said the NRC should not be rushed. He called for consensus on the cut-off year. His remarks came after BJP leader Sambit Patra announced that the NRC will be compiled and infiltrators deported.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/nrc-should-not-be-rushed-says-bjp-ally-in-manipur/article71857110.ece",
+      "publishedAt": "2026-12-26T01:28:56.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📋"
+    },
+    {
+      "id": "1bm3wgw",
+      "feed": "serious",
+      "headline": "Gold prices rise as US dollar weakens, but weekly decline looms",
+      "summary": "Gold prices rose in the last trading session as the US dollar weakened. Even so, bullion remained on track for a third straight weekly decline, amid persistent concerns about US inflation. The report promises city-wise rates for Delhi, Mumbai and other cities on December 26.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-live-updates-on-dec-26-check-city-wise-18k-22k-24k-gold-prices-in-delhi-mumbai-hyderabad-chennai-bengaluru-kochi-more-12513564",
+      "publishedAt": "2026-12-26T01:22:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🪙"
+    },
+    {
+      "id": "no4vaf",
+      "feed": "serious",
+      "headline": "Sabarimala faces crisis as pilgrim numbers exceed area's carrying capacity",
+      "summary": "Sabarimala is facing what is described as a humanitarian crisis, as the number of pilgrims reaching the temple has exceeded the carrying capacity of the area. The rush is straining infrastructure facilities. The report by K.S. Sudhi and G. Ragesh examines the scale of the crisis and gaps in coordination.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/havoc-at-hillock-sabarimala-pilgrimage-hit-by-rush-gaps-in-coordination/article71852683.ece",
+      "publishedAt": "2026-12-26T00:44:27.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛕"
+    },
+    {
       "id": "1622klc",
       "feed": "serious",
       "headline": "Uttam and Komatireddy call NH-65 six-laning a two-decade dream",
@@ -293,76 +389,52 @@
       "emoji": "🛣️"
     },
     {
-      "id": "1rzp90d",
+      "id": "hywu3r",
       "feed": "serious",
-      "headline": "Bangladesh tightens security ahead of Sheikh Hasina's announced return date",
-      "summary": "The Awami League said in a social media post that its 79-year-old leader, Sheikh Hasina, will return to Bangladesh on the morning of December 28, 2026. She is to enter through the western Benapole land port on the India-Bangladesh border. Bangladesh has tightened security ahead of the announced date.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/bangladesh-tightens-security-ahead-of-ousted-pm-hasinas-new-return-date-12513495#publisher=newsstand",
-      "publishedAt": "2026-12-26T00:21:11.000Z",
+      "headline": "Russia-Ukraine Christmas truce ends with no reports of major strikes",
+      "summary": "The Christmas truce between Russia and Ukraine has ended, with no reports of major strikes. The short ceasefire was the first of three brokered by the US earlier this month, covering Christmas, the New Year and the Orthodox Christmas.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T02:03:46.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🛂"
+      "india": false,
+      "emoji": "🕊️"
     },
     {
-      "id": "1tsbd01",
+      "id": "hbboty",
       "feed": "serious",
-      "headline": "Congress extends Haryana organisation structure below block level for first time",
-      "summary": "The Congress in Haryana has taken its organisational structure beyond the block level for the first time. Rao Narender Singh told The Hindu that a \"mandal\" would comprise around 10 to 15 booths. A \"mandal\" president would be appointed for each such unit.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece",
-      "publishedAt": "2026-12-26T00:11:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1m8jxui",
-      "feed": "serious",
-      "headline": "Indian-origin man charged with wife's murder in US; 13-year-old daughter unharmed",
-      "summary": "An Indian-origin man has been charged with murdering his wife in the United States. His 13-year-old daughter was unharmed. The available report gives no further details about the circumstances of the case, the location, or the legal proceedings.",
+      "headline": "Study links earlier bedtime to better weight loss in people with prediabetes",
+      "summary": "A study has found a link between going to bed earlier and improved weight loss in people with prediabetes. The available text does not provide further details on the study's size, methods or findings, so it is unclear how strong the connection is.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/indian-origin-man-charged-with-killing-wife-at-home-13-year-old-daughter-found-unharmed-3068943-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-25T23:20:08.000Z",
+      "url": "https://www.indiatoday.in/health/story/can-an-earlier-bedtime-improve-weight-loss-study-finds-a-link-in-people-with-prediabetes-3051831-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T02:00:00.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
+      "india": false,
+      "emoji": "😴"
     },
     {
-      "id": "c3a8mk",
+      "id": "1j1qlk1",
       "feed": "serious",
-      "headline": "Man shot dead in Patna; police begin investigation",
-      "summary": "A man has been shot dead in Patna, and a probe is underway. SP Prakash said preliminary information points to a previous dispute. He added that the individuals involved in that dispute may have carried out the attack. No further details were given in the available text.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/man-shot-dead-in-patna-probe-underway-12513517#publisher=newsstand",
-      "publishedAt": "2026-12-25T23:02:56.000Z",
+      "headline": "US criticises Maldives Christmas ban and warns tourists",
+      "summary": "The United States has criticised a Christmas ban in the Maldives and warned tourists. The headline suggests the US said the country had enticed visitors before imposing the ban. The available text gives no further details about the ban, the wording of the warning, or the Maldives' response.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/maldives-christmas-celebrations-ban-resorts-us-warns-american-tourists-3068952-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T01:42:50.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
+      "india": false,
+      "emoji": "🏝️"
     },
     {
-      "id": "dr6h25",
+      "id": "1542ezh",
       "feed": "serious",
-      "headline": "UP man kills wife over affair suspicion, then son who witnessed it",
-      "summary": "A man in Uttar Pradesh allegedly killed his wife on suspicion of an affair and then killed their son, who had witnessed the murder. According to police, the bodies were found on Thursday morning. Post-mortem reports indicate that both the woman and the child died due to strangulation.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/up-man-kills-wife-over-affair-suspicion-then-kills-son-who-witnessed-murder-12513471#publisher=newsstand",
-      "publishedAt": "2026-12-25T21:49:14.000Z",
+      "headline": "Magnitude 5.5 earthquake strikes Indonesia's Sulawesi island",
+      "summary": "A magnitude 5.5 earthquake has struck Sulawesi island in Indonesia. The report gives no further details, and information on the location, depth, damage or casualties was not available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/55-magnitude-earthquake-jolts-indonesias-sulawesi-island-3068946-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T01:32:32.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
-    },
-    {
-      "id": "1huusbf",
-      "feed": "serious",
-      "headline": "Women and Child Development Ministry to mark Veer Baal Diwas 2026 on Saturday",
-      "summary": "The Ministry of Women and Child Development will organise a national-level programme on Saturday to mark Veer Baal Diwas 2026. Reports on the day also cover its date, history and significance.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/veer-bal-diwas-2026-date-significance-and-history-of-the-day-honouring-young-sahibzadas-12512959",
-      "publishedAt": "2026-12-25T17:45:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🇮🇳"
+      "india": false,
+      "emoji": "🌍"
     },
     {
       "id": "1dyb66f",
@@ -377,16 +449,28 @@
       "emoji": "🚀"
     },
     {
-      "id": "hywu3r",
+      "id": "kzejnw",
       "feed": "serious",
-      "headline": "Russia-Ukraine Christmas truce ends with no reports of major strikes",
-      "summary": "The Christmas truce between Russia and Ukraine has ended, with no reports of major strikes. The short ceasefire was the first of three brokered by the US earlier this month, covering Christmas, the New Year and the Orthodox Christmas.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T01:15:47.000Z",
+      "headline": "Israeli reserve officer filmed telling class to be ready to shoot young children",
+      "summary": "An Israeli military reserve officer was filmed telling a class that they must be prepared to shoot children as young as four. The report gives no further details about when or where the video was recorded, or about any response from the military.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+      "publishedAt": "2026-12-26T01:08:32.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🕊️"
+      "emoji": "🎥"
+    },
+    {
+      "id": "1f0xkny",
+      "feed": "serious",
+      "headline": "Iranians in Tehran mark Christmas season amid war and economic hardship",
+      "summary": "Iranians in Tehran marked the Christmas season, expressing hopes for peace and a better year ahead. The report notes that the celebrations come at a time of war and economic hardship in the country.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+      "publishedAt": "2026-12-26T01:01:03.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🎄"
     },
     {
       "id": "hfqyg",
@@ -413,112 +497,16 @@
       "emoji": "🛡️"
     },
     {
-      "id": "1djo4ss",
+      "id": "11fxa4s",
       "feed": "serious",
-      "headline": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
-      "summary": "Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame. The celebration comes a decade after ISIL's presence in the area.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
-      "publishedAt": "2026-12-26T00:28:49.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "1lnaj32",
-      "feed": "serious",
-      "headline": "King Charles warns of technology's potential for harm in Christmas message",
-      "summary": "Britain's King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by technology.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-      "publishedAt": "2026-12-26T00:19:26.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "👑"
-    },
-    {
-      "id": "csqtzy",
-      "feed": "serious",
-      "headline": "Iran-backed Iraqi militia claims attack on US base in Kuwait",
-      "summary": "An Iran-backed militia from Iraq has claimed responsibility for an attack on a US base in Kuwait. The available text gives no further details on the claim, including the extent of any damage or casualties, or any response from authorities.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/iran-backed-iraqi-militia-kataib-hezbollah-claims-attack-on-us-base-in-kuwait-3068948-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T00:10:25.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛡️"
-    },
-    {
-      "id": "1bvqykl",
-      "feed": "serious",
-      "headline": "Iran claims two more oil tankers explode in Strait of Hormuz",
-      "summary": "Iran says two more oil tankers have exploded in the Strait of Hormuz. In a statement cited by Iran's official news agency IRNA, the IRGC Navy said both tankers had been involved in smuggling oil through Ship-to-Ship (STS) transfers.",
+      "headline": "Budget 2027: Could a tax cut boost AC and fridge sales?",
+      "summary": "The story looks at whether a tax cut in Budget 2027 could lift sales of air conditioners and refrigerators, and which consumer durables stocks to watch. It notes that better incomes, wider availability of financing options and growing aspirations among consumers in smaller towns are supporting demand for such products.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/iran-claims-2-more-oil-tankers-explode-in-strait-of-hormuz-12513534#publisher=newsstand",
-      "publishedAt": "2026-12-26T00:06:30.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛢️"
-    },
-    {
-      "id": "yjvc1n",
-      "feed": "serious",
-      "headline": "Air strike hits Houthi-run Ras Isa port in Yemen; Iran reports tanker fires",
-      "summary": "An air attack has hit a Houthi-run fuel port at Ras Isa in Yemen. Separately, Iran's navy says mines set two tankers ablaze near Hormuz. The developments are part of live coverage of the Iran war.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⚠️"
-    },
-    {
-      "id": "1tutywv",
-      "feed": "serious",
-      "headline": "RBI's new rules from January 1 offer digital fraud victims up to Rs 25,000",
-      "summary": "The RBI will introduce new digital fraud protection rules from January 1, 2027. Eligible bank customers can receive compensation of up to Rs 25,000, subject to reporting deadlines and specified conditions.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/lost-money-to-cyber-fraud-here-s-what-rbi-s-new-jan-1-rules-mean-for-your-refund-check-upi-atm-norms-12512204",
-      "publishedAt": "2026-12-25T11:53:07.000Z",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-will-a-tax-cut-fuel-ac-and-fridge-sales-consumer-durables-stocks-to-watch-12508924",
+      "publishedAt": "2026-12-25T06:58:14.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏦"
-    },
-    {
-      "id": "6u1dum",
-      "feed": "serious",
-      "headline": "Pro-unification parties agree to form Northern Cyprus government",
-      "summary": "Pro-unification parties have agreed to form a government in Northern Cyprus. This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification. The available text does not give further details of the agreement.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
-      "publishedAt": "2026-12-25T23:50:58.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇨🇾"
-    },
-    {
-      "id": "6xqsvz",
-      "feed": "serious",
-      "headline": "Brazil swelters on Christmas Day as Rio reaches highest heat alert",
-      "summary": "Brazil endured intense heat on Christmas Day, with Rio de Janeiro reaching its highest heat alert level. Sao Paulo, the country's most populous city, is also under a heat alert. The city recorded its highest temperature in three years, according to the report.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
-      "publishedAt": "2026-12-25T23:08:46.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌡️"
-    },
-    {
-      "id": "ou0thu",
-      "feed": "serious",
-      "headline": "Iran threatens US-linked AI infrastructure in Gulf if war resumes",
-      "summary": "Iran's spokesman has threatened US-linked artificial intelligence infrastructure across the Gulf region. The warning came as Tehran cautioned against renewed military action. The report, titled \"What is at stake?\", examines the possible consequences of such a threat. Further details were not provided in the available text.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-      "publishedAt": "2026-12-25T22:13:39.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⚠️"
+      "emoji": "❄️"
     }
   ],
   "drop": {
@@ -891,6 +879,18 @@
       "confidence": 0.6
     },
     {
+      "id": "atjd1c",
+      "feed": "serious",
+      "headline": "Veer Baal Diwas 2026: Date, History And Significance Of The Day",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/veer-bal-diwas-2026-date-significance-and-history-of-the-day-honouring-young-sahibzadas-12512959#publisher=newsstand",
+      "publishedAt": "2026-12-25T17:45:34.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "iia6ce",
       "feed": "stupid",
       "headline": "Michigan man skips work and drives 80 km to find stranger's missing dog after its owner suffers a stroke",
@@ -1008,18 +1008,6 @@
       "publishedAt": "2026-12-25T10:08:07.000Z",
       "absurdity": 1,
       "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "1wupikr",
-      "feed": "serious",
-      "headline": "Travelling To Mysuru? Bengaluru Traffic Police Issue Advisory Amid Heavy Traffic",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/travelling-to-mysuru-bengaluru-traffic-police-issue-advisory-amid-heavy-traffic-12511293",
-      "publishedAt": "2026-12-25T06:55:51.000Z",
-      "absurdity": 0,
-      "india": true,
       "confidence": 0.6
     },
     {
@@ -1227,28 +1215,40 @@
       "confidence": 0.6
     },
     {
-      "id": "10icu4a",
+      "id": "169knux",
       "feed": "serious",
-      "headline": "Anupam Kher Statement on Rahul Gandhi: 'दुलारी का बेटा हूं, डरने वाला नहीं', जब अनुपम खेर ने मां को बताया यूथ कांग्रेस के प्रोटेस्ट का किस्सा",
+      "headline": "'हमने जिंदगी में कभी नॉनवेज नहीं खाया...', भोपाल के नामी होटल में पनीर की जगह शाकाहारी परिवार को परोसा चिकन",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/entertainment/bollywood-news/story/anupam-kher-speaks-youth-congress-out-on-rahul-gandhi-how-become-good-indian-share-video-with-mother-dulari-tmovg-dskc-2731043-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-26T01:15:05.000Z",
+      "url": "https://www.aajtak.in/madhya-pradesh/story/bhopal-sayaji-hotel-served-chilli-chicken-instead-of-chilli-paneer-vegetarian-family-controversy-lcly-strc-2731196-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T02:15:09.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
     },
     {
-      "id": "1ih4p50",
+      "id": "bvv844",
       "feed": "serious",
-      "headline": "AI Disaster Deadlines",
+      "headline": "At 17, Jharkhand boy cooks, codes and runs a tech startup earning Rs 70,000 a month",
       "summary": "",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-      "publishedAt": "2026-12-25T23:31:32.000Z",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/education-today/featurephilia/story/jharkhand-class-11-boy-builds-tech-startup-with-ai-while-managing-household-with-ias-dream-3068184-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T02:00:00.000Z",
       "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "sahda9",
+      "feed": "serious",
+      "headline": "She calls it 'Maa': Bihar student creates robotic hand for lonely children for Rs 2,000",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/education-today/news/story/20-year-old-bihar-student-creates-robotic-hand-maa-to-recreate-a-mothers-touch-3068147-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T02:00:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
     }
   ]
 }
