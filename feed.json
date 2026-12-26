@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T23:26:43.313Z",
+  "generatedAt": "2026-12-26T00:25:37.592Z",
   "stupid": [
     {
       "id": "32nw5m",
@@ -293,6 +293,18 @@
   ],
   "serious": [
     {
+      "id": "1tsbd01",
+      "feed": "serious",
+      "headline": "Congress extends Haryana organisation structure below block level for first time",
+      "summary": "The Congress in Haryana has taken its organisational structure beyond the block level for the first time. Rao Narender Singh told The Hindu that a \"mandal\" would comprise around 10 to 15 booths. A \"mandal\" president would be appointed for each such unit.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece",
+      "publishedAt": "2026-12-26T00:11:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
       "id": "1m8jxui",
       "feed": "serious",
       "headline": "Indian-origin man charged with wife's murder in US; 13-year-old daughter unharmed",
@@ -303,6 +315,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
+    },
+    {
+      "id": "c3a8mk",
+      "feed": "serious",
+      "headline": "Man shot dead in Patna; police begin investigation",
+      "summary": "A man has been shot dead in Patna, and a probe is underway. SP Prakash said preliminary information points to a previous dispute. He added that the individuals involved in that dispute may have carried out the attack. No further details were given in the available text.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/man-shot-dead-in-patna-probe-underway-12513517#publisher=newsstand",
+      "publishedAt": "2026-12-25T23:02:56.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
     },
     {
       "id": "dr6h25",
@@ -341,76 +365,28 @@
       "emoji": "🤝"
     },
     {
-      "id": "10lg5vk",
+      "id": "csqtzy",
       "feed": "serious",
-      "headline": "Punjab employees breach three barricades in protest outside CM Bhagwant Mann's residence",
-      "summary": "Employees in Punjab broke through three barricades during a protest outside Chief Minister Bhagwant Mann's residence. The available details are limited, and the text does not state the employees' demands or what action, if any, the authorities took after the barricades were breached.",
+      "headline": "Iran-backed Iraqi militia claims attack on US base in Kuwait",
+      "summary": "An Iran-backed militia from Iraq has claimed responsibility for an attack on a US base in Kuwait. The available text gives no further details on the claim, including the extent of any damage or casualties, or any response from authorities.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/punjab-employees-breach-3-barricades-in-protest-outside-bhagwant-manns-sangrur-residence-3068942-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-25T19:58:17.000Z",
+      "url": "https://www.indiatoday.in/world/story/iran-backed-iraqi-militia-kataib-hezbollah-claims-attack-on-us-base-in-kuwait-3068948-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T00:10:25.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "📢"
+      "india": false,
+      "emoji": "🛡️"
     },
     {
-      "id": "1451k64",
+      "id": "6u1dum",
       "feed": "serious",
-      "headline": "Mirwaiz links 33.5% fall in Muslim enrolment in J&K to financial distress",
-      "summary": "The Mirwaiz referred to recent Parliament figures showing a sharp 33.5% decline in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24. He said financial distress could be behind the decline.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece",
-      "publishedAt": "2026-12-25T19:51:22.000Z",
+      "headline": "Pro-unification parties agree to form Northern Cyprus government",
+      "summary": "Pro-unification parties have agreed to form a government in Northern Cyprus. This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification. The available text does not give further details of the agreement.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+      "publishedAt": "2026-12-25T23:50:58.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🎓"
-    },
-    {
-      "id": "167ktmi",
-      "feed": "serious",
-      "headline": "Mehbooba says national interest cannot be subservient to foreign policy",
-      "summary": "Former Chief Minister Mehbooba Mufti said national interest and protection of local industries cannot be subservient to foreign policy. She criticised the Centre over what she described as the \"sacrifice\" of Jammu and Kashmir's horticulture sector for geopolitical gains.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece",
-      "publishedAt": "2026-12-25T19:32:15.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🍎"
-    },
-    {
-      "id": "15ut6sh",
-      "feed": "serious",
-      "headline": "Viral video emerges in East Delhi teenager's death; police probe authenticity",
-      "summary": "A video related to the death of a teenager in East Delhi has gone viral on social media. Police are now examining whether the footage is authentic. No further details about the circumstances of the death or the contents of the video were available in the report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/story/east-delhi-teenagers-death-police-examine-viral-footage-amid-familys-assault-claims-3068941-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-25T19:24:42.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔍"
-    },
-    {
-      "id": "4ksrp",
-      "feed": "serious",
-      "headline": "Red alert issued for heavy snowfall in Himachal's Lahaul-Spiti and Kinnaur",
-      "summary": "A red alert has been issued for heavy snowfall in Himachal Pradesh's Lahaul-Spiti and Kinnaur districts. People have been urged to take the weather warning seriously and follow the directions issued by the authorities in case of any emergency.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/red-alert-issued-for-heavy-snowfall-in-himachals-lahaul-spiti-kinnaur-12513423#publisher=newsstand",
-      "publishedAt": "2026-12-25T19:24:38.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "❄️"
-    },
-    {
-      "id": "14qm6gg",
-      "feed": "serious",
-      "headline": "Accused in Coimbatore techie beheading arrested in Goa, a day later",
-      "summary": "The boyfriend accused in the beheading of a techie in Coimbatore has been arrested in Goa, a day after the killing. Goa police said a special team from Tamil Nadu, formed to catch the accused, will arrive in Goa on December 26 to take him into custody.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/boyfriend-accused-of-beheading-coimbatore-techie-arrested-in-goa-12512657",
-      "publishedAt": "2026-12-25T17:32:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚓"
+      "india": false,
+      "emoji": "🇨🇾"
     },
     {
       "id": "hywu3r",
@@ -437,6 +413,18 @@
       "emoji": "🌡️"
     },
     {
+      "id": "12ubbno",
+      "feed": "serious",
+      "headline": "Russian missiles target Kyiv after Christmas truce ends",
+      "summary": "Explosions were heard in the Ukrainian capital, Kyiv, as Russian missiles targeted the city after a Christmas truce ended. At least two blasts were heard on either side of midnight (2200 GMT), about an hour after the 48-hour truce had finished.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/russian-missiles-target-kyiv-after-christmas-truce-ends-12513514#publisher=newsstand",
+      "publishedAt": "2026-12-25T22:55:28.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚀"
+    },
+    {
       "id": "ou0thu",
       "feed": "serious",
       "headline": "Iran threatens US-linked AI infrastructure in Gulf if war resumes",
@@ -447,18 +435,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "⚠️"
-    },
-    {
-      "id": "3vioza",
-      "feed": "serious",
-      "headline": "Bharat Forge-led consortium selected L1 bidder for India's AMCA fighter jet",
-      "summary": "India's indigenous fifth-generation fighter jet programme has received a major private-sector boost. A consortium led by Bharat Forge has been selected as the L1 bidder for the AMCA project.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/bharat-forge-led-consortium-wins-l1-bid-for-indias-indigenous-fifth-generation-fighter-jet-amca-12511877",
-      "publishedAt": "2026-12-25T10:12:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
     },
     {
       "id": "8cuag9",
@@ -531,6 +507,30 @@
       "absurdity": 0,
       "india": false,
       "emoji": "📰"
+    },
+    {
+      "id": "18vdpbs",
+      "feed": "serious",
+      "headline": "Jefferies says India's 3BHK boom has left 2BHK buyers behind",
+      "summary": "In an exclusive email interview with NDTV Profit, Sinha of Jefferies said the median apartment sold in India is now a three-bedroom, hall and kitchen (3BHK) unit. This is compared with a two-bedroom, hall and kitchen unit earlier. The report flags a policy gap affecting buyers of 2BHK homes.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-indias-3bhk-boom-has-left-2bhk-buyers-behind-jefferies-flags-policy-gap-exclusive-housing-demand-real-estate-sector-realty-stocks-housing-12510682",
+      "publishedAt": "2026-12-25T04:30:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏢"
+    },
+    {
+      "id": "8017ao",
+      "feed": "serious",
+      "headline": "Captain Smit Machchhar's wife says she feels gratitude after he returns to India",
+      "summary": "Sonal, wife of Captain Smit Machchhar, said she feels a lot of gratitude after the pilot, described as a hero of a cockpit attack, returned to India. Prime Minister Narendra Modi praised his bravery during a conversation with the pilot's wife and parents. Further details of the incident were not given.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/i-feel-a-lot-of-gratitude-captain-smit-machchhar-s-wife-sonal-reacts-after-cockpit-attack-hero-returns-to-india-101798171710306.html",
+      "publishedAt": "2026-12-25T04:22:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "👨‍✈️"
     }
   ],
   "drop": {
@@ -843,6 +843,18 @@
   },
   "held": [
     {
+      "id": "1u252nv",
+      "feed": "stupid",
+      "headline": "Viking sword with misspelt Ulfberht inscription reveals unusual metal composition",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-viking-sword-from-finland-bearing-a-misspelt-version-of-the-famous-ulfberht-inscription-has-revealed-a-different-metal-composition-from-other-blades-after-researchers-analysed-its-iron/articleshow/136947343.cms",
+      "publishedAt": "2026-12-25T23:30:00.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
       "id": "jg6uiq",
       "feed": "serious",
       "headline": "How Jasmin Graham tracked endangered sawfish along the US coast",
@@ -889,6 +901,18 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
+    },
+    {
+      "id": "uh8su5",
+      "feed": "serious",
+      "headline": "Gold, Silver Rate: Check City-wise 18K, 24K, 22K Gold Price In Jodhpur, Mysore",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-gold-and-silver-live-updates-today-december-25-check-18k-24k-22k-gold-prices-in-mumbai-delhi-chennai-bengaluru-and-othe-12510619",
+      "publishedAt": "2026-12-25T17:20:58.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     },
     {
       "id": "iia6ce",
@@ -1071,6 +1095,18 @@
       "confidence": 0.5
     },
     {
+      "id": "10k2575",
+      "feed": "serious",
+      "headline": "10,519 Cases, Rs 1 Crore: Meet Indian Railways' First 'Crorepati Ticket Checker' Of FY27",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/india/10-519-cases-rs-1-crore-meet-indian-railways-first-crorepati-ticket-checker-of-fy27-12510656",
+      "publishedAt": "2026-12-25T01:50:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.5
+    },
+    {
       "id": "qoc42p",
       "feed": "serious",
       "headline": "European mistletoe sets genome sequencing record with 94 billion DNA letters",
@@ -1215,16 +1251,28 @@
       "confidence": 0.6
     },
     {
-      "id": "10icu4a",
+      "id": "g60dnh",
       "feed": "serious",
-      "headline": "Anupam Kher Statement on Rahul Gandhi: 'दुलारी का बेटा हूं, डरने वाला नहीं', जब अनुपम खेर ने मां को बताया यूथ कांग्रेस के प्रोटेस्ट का किस्सा",
+      "headline": "गड्ढे में मोबाइल ढूंढने वाला डिलीवरी बॉय गिरा कैसे था? अब सामने आया हादसे का VIDEO",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/entertainment/bollywood-news/story/anupam-kher-speaks-youth-congress-out-on-rahul-gandhi-how-become-good-indian-share-video-with-mother-dulari-tmovg-dskc-2731043-2026-12-25?utm_source=rss",
-      "publishedAt": "2026-12-25T23:15:06.000Z",
+      "url": "https://www.aajtak.in/india/delhi/story/delhi-sangam-vihar-delivery-boy-pothole-fall-viral-video-cctv-footage-ntc-acwi-rptc-2731184-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T00:15:08.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
+    },
+    {
+      "id": "1ih4p50",
+      "feed": "serious",
+      "headline": "AI Disaster Deadlines",
+      "summary": "",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+      "publishedAt": "2026-12-25T23:31:32.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
     }
   ]
 }
