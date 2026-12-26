@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T14:26:39.354Z",
+  "generatedAt": "2026-12-26T15:26:42.655Z",
   "stupid": [
     {
       "id": "147nby3",
@@ -171,18 +171,6 @@
       "emoji": "🥶"
     },
     {
-      "id": "knwsew",
-      "feed": "stupid",
-      "headline": "Zerodha customer invites entire team to wedding reception; Nithin Kamath shares email",
-      "summary": "Zerodha founder Nithin Kamath shared a screenshot of an email from a customer who invited the whole Zerodha team to a wedding reception. The email's subject carried the line 'Investment pakka hai, rishta bhi'. Kamath captioned the post, 'Zerodha, connecting people since 2010.' The text gives no other details about the customer or the event.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/zerodha-customer-invites-entire-team-to-wedding-reception-nithin-kamath-shares-email-investment-pakka-hai-rishta-bhi-101798122928292.html",
-      "publishedAt": "2026-12-24T14:53:28.000Z",
-      "absurdity": 2,
-      "india": true,
-      "emoji": "💍"
-    },
-    {
       "id": "1euyb00",
       "feed": "stupid",
       "headline": "Baghpat girl's leave request to DM amid fog goes viral",
@@ -277,176 +265,176 @@
       "absurdity": 3,
       "india": false,
       "emoji": "🎄"
-    },
-    {
-      "id": "vx594v",
-      "feed": "stupid",
-      "headline": "Firefighters in England rescue kitten stranded in tree for over 24 hours",
-      "summary": "Firefighters in England were called to a neighbourhood to rescue a young kitten that had climbed high up a tree and remained stranded there for more than 24 hours. The report does not give further details on how the rescue was carried out.",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/23/devon-and-somerset-taunton-kitten-tree/4271798038062/",
-      "publishedAt": "2026-12-23T15:03:33.000Z",
-      "absurdity": 2,
-      "india": false,
-      "emoji": "🐱"
     }
   ],
   "serious": [
     {
-      "id": "wzjdq",
+      "id": "1uajrkw",
       "feed": "serious",
-      "headline": "Parliamentary panel pulls up EC for not answering voter privacy queries",
-      "summary": "A parliamentary panel has pulled up the Election Commission for failing to respond to queries on voter privacy. The report gives no further details on the questions asked, the panel's specific observations or the EC's response.",
+      "headline": "Punjab pitches business reforms as investment proposals reach Rs 1.89 lakh crore",
+      "summary": "Punjab has pitched business reforms as investment proposals in the state have reached Rs 1.89 lakh crore, according to the report. The available text gives no further details on the specific reforms, the sectors involved or the companies that have made the proposals.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/election-commission-six-parliamentary-panel-recommendations-voter-data-privacy-3069168-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T14:22:03.000Z",
+      "url": "https://www.indiatoday.in/india/story/punjab-investment-proposals-rs-1-89-lakh-crore-6-37-lakh-jobs-3069191-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T15:17:49.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗳️"
+      "emoji": "🏭"
     },
     {
-      "id": "7dld3",
+      "id": "13sk0rt",
       "feed": "serious",
-      "headline": "Woman jogging in Bengaluru sexually assaulted on road; CCTV captures incident",
-      "summary": "A woman who was jogging in Bengaluru was sexually assaulted on a road, and the incident was caught on CCTV. It reportedly took place at around 7.38 a.m. under the jurisdiction of the Ramamurthy Nagar police station. No further details were given in the report.",
+      "headline": "Five members of Chincholi family killed in Ayodhya accident laid to rest",
+      "summary": "Five members of the Chincholi family, who were killed in an accident in Ayodhya, were laid to rest on their farmland. No further details about the accident or the victims were available in the given text.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/woman-jogging-in-bengaluru-sexually-assaulted-on-road-incident-caught-on-cctv/article71859453.ece",
-      "publishedAt": "2026-12-26T14:18:06.000Z",
+      "url": "https://www.thehindu.com/news/national/karnataka/five-members-of-chincholi-family-killed-in-ayodhya-accident-laid-to-rest-on-their-farmland/article71859696.ece",
+      "publishedAt": "2026-12-26T15:16:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "naryc5",
+      "feed": "serious",
+      "headline": "Chintha Jerome demands probe into errors in B. Ashok's thesis",
+      "summary": "Chintha Jerome has demanded an investigation into errors in B. Ashok's thesis. He alleges that there is a deliberate agenda to undermine public education institutions in the State. The given text does not detail the errors or say how the authorities have responded.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/chintha-jerome-demands-probe-into-errors-in-b-ashoks-thesis/article71859590.ece",
+      "publishedAt": "2026-12-26T15:15:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎓"
+    },
+    {
+      "id": "1ezt7vk",
+      "feed": "serious",
+      "headline": "Shah says PM Modi's three trade deals astonished the entire world",
+      "summary": "Union leader Shah said that Prime Minister Narendra Modi's three trade deals left the entire world astonished. The available text carries no further details on which agreements he referred to, where he made the remarks or what the deals contain.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/gujarat/pm-modis-three-trade-deals-left-the-entire-world-astonished-shah/article71859728.ece",
+      "publishedAt": "2026-12-26T15:09:39.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🤝"
+    },
+    {
+      "id": "1ppkgpr",
+      "feed": "serious",
+      "headline": "Visually impaired tribal girl from Andhra Pradesh receives Pradhan Mantri Bal Puraskar",
+      "summary": "A visually impaired tribal girl from Andhra Pradesh has received the Pradhan Mantri Bal Puraskar. The given text does not provide her name, her achievements or details of the ceremony.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/visually-impaired-tribal-girl-from-ap-receives-pradhan-mantri-bal-puraskar/article71859623.ece",
+      "publishedAt": "2026-12-26T15:08:48.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏅"
+    },
+    {
+      "id": "1u7zqit",
+      "feed": "serious",
+      "headline": "Yemeni family rejects reports of blood money deal for Nimisha Priya",
+      "summary": "Abdul Fatah Mahdi, brother of Talal Abdo Mahdi, has dismissed the latest Indian media reports as a repeat version of a series of continuous lies. The reports had claimed the family agreed to pardon nurse Nimisha Priya in exchange for blood money of around $1.5 million, roughly ₹13.85 crore. Her fate remains uncertain.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/uncertainty-over-nimisha-priyas-fate-resurfaces-with-yemeni-family-rejects-reports-of-blood-money-deal/article71858456.ece",
+      "publishedAt": "2026-12-26T14:59:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "sna25t",
+      "feed": "serious",
+      "headline": "Two Kochi youths arrested after video of alleged drinking while riding goes viral",
+      "summary": "Two youths in Kochi have been arrested after a video of them allegedly drinking while riding a vehicle went viral. The vehicle reportedly has more than 40 pending traffic challans, raising concerns over repeated traffic violations.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/two-kochi-youths-arrested-after-video-of-alleged-drinking-while-riding-goes-viral/article71859375.ece",
+      "publishedAt": "2026-12-26T14:59:27.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚨"
     },
     {
-      "id": "1llqwlr",
+      "id": "z4rlj4",
       "feed": "serious",
-      "headline": "Honey collector killed in suspected elephant attack in Chimmini forest",
-      "summary": "A 57-year-old Adivasi honey collector, Ayyappan, was killed in a suspected elephant attack in the Chimmini forest. His body was found during a search operation. He had gone into the forest with two other people.",
+      "headline": "Keralam local body representatives' honoraria to rise 60% from January 1",
+      "summary": "Honoraria of local body representatives in Keralam will go up by 60% from January 1. The honorarium of Mayors and district panchayat presidents will rise from ₹16,800 to ₹26,880. The revised amounts were finalised on the basis of recommendations made by the 7th State Finance Commission.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/adivasi-honey-collector-killed-in-suspected-elephant-attack-in-chimmini-forest/article71859449.ece",
-      "publishedAt": "2026-12-26T14:17:47.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/local-body-representatives-honoraria-to-go-up-by-60-from-jan-1-in-keralam/article71859684.ece",
+      "publishedAt": "2026-12-26T14:59:13.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🐘"
+      "emoji": "💰"
     },
     {
-      "id": "11nxgo",
+      "id": "i6pthe",
       "feed": "serious",
-      "headline": "Border security tightened as Sheikh Hasina announces return; Beating Retreat not held today",
-      "summary": "Security along the India-Bangladesh border has been fortified amid Sheikh Hasina's announcement that she will return. The Beating Retreat ceremony was not held today, according to an exclusive report. No further details were available in the text provided.",
+      "headline": "Delhi launches Vayo Anand Scheme; senior citizen centres to get Rs 2.4 lakh yearly",
+      "summary": "Delhi has launched the Vayo Anand Scheme, under which senior citizen centres will receive Rs 2.4 lakh a year. The available text does not give further details on eligibility, how many centres will be covered or how the funds will be used.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/sheikh-hasina-return-to-bangladesh-petrapole-benapole-border-west-bengal-high-alert-ntc-vdot-rptc-2731686-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T14:15:08.000Z",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-cm-launches-vayo-anand-scheme-senior-citizen-centres-3069181-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T14:55:54.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛂"
+      "emoji": "👴"
     },
     {
-      "id": "ibvtp9",
+      "id": "4fzdew",
       "feed": "serious",
-      "headline": "Woman dies, son injured in attack by relative in Koodal",
-      "summary": "A woman died and her son was injured in Koodal after an attack linked to a family dispute. The accused, identified as Anoop alias Appu, allegedly trespassed into the house where Usha and her son Renjith were staying and attacked them with a weapon.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/woman-dies-son-injured-in-attack-by-relative-over-family-dispute-in-koodal/article71859378.ece",
-      "publishedAt": "2026-12-26T14:11:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "1kvpveo",
-      "feed": "serious",
-      "headline": "BJP wins 6 wards, Congress 2 in Chandigarh Municipal polls",
-      "summary": "In the Chandigarh Municipal polls, the BJP has won six wards and leads in two, while the Congress has bagged two, according to initial trends. The AAP has not secured any victory so far.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-poll-results-final-on-december-26-2026/article71858452.ece",
-      "publishedAt": "2026-12-26T14:10:09.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1phf63x",
-      "feed": "serious",
-      "headline": "CPI(M) launches statewide house visit programme in Keralam",
-      "summary": "The CPI(M) has launched a statewide house visit programme in Keralam. The party aims to assess people's feedback after its electoral defeat and to understand their views on the seven months of UDF rule.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/cpim-launches-statewide-house-visit-programme-in-keralam/article71859430.ece",
-      "publishedAt": "2026-12-26T14:09:53.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏠"
-    },
-    {
-      "id": "x2jvb5",
-      "feed": "serious",
-      "headline": "Four Tamil Nadu youths drown in Bhavani River in Attappady",
-      "summary": "Four youths from Tamil Nadu drowned in the Bhavani River in Attappady. Police said the deceased were aged between 18 and 20 and were from Coimbatore. Their identities were yet to be confirmed. No further details about how the incident happened were available in the report.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/four-youths-from-tamil-nadu-drown-in-bhavani-river-in-attappady/article71858574.ece",
-      "publishedAt": "2026-12-26T14:00:17.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌊"
-    },
-    {
-      "id": "1w50t7n",
-      "feed": "serious",
-      "headline": "New ABC centre to sterilise 100 dogs a day, says Thiruvananthapuram Mayor",
-      "summary": "Thiruvananthapuram Mayor Rajesh said the new Animal Birth Control centre will be able to sterilise 100 dogs a day. He also said the BJP has taken a political decision to start revenue recovery proceedings against those who default on tax despite being issued demand notices.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/new-abc-centre-will-have-capacity-to-sterilise-100-dogs-a-day-thiruvananthapuram-mayor/article71858842.ece",
-      "publishedAt": "2026-12-26T13:57:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🐕"
-    },
-    {
-      "id": "lsbr8n",
-      "feed": "serious",
-      "headline": "Karnataka CM promises special package for Kadu Gollas ahead of Hiriyur bypoll",
-      "summary": "The Karnataka Chief Minister has promised a special package for the Kadu Golla community ahead of the Hiriyur bypoll. Sannachittayya, a Kadu Golla leader from Hiriyur and a retired Chief Engineer, has joined the Congress.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-promises-special-package-for-kadu-gollas-ahead-of-hiriyur-bypoll/article71858679.ece",
-      "publishedAt": "2026-12-26T13:55:18.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1njum04",
-      "feed": "serious",
-      "headline": "EAGLE steps up crackdown on illegal drug sales in Andhra Pradesh",
-      "summary": "EAGLE has stepped up its crackdown on illegal drug sales in Andhra Pradesh in 2026. Statewide raids under Operation Garuda have exposed medical shops selling narcotic medicines without prescriptions and illegally stocking Tramadol and Alprazolam.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/eagle-steps-up-crackdown-on-illegal-drug-sales-in-andhra-pradesh-in-2026/article71859060.ece",
-      "publishedAt": "2026-12-26T13:52:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💊"
-    },
-    {
-      "id": "cpdfpo",
-      "feed": "serious",
-      "headline": "BJP's Chandigarh win: what it does and doesn't signal for Punjab",
-      "summary": "The BJP won the Chandigarh election, with AAP's tally of wards falling from 14 to two. The BJP is upbeat and sees the result as a semifinal ahead of Punjab, which votes in three months. However, history, data and experts advise caution against reading too much into the outcome for the 2027 Assembly polls.",
+      "headline": "BSE revises price bands for 38 stocks from Monday",
+      "summary": "BSE is revising price bands for 38 stocks from Monday, with Shalimar Paints and SJ Corporation on the list. Shalimar Paints will move to a 10% price band. The stock closed at Rs 105 on BSE in the last trading session, down 18.98% from its previous close.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/punjab-loading-what-bjps-chandigarh-municipal-election-win-says-about-2027-assembly-polls-in-punjab-12515513#publisher=newsstand",
-      "publishedAt": "2026-12-26T13:51:56.000Z",
+      "url": "https://www.ndtvprofit.com/markets/bse-revises-price-bands-for-38-stocks-from-monday-shalimar-paints-sj-corporation-on-the-list-12515568",
+      "publishedAt": "2026-12-26T13:48:30.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗳️"
+      "emoji": "📉"
     },
     {
-      "id": "dialdb",
+      "id": "1aapq5v",
       "feed": "serious",
-      "headline": "Amit Shah unveils statue of Ahom commander Lachit Borphukan",
-      "summary": "Union Home Minister Amit Shah unveiled a statue of Lachit Borphukan. Borphukan was the commander-in-chief of the Ahom Kingdom, which ruled the Brahmaputra Valley for nearly six centuries. The report examines why the event matters.",
+      "headline": "Woman killed, several injured in multi-vehicle collision on Mumbai-Pune Expressway",
+      "summary": "A woman was killed and several people were injured in a multi-vehicle collision on the Mumbai-Pune Expressway. After the accident, personnel from the Highway Police, Khopoli Police, the IRB Help Foundation and the Devdoot emergency response team reached the spot and launched rescue operations.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/amit-shah-unveils-ahom-commander-lachit-borphukans-statue-at-crpr-in-madhya-pradeshs-neemuch-why-it-is-significant-12513972",
-      "publishedAt": "2026-12-26T05:40:35.000Z",
+      "url": "https://www.ndtvprofit.com/india/mumbai-pune-expressway-accident-multi-vehicle-collision-woman-killed-several-injured-what-we-know-12514112",
+      "publishedAt": "2026-12-26T06:56:50.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗿"
+      "emoji": "🚧"
+    },
+    {
+      "id": "plgrcn",
+      "feed": "serious",
+      "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "summary": "Boko Haram militants have killed 56 soldiers of Chad's army in an attack near the Niger border, the army has said. The attack took place in the Lake Chad region. It comes amid a resurgence of jihadist violence that is affecting several West African nations.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T15:19:58.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🪖"
+    },
+    {
+      "id": "12aayqc",
+      "feed": "serious",
+      "headline": "US storms leave over 200,000 without power, disrupt Christmas Day travel",
+      "summary": "Storms in the United States have left more than 200,000 people without power and disrupted travel on Christmas Day. The northeast has been the hardest hit. So far, about 1,500 flights have been delayed and another 350 cancelled.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T15:12:08.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⛈️"
+    },
+    {
+      "id": "r1yy3f",
+      "feed": "serious",
+      "headline": "Israeli reservist filmed telling trainees to be willing to shoot Palestinian children",
+      "summary": "An Israeli reservist has been filmed telling trainees in a class that they must be willing to shoot Palestinian children as young as four. The video is reported by Jerusalem Daily. The given text does not include any response from the Israeli authorities or further details on when and where it was recorded.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+      "publishedAt": "2026-12-26T15:05:29.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🎥"
     },
     {
       "id": "1st9siz",
@@ -519,18 +507,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🛰️"
-    },
-    {
-      "id": "6tc5od",
-      "feed": "serious",
-      "headline": "Canada's last Arctic lake vanishes after ice shelf collapse",
-      "summary": "Canada's last Arctic lake has vanished for good following the collapse of an ice shelf, according to the headline. No further details were available in the given text.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/earth/canadas-last-arctic-freshwater-lake-vanishes-permanently-after-ice-shelf-collapse-scientists-reveal-the-loss-of-the-milne-ice-shelf-devastated-a-rare-ecosystem-that-had-survived-for-thousands-of-years-in-the-last-ice-area/articleshow/137006640.cms",
-      "publishedAt": "2026-12-25T09:33:44.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🧊"
     }
   ],
   "drop": {
@@ -855,6 +831,18 @@
   },
   "held": [
     {
+      "id": "1og2uv",
+      "feed": "serious",
+      "headline": "Egypt archaeologists find 3,200-year-old tombs linked to Ramses II's family",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/archaeologists-uncover-3200-year-old-burial-shaft-in-egypt-with-three-sarcophagi-linked-to-ramses-iis-family-including-two-bearing-his-sons-name-and-one-belonging-to-a-queen/articleshow/137012455.cms",
+      "publishedAt": "2026-12-26T14:30:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
+    },
+    {
       "id": "1niy359",
       "feed": "serious",
       "headline": "Wolf 2403 Returned: Colorado released wolf in Lake County; future conflicts judged case by case",
@@ -973,18 +961,6 @@
       "absurdity": 2,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "jg6uiq",
-      "feed": "serious",
-      "headline": "How Jasmin Graham tracked endangered sawfish along the US coast",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/nature/she-tracked-an-endangered-sawfish-along-the-us-coast-and-discovered-an-unexpected-summer-gathering-site-how-marine-scientist-jasmin-graham-is-changing-what-researchers-know-about-the-species/articleshow/136927316.cms",
-      "publishedAt": "2026-12-25T20:30:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
     },
     {
       "id": "1t9imx6",
@@ -1227,64 +1203,52 @@
       "confidence": 0.6
     },
     {
-      "id": "145be2x",
+      "id": "ym7sj",
       "feed": "serious",
-      "headline": "पत्थर फेंका, चादर-तौलिए चुराए... तो लगेगा भारी जुर्माना, आ रहा रेलवे का नया नियम!",
+      "headline": "These turtles travelled 11,000 km to come home",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/business/utility/story/indian-railway-amendment-bill-fine-stone-pelting-linen-theft-ashwini-vaishnav-tutd-dskc-2731714-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T14:15:08.000Z",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/these-turtles-travelled-11000-km-to-come-home-3069195-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T15:16:30.000Z",
       "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
+      "india": false,
+      "confidence": 0.55
     },
     {
-      "id": "66zh6g",
+      "id": "qj6k27",
       "feed": "serious",
-      "headline": "Prehistoric rock paintings identified in Jayashankar Bhupalpally district",
+      "headline": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
       "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/prehistoric-rock-paintings-identified-in-jayashankar-bhupalpally-district/article71859180.ece",
-      "publishedAt": "2026-12-26T14:12:02.000Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+      "publishedAt": "2026-12-26T15:04:20.000Z",
       "absurdity": 0,
-      "india": true,
+      "india": false,
       "confidence": 0.7
     },
     {
-      "id": "1x31qhs",
+      "id": "1dsc02u",
       "feed": "serious",
-      "headline": "National-wide campaign on ‘Road Safety and Safe Driving’ reaches Vijayawada",
+      "headline": "Call to harmonise economic progress with India’s cultural and spiritual heritage",
       "summary": "",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/national-wide-campaign-on-road-safety-and-safe-driving-reaches-vijayawada/article71859243.ece",
-      "publishedAt": "2026-12-26T14:07:36.000Z",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
+      "publishedAt": "2026-12-26T15:00:19.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
     },
     {
-      "id": "mjtzft",
+      "id": "60renn",
       "feed": "serious",
-      "headline": "59 IRB personnel pass out after 18 months of intensive training",
+      "headline": "Two Sabarimala pilgrims rescued after falling into gorge in forest",
       "summary": "",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/59-irb-personnel-pass-out-after-18-months-of-intensive-training/article71859126.ece",
-      "publishedAt": "2026-12-26T14:03:51.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/two-sabarimala-pilgrims-rescued-after-falling-into-gorge-in-forest/article71859523.ece",
+      "publishedAt": "2026-12-26T14:58:38.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "s86ins",
-      "feed": "serious",
-      "headline": "Tourist footfalls rise in Mysuru amid long-weekend rush",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/tourist-footfalls-rise-in-mysuru-amid-long-weekend-rush/article71859173.ece",
-      "publishedAt": "2026-12-26T14:00:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.55
     }
   ]
 }
