@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T03:25:39.026Z",
+  "generatedAt": "2026-12-26T04:26:23.944Z",
   "stupid": [
+    {
+      "id": "14bevnj",
+      "feed": "stupid",
+      "headline": "Singapore envoy visits Jamtara to bless staff member he missed wedding of",
+      "summary": "Singapore High Commissioner Simon Wong has visited Jamtara to bless a staff member whose wedding he could not attend in person. He had missed his flight during the IndiGo cancellation chaos in 2025 and joined the wedding virtually instead. The visit comes a year after that disruption.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/singapore-envoy-simon-wong-visits-jamtara-to-bless-staff-after-missing-his-wedding-in-flight-chaos-a-year-ago-congratulations-beta-101798255439234.html",
+      "publishedAt": "2026-12-26T03:35:09.000Z",
+      "absurdity": 2,
+      "india": true,
+      "emoji": "💒"
+    },
     {
       "id": "32nw5m",
       "feed": "stupid",
@@ -293,28 +305,28 @@
   ],
   "serious": [
     {
-      "id": "jxafpb",
+      "id": "1sgr6hm",
       "feed": "serious",
-      "headline": "Three including a child die in avalanche in Gurez, Jammu and Kashmir",
-      "summary": "Three people, including a child, have died after an avalanche hit Gurez in Jammu and Kashmir amid a heavy snowstorm. No further details were available in the text provided.",
+      "headline": "Centre weighs lowering NEET PG cut-off as 20,000 medical seats lie vacant",
+      "summary": "The Centre is considering a reduction in the NEET PG cut-off as around 20,000 medical seats remain vacant. The reports do not give further details on the proposal, such as the extent of the possible reduction or when a decision may be taken.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/jammu-kashmir/story/jammu-kashmir-gurez-avalanche-3-dead-including-child-1-missing-bandipora-ntc-apdy-rptc-2731215-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T03:15:09.000Z",
+      "url": "https://www.indiatoday.in/education-today/news/story/neet-pg-2026-cut-off-reduction-considered-20000-medical-seats-vacant-nmc-mcc-3068978-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T04:14:13.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏔️"
+      "emoji": "🩺"
     },
     {
-      "id": "1lz1z4h",
+      "id": "1588zxn",
       "feed": "serious",
-      "headline": "Four Odisha tourists killed as boulder crushes cab on J&K highway",
-      "summary": "Four tourists from Odisha were killed after a massive boulder crushed their cab on a rain-hit highway in Jammu and Kashmir. The report gives no further details on the exact location, the victims or the rescue effort. The highway has been affected by heavy rain in the region.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/jammu-kashmir-banihal-nh-44-accident-4-odisha-tourists-killed-as-massive-boulder-crushes-cab-on-rain-hit-jk-highway-injures-four-3068963-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T03:10:25.000Z",
+      "headline": "Accused in Rohtak eatery murders killed in encounter in Haryana",
+      "summary": "An accused in the Rohtak eatery murders, identified as Lovepreet, has been killed in an encounter in Haryana. He was reportedly facing around nine criminal cases. He was also allegedly involved in two grenade attacks in Punjab. No further details of the encounter were provided in the report.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/rohtak-milan-hotel-dhaba-murders-accused-lovepreet-killed-in-encounter-in-haryana-12513786#publisher=newsstand",
+      "publishedAt": "2026-12-26T04:04:23.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🪨"
+      "emoji": "🚓"
     },
     {
       "id": "1pxxbgj",
@@ -323,10 +335,94 @@
       "summary": "An avalanche amid heavy snowfall has left three people dead and one missing in Bandipora district of Jammu and Kashmir. The avalanche hit Angayikot village in Gurez at around 1:40 am.",
       "source": "NDTV",
       "url": "https://www.ndtv.com/india-news/jammu-and-kashmir-avalanche-3-dead-1-missing-as-avalanche-hits-angayikot-village-in-gurez-12513616#publisher=newsstand",
-      "publishedAt": "2026-12-26T03:01:01.000Z",
+      "publishedAt": "2026-12-26T04:00:17.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "❄️"
+    },
+    {
+      "id": "1hfdmav",
+      "feed": "serious",
+      "headline": "India startup funding rises just 1 per cent, with fewer but bigger deals",
+      "summary": "According to Tracxn's India Tech Annual Report 2026, startup funding in India rose just 1 per cent from $11.8 billion in the previous year. The headline points to fewer deals but bigger cheques, along with what it calls a big surprise. The available text does not give further figures.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/business-news/indias-startup-funding-fewer-deals-bigger-cheques-and-a-big-surprise-12513770#publisher=newsstand",
+      "publishedAt": "2026-12-26T03:59:40.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📈"
+    },
+    {
+      "id": "vcen7t",
+      "feed": "serious",
+      "headline": "Four Odisha tourists killed as boulder hits cab on Jammu-Srinagar highway",
+      "summary": "Four tourists from Odisha were killed when a boulder fell on their cab on the Jammu-Srinagar highway. The incident occurred at Roam Paddi near Chamalwas, officials said. The cab was carrying the tourists from Kashmir towards Jammu amid heavy rain in the area.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/4-odisha-tourists-killed-as-boulder-falls-on-cab-on-jammu-srinagar-highway-12513775#publisher=newsstand",
+      "publishedAt": "2026-12-26T03:57:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛰️"
+    },
+    {
+      "id": "10626v9",
+      "feed": "serious",
+      "headline": "Flights cancelled and Vaishno Devi yatra halted as J&K hit by bad weather",
+      "summary": "All flights have been cancelled and the Vaishno Devi yatra has been halted as Jammu and Kashmir faces severe weather. The report offers no further details on the extent of the disruption or when services are expected to resume.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/mata-vaishno-devi-yatra-suspended-in-jammu-and-kashmir-due-to-heavy-rain-in-katra-3068976-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T03:44:57.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌧️"
+    },
+    {
+      "id": "12rry4z",
+      "feed": "serious",
+      "headline": "Budget 2027: Will cigarettes and alcohol cost more? A look at sin taxes",
+      "summary": "Ahead of Budget 2027, attention has turned to whether cigarettes and alcohol could become costlier. Governments have long used taxes on tobacco and alcohol to bolster their coffers and to discourage consumption. The report looks at what may come next for such so-called sin taxes.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-will-cigarettes-alcohol-cost-more-whats-next-for-sin-taxes-12506750",
+      "publishedAt": "2026-12-26T03:36:26.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚬"
+    },
+    {
+      "id": "a9p4tn",
+      "feed": "serious",
+      "headline": "23 juveniles escape from Korba observation home; search under way",
+      "summary": "Twenty-three juveniles escaped from the juvenile observation home in Kohadiya, Korba. The breakout occurred around 5 pm on December 25, an official said. The home falls under the CSEB police outpost and the Civil Lines police station limits. A search is on for the juveniles.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/chhattisgarh/juveniles-escape-from-korba-observation-home-updates/article71858354.ece",
+      "publishedAt": "2026-12-26T03:34:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "bup8l4",
+      "feed": "serious",
+      "headline": "Tata Trusts seek to expand court challenge in Tata Sons governance dispute",
+      "summary": "Tata Trusts are seeking to expand their court challenge in the Tata Sons governance battle. Their applications cover the board meetings of September 17 and November 30. These bring into focus the reappointment of Chandrasekaran and the decision on the listing of Tata Sons.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/tata-trusts-seeks-to-expand-court-challenge-in-tata-sons-governance-battle-12513692",
+      "publishedAt": "2026-12-26T03:25:51.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "no4vaf",
+      "feed": "serious",
+      "headline": "Sabarimala faces crisis as pilgrim numbers exceed area's carrying capacity",
+      "summary": "Sabarimala is facing what is described as a humanitarian crisis, as the number of pilgrims reaching the temple has exceeded the carrying capacity of the area. The rush is straining infrastructure facilities. The report by K.S. Sudhi and G. Ragesh examines the scale of the crisis and gaps in coordination.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/havoc-at-hillock-sabarimala-pilgrimage-hit-by-rush-gaps-in-coordination/article71852683.ece",
+      "publishedAt": "2026-12-26T03:22:35.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛕"
     },
     {
       "id": "1sdkhfx",
@@ -341,172 +437,40 @@
       "emoji": "🗳️"
     },
     {
-      "id": "1e11s41",
+      "id": "48m40r",
       "feed": "serious",
-      "headline": "Telangana SIR analysis: Muslims flagged more under ASDD in 94 constituencies outside Hyderabad",
-      "summary": "An analysis of Telangana's Special Intensive Revision found Muslims were flagged more under the ASDD category in 94 constituencies outside Hyderabad. The state's voter count fell from 3.38 crore in June to 2.7 crore in the final electoral roll published on December 22, a decline of 68.08 lakh, or 20.1%.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/telangana-sir-analysis-by-sabar-institute-reveals-muslims-are-more-frequently-under-asdd-category-in-94-constituencies-outside-hyderabad/article71856662.ece",
-      "publishedAt": "2026-12-26T02:56:29.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📊"
-    },
-    {
-      "id": "186uv2a",
-      "feed": "serious",
-      "headline": "Delhi police probe viral video of content creator claiming he was thrashed",
-      "summary": "Delhi Police are looking into a viral video in which a content creator claims he was thrashed in the city. Police said they have taken cognisance of the video circulating on social media. They are trying to contact Harsh Yadav to record his statement and register a complaint.",
+      "headline": "Gold steady at Rs 1,25,700 per 10 grams as exchanges stay shut",
+      "summary": "Gold is holding at Rs 1,25,700 per 10 grams as a holiday break keeps exchanges shut. Prices of 24K, 22K and 18K gold are available for cities including Mumbai, Hyderabad, Chennai, Bengaluru and Kochi on Saturday, along with the change from Friday.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/delhi-news/content-creator-harsh-yadav-claims-he-was-thrashed-in-delhis-connaught-place-viral-video-sparks-probe-12513637#publisher=newsstand",
-      "publishedAt": "2026-12-26T02:49:42.000Z",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-26-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-12513581",
+      "publishedAt": "2026-12-26T01:48:22.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🎥"
+      "emoji": "🪙"
     },
     {
-      "id": "12l1b0v",
+      "id": "1huusbf",
       "feed": "serious",
-      "headline": "Case registered against four Pakistanis accused of fraudulently getting Indian passports",
-      "summary": "A case has been registered against four Pakistanis accused of fraudulently obtaining Indian passports. The text provided gives no further details on where the case was filed or how the alleged fraud was carried out.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/delhi-police-four-pakistani-nationals-indian-passport-fraud-igi-airport-3068960-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T02:36:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛂"
-    },
-    {
-      "id": "1v5qacp",
-      "feed": "serious",
-      "headline": "Coastal communities guard olive ridley nests in Andhra Pradesh",
-      "summary": "A conservation programme that began in 2008 in Nellore district with local community support has expanded across nearly 600 km, from Sullurpeta to Srikakulam. The initiative now has 243 members in the state. It has protected thousands of nests and helped release lakhs of olive ridley hatchlings into the sea.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/coastal-communities-turn-guardians-of-olive-ridley-nests-in-andhra-pradesh/article71855866.ece",
-      "publishedAt": "2026-12-26T02:32:54.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🐢"
-    },
-    {
-      "id": "gu9p9j",
-      "feed": "serious",
-      "headline": "Indian-origin woman shoots father and siblings at US home; brother dies",
-      "summary": "An Indian-origin woman has been arrested in the US after allegedly shooting her father and siblings at their home. Her brother died. A neighbour told a local news outlet that Neha, the eldest of the children, did not scream during the arrest proceedings.",
+      "headline": "Women and Child Development Ministry to mark Veer Baal Diwas 2026 on Saturday",
+      "summary": "The Ministry of Women and Child Development will organise a national-level programme on Saturday to mark Veer Baal Diwas 2026. Reports on the day also cover its date, history and significance.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/indian-origin-woman-neha-thakur-shoots-father-siblings-at-us-overland-park-home-brother-dies-12513628#publisher=newsstand",
-      "publishedAt": "2026-12-26T02:31:03.000Z",
+      "url": "https://www.ndtv.com/offbeat/veer-bal-diwas-2026-date-significance-and-history-of-the-day-honouring-young-sahibzadas-12512959",
+      "publishedAt": "2026-12-25T17:45:34.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚨"
+      "emoji": "🇮🇳"
     },
     {
-      "id": "1hr0h9j",
+      "id": "j6kosi",
       "feed": "serious",
-      "headline": "Cleaner accused of sexually assaulting Kanpur woman on moving train",
-      "summary": "A cleaner has been accused of dragging a woman from Kanpur into a train toilet and sexually assaulting her while the train was moving. The available text gives no further details about the woman, the train, the timing or any action taken against the accused.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/unchahar-express-sexual-assault-housekeeping-worker-accused-passengers-intervene-3068955-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T02:17:20.000Z",
+      "headline": "Fake cyber call centre busted at Noida's Supernova Tower; three arrested",
+      "summary": "Police in Noida have busted a fake cyber call centre operating from Supernova Tower and arrested three people. Investigators have also recovered Excel sheets containing calling-related information and transaction histories, which are expected to help trace the activity of the operation.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/fake-cyber-call-centre-busted-at-noidas-supernova-tower-3-arrested-12513226",
+      "publishedAt": "2026-12-25T17:16:24.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚆"
-    },
-    {
-      "id": "1vo3hzg",
-      "feed": "serious",
-      "headline": "UP woman accused of marrying three times and duping husbands",
-      "summary": "A woman in Uttar Pradesh is accused of marrying three times and duping her husbands for money and government scheme benefits. The case came to light after her third husband, a daily-wage labourer, found out she had been married twice before. He approached a court, which directed the police to register an FIR against her and three others.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/up-woman-marries-3-times-dupes-husbands-for-money-and-government-schemes-12513609#publisher=newsstand",
-      "publishedAt": "2026-12-26T02:11:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "1xpb4d2",
-      "feed": "serious",
-      "headline": "Video shows men in saffron scarves chasing Santa Claus with sticks in Agra",
-      "summary": "A video from Agra shows a person dressed as Santa Claus being chased with sticks by men wearing saffron scarves. The available text does not say when the incident happened, who the men were, or whether police have taken any action.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/agra/story/video-shows-santa-claus-chased-with-sticks-by-men-in-saffron-scarves-in-agra-uttar-pradesh-police-cite-reel-as-hindu-mahasabha-leader-claims-responsibility-3068954-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T02:10:46.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎅"
-    },
-    {
-      "id": "klito4",
-      "feed": "serious",
-      "headline": "US warship with helicopters spotted off Cuba coast over Christmas",
-      "summary": "The US Navy warship Hershel \"Woody\" Williams was spotted off the coast of Cuba over the Christmas holiday by passengers on a vessel, according to the report. The sighting comes amid fears of a possible military attack. The warship is shown carrying helicopters. No further details were given in the available text.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/us-warship-with-helicopters-on-it-seen-off-cuba-amid-military-attack-fears-12513556#publisher=newsstand",
-      "publishedAt": "2026-12-26T03:07:26.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚢"
-    },
-    {
-      "id": "c1hgma",
-      "feed": "serious",
-      "headline": "Awami League calls two-day lockdown amid tensions over Hasina's return plan",
-      "summary": "Bangladesh's Awami League has called a two-day nationwide lockdown on December 26 and 27, as tensions rise over former prime minister Sheikh Hasina's reported plan to return home. She faces a death sentence. The party is reportedly preparing a big welcome for her, and the move further escalates the political situation in the country.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/sheikh-hasinas-new-homecoming-plan-bangladesh-despite-death-sentence-awami-league-plans-mass-welcome-12512619#publisher=newsstand",
-      "publishedAt": "2026-12-26T03:06:40.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇧🇩"
-    },
-    {
-      "id": "2utiwj",
-      "feed": "serious",
-      "headline": "Families in Kinshasa mourn flood victims on Christmas Day",
-      "summary": "Families in Kinshasa, the capital of the Democratic Republic of the Congo, spent Christmas Day grieving for loved ones killed in floods. The floods were triggered by torrential rains.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
-      "publishedAt": "2026-12-26T02:48:15.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌧️"
-    },
-    {
-      "id": "b9xalv",
-      "feed": "serious",
-      "headline": "US warship seen off Cuban coast as tensions with Havana rise",
-      "summary": "A US warship has been spotted off the coast of Cuba, raising fears of a possible strike. Tensions between Washington and Havana have been mounting for months. President Trump has not ruled out an attack.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
-      "publishedAt": "2026-12-26T02:38:16.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚢"
-    },
-    {
-      "id": "i30khf",
-      "feed": "serious",
-      "headline": "Supreme Court lifts restraint on ethanol allocations, directs OMCs to follow capacity-linked formula",
-      "summary": "The Supreme Court has lifted its restraint on ethanol allocations and directed oil marketing companies to follow a capacity-linked formula. Under the allocation framework, cooperative sugar mills and dedicated ethanol plants with long-term offtake agreements get priority, while the remaining procurement is distributed among other suppliers. The available text is cut off and gives no further details.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/supreme-court-lifts-restraint-on-ethanol-allocations-directs-omcs-to-follow-capacity-linked-formula-12512730",
-      "publishedAt": "2026-12-25T14:29:24.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "10at2t9",
-      "feed": "serious",
-      "headline": "US criticises Maldives over Christmas ban, warns American tourists",
-      "summary": "The United States has criticised the Maldives over a ban on Christmas celebrations and warned American tourists. The controversy stems from a circular issued by the Maldives Ministry of Islamic Affairs and Endowments. It is titled Regarding the Prohibition of Celebrating Religious Festivals of Non-Islamic Religions, such as Christmas, in the Maldives.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/us-slams-maldives-over-christmas-ban-warns-american-tourists-12513560#publisher=newsstand",
-      "publishedAt": "2026-12-26T02:06:05.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏝️"
+      "emoji": "🚔"
     },
     {
       "id": "hywu3r",
@@ -515,10 +479,70 @@
       "summary": "The Christmas truce between Russia and Ukraine has ended, with no reports of major strikes. The short ceasefire was the first of three brokered by the US earlier this month, covering Christmas, the New Year and the Orthodox Christmas.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T02:03:46.000Z",
+      "publishedAt": "2026-12-26T04:14:53.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🕊️"
+    },
+    {
+      "id": "kafngu",
+      "feed": "serious",
+      "headline": "Ghana's President Mahama urges Africa to fund its own healthcare after US aid cuts",
+      "summary": "Following cuts in US aid, Ghana is looking inward to support its health sector under an initiative called MahamaCares. President Mahama is urging African countries to take greater responsibility for funding healthcare themselves.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+      "publishedAt": "2026-12-26T03:54:11.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏥"
+    },
+    {
+      "id": "j038li",
+      "feed": "serious",
+      "headline": "At least 17 killed in Ecuador landslides; rescuers search for survivors",
+      "summary": "Rescuers are searching for survivors after landslides triggered by torrential rain struck Esmeraldas province in Ecuador. The country's government says at least 17 people have been killed.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T03:50:18.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⛰️"
+    },
+    {
+      "id": "e8ddoz",
+      "feed": "serious",
+      "headline": "DeSantis backs Florida designation of CAIR as domestic terrorist organisation",
+      "summary": "Florida Governor Ron DeSantis has backed a state designation of the Muslim civil rights group CAIR as a domestic terrorist organisation. The report examines how he is using Florida law to target Muslim civil rights groups.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
+      "publishedAt": "2026-12-26T03:39:42.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "11ub3to",
+      "feed": "serious",
+      "headline": "17 dead in Ecuador after El Nino-linked floods and landslides",
+      "summary": "At least 17 people have died in Ecuador after floods and landslides linked to El Nino. An Ecuadorian minister said the deaths occurred in two cantons in Esmeraldas province.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+      "publishedAt": "2026-12-26T03:31:11.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌧️"
+    },
+    {
+      "id": "cstqlh",
+      "feed": "serious",
+      "headline": "Fire engulfs shops in Philippines town as fireworks explode on Christmas Day",
+      "summary": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day. Fireworks were exploding as the blaze spread through the stores.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
+      "publishedAt": "2026-12-26T03:30:33.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🔥"
     }
   ],
   "drop": {
@@ -915,18 +939,6 @@
       "confidence": 0.6
     },
     {
-      "id": "atjd1c",
-      "feed": "serious",
-      "headline": "Veer Baal Diwas 2026: Date, History And Significance Of The Day",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/veer-bal-diwas-2026-date-significance-and-history-of-the-day-honouring-young-sahibzadas-12512959#publisher=newsstand",
-      "publishedAt": "2026-12-25T17:45:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
       "id": "iia6ce",
       "feed": "stupid",
       "headline": "Michigan man skips work and drives 80 km to find stranger's missing dog after its owner suffers a stroke",
@@ -960,18 +972,6 @@
       "publishedAt": "2026-12-25T14:28:47.000Z",
       "absurdity": 0,
       "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "phhnmm",
-      "feed": "serious",
-      "headline": "Mankind Pharma Q3 Results: Date, Time, Dividend News, Earnings Call Schedule And More",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/mankind-pharma-q3-results-date-time-dividend-news-earnings-call-schedule-and-more-12512544",
-      "publishedAt": "2026-12-25T13:34:04.000Z",
-      "absurdity": 0,
-      "india": true,
       "confidence": 0.6
     },
     {
@@ -1095,18 +1095,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1el4v2m",
-      "feed": "serious",
-      "headline": "Gold Rate Today: Coin Vs Gold Bar Vs Jewellery Prices In Bengaluru, Chennai, Mumbai & More",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-coin-vs-bar-vs-jewellery-prices-december-25-12510626",
-      "publishedAt": "2026-12-25T03:16:26.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
       "id": "j73kz7",
       "feed": "serious",
       "headline": "South Korean billionaire ordered to pay $706 million to ex-wife in ‘divorce of the century’",
@@ -1203,18 +1191,6 @@
       "confidence": 0.5
     },
     {
-      "id": "1fe6rzm",
-      "feed": "stupid",
-      "headline": "US police department scraps plan to auction off K9 dog after public outrage",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/us/us-police-department-scraps-plan-to-auction-off-k9-dog-after-public-outrage-101798084445292.html",
-      "publishedAt": "2026-12-24T03:58:30.000Z",
-      "absurdity": 2,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "1kc7hhn",
       "feed": "serious",
       "headline": "WFH becomes ‘Work From Hospital’: Photos of corporate desk at Bengaluru hospital spark online debate | Viral",
@@ -1249,18 +1225,6 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "d00bek",
-      "feed": "serious",
-      "headline": "Eating dry fruits by the handful in winter? Here's how they could add to your calorie count",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/health/story/dry-fruits-in-winter-calories-sugar-healthy-portion-sizes-3067412-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T02:59:59.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     }
   ]
 }
