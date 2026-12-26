@@ -1,19 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T21:26:24.377Z",
+  "generatedAt": "2026-12-26T22:25:40.215Z",
   "stupid": [
-    {
-      "id": "16vgn59",
-      "feed": "stupid",
-      "headline": "TVK's office-bearers list names deceased ex-DMK MLA and a rival party functionary",
-      "summary": "Tamil Nadu's TVK has issued a revised list of office-bearers after other parties pointed out errors in the first one. The original list named C. Shanmugam, a former DMK MLA who had passed away, and R. Sundarraj, an AMMK functionary, as joint organisers. The party corrected the list after the mistakes were flagged.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvks-new-office-bearers-list-features-deceased-leader-and-an-office-bearer-from-rival-party/article71859347.ece",
-      "publishedAt": "2026-12-26T19:06:19.000Z",
-      "absurdity": 3,
-      "india": true,
-      "emoji": "📋"
-    },
     {
       "id": "147nby3",
       "feed": "stupid",
@@ -269,28 +257,52 @@
   ],
   "serious": [
     {
-      "id": "gj3o8l",
-      "feed": "serious",
-      "headline": "Firing in Pune pub parking lot leaves one man injured",
-      "summary": "Multiple rounds were reportedly fired in the parking area of a pub in Baner, Pune, according to the headline of the report. One man was injured in the firing. No further details on the attackers, the motive or the condition of the injured man were available.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/maharashtra/story/pune-ballr-club-firing-one-injured-police-investigation-ntc-acwi-dskc-2732031-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-26T21:15:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
       "id": "bfyby5",
       "feed": "serious",
       "headline": "Delhi: Four arrested over firing at Greater Kailash-2 gym",
       "summary": "Delhi Police have solved the case of firing at a gym in Greater Kailash-2 and arrested four accused. Around 200 CCTV cameras were scanned during the investigation. Two revolvers were recovered from the accused.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/delhi/story/delhi-gk2-sharx-gym-firing-case-four-accused-arrested-two-revolvers-recovered-lclcn-strc-2731801-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T21:15:08.000Z",
+      "publishedAt": "2026-12-26T22:15:07.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚔"
+    },
+    {
+      "id": "152nbgw",
+      "feed": "serious",
+      "headline": "Rekha Gupta flags off Delhi Metro Magenta Line extension trials",
+      "summary": "Rekha Gupta flagged off trial runs on the extension of the Delhi Metro's Magenta Line. She also opened an ARPAN Kendra. The available report gives no further details on the stretch covered, the trial schedule, or the services the new centre will offer.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-metro-magenta-line-extension-trials-munirka-arpan-kendra-rekha-gupta-3069266-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-26T22:05:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚇"
+    },
+    {
+      "id": "kldylg",
+      "feed": "serious",
+      "headline": "BJP fields 9 candidates, SP 3, for UP MLC elections",
+      "summary": "Ahead of the Uttar Pradesh Assembly polls, the BJP has fielded nine candidates for the Legislative Council (MLC) elections, while the Samajwadi Party has named three. The available text gives no further details on the candidates or the election schedule.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/elections/story/up-mlc-elections-bjp-nine-candidates-sp-three-2027-assembly-polls-3069265-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-26T22:05:19.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "1ob5z07",
+      "feed": "serious",
+      "headline": "Sanjeevani scheme to give health cover to 5.3 crore people, says Minister",
+      "summary": "Health Minister Satya Kumar Yadav said the Sanjeevani scheme will provide health cover to 5.3 crore people. He said 930 health vehicles will offer 42 medical tests free of cost at people's doorsteps. Also, 2.45 lakh mothers will receive the NTR Baby Kit every year.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
+      "publishedAt": "2026-12-26T21:42:31.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏥"
     },
     {
       "id": "qjal5d",
@@ -341,64 +353,100 @@
       "emoji": "🚗"
     },
     {
-      "id": "qlhm94",
+      "id": "1bm3wgw",
       "feed": "serious",
-      "headline": "Several Rajasthan government websites inaccessible amid suspected ransomware threat",
-      "summary": "Several Rajasthan government websites remain inaccessible amid a suspected ransomware threat. All relevant system logs are being shared with the Indian Computer Emergency Response Team (CERT-In) for a detailed technical analysis. Necessary security measures will also be implemented. The report does not say when the websites are expected to be restored.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
-      "publishedAt": "2026-12-26T19:07:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💻"
-    },
-    {
-      "id": "cpdfpo",
-      "feed": "serious",
-      "headline": "BJP's Chandigarh win: what it does and doesn't signal for Punjab",
-      "summary": "The BJP won the Chandigarh election, with AAP's tally of wards falling from 14 to two. The BJP is upbeat and sees the result as a semifinal ahead of Punjab, which votes in three months. However, history, data and experts advise caution against reading too much into the outcome for the 2027 Assembly polls.",
+      "headline": "Gold prices rise as US dollar weakens, but weekly decline looms",
+      "summary": "Gold prices rose in the last trading session as the US dollar weakened. Even so, bullion remained on track for a third straight weekly decline, amid persistent concerns about US inflation. The report promises city-wise rates for Delhi, Mumbai and other cities on December 26.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/punjab-loading-what-bjps-chandigarh-municipal-election-win-says-about-2027-assembly-polls-in-punjab-12515513#publisher=newsstand",
-      "publishedAt": "2026-12-26T18:51:37.000Z",
+      "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-live-updates-on-dec-26-check-city-wise-18k-22k-24k-gold-prices-in-delhi-mumbai-hyderabad-chennai-bengaluru-kochi-more-12513564",
+      "publishedAt": "2026-12-26T17:14:59.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗳️"
+      "emoji": "🪙"
     },
     {
-      "id": "t11rr3",
+      "id": "4fzdew",
       "feed": "serious",
-      "headline": "Thambi Durai proposes dam at Hogenakkal instead of Mekedatu",
-      "summary": "Thambi Durai has proposed building a dam at Hogenakkal as an alternative to the Mekedatu project. No further details of the proposal were available in the report.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece",
-      "publishedAt": "2026-12-26T18:43:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💧"
-    },
-    {
-      "id": "a6o6bo",
-      "feed": "serious",
-      "headline": "Indian-origin teen found dead in New York after relationship with teacher emerges",
-      "summary": "The body of a Richmond Hill High School student was found in the water near the Cross Bay Bridge on May 1, 2025. He had been studying to become a Hindu priest. The headline says a relationship with a teacher has emerged. No further details are available in the given text.",
+      "headline": "BSE revises price bands for 38 stocks from Monday",
+      "summary": "BSE is revising price bands for 38 stocks from Monday, with Shalimar Paints and SJ Corporation on the list. Shalimar Paints will move to a 10% price band. The stock closed at Rs 105 on BSE in the last trading session, down 18.98% from its previous close.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/teen-hindu-priest-found-dead-in-new-york-city-after-inappropriate-relationship-with-teacher-emerges-12516196",
-      "publishedAt": "2026-12-26T17:52:39.000Z",
+      "url": "https://www.ndtvprofit.com/markets/bse-revises-price-bands-for-38-stocks-from-monday-shalimar-paints-sj-corporation-on-the-list-12515568",
+      "publishedAt": "2026-12-26T13:48:30.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🕯️"
+      "emoji": "📉"
     },
     {
-      "id": "9tud6d",
+      "id": "13wlojm",
       "feed": "serious",
-      "headline": "India's capital goods output jumps 22.5% in October 2026",
-      "summary": "India's capital goods production rose 22.5% year-on-year in October 2026, the strongest growth among industrial use-based categories. The increase is linked to higher investment and an expansion of domestic manufacturing, according to the report.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/economy/india-s-factories-are-making-machines-at-a-record-pace-capital-goods-output-jumps-22-5-12515096",
-      "publishedAt": "2026-12-26T11:41:27.000Z",
+      "headline": "Israeli military says it struck Hezbollah chief of staff near Beirut",
+      "summary": "The Israeli military says it carried out a strike near Beirut that targeted Hezbollah's chief of staff. The available report does not give further details, such as the outcome of the strike or any response from Hezbollah.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/israel-says-it-struck-hezbollah-chief-of-staff-in-attack-near-beirut-3069267-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-26T22:04:57.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🏭"
+      "india": false,
+      "emoji": "🚨"
+    },
+    {
+      "id": "trc1zn",
+      "feed": "serious",
+      "headline": "Bangladesh prosecutors to visit border; detention plan for Hasina in place",
+      "summary": "Bangladesh prosecutors are due to visit the border today, and a plan to detain Sheikh Hasina is reportedly in place. The available text offers no further details on the purpose of the visit, the border location, or the legal steps involved.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-return-bangladesh-international-crimes-tribunal-team-to-visit-india-border-today-amid-buzz-over-ousted-pms-possible-arrival-3069260-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-26T21:45:14.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "1qxpq0e",
+      "feed": "serious",
+      "headline": "Halal butchery in Bordeaux, France, faces online anti-Muslim attacks",
+      "summary": "A halal butchery in Bordeaux, France, has become the target of online anti-Muslim attacks. The available report does not give further details about the nature of the abuse, who is behind it, or any action taken in response.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+      "publishedAt": "2026-12-26T21:44:53.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🥩"
+    },
+    {
+      "id": "1qa2vop",
+      "feed": "serious",
+      "headline": "Israel says air strike targeted Hezbollah's top military commander",
+      "summary": "Israel says it carried out an air strike targeting Hezbollah's top military commander. The report describes it as the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. No further details on the strike's outcome were given in the text.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T21:38:10.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "✈️"
+    },
+    {
+      "id": "ynyvbu",
+      "feed": "serious",
+      "headline": "Poland and Finland report new Russian military airspace violations",
+      "summary": "Poland and Finland have reported fresh violations of their airspace by Russian military aircraft. The latest incidents add to concerns that Russia's war in Ukraine could spread to NATO countries. The available text does not give further details on the incidents.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "publishedAt": "2026-12-26T21:25:48.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛩️"
+    },
+    {
+      "id": "kxy032",
+      "feed": "serious",
+      "headline": "Hand signal helps pregnant domestic abuse victim escape in Slough, UK",
+      "summary": "A pregnant woman suffering domestic abuse in Slough, UK, escaped her abuser after she discreetly flashed a hand signal to a stranger. The report highlights how a quiet gesture can help a person in danger seek help. No further details were provided in the text.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+      "publishedAt": "2026-12-26T21:21:51.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤝"
     },
     {
       "id": "1nmxxz2",
@@ -447,66 +495,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🚨"
-    },
-    {
-      "id": "1o7gd28",
-      "feed": "serious",
-      "headline": "14 killed in fire at Brazil retirement home on Christmas Day",
-      "summary": "A fire tore through a retirement home in Brazil on Christmas Day, killing 14 people. The available report does not give details on the location, the cause of the blaze or the condition of any survivors.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/brazil-14-killed-as-fire-tears-through-retirement-home-in-porto-belo-on-christmas-day-3069253-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-26T19:47:49.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🔥"
-    },
-    {
-      "id": "mla9mc",
-      "feed": "serious",
-      "headline": "Paraguay announces evacuation of town ahead of expected El Nino flooding",
-      "summary": "Paraguay has announced a voluntary evacuation of a town ahead of anticipated flooding. The move comes as a powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-      "publishedAt": "2026-12-26T19:31:34.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌊"
-    },
-    {
-      "id": "mjdqm5",
-      "feed": "serious",
-      "headline": "Turkey put Hamas chief under protection over Israeli assassination fears, official says",
-      "summary": "A Palestinian official has told the BBC that Turkey placed Hamas chief Khalil al-Hayya under protection. The official claims Turkey told him it had tracked secret messages indicating an Israeli plot to kill Hamas leaders there. The claims were made by the official and are not independently confirmed in the report.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T19:03:59.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛡️"
-    },
-    {
-      "id": "1758otc",
-      "feed": "serious",
-      "headline": "Zelensky warns of possible massive Russian strikes before New Year",
-      "summary": "Ukrainian President Volodymyr Zelensky has warned that Russia may carry out massive strikes before the New Year. He said Kyiv's intelligence has obtained clear information about Russia's preparations for new strikes. No further details were given in the available text.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-12516314#publisher=newsstand",
-      "publishedAt": "2026-12-26T18:44:34.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚨"
-    },
-    {
-      "id": "1et505j",
-      "feed": "serious",
-      "headline": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "summary": "Ukraine has accused Russia of firing North Korean missiles at a power plant in Kyiv. President Zelenskyy warned that Moscow is stockpiling missiles for a new \"massive\" strike before the end of the year.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "publishedAt": "2026-12-26T18:44:12.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚀"
     }
   ],
   "drop": {
@@ -963,6 +951,18 @@
       "confidence": 0.5
     },
     {
+      "id": "11zvg5",
+      "feed": "serious",
+      "headline": "Mumbai, Pune Gold Rates Stay At Rs 1,25,470 For 24K Over The Holiday Weekend",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-december-26-check-18k-22k-and-24k-gold-prices-in-mumbai-pune-nagpur-and-other-cities-12513583",
+      "publishedAt": "2026-12-26T02:15:25.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "1boz1om",
       "feed": "serious",
       "headline": "Scientists discover extinct bandicoot species hidden in museum collections",
@@ -1191,6 +1191,30 @@
       "confidence": 0.5
     },
     {
+      "id": "pjkd37",
+      "feed": "serious",
+      "headline": "'महाराष्ट्र के इस बेटे पर गर्व', 174 यात्रियों की जान बचाने वाले पायलट स्मित मछार को देवेंद्र फडणवीस ने किया सम्मानित",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/devendra-fadnavis-honors-flydubai-pilot-smit-machar-for-saving-passengers-ntc-acwi-dskc-2732038-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-26T22:15:07.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "axef7p",
+      "feed": "serious",
+      "headline": "Christmas party turns chaotic as youth, bouncers clash at Noida's Garden Galleria",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/story/youth-left-bloodied-in-clash-with-club-bouncers-at-noidas-garden-galleria-christmas-party-3069263-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-26T21:31:36.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
       "id": "1j7gnm5",
       "feed": "serious",
       "headline": "Rare newspaper archives to go online by Ugadi",
@@ -1198,18 +1222,6 @@
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/andhra-pradesh/rare-newspaper-archives-to-go-online-by-ugadi/article71859786.ece",
       "publishedAt": "2026-12-26T20:01:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "1g8rds9",
-      "feed": "serious",
-      "headline": "US Man Escapes From Police Van In Tamil Nadu, Caught After Drone Search",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/us-national-escapes-from-tn-police-arrested-in-cuddalore-12514944#publisher=newsstand",
-      "publishedAt": "2026-12-26T18:44:44.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
