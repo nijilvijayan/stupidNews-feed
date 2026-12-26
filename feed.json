@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:27:00.711Z",
+  "generatedAt": "2026-12-26T18:31:33.337Z",
   "stupid": [
     {
       "id": "147nby3",
@@ -257,6 +257,30 @@
   ],
   "serious": [
     {
+      "id": "bfyby5",
+      "feed": "serious",
+      "headline": "Delhi: Four arrested over firing at Greater Kailash-2 gym",
+      "summary": "Delhi Police have solved the case of firing at a gym in Greater Kailash-2 and arrested four accused. Around 200 CCTV cameras were scanned during the investigation. Two revolvers were recovered from the accused.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/delhi/story/delhi-gk2-sharx-gym-firing-case-four-accused-arrested-two-revolvers-recovered-lclcn-strc-2731801-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T18:24:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
+      "id": "1dva5fu",
+      "feed": "serious",
+      "headline": "Parliamentary panel rebukes Election Commission over unanswered queries on voter privacy",
+      "summary": "A parliamentary committee has reprimanded the Election Commission. According to the report, the poll body did not respond despite repeated reminders on issues such as voters' privacy and security.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/parliamentary-panel-pulls-up-election-commission-over-voter-data-privacy-queries-ntc-dhrj-dskc-2731800-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T18:24:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
       "id": "1i7ocgf",
       "feed": "serious",
       "headline": "Pappu Yadav, Misa Bharti and seven Opposition MPs backed Delimitation Bill",
@@ -269,6 +293,18 @@
       "emoji": "🗳️"
     },
     {
+      "id": "2cvxoq",
+      "feed": "serious",
+      "headline": "Customs seize gold worth ₹65.59 lakh from two passengers at Thiruvananthapuram airport",
+      "summary": "Customs officers at Thiruvananthapuram airport seized gold worth ₹65.59 lakh from two passengers. In separate incidents, officers recovered a gold-covered amalgam from one passenger and a pouch containing gold paste hidden inside a tissue roll from another.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece",
+      "publishedAt": "2026-12-26T18:20:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🪙"
+    },
+    {
       "id": "17weu9w",
       "feed": "serious",
       "headline": "Akhilesh Yadav puts 12 questions on banking to Centre",
@@ -279,30 +315,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏦"
-    },
-    {
-      "id": "bfyby5",
-      "feed": "serious",
-      "headline": "Delhi: Four arrested over firing at Greater Kailash-2 gym",
-      "summary": "Delhi Police have solved the case of firing at a gym in Greater Kailash-2 and arrested four accused. Around 200 CCTV cameras were scanned during the investigation. Two revolvers were recovered from the accused.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/delhi/story/delhi-gk2-sharx-gym-firing-case-four-accused-arrested-two-revolvers-recovered-lclcn-strc-2731801-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T18:15:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
-    },
-    {
-      "id": "1dva5fu",
-      "feed": "serious",
-      "headline": "Parliamentary panel rebukes Election Commission over unanswered queries on voter privacy",
-      "summary": "A parliamentary committee has reprimanded the Election Commission. According to the report, the poll body did not respond despite repeated reminders on issues such as voters' privacy and security.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/parliamentary-panel-pulls-up-election-commission-over-voter-data-privacy-queries-ntc-dhrj-dskc-2731800-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T18:15:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
     },
     {
       "id": "1ggn765",
@@ -437,42 +449,6 @@
       "emoji": "🏔️"
     },
     {
-      "id": "1b8kscm",
-      "feed": "serious",
-      "headline": "Thirumavalavan asks if Stalin will hold up Constitution copy like Rahul",
-      "summary": "Thirumavalavan has asked whether Tamil Nadu's Stalin will hold aloft a copy of the Constitution the way Congress leader Rahul Gandhi does. Only the headline is available, so the context and any further details of the remark are not known.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/will-stalin-hold-aloft-constitution-copy-like-rahul-asks-thirumavalavan/article71860104.ece",
-      "publishedAt": "2026-12-26T17:27:13.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📖"
-    },
-    {
-      "id": "2kof42",
-      "feed": "serious",
-      "headline": "Congress announces first list of 11 candidates for 2027 Goa polls",
-      "summary": "The Congress has announced its first list of 11 candidates for the 2027 Goa Assembly elections. No further details, such as names or constituencies, were available in the given text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/goa/congress-announces-first-list-of-11-candidates-for-2027-goa-assembly-polls/article71859903.ece",
-      "publishedAt": "2026-12-26T17:24:53.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "olr44t",
-      "feed": "serious",
-      "headline": "Hyderabad MBBS student suspended for secretly filming women in college",
-      "summary": "An MBBS student in Hyderabad has been suspended after allegedly filming women in his college without their knowledge and morphing their pictures. The available details are limited, and no further information about the action taken or any investigation was provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/hyderabad/story/hyderabad-medical-student-booked-secret-filming-ai-morphed-images-3069214-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T17:21:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
       "id": "acc071",
       "feed": "serious",
       "headline": "Mumbai's maximum temperature falls up to 4.7°C below normal",
@@ -495,6 +471,30 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚌"
+    },
+    {
+      "id": "1pk08qb",
+      "feed": "serious",
+      "headline": "Budget 2027 may carry election focus as seven states head to polls",
+      "summary": "Seven states are set to vote in 2027, raising the question of whether the Union Budget will carry an election flavour. Finance Minister Nirmala Sitharaman's announcements will come at a time when the BJP and rival political parties are beginning to focus on their electoral strategies.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-seven-states-vote-in-2027-will-the-budget-have-an-election-flavour-12514684",
+      "publishedAt": "2026-12-26T09:52:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "1h70m1t",
+      "feed": "serious",
+      "headline": "Crowd crush kills 21 waiting for food and Christmas gifts in Nigeria",
+      "summary": "A crowd crush has killed 21 people who were waiting for food and Christmas gifts in Nigeria. The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T18:18:43.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕯️"
     }
   ],
   "drop": {
@@ -1201,18 +1201,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "1knn3dj",
-      "feed": "serious",
-      "headline": "Peruvians fight on Christmas Day to settle disputes",
-      "summary": "",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-      "publishedAt": "2026-12-26T17:24:30.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.55
     }
   ]
 }
