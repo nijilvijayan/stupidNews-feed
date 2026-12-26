@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T21:01:58.559Z",
+  "generatedAt": "2026-12-26T21:26:24.377Z",
   "stupid": [
     {
       "id": "16vgn59",
@@ -275,7 +275,7 @@
       "summary": "Multiple rounds were reportedly fired in the parking area of a pub in Baner, Pune, according to the headline of the report. One man was injured in the firing. No further details on the attackers, the motive or the condition of the injured man were available.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/maharashtra/story/pune-ballr-club-firing-one-injured-police-investigation-ntc-acwi-dskc-2732031-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-26T20:57:03.000Z",
+      "publishedAt": "2026-12-26T21:15:08.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚨"
@@ -287,7 +287,7 @@
       "summary": "Delhi Police have solved the case of firing at a gym in Greater Kailash-2 and arrested four accused. Around 200 CCTV cameras were scanned during the investigation. Two revolvers were recovered from the accused.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/delhi/story/delhi-gk2-sharx-gym-firing-case-four-accused-arrested-two-revolvers-recovered-lclcn-strc-2731801-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T20:57:03.000Z",
+      "publishedAt": "2026-12-26T21:15:08.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚔"
@@ -377,30 +377,6 @@
       "emoji": "💧"
     },
     {
-      "id": "1xehr09",
-      "feed": "serious",
-      "headline": "Bommai says Karnataka united on irrigation projects including Mekedatu",
-      "summary": "Former Karnataka Chief Minister Basavaraj Bommai has said there is broad unity in the state over the implementation of major irrigation projects, including Mekedatu. He described such projects as matters concerning the state's rights.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-united-on-all-irrigation-projects-including-mekedatu-bommai/article71859815.ece",
-      "publishedAt": "2026-12-26T18:43:38.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏞️"
-    },
-    {
-      "id": "sobr07",
-      "feed": "serious",
-      "headline": "US couple detained in Jaipur for luring children to film obscene videos",
-      "summary": "A couple from the United States has been detained in Jaipur on allegations of luring children with Rs 5,000 to film obscene videos. No further details about the case, such as the number of children involved or the charges, were available in the report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/jaipur/story/jaipur-us-couple-allegedly-lure-children-with-rs-5000-to-film-obscene-videos-detained-3069244-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-26T18:38:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
-    },
-    {
       "id": "a6o6bo",
       "feed": "serious",
       "headline": "Indian-origin teen found dead in New York after relationship with teacher emerges",
@@ -425,6 +401,18 @@
       "emoji": "🏭"
     },
     {
+      "id": "1nmxxz2",
+      "feed": "serious",
+      "headline": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "summary": "Mexico has announced the seizure of 1.2 tonnes of cocaine off its Pacific coast. The Mexican government has stepped up drug enforcement operations as the Trump administration pushes for a militarised approach. No further details on the seizure were given in the report.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "publishedAt": "2026-12-26T20:47:28.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚢"
+    },
+    {
       "id": "1h70m1t",
       "feed": "serious",
       "headline": "Crowd crush kills 21 waiting for food and Christmas gifts in Nigeria",
@@ -435,6 +423,18 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🕯️"
+    },
+    {
+      "id": "hl7jfv",
+      "feed": "serious",
+      "headline": "Landslide in Indonesia's Mandeh area caught on CCTV",
+      "summary": "A landslide in the Mandeh area of Indonesia was captured on CCTV. The landslide caused power outages and damaged roads and vehicles. No further details, such as casualties or the exact date, were provided in the report.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T20:33:37.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⛰️"
     },
     {
       "id": "hpq101",
