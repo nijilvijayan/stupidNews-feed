@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T00:25:37.592Z",
+  "generatedAt": "2026-12-26T01:26:01.713Z",
   "stupid": [
     {
       "id": "32nw5m",
@@ -121,18 +121,6 @@
       "absurdity": 3,
       "india": true,
       "emoji": "📱"
-    },
-    {
-      "id": "a3okim",
-      "feed": "stupid",
-      "headline": "Texas man finds 98-million-year-old dinosaur tracks on ranch listed for $2.99M",
-      "summary": "A man in Texas has found dinosaur tracks said to be 98 million years old on a ranch. The property is listed for sale at $2.99 million. No other details were available in the report.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/texas-man-buys-193-acre-ranch-to-renovate-and-sell-discovers-98-million-year-old-dinosaur-footprints-turning-the-property-into-a-fossil-site-now-listed-for-2-99-million/articleshow/137008367.cms",
-      "publishedAt": "2026-12-24T17:37:25.000Z",
-      "absurdity": 3,
-      "india": false,
-      "emoji": "🦕"
     },
     {
       "id": "18l2xak",
@@ -293,6 +281,30 @@
   ],
   "serious": [
     {
+      "id": "1622klc",
+      "feed": "serious",
+      "headline": "Uttam and Komatireddy call NH-65 six-laning a two-decade dream",
+      "summary": "Telangana ministers Uttam and Komatireddy have described the six-laning of National Highway 65 as a two-decade-old dream. No further details were provided in the available text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
+      "publishedAt": "2026-12-26T00:40:44.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛣️"
+    },
+    {
+      "id": "1rzp90d",
+      "feed": "serious",
+      "headline": "Bangladesh tightens security ahead of Sheikh Hasina's announced return date",
+      "summary": "The Awami League said in a social media post that its 79-year-old leader, Sheikh Hasina, will return to Bangladesh on the morning of December 28, 2026. She is to enter through the western Benapole land port on the India-Bangladesh border. Bangladesh has tightened security ahead of the announced date.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/bangladesh-tightens-security-ahead-of-ousted-pm-hasinas-new-return-date-12513495#publisher=newsstand",
+      "publishedAt": "2026-12-26T00:21:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛂"
+    },
+    {
       "id": "1tsbd01",
       "feed": "serious",
       "headline": "Congress extends Haryana organisation structure below block level for first time",
@@ -341,28 +353,88 @@
       "emoji": "🚔"
     },
     {
-      "id": "1o0vi5m",
+      "id": "1huusbf",
       "feed": "serious",
-      "headline": "Rekha Gupta says clean Yamuna will soon flow from Delhi to Mathura",
-      "summary": "Rekha Gupta said the time is not far off when a clean Yamuna will flow from Delhi to Mathura. The text provided carries only this statement and gives no further details on plans, timelines or measures to clean the river.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/elections/assembly/story/rekha-gupta-clean-yamuna-delhi-mathura-clean-up-river-old-state-3068944-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-25T21:13:59.000Z",
+      "headline": "Women and Child Development Ministry to mark Veer Baal Diwas 2026 on Saturday",
+      "summary": "The Ministry of Women and Child Development will organise a national-level programme on Saturday to mark Veer Baal Diwas 2026. Reports on the day also cover its date, history and significance.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/veer-bal-diwas-2026-date-significance-and-history-of-the-day-honouring-young-sahibzadas-12512959",
+      "publishedAt": "2026-12-25T17:45:34.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🌊"
+      "emoji": "🇮🇳"
     },
     {
-      "id": "1izdv5u",
+      "id": "1dyb66f",
       "feed": "serious",
-      "headline": "Modi says India and Nepal committed to taking ties to new heights",
-      "summary": "Prime Minister Narendra Modi spoke over the phone with his Nepalese counterpart Balendra Shah. Modi said India and Nepal are committed to taking their ties to new heights. No other details of the conversation were provided in the available report.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
-      "publishedAt": "2026-12-25T20:46:47.000Z",
+      "headline": "Kyiv hit by missiles after 48-hour Christmas ceasefire ends, mayor says",
+      "summary": "Kyiv was struck by missiles after a 48-hour Christmas ceasefire came to an end, according to the city's mayor. No further details were available in the report.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/kyiv-mayor-reports-missile-attack-soon-after-russia-ukraine-christmas-truce-ends-3068949-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T01:18:54.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🤝"
+      "india": false,
+      "emoji": "🚀"
+    },
+    {
+      "id": "hywu3r",
+      "feed": "serious",
+      "headline": "Russia-Ukraine Christmas truce ends with no reports of major strikes",
+      "summary": "The Christmas truce between Russia and Ukraine has ended, with no reports of major strikes. The short ceasefire was the first of three brokered by the US earlier this month, covering Christmas, the New Year and the Orthodox Christmas.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T01:15:47.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕊️"
+    },
+    {
+      "id": "hfqyg",
+      "feed": "serious",
+      "headline": "Why bankers want people to keep emergency cash in a cashless world",
+      "summary": "Bankers are advising people to keep some emergency cash at hand even as the world moves towards cashless payments. The report examines the reasons behind this advice.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/business/story/global-banks-on-alert-cyberattacks-cash-carry-advice-customers-ai-threats-outages-itspc-3068721-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T01:00:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💵"
+    },
+    {
+      "id": "j8602j",
+      "feed": "serious",
+      "headline": "Finland suspects Russian missile in downed object, flags fresh airspace breach",
+      "summary": "Finland suspects that an object that was brought down was a Russian missile. The country has also flagged a fresh breach of its airspace. No further details were available in the report.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/finland-says-downed-object-likely-russian-missile-reports-fresh-airspace-violation-3068947-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T00:33:56.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛡️"
+    },
+    {
+      "id": "1djo4ss",
+      "feed": "serious",
+      "headline": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+      "summary": "Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame. The celebration comes a decade after ISIL's presence in the area.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+      "publishedAt": "2026-12-26T00:28:49.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "1lnaj32",
+      "feed": "serious",
+      "headline": "King Charles warns of technology's potential for harm in Christmas message",
+      "summary": "Britain's King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by technology.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+      "publishedAt": "2026-12-26T00:19:26.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "👑"
     },
     {
       "id": "csqtzy",
@@ -377,6 +449,42 @@
       "emoji": "🛡️"
     },
     {
+      "id": "1bvqykl",
+      "feed": "serious",
+      "headline": "Iran claims two more oil tankers explode in Strait of Hormuz",
+      "summary": "Iran says two more oil tankers have exploded in the Strait of Hormuz. In a statement cited by Iran's official news agency IRNA, the IRGC Navy said both tankers had been involved in smuggling oil through Ship-to-Ship (STS) transfers.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/iran-claims-2-more-oil-tankers-explode-in-strait-of-hormuz-12513534#publisher=newsstand",
+      "publishedAt": "2026-12-26T00:06:30.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛢️"
+    },
+    {
+      "id": "yjvc1n",
+      "feed": "serious",
+      "headline": "Air strike hits Houthi-run Ras Isa port in Yemen; Iran reports tanker fires",
+      "summary": "An air attack has hit a Houthi-run fuel port at Ras Isa in Yemen. Separately, Iran's navy says mines set two tankers ablaze near Hormuz. The developments are part of live coverage of the Iran war.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚠️"
+    },
+    {
+      "id": "1tutywv",
+      "feed": "serious",
+      "headline": "RBI's new rules from January 1 offer digital fraud victims up to Rs 25,000",
+      "summary": "The RBI will introduce new digital fraud protection rules from January 1, 2027. Eligible bank customers can receive compensation of up to Rs 25,000, subject to reporting deadlines and specified conditions.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/lost-money-to-cyber-fraud-here-s-what-rbi-s-new-jan-1-rules-mean-for-your-refund-check-upi-atm-norms-12512204",
+      "publishedAt": "2026-12-25T11:53:07.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
       "id": "6u1dum",
       "feed": "serious",
       "headline": "Pro-unification parties agree to form Northern Cyprus government",
@@ -387,18 +495,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🇨🇾"
-    },
-    {
-      "id": "hywu3r",
-      "feed": "serious",
-      "headline": "Russia-Ukraine Christmas truce ends with no reports of major strikes",
-      "summary": "The Christmas truce between Russia and Ukraine has ended, with no reports of major strikes. The short ceasefire was the first of three brokered by the US earlier this month, covering Christmas, the New Year and the Orthodox Christmas.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T23:21:36.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕊️"
     },
     {
       "id": "6xqsvz",
@@ -413,18 +509,6 @@
       "emoji": "🌡️"
     },
     {
-      "id": "12ubbno",
-      "feed": "serious",
-      "headline": "Russian missiles target Kyiv after Christmas truce ends",
-      "summary": "Explosions were heard in the Ukrainian capital, Kyiv, as Russian missiles targeted the city after a Christmas truce ended. At least two blasts were heard on either side of midnight (2200 GMT), about an hour after the 48-hour truce had finished.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/russian-missiles-target-kyiv-after-christmas-truce-ends-12513514#publisher=newsstand",
-      "publishedAt": "2026-12-25T22:55:28.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚀"
-    },
-    {
       "id": "ou0thu",
       "feed": "serious",
       "headline": "Iran threatens US-linked AI infrastructure in Gulf if war resumes",
@@ -435,102 +519,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "⚠️"
-    },
-    {
-      "id": "8cuag9",
-      "feed": "serious",
-      "headline": "19 killed, 12 injured in Nigeria stampede over rumoured rice distribution",
-      "summary": "A stampede in Nigeria over a rumoured Christmas rice distribution has killed 19 people and injured 12 others, according to the report. No further details were provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/19-killed-12-injured-in-stampede-over-rumoured-christmas-rice-distribution-in-nigeria-3068945-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-25T21:44:19.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇳🇬"
-    },
-    {
-      "id": "12aayqc",
-      "feed": "serious",
-      "headline": "US storms leave over 200,000 without power, disrupt Christmas Day travel",
-      "summary": "Storms in the United States have left more than 200,000 people without power and disrupted travel on Christmas Day. The northeast has been the hardest hit. So far, about 1,500 flights have been delayed and another 350 cancelled.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T21:15:05.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⛈️"
-    },
-    {
-      "id": "l13mne",
-      "feed": "serious",
-      "headline": "People still sleeping rough in UK despite PM's Christmas pledge",
-      "summary": "People sleeping rough remain on the streets in the UK, despite Andy Burnham's pledge to offer a route off the streets by Christmas Day.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-      "publishedAt": "2026-12-25T20:56:10.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏚️"
-    },
-    {
-      "id": "1vh4mq4",
-      "feed": "serious",
-      "headline": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-      "summary": "Christmas gifts brought joy to children who are receiving treatment for Ebola in eastern DR Congo.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-      "publishedAt": "2026-12-25T20:51:52.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🎁"
-    },
-    {
-      "id": "el4q7i",
-      "feed": "serious",
-      "headline": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine's major cities. With the ceasefire now over, Ukrainians fear that attacks may begin again.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-      "publishedAt": "2026-12-25T20:18:38.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🎄"
-    },
-    {
-      "id": "t495z3",
-      "feed": "serious",
-      "headline": "Al Jazeera calls Pakistan's ban a \"serious escalation\"",
-      "summary": "Qatari broadcaster Al Jazeera said it \"strongly condemns the decision\" by Pakistan to ban it. The network described the move as a \"serious escalation that undermines press freedom and the independence of journalism\".",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/al-jazeera-slams-pakistan-ban-as-serious-escalation-12513446#publisher=newsstand",
-      "publishedAt": "2026-12-25T20:04:10.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "📰"
-    },
-    {
-      "id": "18vdpbs",
-      "feed": "serious",
-      "headline": "Jefferies says India's 3BHK boom has left 2BHK buyers behind",
-      "summary": "In an exclusive email interview with NDTV Profit, Sinha of Jefferies said the median apartment sold in India is now a three-bedroom, hall and kitchen (3BHK) unit. This is compared with a two-bedroom, hall and kitchen unit earlier. The report flags a policy gap affecting buyers of 2BHK homes.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-indias-3bhk-boom-has-left-2bhk-buyers-behind-jefferies-flags-policy-gap-exclusive-housing-demand-real-estate-sector-realty-stocks-housing-12510682",
-      "publishedAt": "2026-12-25T04:30:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏢"
-    },
-    {
-      "id": "8017ao",
-      "feed": "serious",
-      "headline": "Captain Smit Machchhar's wife says she feels gratitude after he returns to India",
-      "summary": "Sonal, wife of Captain Smit Machchhar, said she feels a lot of gratitude after the pilot, described as a hero of a cockpit attack, returned to India. Prime Minister Narendra Modi praised his bravery during a conversation with the pilot's wife and parents. Further details of the incident were not given.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/i-feel-a-lot-of-gratitude-captain-smit-machchhar-s-wife-sonal-reacts-after-cockpit-attack-hero-returns-to-india-101798171710306.html",
-      "publishedAt": "2026-12-25T04:22:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "👨‍✈️"
     }
   ],
   "drop": {
@@ -843,6 +831,18 @@
   },
   "held": [
     {
+      "id": "1boz1om",
+      "feed": "serious",
+      "headline": "Scientists discover extinct bandicoot species hidden in museum collections",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/scientists-discover-a-new-bandicoot-species-in-century-old-museum-specimens-the-australian-marsupial-had-gone-extinct-before-researchers-even-knew-it-existed-while-dna-analysis-reveals-another-previously-misclassified-species/articleshow/136954760.cms",
+      "publishedAt": "2026-12-26T00:30:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.55
+    },
+    {
       "id": "1u252nv",
       "feed": "stupid",
       "headline": "Viking sword with misspelt Ulfberht inscription reveals unusual metal composition",
@@ -889,30 +889,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "atjd1c",
-      "feed": "serious",
-      "headline": "Veer Baal Diwas 2026: Date, History And Significance Of The Day",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/veer-bal-diwas-2026-date-significance-and-history-of-the-day-honouring-young-sahibzadas-12512959#publisher=newsstand",
-      "publishedAt": "2026-12-25T17:45:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "uh8su5",
-      "feed": "serious",
-      "headline": "Gold, Silver Rate: Check City-wise 18K, 24K, 22K Gold Price In Jodhpur, Mysore",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-gold-and-silver-live-updates-today-december-25-check-18k-24k-22k-gold-prices-in-mumbai-delhi-chennai-bengaluru-and-othe-12510619",
-      "publishedAt": "2026-12-25T17:20:58.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "iia6ce",
@@ -1035,6 +1011,18 @@
       "confidence": 0.6
     },
     {
+      "id": "1wupikr",
+      "feed": "serious",
+      "headline": "Travelling To Mysuru? Bengaluru Traffic Police Issue Advisory Amid Heavy Traffic",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/india/travelling-to-mysuru-bengaluru-traffic-police-issue-advisory-amid-heavy-traffic-12511293",
+      "publishedAt": "2026-12-25T06:55:51.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "10jyeqf",
       "feed": "serious",
       "headline": "China exam authority faces backlash for asking students to trim their eyelashes",
@@ -1090,18 +1078,6 @@
       "source": "Hindustan Times",
       "url": "https://www.hindustantimes.com/trending/assam-cm-himanta-biswa-sarma-reacts-to-harsh-goenka-s-post-on-smartphone-addiction-says-he-ll-cut-his-own-screentime-101798164710855.html",
       "publishedAt": "2026-12-25T02:23:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.5
-    },
-    {
-      "id": "10k2575",
-      "feed": "serious",
-      "headline": "10,519 Cases, Rs 1 Crore: Meet Indian Railways' First 'Crorepati Ticket Checker' Of FY27",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/10-519-cases-rs-1-crore-meet-indian-railways-first-crorepati-ticket-checker-of-fy27-12510656",
-      "publishedAt": "2026-12-25T01:50:45.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.5
@@ -1251,13 +1227,13 @@
       "confidence": 0.6
     },
     {
-      "id": "g60dnh",
+      "id": "10icu4a",
       "feed": "serious",
-      "headline": "गड्ढे में मोबाइल ढूंढने वाला डिलीवरी बॉय गिरा कैसे था? अब सामने आया हादसे का VIDEO",
+      "headline": "Anupam Kher Statement on Rahul Gandhi: 'दुलारी का बेटा हूं, डरने वाला नहीं', जब अनुपम खेर ने मां को बताया यूथ कांग्रेस के प्रोटेस्ट का किस्सा",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/delhi/story/delhi-sangam-vihar-delivery-boy-pothole-fall-viral-video-cctv-footage-ntc-acwi-rptc-2731184-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T00:15:08.000Z",
+      "url": "https://www.aajtak.in/entertainment/bollywood-news/story/anupam-kher-speaks-youth-congress-out-on-rahul-gandhi-how-become-good-indian-share-video-with-mother-dulari-tmovg-dskc-2731043-2026-12-25?utm_source=rss",
+      "publishedAt": "2026-12-26T01:15:05.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
