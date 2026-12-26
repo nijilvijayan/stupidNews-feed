@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:31:33.337Z",
+  "generatedAt": "2026-12-26T19:27:00.639Z",
   "stupid": [
     {
       "id": "147nby3",
@@ -257,28 +257,124 @@
   ],
   "serious": [
     {
+      "id": "gj3o8l",
+      "feed": "serious",
+      "headline": "Firing in Pune pub parking lot leaves one man injured",
+      "summary": "Multiple rounds were reportedly fired in the parking area of a pub in Baner, Pune, according to the headline of the report. One man was injured in the firing. No further details on the attackers, the motive or the condition of the injured man were available.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/maharashtra/story/pune-ballr-club-firing-one-injured-police-investigation-ntc-acwi-dskc-2732031-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-26T19:15:07.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
       "id": "bfyby5",
       "feed": "serious",
       "headline": "Delhi: Four arrested over firing at Greater Kailash-2 gym",
       "summary": "Delhi Police have solved the case of firing at a gym in Greater Kailash-2 and arrested four accused. Around 200 CCTV cameras were scanned during the investigation. Two revolvers were recovered from the accused.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/delhi/story/delhi-gk2-sharx-gym-firing-case-four-accused-arrested-two-revolvers-recovered-lclcn-strc-2731801-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T18:24:02.000Z",
+      "publishedAt": "2026-12-26T19:15:07.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚔"
     },
     {
-      "id": "1dva5fu",
+      "id": "t11rr3",
       "feed": "serious",
-      "headline": "Parliamentary panel rebukes Election Commission over unanswered queries on voter privacy",
-      "summary": "A parliamentary committee has reprimanded the Election Commission. According to the report, the poll body did not respond despite repeated reminders on issues such as voters' privacy and security.",
+      "headline": "Thambi Durai proposes dam at Hogenakkal instead of Mekedatu",
+      "summary": "Thambi Durai has proposed building a dam at Hogenakkal as an alternative to the Mekedatu project. No further details of the proposal were available in the report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece",
+      "publishedAt": "2026-12-26T18:43:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💧"
+    },
+    {
+      "id": "1xehr09",
+      "feed": "serious",
+      "headline": "Bommai says Karnataka united on irrigation projects including Mekedatu",
+      "summary": "Former Karnataka Chief Minister Basavaraj Bommai has said there is broad unity in the state over the implementation of major irrigation projects, including Mekedatu. He described such projects as matters concerning the state's rights.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-united-on-all-irrigation-projects-including-mekedatu-bommai/article71859815.ece",
+      "publishedAt": "2026-12-26T18:43:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏞️"
+    },
+    {
+      "id": "sobr07",
+      "feed": "serious",
+      "headline": "US couple detained in Jaipur for luring children to film obscene videos",
+      "summary": "A couple from the United States has been detained in Jaipur on allegations of luring children with Rs 5,000 to film obscene videos. No further details about the case, such as the number of children involved or the charges, were available in the report.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/parliamentary-panel-pulls-up-election-commission-over-voter-data-privacy-queries-ntc-dhrj-dskc-2731800-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T18:24:02.000Z",
+      "url": "https://www.indiatoday.in/cities/jaipur/story/jaipur-us-couple-allegedly-lure-children-with-rs-5000-to-film-obscene-videos-detained-3069244-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-26T18:38:16.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
+      "id": "cpdfpo",
+      "feed": "serious",
+      "headline": "BJP's Chandigarh win: what it does and doesn't signal for Punjab",
+      "summary": "The BJP won the Chandigarh election, with AAP's tally of wards falling from 14 to two. The BJP is upbeat and sees the result as a semifinal ahead of Punjab, which votes in three months. However, history, data and experts advise caution against reading too much into the outcome for the 2027 Assembly polls.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/punjab-loading-what-bjps-chandigarh-municipal-election-win-says-about-2027-assembly-polls-in-punjab-12515513#publisher=newsstand",
+      "publishedAt": "2026-12-26T18:37:44.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🗳️"
+    },
+    {
+      "id": "12j0bi8",
+      "feed": "serious",
+      "headline": "Over 120 Rajasthan government websites shut over cyberattack threat",
+      "summary": "More than 120 Rajasthan government websites were reportedly shut down on December 23. The move followed intelligence inputs about a possible ransomware attack. No further details on the source of the threat or when the sites will be restored were given.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/over-120-rajasthan-government-websites-shut-over-cyberattack-threat-12516289#publisher=newsstand",
+      "publishedAt": "2026-12-26T18:29:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔒"
+    },
+    {
+      "id": "1vcvpbg",
+      "feed": "serious",
+      "headline": "Samajwadi Party announces three candidates for UP Legislative Council polls",
+      "summary": "The Samajwadi Party has announced three candidates for the Uttar Pradesh Legislative Council elections. The report says the selection reflects an effort to recalibrate caste and regional representation in the state's Upper House as part of work to consolidate a social coalition in Uttar Pradesh.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/uttar-pradesh-samajwadi-party-announces-candidates-for-mlc-elections-12515583#publisher=newsstand",
+      "publishedAt": "2026-12-26T18:27:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "1jkdw1o",
+      "feed": "serious",
+      "headline": "Veteran Congress leader V.S. Vijayaraghavan passes away",
+      "summary": "Veteran Congress leader V.S. Vijayaraghavan has died. He played a key role in building the party in Kerala's Palakkad district. He represented Palakkad in the Lok Sabha three times, in 1980, 1984 and 1991.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece",
+      "publishedAt": "2026-12-26T18:25:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "jjikhr",
+      "feed": "serious",
+      "headline": "Assam Police arrest key suspect in Kolkata in Rs 2,500-crore cyber fraud",
+      "summary": "Assam Police have arrested a key suspect in Kolkata in connection with a Rs 2,500-crore cyber fraud case. The man allegedly served as a critical financial conduit for the syndicate. He is accused of coordinating and operating a web of mule bank accounts spread across Kolkata and Murshidabad.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/assam-stf-arrests-key-suspect-in-kolkata-over-rs-2-500-crore-cross-border-cyber-fraud-syndicate-12516290#publisher=newsstand",
+      "publishedAt": "2026-12-26T18:25:23.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💻"
     },
     {
       "id": "1i7ocgf",
@@ -305,66 +401,6 @@
       "emoji": "🪙"
     },
     {
-      "id": "17weu9w",
-      "feed": "serious",
-      "headline": "Akhilesh Yadav puts 12 questions on banking to Centre",
-      "summary": "Akhilesh Yadav has posed 12 questions to the Centre on banking. The issues range from cyber fraud to loan write-offs. The details of the individual questions and any response from the government were not available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/akhilesh-yadav-12-banking-questions-cyberattacks-charges-lending-ptag-3069222-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T18:15:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
-    },
-    {
-      "id": "1ggn765",
-      "feed": "serious",
-      "headline": "Naidu asks officials to stay alert as pilgrim rush rises at temples",
-      "summary": "Chief Minister Chandrababu Naidu has asked officials to remain alert as the number of pilgrims at major temples rises. He called for continuous monitoring of darshan, accommodation, drinking water, sanitation and other facilities. He stressed the need to provide prompt darshan for ordinary devotees.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-rise-at-major-temples/article71859983.ece",
-      "publishedAt": "2026-12-26T18:10:29.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛕"
-    },
-    {
-      "id": "7cf0ii",
-      "feed": "serious",
-      "headline": "14-member gang held, 400 kg ganja seized in Polavaram district",
-      "summary": "A gang of 14 members has been arrested and 400 kg of ganja seized in Polavaram district. No further details about the arrests or the seizure were available in the text provided.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/14-member-gang-arrested-400-kg-ganja-seized-in-polavaram-district/article71859784.ece",
-      "publishedAt": "2026-12-26T18:06:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "qv2n6e",
-      "feed": "serious",
-      "headline": "MeeSeva records over 2.69 crore transactions in Telangana in 2026",
-      "summary": "MeeSeva has recorded more than 2.69 crore transactions in the State in 2026. Minister Sridhar Babu said the government is taking steps to use artificial intelligence and blockchain technology to improve public service delivery, ensure the authenticity of certificates and address public grievances.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/meeseva-records-over-269-crore-transactions-in-state-in-2026/article71859448.ece",
-      "publishedAt": "2026-12-26T18:05:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💻"
-    },
-    {
-      "id": "17o560m",
-      "feed": "serious",
-      "headline": "Nine dead in J&K-Ladakh avalanches; flights and trains disrupted",
-      "summary": "Nine people have died in avalanches in Jammu and Kashmir and Ladakh. Flight operations were hit for a second day running, and 16 trains have been cancelled. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/jammu-kashmir-ladakh-avalanches-boulder-strike-nine-killed-25-rescued-3069223-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T18:01:59.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏔️"
-    },
-    {
       "id": "a6o6bo",
       "feed": "serious",
       "headline": "Indian-origin teen found dead in New York after relationship with teacher emerges",
@@ -375,78 +411,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🕯️"
-    },
-    {
-      "id": "aotirs",
-      "feed": "serious",
-      "headline": "Jarange hints at Mumbai agitation; rejects officials' draft proposal",
-      "summary": "Manoj Jarange has hinted at an agitation in Mumbai, saying his fight is for Marathas from across Maharashtra. Local officials visited Patoda in Beed district, where he has been on an indefinite hunger strike since December 19, for talks. The activist rejected their draft proposal.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/jarange-hints-at-mumbai-agitation-says-his-fight-is-for-marathas-from-across-maharashtra/article71859660.ece",
-      "publishedAt": "2026-12-26T17:50:59.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📢"
-    },
-    {
-      "id": "3sy27s",
-      "feed": "serious",
-      "headline": "Amit Shah says PM Modi's 8-day tour and 3 trade deals stunned world",
-      "summary": "Union Home Minister Amit Shah has said Prime Minister Narendra Modi's eight-day tour and three trade deals stunned the world. The text provided does not name the countries visited or give details of the trade agreements.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/modi-trade-deals-zero-duty-access-indian-youth-amit-shah-3069233-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T17:50:47.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤝"
-    },
-    {
-      "id": "1y1dkm5",
-      "feed": "serious",
-      "headline": "Fadnavis honours flydubai pilot Smit Machchhar as a son of Maharashtra",
-      "summary": "Maharashtra Chief Minister Devendra Fadnavis honoured flydubai pilot Smit Machchhar, describing him as a hero and saying he is proud of the son of Maharashtra. The available text gives no further details on the circumstances of the honour or what the pilot did.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/smit-machchhar-honoured-devendra-fadnavis-saving-174-flydubai-passengers-3069227-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T17:45:29.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "p1sey8",
-      "feed": "serious",
-      "headline": "Bihar Congress passes resolution to end alliance with RJD",
-      "summary": "The Bihar Pradesh Congress Committee has passed a resolution to end its alliance with the RJD. The headline also carries a statement attributed to Bihar unit president Mandal that Lalu Prasad did not send notices to RJD MPs over alleged cross-voting on delimitation. No further details are available in the given text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/bihar/lalu-prasad-did-not-send-notice-to-rjd-mps-for-cross-voting-on-delimitation-bihar-unit-president-mandal/article71859688.ece",
-      "publishedAt": "2026-12-26T17:44:41.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤝"
-    },
-    {
-      "id": "vlc827",
-      "feed": "serious",
-      "headline": "Rohini wants sister Misa and other RJD MPs expelled over cross-voting",
-      "summary": "Lalu Prasad's daughter Rohini has demanded that her sister Misa and other RJD MPs be expelled from the party over cross-voting. The available text does not give further details on the vote in question or any response from the party.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/rohini-acharya-rjd-mps-expulsion-delimitation-bill-cross-voting-ptag-3069215-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T17:40:01.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "o0u1ki",
-      "feed": "serious",
-      "headline": "Two dead, 19 rescued after avalanche in Ladakh",
-      "summary": "Two people have died and 19 have been rescued following an avalanche in Ladakh. Lieutenant Governor Vinai Kumar Saxena said heavy snow on the Leh-Kargil Highway has also restricted the movement of rescue teams and heavy machinery, hampering rescue and relief operations.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/ladakh/several-people-dead-and-many-rescued-following-avalanche-in-ladakh/article71858625.ece",
-      "publishedAt": "2026-12-26T17:36:31.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏔️"
     },
     {
       "id": "acc071",
@@ -485,16 +449,52 @@
       "emoji": "🗳️"
     },
     {
-      "id": "1h70m1t",
+      "id": "mjdqm5",
       "feed": "serious",
-      "headline": "Crowd crush kills 21 waiting for food and Christmas gifts in Nigeria",
-      "summary": "A crowd crush has killed 21 people who were waiting for food and Christmas gifts in Nigeria. The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "headline": "Turkey put Hamas chief under protection over Israeli assassination fears, official says",
+      "summary": "A Palestinian official has told the BBC that Turkey placed Hamas chief Khalil al-Hayya under protection. The official claims Turkey told him it had tracked secret messages indicating an Israeli plot to kill Hamas leaders there. The claims were made by the official and are not independently confirmed in the report.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T18:18:43.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T19:03:59.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🕯️"
+      "emoji": "🛡️"
+    },
+    {
+      "id": "1et505j",
+      "feed": "serious",
+      "headline": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "summary": "Ukraine has accused Russia of firing North Korean missiles at a power plant in Kyiv. President Zelenskyy warned that Moscow is stockpiling missiles for a new \"massive\" strike before the end of the year.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "publishedAt": "2026-12-26T18:44:12.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚀"
+    },
+    {
+      "id": "i6xmhf",
+      "feed": "serious",
+      "headline": "Mexico seizes 1,200 kg of cocaine floating in Pacific waters",
+      "summary": "Mexico has seized 1,200 kg of cocaine found floating in bundles in Pacific waters. The government of President Claudia Sheinbaum has stepped up drug seizures and arrests. This comes amid pressure from US President Donald Trump, who wants Mexico to crack down on drug smuggling into the United States.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/mexico-seizes-1-200-kg-of-cocaine-floating-in-bundles-in-pacific-waters-12516297#publisher=newsstand",
+      "publishedAt": "2026-12-26T18:27:48.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌊"
+    },
+    {
+      "id": "5d8bfc",
+      "feed": "serious",
+      "headline": "Hezbollah protests again disrupt Beirut airport after Christmas pause",
+      "summary": "Hezbollah protests have again hit Beirut airport after a pause over Christmas. Roads are blocked, and travellers once again have to drag their suitcases to reach the airport. The situation is described as the worst showdown between Hezbollah and the government in years.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T18:27:47.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "✈️"
     }
   ],
   "drop": {
@@ -825,7 +825,7 @@
       "summary": "",
       "source": "NDTV",
       "url": "https://www.ndtv.com/offbeat/instagram-ceo-explains-why-posts-get-ai-labels-even-without-using-ai-12515982#publisher=newsstand",
-      "publishedAt": "2026-12-26T17:19:46.000Z",
+      "publishedAt": "2026-12-26T18:05:58.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
@@ -1179,25 +1179,25 @@
       "confidence": 0.6
     },
     {
-      "id": "17khj60",
+      "id": "1g8rds9",
       "feed": "serious",
-      "headline": "Rs 25 lakh for SRK's head: Right-wing outfit announces bounty over King scene row",
+      "headline": "US Man Escapes From Police Van In Tamil Nadu, Caught After Drone Search",
       "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/bittu-bajrangi-rs-25-lakh-bounty-shah-rukh-khan-king-row-3069237-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T18:06:46.000Z",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/us-national-escapes-from-tn-police-arrested-in-cuddalore-12514944#publisher=newsstand",
+      "publishedAt": "2026-12-26T18:40:34.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.7
+      "confidence": 0.6
     },
     {
-      "id": "12ff6po",
+      "id": "1pvheo9",
       "feed": "serious",
-      "headline": "VHP hails removal of Durga Puja scene from Shah Rukh Khan's King after backlash",
+      "headline": "From murders to gang threats: The crimes that shook India in 2026",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/shah-rukh-khan-king-removes-durga-themed-scene-after-vhp-objections-ptag-3069216-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T17:52:15.000Z",
+      "url": "https://www.indiatoday.in/india/video/from-murders-to-gang-threats-the-crimes-that-shook-india-in-2026-3069248-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T18:26:16.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
