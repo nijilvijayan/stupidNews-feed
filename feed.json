@@ -1,19 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:20:15.187Z",
+  "generatedAt": "2026-12-26T18:27:00.711Z",
   "stupid": [
-    {
-      "id": "8gc8cm",
-      "feed": "stupid",
-      "headline": "Zepto annual report: 1,779 Diet Cokes ordered by one Bengaluru customer",
-      "summary": "Zepto's annual report has thrown up some unusual shopping records. A customer in Bengaluru ordered 1,779 Diet Cokes through the platform in 2026, while a user in Chennai spent Rs 5.43 lakh on cat food. The report also covers other unusual purchases and spending records on the quick-commerce app.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/who-ordered-1-779-diet-cokes-zepto-reveals-mumbai-and-bengaluru-users-shopping-records-12515861",
-      "publishedAt": "2026-12-26T15:18:22.000Z",
-      "absurdity": 3,
-      "india": true,
-      "emoji": "🥤"
-    },
     {
       "id": "147nby3",
       "feed": "stupid",
@@ -269,6 +257,18 @@
   ],
   "serious": [
     {
+      "id": "1i7ocgf",
+      "feed": "serious",
+      "headline": "Pappu Yadav, Misa Bharti and seven Opposition MPs backed Delimitation Bill",
+      "summary": "A report says Pappu Yadav, Misa Bharti and seven other Opposition MPs backed the Delimitation Bill. The available text carries no further details on the vote, the provisions of the Bill or the reasons given by the MPs.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/pappu-yadav-misa-bharti-womens-reservation-delimitation-bill-nine-opposition-mps-voted-in-favour-lok-sabha-record-3069245-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T18:22:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
       "id": "17weu9w",
       "feed": "serious",
       "headline": "Akhilesh Yadav puts 12 questions on banking to Centre",
@@ -351,6 +351,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏔️"
+    },
+    {
+      "id": "a6o6bo",
+      "feed": "serious",
+      "headline": "Indian-origin teen found dead in New York after relationship with teacher emerges",
+      "summary": "The body of a Richmond Hill High School student was found in the water near the Cross Bay Bridge on May 1, 2025. He had been studying to become a Hindu priest. The headline says a relationship with a teacher has emerged. No further details are available in the given text.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/teen-hindu-priest-found-dead-in-new-york-city-after-inappropriate-relationship-with-teacher-emerges-12516196",
+      "publishedAt": "2026-12-26T17:52:39.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
     },
     {
       "id": "aotirs",
@@ -461,52 +473,28 @@
       "emoji": "🚨"
     },
     {
-      "id": "1s418c8",
+      "id": "acc071",
       "feed": "serious",
-      "headline": "Karnataka Anganwadi workers call off protest after Budget assurance",
-      "summary": "Anganwadi workers in Karnataka have called off their protest. The union received a written assurance that its demands, including a hike in honorarium, will be taken up in the upcoming Budget. The assurance came after a meeting with the Chief Minister's Principal Adviser.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece",
-      "publishedAt": "2026-12-26T17:17:28.000Z",
+      "headline": "Mumbai's maximum temperature falls up to 4.7°C below normal",
+      "summary": "Mumbai has recorded maximum temperatures up to 4.7°C below normal, while minimum temperatures remain above seasonal averages. This points to a sharp contrast between daytime and nighttime weather conditions in the city. The headline says the daytime drop was bigger than in Pune and Bengaluru.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/india/mumbais-day-temperature-drops-4-c-below-normal-beating-pune-bengaluru-colder-nights-ahead-12515434",
+      "publishedAt": "2026-12-26T13:54:02.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🤝"
+      "emoji": "🌡️"
     },
     {
-      "id": "3vy7gb",
+      "id": "2nn64m",
       "feed": "serious",
-      "headline": "Chhattisgarh tribal department's name to stay, reservation to continue, says Minister",
-      "summary": "A Chhattisgarh Minister said the tribal department's name will remain unchanged and reservation will continue, after a panel meeting. The government had formed the committee to address demands raised by the tribal collective Sarv Adivasi Samaj following the December 15 Assembly protest in Raipur.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/chhattisgarh/tribal-departments-name-to-be-unchanged-reservation-to-continue-chhattisgarh-minister-after-panel-meeting/article71859904.ece",
-      "publishedAt": "2026-12-26T17:15:01.000Z",
+      "headline": "Olectra Greentech arm wins Rs 800 crore order for 700 BMTC e-buses",
+      "summary": "Olectra Greentech has secured an order worth approximately Rs 800 crore for 700 electric buses from Bengaluru's BMTC. The contract covers the supply, operation and maintenance of the buses over a period of 12 years.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/bengaluru-to-get-700-more-e-buses-as-olectra-arm-bags-rs-800-crore-bmtc-contract-12515284",
+      "publishedAt": "2026-12-26T12:27:11.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "a6pjoq",
-      "feed": "serious",
-      "headline": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-      "summary": "Missile debris killed two women in Riyadh, the first conflict-related deaths in the Saudi capital since October. The deaths come as renewed fighting in Yemen deepens the country's humanitarian crisis.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-      "publishedAt": "2026-12-26T17:54:47.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚀"
-    },
-    {
-      "id": "1vqpsgs",
-      "feed": "serious",
-      "headline": "South Korean scientists 3D-print spheres that collect more water from fog",
-      "summary": "Scientists in South Korea have 3D-printed spheres that collect seven times more water from fog. The new design could offer a way to tackle water scarcity.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/discovery/scientists-in-south-korea-3d-printed-spheres-and-cylinders-with-areas-that-attract-and-repel-water-when-they-placed-them-in-simulated-fog-the-curved-designs-collected-roughly-seven-times-as-much-water-as-a-flat-one/articleshow/137034408.cms",
-      "publishedAt": "2026-12-26T16:45:35.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💧"
+      "emoji": "🚌"
     }
   ],
   "drop": {
