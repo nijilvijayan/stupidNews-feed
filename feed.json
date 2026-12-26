@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T03:11:41.393Z",
+  "generatedAt": "2026-12-26T03:25:39.026Z",
   "stupid": [
     {
       "id": "32nw5m",
@@ -13,6 +13,18 @@
       "absurdity": 2,
       "india": true,
       "emoji": "📱"
+    },
+    {
+      "id": "1thf9xz",
+      "feed": "stupid",
+      "headline": "UK lottery winner from 2010 becomes world pool champion at 62",
+      "summary": "A 62-year-old man from the UK, Neil Jones, who won £2.4 million (about Rs 28 crore) in the National Lottery in 2010, has become a world pool champion. Public figures can be named, but the report gives no further details on the title or the tournament. The story has drawn attention for the unlikely turn from lottery winner to champion.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/uk-man-wins-rs-28-crore-lottery-buys-pool-table-then-becomes-world-champion-12513624#publisher=newsstand",
+      "publishedAt": "2026-12-26T02:34:58.000Z",
+      "absurdity": 3,
+      "india": false,
+      "emoji": "🎱"
     },
     {
       "id": "eewvzc",
@@ -287,22 +299,34 @@
       "summary": "Three people, including a child, have died after an avalanche hit Gurez in Jammu and Kashmir amid a heavy snowstorm. No further details were available in the text provided.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/jammu-kashmir/story/jammu-kashmir-gurez-avalanche-3-dead-including-child-1-missing-bandipora-ntc-apdy-rptc-2731215-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T03:06:03.000Z",
+      "publishedAt": "2026-12-26T03:15:09.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏔️"
     },
     {
-      "id": "13t3ii5",
+      "id": "1lz1z4h",
       "feed": "serious",
-      "headline": "Four tourists killed as boulder crushes cab on Jammu-Srinagar highway",
-      "summary": "At least four tourists were killed when a boulder crushed a cab on the Jammu-Srinagar highway. Officials said the incident occurred at Roam Paddi near Chamalwas. The cab was carrying tourists from Kashmir and was heading towards Jammu amid heavy rain in the area.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/at-least-four-tourists-killed-as-boulder-crushes-cab-on-jammu-srinagar-highway/article71858342.ece",
-      "publishedAt": "2026-12-26T03:01:06.000Z",
+      "headline": "Four Odisha tourists killed as boulder crushes cab on J&K highway",
+      "summary": "Four tourists from Odisha were killed after a massive boulder crushed their cab on a rain-hit highway in Jammu and Kashmir. The report gives no further details on the exact location, the victims or the rescue effort. The highway has been affected by heavy rain in the region.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/jammu-kashmir-banihal-nh-44-accident-4-odisha-tourists-killed-as-massive-boulder-crushes-cab-on-rain-hit-jk-highway-injures-four-3068963-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T03:10:25.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🪨"
+    },
+    {
+      "id": "1pxxbgj",
+      "feed": "serious",
+      "headline": "Three dead, one missing as avalanche hits Bandipora amid heavy snowfall",
+      "summary": "An avalanche amid heavy snowfall has left three people dead and one missing in Bandipora district of Jammu and Kashmir. The avalanche hit Angayikot village in Gurez at around 1:40 am.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/jammu-and-kashmir-avalanche-3-dead-1-missing-as-avalanche-hits-angayikot-village-in-gurez-12513616#publisher=newsstand",
+      "publishedAt": "2026-12-26T03:01:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "❄️"
     },
     {
       "id": "1sdkhfx",
@@ -335,7 +359,7 @@
       "summary": "Delhi Police are looking into a viral video in which a content creator claims he was thrashed in the city. Police said they have taken cognisance of the video circulating on social media. They are trying to contact Harsh Yadav to record his statement and register a complaint.",
       "source": "NDTV",
       "url": "https://www.ndtv.com/delhi-news/content-creator-harsh-yadav-claims-he-was-thrashed-in-delhis-connaught-place-viral-video-sparks-probe-12513637#publisher=newsstand",
-      "publishedAt": "2026-12-26T02:39:10.000Z",
+      "publishedAt": "2026-12-26T02:49:42.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🎥"
@@ -351,18 +375,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🛂"
-    },
-    {
-      "id": "1pxxbgj",
-      "feed": "serious",
-      "headline": "Three dead, one missing as avalanche hits Bandipora amid heavy snowfall",
-      "summary": "An avalanche amid heavy snowfall has left three people dead and one missing in Bandipora district of Jammu and Kashmir. The avalanche hit Angayikot village in Gurez at around 1:40 am.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/jammu-and-kashmir-avalanche-3-dead-1-missing-as-avalanche-hits-angayikot-village-in-gurez-12513616#publisher=newsstand",
-      "publishedAt": "2026-12-26T02:36:26.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "❄️"
     },
     {
       "id": "1v5qacp",
@@ -425,16 +437,28 @@
       "emoji": "🎅"
     },
     {
-      "id": "11wyt4t",
+      "id": "klito4",
       "feed": "serious",
-      "headline": "DRDO completes deep-dive trials of indigenous autonomous underwater vehicle in Arabian Sea",
-      "summary": "The DRDO has successfully completed deep-dive trials of an indigenous autonomous underwater vehicle, the HEAUV, in the Arabian Sea. According to the Ministry of Defence, the three-day trials in December 2026 saw it make multiple dives, demonstrating autonomous navigation, guidance and control systems, along with an indigenously developed autopilot.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece",
-      "publishedAt": "2026-12-26T02:01:31.000Z",
+      "headline": "US warship with helicopters spotted off Cuba coast over Christmas",
+      "summary": "The US Navy warship Hershel \"Woody\" Williams was spotted off the coast of Cuba over the Christmas holiday by passengers on a vessel, according to the report. The sighting comes amid fears of a possible military attack. The warship is shown carrying helicopters. No further details were given in the available text.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/us-warship-with-helicopters-on-it-seen-off-cuba-amid-military-attack-fears-12513556#publisher=newsstand",
+      "publishedAt": "2026-12-26T03:07:26.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🌊"
+      "india": false,
+      "emoji": "🚢"
+    },
+    {
+      "id": "c1hgma",
+      "feed": "serious",
+      "headline": "Awami League calls two-day lockdown amid tensions over Hasina's return plan",
+      "summary": "Bangladesh's Awami League has called a two-day nationwide lockdown on December 26 and 27, as tensions rise over former prime minister Sheikh Hasina's reported plan to return home. She faces a death sentence. The party is reportedly preparing a big welcome for her, and the move further escalates the political situation in the country.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/sheikh-hasinas-new-homecoming-plan-bangladesh-despite-death-sentence-awami-league-plans-mass-welcome-12512619#publisher=newsstand",
+      "publishedAt": "2026-12-26T03:06:40.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇧🇩"
     },
     {
       "id": "2utiwj",
@@ -495,18 +519,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🕊️"
-    },
-    {
-      "id": "hbboty",
-      "feed": "serious",
-      "headline": "Study links earlier bedtime to better weight loss in people with prediabetes",
-      "summary": "A study has found a link between going to bed earlier and improved weight loss in people with prediabetes. The available text does not provide further details on the study's size, methods or findings, so it is unclear how strong the connection is.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/health/story/can-an-earlier-bedtime-improve-weight-loss-study-finds-a-link-in-people-with-prediabetes-3051831-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T02:00:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "😴"
     }
   ],
   "drop": {
@@ -818,6 +830,18 @@
     ]
   },
   "held": [
+    {
+      "id": "q1wlaz",
+      "feed": "serious",
+      "headline": "Archaeologists find an ancient marine reptile fossil in a Roman pit in England",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/archaeologists-discovered-an-approximately-100-million-year-old-marine-reptile-fossil-in-a-second-century-roman-pit-in-england-the-find-shows-people-were-collecting-ancient-fossils-nearly-1900-years-ago/articleshow/137021931.cms",
+      "publishedAt": "2026-12-26T03:00:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.5
+    },
     {
       "id": "11zvg5",
       "feed": "serious",
@@ -1237,30 +1261,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
-    },
-    {
-      "id": "bvv844",
-      "feed": "serious",
-      "headline": "At 17, Jharkhand boy cooks, codes and runs a tech startup earning Rs 70,000 a month",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/jharkhand-class-11-boy-builds-tech-startup-with-ai-while-managing-household-with-ias-dream-3068184-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T02:00:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "sahda9",
-      "feed": "serious",
-      "headline": "She calls it 'Maa': Bihar student creates robotic hand for lonely children for Rs 2,000",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/education-today/news/story/20-year-old-bihar-student-creates-robotic-hand-maa-to-recreate-a-mothers-touch-3068147-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T02:00:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
     }
   ]
 }
