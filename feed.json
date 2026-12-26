@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T02:26:59.906Z",
+  "generatedAt": "2026-12-26T03:11:41.393Z",
   "stupid": [
     {
       "id": "32nw5m",
@@ -13,6 +13,18 @@
       "absurdity": 2,
       "india": true,
       "emoji": "📱"
+    },
+    {
+      "id": "eewvzc",
+      "feed": "stupid",
+      "headline": "Retired cop learns son's new NYPD partner is boy she rescued in 1999",
+      "summary": "A retired police officer has said she was stunned to learn that her son's new partner in the NYPD is the little boy she rescued during a 1999 kidnapping. She said she had always wondered what happened to the child she saved. She said she could hardly breathe when she found out.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/retired-cop-stunned-to-learn-her-son-s-new-nypd-partner-is-the-boy-she-rescued-from-a-1999-kidnapping-i-could-hardly-breathe-101798251291230.html",
+      "publishedAt": "2026-12-26T02:26:27.000Z",
+      "absurdity": 2,
+      "india": false,
+      "emoji": "🚓"
     },
     {
       "id": "axqwhm",
@@ -269,16 +281,112 @@
   ],
   "serious": [
     {
-      "id": "1uhni69",
+      "id": "jxafpb",
       "feed": "serious",
-      "headline": "Three killed, including a child, in Gurez avalanche in J&K",
-      "summary": "A massive avalanche in Gurez, Jammu and Kashmir, has killed three people, including a young child reported to be six years old. The avalanche buried them. No further details about the victims, the exact location or rescue efforts were available in the given text.",
+      "headline": "Three including a child die in avalanche in Gurez, Jammu and Kashmir",
+      "summary": "Three people, including a child, have died after an avalanche hit Gurez in Jammu and Kashmir amid a heavy snowstorm. No further details were available in the text provided.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/three-people-including-a-6-year-old-child-killed-after-massive-avalanche-buried-them-in-jks-gurez-3068961-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T02:21:11.000Z",
+      "url": "https://www.aajtak.in/india/jammu-kashmir/story/jammu-kashmir-gurez-avalanche-3-dead-including-child-1-missing-bandipora-ntc-apdy-rptc-2731215-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T03:06:03.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏔️"
+    },
+    {
+      "id": "13t3ii5",
+      "feed": "serious",
+      "headline": "Four tourists killed as boulder crushes cab on Jammu-Srinagar highway",
+      "summary": "At least four tourists were killed when a boulder crushed a cab on the Jammu-Srinagar highway. Officials said the incident occurred at Roam Paddi near Chamalwas. The cab was carrying tourists from Kashmir and was heading towards Jammu amid heavy rain in the area.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/at-least-four-tourists-killed-as-boulder-crushes-cab-on-jammu-srinagar-highway/article71858342.ece",
+      "publishedAt": "2026-12-26T03:01:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🪨"
+    },
+    {
+      "id": "1sdkhfx",
+      "feed": "serious",
+      "headline": "Survey hints Rs 10,000 Kamal Yojana may be drawing women voters to BJP",
+      "summary": "A survey has given a hint that the Rs 10,000 Kamal Yojana, linked to Uttar Pradesh Chief Minister Yogi Adityanath, may be drawing women voters towards the BJP. The text provided offers no further details on the survey's findings or method.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/elections/assembly/story/kamal-yojana-bjp-support-up-women-votevibe-survey-uttar-pradesh-elections-2027-itspc-3068865-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T03:00:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "1e11s41",
+      "feed": "serious",
+      "headline": "Telangana SIR analysis: Muslims flagged more under ASDD in 94 constituencies outside Hyderabad",
+      "summary": "An analysis of Telangana's Special Intensive Revision found Muslims were flagged more under the ASDD category in 94 constituencies outside Hyderabad. The state's voter count fell from 3.38 crore in June to 2.7 crore in the final electoral roll published on December 22, a decline of 68.08 lakh, or 20.1%.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-sir-analysis-by-sabar-institute-reveals-muslims-are-more-frequently-under-asdd-category-in-94-constituencies-outside-hyderabad/article71856662.ece",
+      "publishedAt": "2026-12-26T02:56:29.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📊"
+    },
+    {
+      "id": "186uv2a",
+      "feed": "serious",
+      "headline": "Delhi police probe viral video of content creator claiming he was thrashed",
+      "summary": "Delhi Police are looking into a viral video in which a content creator claims he was thrashed in the city. Police said they have taken cognisance of the video circulating on social media. They are trying to contact Harsh Yadav to record his statement and register a complaint.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/delhi-news/content-creator-harsh-yadav-claims-he-was-thrashed-in-delhis-connaught-place-viral-video-sparks-probe-12513637#publisher=newsstand",
+      "publishedAt": "2026-12-26T02:39:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎥"
+    },
+    {
+      "id": "12l1b0v",
+      "feed": "serious",
+      "headline": "Case registered against four Pakistanis accused of fraudulently getting Indian passports",
+      "summary": "A case has been registered against four Pakistanis accused of fraudulently obtaining Indian passports. The text provided gives no further details on where the case was filed or how the alleged fraud was carried out.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/delhi-police-four-pakistani-nationals-indian-passport-fraud-igi-airport-3068960-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T02:36:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛂"
+    },
+    {
+      "id": "1pxxbgj",
+      "feed": "serious",
+      "headline": "Three dead, one missing as avalanche hits Bandipora amid heavy snowfall",
+      "summary": "An avalanche amid heavy snowfall has left three people dead and one missing in Bandipora district of Jammu and Kashmir. The avalanche hit Angayikot village in Gurez at around 1:40 am.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/jammu-and-kashmir-avalanche-3-dead-1-missing-as-avalanche-hits-angayikot-village-in-gurez-12513616#publisher=newsstand",
+      "publishedAt": "2026-12-26T02:36:26.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "❄️"
+    },
+    {
+      "id": "1v5qacp",
+      "feed": "serious",
+      "headline": "Coastal communities guard olive ridley nests in Andhra Pradesh",
+      "summary": "A conservation programme that began in 2008 in Nellore district with local community support has expanded across nearly 600 km, from Sullurpeta to Srikakulam. The initiative now has 243 members in the state. It has protected thousands of nests and helped release lakhs of olive ridley hatchlings into the sea.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/coastal-communities-turn-guardians-of-olive-ridley-nests-in-andhra-pradesh/article71855866.ece",
+      "publishedAt": "2026-12-26T02:32:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🐢"
+    },
+    {
+      "id": "gu9p9j",
+      "feed": "serious",
+      "headline": "Indian-origin woman shoots father and siblings at US home; brother dies",
+      "summary": "An Indian-origin woman has been arrested in the US after allegedly shooting her father and siblings at their home. Her brother died. A neighbour told a local news outlet that Neha, the eldest of the children, did not scream during the arrest proceedings.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/indian-origin-woman-neha-thakur-shoots-father-siblings-at-us-overland-park-home-brother-dies-12513628#publisher=newsstand",
+      "publishedAt": "2026-12-26T02:31:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
     },
     {
       "id": "1hr0h9j",
@@ -293,6 +401,18 @@
       "emoji": "🚆"
     },
     {
+      "id": "1vo3hzg",
+      "feed": "serious",
+      "headline": "UP woman accused of marrying three times and duping husbands",
+      "summary": "A woman in Uttar Pradesh is accused of marrying three times and duping her husbands for money and government scheme benefits. The case came to light after her third husband, a daily-wage labourer, found out she had been married twice before. He approached a court, which directed the police to register an FIR against her and three others.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/up-woman-marries-3-times-dupes-husbands-for-money-and-government-schemes-12513609#publisher=newsstand",
+      "publishedAt": "2026-12-26T02:11:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
       "id": "1xpb4d2",
       "feed": "serious",
       "headline": "Video shows men in saffron scarves chasing Santa Claus with sticks in Agra",
@@ -305,88 +425,64 @@
       "emoji": "🎅"
     },
     {
-      "id": "xdqnx8",
+      "id": "11wyt4t",
       "feed": "serious",
-      "headline": "70-year-old alleges forced surgery without anaesthesia or consent at Maharashtra hospital",
-      "summary": "A 70-year-old has alleged that surgery was carried out on them at a hospital in Maharashtra without anaesthesia and without their consent. The available text does not give details of the hospital, the procedure, or any response from the hospital or authorities.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/no-anaesthesia-no-consent-seventy-year-old-alleges-forced-surgery-chandrapur-maharashtra-hospital-3068951-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T01:52:31.000Z",
+      "headline": "DRDO completes deep-dive trials of indigenous autonomous underwater vehicle in Arabian Sea",
+      "summary": "The DRDO has successfully completed deep-dive trials of an indigenous autonomous underwater vehicle, the HEAUV, in the Arabian Sea. According to the Ministry of Defence, the three-day trials in December 2026 saw it make multiple dives, demonstrating autonomous navigation, guidance and control systems, along with an indigenously developed autopilot.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece",
+      "publishedAt": "2026-12-26T02:01:31.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏥"
+      "emoji": "🌊"
     },
     {
-      "id": "tvvhz7",
+      "id": "2utiwj",
       "feed": "serious",
-      "headline": "Madhya Pradesh teacher accused of harassing girls with exam-help promises",
-      "summary": "A teacher in Madhya Pradesh has been accused of harassing girls. According to the headline, he allegedly told them he would help them clear exams. The available text gives no further details about the school, the number of girls involved, or any police or administrative action.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/madhya-pradesh-maihar-teacher-booked-sexual-harassment-students-whatsapp-messages-pass-exam-3068950-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T01:37:19.000Z",
+      "headline": "Families in Kinshasa mourn flood victims on Christmas Day",
+      "summary": "Families in Kinshasa, the capital of the Democratic Republic of the Congo, spent Christmas Day grieving for loved ones killed in floods. The floods were triggered by torrential rains.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+      "publishedAt": "2026-12-26T02:48:15.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "📚"
+      "india": false,
+      "emoji": "🌧️"
     },
     {
-      "id": "1dc1weq",
+      "id": "b9xalv",
       "feed": "serious",
-      "headline": "Illegal arms factory busted in Uttarakhand forest; criminal arrested",
-      "summary": "Police in Uttarakhand have busted an illegal arms factory and arrested a notorious criminal. Acting on a tip-off received on Friday, a team cordoned off forest land near Tukdi village under Nanakmatta police station, where the unit was reportedly operating.",
+      "headline": "US warship seen off Cuban coast as tensions with Havana rise",
+      "summary": "A US warship has been spotted off the coast of Cuba, raising fears of a possible strike. Tensions between Washington and Havana have been mounting for months. President Trump has not ruled out an attack.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+      "publishedAt": "2026-12-26T02:38:16.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚢"
+    },
+    {
+      "id": "i30khf",
+      "feed": "serious",
+      "headline": "Supreme Court lifts restraint on ethanol allocations, directs OMCs to follow capacity-linked formula",
+      "summary": "The Supreme Court has lifted its restraint on ethanol allocations and directed oil marketing companies to follow a capacity-linked formula. Under the allocation framework, cooperative sugar mills and dedicated ethanol plants with long-term offtake agreements get priority, while the remaining procurement is distributed among other suppliers. The available text is cut off and gives no further details.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/illegal-arms-unit-busted-in-uttarakhand-notorious-criminal-arrested-cops-12513569#publisher=newsstand",
-      "publishedAt": "2026-12-26T01:29:49.000Z",
+      "url": "https://www.ndtvprofit.com/business/supreme-court-lifts-restraint-on-ethanol-allocations-directs-omcs-to-follow-capacity-linked-formula-12512730",
+      "publishedAt": "2026-12-25T14:29:24.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚔"
+      "emoji": "⚖️"
     },
     {
-      "id": "iggkao",
+      "id": "10at2t9",
       "feed": "serious",
-      "headline": "NRC should not be rushed, says BJP ally in Manipur",
-      "summary": "Manipur Deputy Chief Minister and NPF leader Losii Dikho has said the NRC should not be rushed. He called for consensus on the cut-off year. His remarks came after BJP leader Sambit Patra announced that the NRC will be compiled and infiltrators deported.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/nrc-should-not-be-rushed-says-bjp-ally-in-manipur/article71857110.ece",
-      "publishedAt": "2026-12-26T01:28:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📋"
-    },
-    {
-      "id": "1bm3wgw",
-      "feed": "serious",
-      "headline": "Gold prices rise as US dollar weakens, but weekly decline looms",
-      "summary": "Gold prices rose in the last trading session as the US dollar weakened. Even so, bullion remained on track for a third straight weekly decline, amid persistent concerns about US inflation. The report promises city-wise rates for Delhi, Mumbai and other cities on December 26.",
+      "headline": "US criticises Maldives over Christmas ban, warns American tourists",
+      "summary": "The United States has criticised the Maldives over a ban on Christmas celebrations and warned American tourists. The controversy stems from a circular issued by the Maldives Ministry of Islamic Affairs and Endowments. It is titled Regarding the Prohibition of Celebrating Religious Festivals of Non-Islamic Religions, such as Christmas, in the Maldives.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-silver-rates-live-updates-on-dec-26-check-city-wise-18k-22k-24k-gold-prices-in-delhi-mumbai-hyderabad-chennai-bengaluru-kochi-more-12513564",
-      "publishedAt": "2026-12-26T01:22:09.000Z",
+      "url": "https://www.ndtv.com/world-news/us-slams-maldives-over-christmas-ban-warns-american-tourists-12513560#publisher=newsstand",
+      "publishedAt": "2026-12-26T02:06:05.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🪙"
-    },
-    {
-      "id": "no4vaf",
-      "feed": "serious",
-      "headline": "Sabarimala faces crisis as pilgrim numbers exceed area's carrying capacity",
-      "summary": "Sabarimala is facing what is described as a humanitarian crisis, as the number of pilgrims reaching the temple has exceeded the carrying capacity of the area. The rush is straining infrastructure facilities. The report by K.S. Sudhi and G. Ragesh examines the scale of the crisis and gaps in coordination.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/havoc-at-hillock-sabarimala-pilgrimage-hit-by-rush-gaps-in-coordination/article71852683.ece",
-      "publishedAt": "2026-12-26T00:44:27.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛕"
-    },
-    {
-      "id": "1622klc",
-      "feed": "serious",
-      "headline": "Uttam and Komatireddy call NH-65 six-laning a two-decade dream",
-      "summary": "Telangana ministers Uttam and Komatireddy have described the six-laning of National Highway 65 as a two-decade-old dream. No further details were provided in the available text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
-      "publishedAt": "2026-12-26T00:40:44.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛣️"
+      "india": false,
+      "emoji": "🏝️"
     },
     {
       "id": "hywu3r",
@@ -411,102 +507,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "😴"
-    },
-    {
-      "id": "1j1qlk1",
-      "feed": "serious",
-      "headline": "US criticises Maldives Christmas ban and warns tourists",
-      "summary": "The United States has criticised a Christmas ban in the Maldives and warned tourists. The headline suggests the US said the country had enticed visitors before imposing the ban. The available text gives no further details about the ban, the wording of the warning, or the Maldives' response.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/maldives-christmas-celebrations-ban-resorts-us-warns-american-tourists-3068952-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T01:42:50.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏝️"
-    },
-    {
-      "id": "1542ezh",
-      "feed": "serious",
-      "headline": "Magnitude 5.5 earthquake strikes Indonesia's Sulawesi island",
-      "summary": "A magnitude 5.5 earthquake has struck Sulawesi island in Indonesia. The report gives no further details, and information on the location, depth, damage or casualties was not available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/55-magnitude-earthquake-jolts-indonesias-sulawesi-island-3068946-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T01:32:32.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌍"
-    },
-    {
-      "id": "1dyb66f",
-      "feed": "serious",
-      "headline": "Kyiv hit by missiles after 48-hour Christmas ceasefire ends, mayor says",
-      "summary": "Kyiv was struck by missiles after a 48-hour Christmas ceasefire came to an end, according to the city's mayor. No further details were available in the report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/kyiv-mayor-reports-missile-attack-soon-after-russia-ukraine-christmas-truce-ends-3068949-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T01:18:54.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚀"
-    },
-    {
-      "id": "kzejnw",
-      "feed": "serious",
-      "headline": "Israeli reserve officer filmed telling class to be ready to shoot young children",
-      "summary": "An Israeli military reserve officer was filmed telling a class that they must be prepared to shoot children as young as four. The report gives no further details about when or where the video was recorded, or about any response from the military.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
-      "publishedAt": "2026-12-26T01:08:32.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🎥"
-    },
-    {
-      "id": "1f0xkny",
-      "feed": "serious",
-      "headline": "Iranians in Tehran mark Christmas season amid war and economic hardship",
-      "summary": "Iranians in Tehran marked the Christmas season, expressing hopes for peace and a better year ahead. The report notes that the celebrations come at a time of war and economic hardship in the country.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-      "publishedAt": "2026-12-26T01:01:03.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🎄"
-    },
-    {
-      "id": "hfqyg",
-      "feed": "serious",
-      "headline": "Why bankers want people to keep emergency cash in a cashless world",
-      "summary": "Bankers are advising people to keep some emergency cash at hand even as the world moves towards cashless payments. The report examines the reasons behind this advice.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/global-banks-on-alert-cyberattacks-cash-carry-advice-customers-ai-threats-outages-itspc-3068721-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T01:00:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💵"
-    },
-    {
-      "id": "j8602j",
-      "feed": "serious",
-      "headline": "Finland suspects Russian missile in downed object, flags fresh airspace breach",
-      "summary": "Finland suspects that an object that was brought down was a Russian missile. The country has also flagged a fresh breach of its airspace. No further details were available in the report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/finland-says-downed-object-likely-russian-missile-reports-fresh-airspace-violation-3068947-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T00:33:56.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛡️"
-    },
-    {
-      "id": "11fxa4s",
-      "feed": "serious",
-      "headline": "Budget 2027: Could a tax cut boost AC and fridge sales?",
-      "summary": "The story looks at whether a tax cut in Budget 2027 could lift sales of air conditioners and refrigerators, and which consumer durables stocks to watch. It notes that better incomes, wider availability of financing options and growing aspirations among consumers in smaller towns are supporting demand for such products.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-will-a-tax-cut-fuel-ac-and-fridge-sales-consumer-durables-stocks-to-watch-12508924",
-      "publishedAt": "2026-12-25T06:58:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "❄️"
     }
   ],
   "drop": {
@@ -819,6 +819,18 @@
   },
   "held": [
     {
+      "id": "11zvg5",
+      "feed": "serious",
+      "headline": "Mumbai, Pune Gold Rates Stay At Rs 1,25,470 For 24K Over The Holiday Weekend",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-december-26-check-18k-22k-and-24k-gold-prices-in-mumbai-pune-nagpur-and-other-cities-12513583",
+      "publishedAt": "2026-12-26T02:15:25.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "1boz1om",
       "feed": "serious",
       "headline": "Scientists discover extinct bandicoot species hidden in museum collections",
@@ -924,6 +936,18 @@
       "publishedAt": "2026-12-25T14:28:47.000Z",
       "absurdity": 0,
       "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "phhnmm",
+      "feed": "serious",
+      "headline": "Mankind Pharma Q3 Results: Date, Time, Dividend News, Earnings Call Schedule And More",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/mankind-pharma-q3-results-date-time-dividend-news-earnings-call-schedule-and-more-12512544",
+      "publishedAt": "2026-12-25T13:34:04.000Z",
+      "absurdity": 0,
+      "india": true,
       "confidence": 0.6
     },
     {
@@ -1047,6 +1071,18 @@
       "confidence": 0.6
     },
     {
+      "id": "1el4v2m",
+      "feed": "serious",
+      "headline": "Gold Rate Today: Coin Vs Gold Bar Vs Jewellery Prices In Bengaluru, Chennai, Mumbai & More",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-coin-vs-bar-vs-jewellery-prices-december-25-12510626",
+      "publishedAt": "2026-12-25T03:16:26.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "j73kz7",
       "feed": "serious",
       "headline": "South Korean billionaire ordered to pay $706 million to ex-wife in ‘divorce of the century’",
@@ -1155,30 +1191,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1lrevz1",
-      "feed": "serious",
-      "headline": "McKinsey urges consultants to stop ‘mindless’ AI use as bills soar: report",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/mckinsey-urges-consultants-to-stop-mindless-ai-use-as-bills-soar-report-101798079785994.html",
-      "publishedAt": "2026-12-24T02:43:05.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "6pghcm",
-      "feed": "serious",
-      "headline": "Learned Kalaripayattu on YouTube, won Khelo India gold: Telangana CM Revanth Reddy hails Chakali Venkata Lakshmi",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/learned-kalaripayattu-on-youtube-won-khelo-india-gold-telangana-cm-revanth-reddy-hails-chakali-venkata-lakshmi-101798078499309.html",
-      "publishedAt": "2026-12-24T02:21:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
       "id": "1kc7hhn",
       "feed": "serious",
       "headline": "WFH becomes ‘Work From Hospital’: Photos of corporate desk at Bengaluru hospital spark online debate | Viral",
@@ -1215,16 +1227,16 @@
       "confidence": 0.6
     },
     {
-      "id": "169knux",
+      "id": "d00bek",
       "feed": "serious",
-      "headline": "'हमने जिंदगी में कभी नॉनवेज नहीं खाया...', भोपाल के नामी होटल में पनीर की जगह शाकाहारी परिवार को परोसा चिकन",
+      "headline": "Eating dry fruits by the handful in winter? Here's how they could add to your calorie count",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/madhya-pradesh/story/bhopal-sayaji-hotel-served-chilli-chicken-instead-of-chilli-paneer-vegetarian-family-controversy-lcly-strc-2731196-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T02:15:09.000Z",
+      "url": "https://www.indiatoday.in/health/story/dry-fruits-in-winter-calories-sugar-healthy-portion-sizes-3067412-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T02:59:59.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.6
+      "confidence": 0.7
     },
     {
       "id": "bvv844",
