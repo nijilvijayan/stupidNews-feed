@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T19:27:00.639Z",
+  "generatedAt": "2026-12-26T20:26:19.029Z",
   "stupid": [
     {
       "id": "147nby3",
@@ -257,13 +257,25 @@
   ],
   "serious": [
     {
+      "id": "1yc64d1",
+      "feed": "serious",
+      "headline": "Meerut woman tells father 'they will kill me' before dying amid dowry dispute",
+      "summary": "A woman in Meerut told her father that she feared being killed, before she died amid a dispute over dowry. The available report gives no further details on the circumstances of her death or on any action taken so far.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/story/meerut-woman-dies-after-telling-father-they-will-kill-me-amid-dowry-row-3069262-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-26T20:19:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
       "id": "gj3o8l",
       "feed": "serious",
       "headline": "Firing in Pune pub parking lot leaves one man injured",
       "summary": "Multiple rounds were reportedly fired in the parking area of a pub in Baner, Pune, according to the headline of the report. One man was injured in the firing. No further details on the attackers, the motive or the condition of the injured man were available.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/maharashtra/story/pune-ballr-club-firing-one-injured-police-investigation-ntc-acwi-dskc-2732031-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-26T19:15:07.000Z",
+      "publishedAt": "2026-12-26T20:15:06.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚨"
@@ -275,10 +287,34 @@
       "summary": "Delhi Police have solved the case of firing at a gym in Greater Kailash-2 and arrested four accused. Around 200 CCTV cameras were scanned during the investigation. Two revolvers were recovered from the accused.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/delhi/story/delhi-gk2-sharx-gym-firing-case-four-accused-arrested-two-revolvers-recovered-lclcn-strc-2731801-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T19:15:07.000Z",
+      "publishedAt": "2026-12-26T20:15:06.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚔"
+    },
+    {
+      "id": "1rbtuh5",
+      "feed": "serious",
+      "headline": "Delhi man killed after SUV chases and rams his car over drinking row",
+      "summary": "A man in Delhi was killed after an SUV chased his car and rammed it over a distance of about five kilometres. The incident followed a row over drinking at a roadside spot. The available report gives no further details on arrests or the people involved.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/story/delhi-man-killed-in-5-km-road-rage-chase-after-objecting-to-roadside-drinking-3069257-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-26T19:49:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚗"
+    },
+    {
+      "id": "cpdfpo",
+      "feed": "serious",
+      "headline": "BJP's Chandigarh win: what it does and doesn't signal for Punjab",
+      "summary": "The BJP won the Chandigarh election, with AAP's tally of wards falling from 14 to two. The BJP is upbeat and sees the result as a semifinal ahead of Punjab, which votes in three months. However, history, data and experts advise caution against reading too much into the outcome for the 2027 Assembly polls.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/punjab-loading-what-bjps-chandigarh-municipal-election-win-says-about-2027-assembly-polls-in-punjab-12515513#publisher=newsstand",
+      "publishedAt": "2026-12-26T18:51:37.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
     },
     {
       "id": "t11rr3",
@@ -315,18 +351,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚔"
-    },
-    {
-      "id": "cpdfpo",
-      "feed": "serious",
-      "headline": "BJP's Chandigarh win: what it does and doesn't signal for Punjab",
-      "summary": "The BJP won the Chandigarh election, with AAP's tally of wards falling from 14 to two. The BJP is upbeat and sees the result as a semifinal ahead of Punjab, which votes in three months. However, history, data and experts advise caution against reading too much into the outcome for the 2027 Assembly polls.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/punjab-loading-what-bjps-chandigarh-municipal-election-win-says-about-2027-assembly-polls-in-punjab-12515513#publisher=newsstand",
-      "publishedAt": "2026-12-26T18:37:44.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
     },
     {
       "id": "12j0bi8",
@@ -377,30 +401,6 @@
       "emoji": "💻"
     },
     {
-      "id": "1i7ocgf",
-      "feed": "serious",
-      "headline": "Pappu Yadav, Misa Bharti and seven Opposition MPs backed Delimitation Bill",
-      "summary": "A report says Pappu Yadav, Misa Bharti and seven other Opposition MPs backed the Delimitation Bill. The available text carries no further details on the vote, the provisions of the Bill or the reasons given by the MPs.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/pappu-yadav-misa-bharti-womens-reservation-delimitation-bill-nine-opposition-mps-voted-in-favour-lok-sabha-record-3069245-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T18:22:45.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "2cvxoq",
-      "feed": "serious",
-      "headline": "Customs seize gold worth ₹65.59 lakh from two passengers at Thiruvananthapuram airport",
-      "summary": "Customs officers at Thiruvananthapuram airport seized gold worth ₹65.59 lakh from two passengers. In separate incidents, officers recovered a gold-covered amalgam from one passenger and a pouch containing gold paste hidden inside a tissue roll from another.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece",
-      "publishedAt": "2026-12-26T18:20:54.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🪙"
-    },
-    {
       "id": "a6o6bo",
       "feed": "serious",
       "headline": "Indian-origin teen found dead in New York after relationship with teacher emerges",
@@ -413,40 +413,28 @@
       "emoji": "🕯️"
     },
     {
-      "id": "acc071",
+      "id": "1o7gd28",
       "feed": "serious",
-      "headline": "Mumbai's maximum temperature falls up to 4.7°C below normal",
-      "summary": "Mumbai has recorded maximum temperatures up to 4.7°C below normal, while minimum temperatures remain above seasonal averages. This points to a sharp contrast between daytime and nighttime weather conditions in the city. The headline says the daytime drop was bigger than in Pune and Bengaluru.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/mumbais-day-temperature-drops-4-c-below-normal-beating-pune-bengaluru-colder-nights-ahead-12515434",
-      "publishedAt": "2026-12-26T13:54:02.000Z",
+      "headline": "14 killed in fire at Brazil retirement home on Christmas Day",
+      "summary": "A fire tore through a retirement home in Brazil on Christmas Day, killing 14 people. The available report does not give details on the location, the cause of the blaze or the condition of any survivors.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/brazil-14-killed-as-fire-tears-through-retirement-home-in-porto-belo-on-christmas-day-3069253-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-26T19:47:49.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🌡️"
+      "india": false,
+      "emoji": "🔥"
     },
     {
-      "id": "2nn64m",
+      "id": "mla9mc",
       "feed": "serious",
-      "headline": "Olectra Greentech arm wins Rs 800 crore order for 700 BMTC e-buses",
-      "summary": "Olectra Greentech has secured an order worth approximately Rs 800 crore for 700 electric buses from Bengaluru's BMTC. The contract covers the supply, operation and maintenance of the buses over a period of 12 years.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/bengaluru-to-get-700-more-e-buses-as-olectra-arm-bags-rs-800-crore-bmtc-contract-12515284",
-      "publishedAt": "2026-12-26T12:27:11.000Z",
+      "headline": "Paraguay announces evacuation of town ahead of expected El Nino flooding",
+      "summary": "Paraguay has announced a voluntary evacuation of a town ahead of anticipated flooding. The move comes as a powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "publishedAt": "2026-12-26T19:31:34.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
-      "id": "1pk08qb",
-      "feed": "serious",
-      "headline": "Budget 2027 may carry election focus as seven states head to polls",
-      "summary": "Seven states are set to vote in 2027, raising the question of whether the Union Budget will carry an election flavour. Finance Minister Nirmala Sitharaman's announcements will come at a time when the BJP and rival political parties are beginning to focus on their electoral strategies.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-seven-states-vote-in-2027-will-the-budget-have-an-election-flavour-12514684",
-      "publishedAt": "2026-12-26T09:52:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
+      "india": false,
+      "emoji": "🌊"
     },
     {
       "id": "mjdqm5",
@@ -459,6 +447,18 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🛡️"
+    },
+    {
+      "id": "1758otc",
+      "feed": "serious",
+      "headline": "Zelensky warns of possible massive Russian strikes before New Year",
+      "summary": "Ukrainian President Volodymyr Zelensky has warned that Russia may carry out massive strikes before the New Year. He said Kyiv's intelligence has obtained clear information about Russia's preparations for new strikes. No further details were given in the available text.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-12516314#publisher=newsstand",
+      "publishedAt": "2026-12-26T18:44:34.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚨"
     },
     {
       "id": "1et505j",
@@ -1167,25 +1167,13 @@
       "confidence": 0.5
     },
     {
-      "id": "1msmbtk",
-      "feed": "stupid",
-      "headline": "Look: Central Florida Zoo introduces Micco, second orphaned Florida panther",
-      "summary": "",
-      "source": "UPI",
-      "url": "https://www.upi.com/Odd_News/2026/12/23/florida-panther-zoo/1161798052654/",
-      "publishedAt": "2026-12-23T19:24:41.000Z",
-      "absurdity": 1,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "1g8rds9",
       "feed": "serious",
       "headline": "US Man Escapes From Police Van In Tamil Nadu, Caught After Drone Search",
       "summary": "",
       "source": "NDTV",
       "url": "https://www.ndtv.com/india-news/us-national-escapes-from-tn-police-arrested-in-cuddalore-12514944#publisher=newsstand",
-      "publishedAt": "2026-12-26T18:40:34.000Z",
+      "publishedAt": "2026-12-26T18:44:44.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
