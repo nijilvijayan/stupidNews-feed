@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T09:26:51.844Z",
+  "generatedAt": "2026-12-26T10:29:25.131Z",
   "stupid": [
     {
       "id": "14bevnj",
@@ -13,6 +13,18 @@
       "absurdity": 2,
       "india": true,
       "emoji": "💒"
+    },
+    {
+      "id": "1656amn",
+      "feed": "stupid",
+      "headline": "Russian humanoid robot Syoma drops shovel while clearing snow",
+      "summary": "A Russian humanoid robot named Syoma was seen dropping its shovel and walking away while clearing snow. Store representatives say freezing temperatures affect its battery life and movement. Social media users have joked that the robot has quit its job and needs a winter holiday.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/robot-quits-its-job-russian-humanoid-syoma-drops-shovel-and-walks-away-while-clearing-snow-12514505#publisher=newsstand",
+      "publishedAt": "2026-12-26T08:48:50.000Z",
+      "absurdity": 3,
+      "india": false,
+      "emoji": "🤖"
     },
     {
       "id": "32nw5m",
@@ -231,18 +243,6 @@
       "emoji": "🎄"
     },
     {
-      "id": "eeap2t",
-      "feed": "stupid",
-      "headline": "Japanese firm limits staff to three tasks, tells them to use AI",
-      "summary": "A Japanese company has told employees they may do only three things at work and should use AI for everything else. CEO Junichi Goishi acknowledged that the measure was \"rather heavy-handed\". He argued, however, that such a drastic approach was necessary to make employees embrace AI in their daily work.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/japanese-firm-tells-employees-they-can-do-only-3-things-at-work-asks-them-to-use-ai-for-the-rest-101798103763657.html",
-      "publishedAt": "2026-12-24T09:30:18.000Z",
-      "absurdity": 3,
-      "india": false,
-      "emoji": "🤖"
-    },
-    {
       "id": "vx594v",
       "feed": "stupid",
       "headline": "Firefighters in England rescue kitten stranded in tree for over 24 hours",
@@ -269,88 +269,52 @@
   ],
   "serious": [
     {
-      "id": "9cc45p",
+      "id": "1bv0aaq",
       "feed": "serious",
-      "headline": "BJP wins 17 wards in Chandigarh civic polls; Congress 12, AAP 2",
-      "summary": "The BJP won 17 wards in the Chandigarh civic polls, with the Congress close behind on 12. The AAP managed two wards, which the report describes as a consolation prize. The text gives no further details on the results.",
+      "headline": "BJP releases list of candidates for UP MLC elections",
+      "summary": "The BJP has released its list of candidates for the Uttar Pradesh Legislative Council (MLC) elections. The names mentioned in the headline include Dara Singh Chauhan and Pooja Pal. No further details are available in the given text.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/elections/story/bjp-wins-17-wards-congress-a-close-2nd-with-12-aap-gets-consolation-prize-with-2-in-chandigarh-civic-polls-3069058-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T09:20:43.000Z",
+      "url": "https://www.aajtak.in/elections/assembly-chunav/story/bjp-announces-9-candidates-up-mlc-election-2026-list-ntc-amkr-rpti-2731558-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T10:15:05.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🗳️"
     },
     {
-      "id": "wi1vd9",
+      "id": "y745wq",
       "feed": "serious",
-      "headline": "TMC wants Coal Minister to answer in Parliament on mine blasts",
-      "summary": "The Trinamool Congress has demanded that the Coal Minister answer questions in Parliament on the mine blasts in Asansol and Meghalaya. Derek O'Brien, the party's joint national secretary and Rajya Sabha leader, said he and Lok Sabha MP Sougata Roy had filed 'Calling Attention' notices nine days ago.",
+      "headline": "Cochin Carnival faces crowd-control challenge as venues shrink capacity",
+      "summary": "The Cochin Carnival in Fort Kochi, running from December 27 to January 1, faces a crowd-control challenge. Most performances are moving to the smaller Parade Ground. Police are working to manage traffic, parking and security, while dealing with a shortage of personnel.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tmc-demands-coal-minister-answer-questions-in-parliament-on-asansol-meghalaya-mine-blasts/article71858722.ece",
-      "publishedAt": "2026-12-26T09:18:15.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/cochin-carnival-faces-crowd-control-challenge-as-venues-shrink-capacity/article71858693.ece",
+      "publishedAt": "2026-12-26T10:02:59.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⛏️"
+      "emoji": "🎭"
     },
     {
-      "id": "661cfy",
+      "id": "5b7otb",
       "feed": "serious",
-      "headline": "Jodhpur's horse trainers find work and new lives abroad",
-      "summary": "Hundreds of young men from Jodhpur and surrounding villages in Rajasthan are turning horse-training into a global economic opportunity and a passport to a better life. Groups of these skilled horse trainers can be found in Japan, New Zealand, England, Germany and West Asian countries. Serish Nanisetti tracks the trend.",
+      "headline": "Coimbatore police get transit warrant in Goa for suspect in girlfriend's beheading",
+      "summary": "Coimbatore police have obtained a transit warrant in Goa to bring back a suspect who fled there after beheading his girlfriend. The warrant will allow the police to take the suspect back to Coimbatore. No other details were given.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/racing-horses-galloping-migration-from-jodhpur-to-japan/article71857220.ece",
-      "publishedAt": "2026-12-26T09:17:42.000Z",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-police-obtain-transit-warrant-in-goa-to-bring-back-suspect-who-fled-there-after-beheading-girlfriend/article71858757.ece",
+      "publishedAt": "2026-12-26T09:50:35.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🐎"
+      "emoji": "🚓"
     },
     {
-      "id": "4e6s6e",
+      "id": "n4ngxl",
       "feed": "serious",
-      "headline": "Firing near Delhi's Jama Masjid area; three rounds fired",
-      "summary": "Assailants on a scooty opened fire in the Jama Masjid area of Delhi, firing three rounds, according to the headline. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/delhi/story/delhi-jama-masjid-firing-restaurant-scooter-shooters-police-ntc-amkr-rpti-2731512-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T09:15:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "16ilv7q",
-      "feed": "serious",
-      "headline": "CJP to hold four-day outreach for farmers in Maharashtra from December 27",
-      "summary": "The CJP will begin a four-day outreach programme for farmers in Maharashtra from December 27. The campaign is titled 'Kya Bolt Public'. It will be led by CJP leader Ajinkya Shinde and the party's founder Abhijeet Dipke.",
+      "headline": "NCP(SP) to step up organisational activities in Maharashtra from January",
+      "summary": "The NCP(SP) will step up organisational activities in Maharashtra from January and hold fortnightly meetings. State chief Shashikant Shinde said the gathering, attended by senior leaders including Supriya Sule, was part of the party's regular organisational exercise and should not be linked to any particular political development.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/cjp-to-initiate-four-days-outreach-programme-in-maharashtra-for-farmers-from-december-27/article71858698.ece",
-      "publishedAt": "2026-12-26T09:04:50.000Z",
+      "url": "https://www.thehindu.com/news/national/maharashtra/ncpsp-to-step-up-organisational-activities-in-maharashtra-from-january-to-hold-fortnightly-meets/article71858769.ece",
+      "publishedAt": "2026-12-26T09:50:06.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🌾"
-    },
-    {
-      "id": "zrvlg5",
-      "feed": "serious",
-      "headline": "Naidu orders probe into alleged abandonment of postpartum woman in ASR district",
-      "summary": "Chief Minister Naidu has ordered a probe after a postpartum woman was allegedly abandoned on a ghat road in ASR district. He has sought a detailed report from officials and directed them to initiate strict action against those responsible for any negligence in providing emergency medical services.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Visakhapatnam/cm-naidu-orders-probe-after-alleged-abandonment-of-postpartum-woman-on-asr-district-ghat-road/article71858584.ece",
-      "publishedAt": "2026-12-26T08:57:12.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏥"
-    },
-    {
-      "id": "1py3pa6",
-      "feed": "serious",
-      "headline": "Bus hits police post near Delhi's Lotus Temple, injuring four",
-      "summary": "A bus went out of control near the Lotus Temple in Delhi and hit a police post. Four people were injured in the incident. No other details were provided in the text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/delhi/story/bus-goes-out-of-control-near-delhi-lotus-temple-hits-police-post-injures-four-people-3069051-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T08:43:24.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚌"
+      "emoji": "🏛️"
     },
     {
       "id": "18vxe0b",
@@ -359,94 +323,154 @@
       "summary": "The Jammu and Kashmir Chief Minister expressed grief over seven deaths in avalanche and boulder strike incidents. One avalanche struck Angaikote village in the Tulail area around 2 a.m. on Saturday, claiming three lives, including that of a five-year-old child.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/jk-cm-expresses-grief-over-7-deaths-in-avalanche-boulder-strike-incidents/article71858662.ece",
-      "publishedAt": "2026-12-26T08:41:49.000Z",
+      "publishedAt": "2026-12-26T09:42:25.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏔️"
     },
     {
-      "id": "p00w3c",
+      "id": "o1n518",
       "feed": "serious",
-      "headline": "NCERT registers 30 FIRs in two years, seizes pirated textbooks",
-      "summary": "NCERT has registered 30 FIRs in two years and seized millions of pirated textbooks. The text provides no further details on where the action took place or who was involved.",
+      "headline": "ED attaches properties of Punjab businessman over unlicensed guns, Rs 32 crore inflow",
+      "summary": "The Enforcement Directorate has attached properties of a Punjab businessman. The case involves unlicensed guns and an inflow of Rs 32 crore, according to the headline. No further details were provided in the given text.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/education-today/news/story/ncert-textbook-piracy-crackdown-30-firs-millions-books-seized-police-help-3069046-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T08:34:59.000Z",
+      "url": "https://www.indiatoday.in/india/story/unlicensed-guns-rs-32-crore-inflow-gulzarinder-singh-chahal-punjab-businessman-ed-enforcement-directorate-asset-attachment-fema-violations-fir-3069062-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T09:42:24.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📚"
+      "emoji": "⚖️"
     },
     {
-      "id": "gmorn6",
+      "id": "r26ikq",
       "feed": "serious",
-      "headline": "Police inspector arrested over Rs 17 lakh robbery of trader in Andhra",
-      "summary": "A police officer has been arrested in connection with a Rs 17 lakh robbery in Andhra Pradesh. According to police, the gang used information provided by the police inspector to track the trader's movements and identify an opportunity to intercept him.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/cop-uses-official-intel-for-robbery-arrested-for-rs-17-lakh-andhra-heist-12514455#publisher=newsstand",
-      "publishedAt": "2026-12-26T08:27:48.000Z",
+      "headline": "Chandrababu Naidu unveils Assembly calendar themed on Andhra Pradesh rivers",
+      "summary": "Chief Minister Naidu unveiled an Assembly calendar themed on the rivers of Andhra Pradesh. He described the emergence of Amaravati as a world-class people's capital on the banks of the Krishna as historically significant, given the river's association with the Satavahana dynasty and the spread of Buddhist culture.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-unveils-assembly-calender-themed-on-ap-rivers/article71858696.ece",
+      "publishedAt": "2026-12-26T09:40:53.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚔"
+      "emoji": "📅"
     },
     {
-      "id": "dboy9k",
+      "id": "1w38ocr",
       "feed": "serious",
-      "headline": "Leaders who booked Dhaka tickets for Hasina's return fail to show up",
-      "summary": "A report on Sheikh Hasina's possible return to Bangladesh says that some leaders who had booked flight tickets to Dhaka did not turn up. The report calls the situation a mystery. No further details are available in the text provided, including who the leaders are or why they did not travel.",
+      "headline": "Naveen Patnaik says BJD will return to power in 2029",
+      "summary": "At the BJD's 30th foundation day celebrations, former Chief Minister Naveen Patnaik accused the BJP of compromising Odisha's interests. He alleged a lack of accountability in the State government and vowed to lead the BJD back to office in 2029.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/odisha/naveen-patnaik-accuses-bjp-of-compromising-odishas-interests-says-bjd-will-return-to-power-in-2029/article71858737.ece",
+      "publishedAt": "2026-12-26T09:39:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "1vkf9ne",
+      "feed": "serious",
+      "headline": "Asansol mine blast survivor says those still stuck are probably dead",
+      "summary": "A survivor of the Asansol mine blast said it is impossible that anyone still trapped is alive, and that those stuck are probably dead. No further details of the incident were provided in the given text.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-bangladesh-return-mystery-awami-league-leaders-dhaka-flight-3069056-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T09:22:08.000Z",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/impossible-anyone-is-alive-those-still-stuck-are-probably-dead-asansol-mine-blast-survivor-3069067-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T09:37:55.000Z",
       "absurdity": 0,
-      "india": false,
-      "emoji": "✈️"
+      "india": true,
+      "emoji": "⛏️"
     },
     {
-      "id": "ln33vj",
+      "id": "1l4anhr",
       "feed": "serious",
-      "headline": "Chad says 56 soldiers killed in Boko Haram attack",
-      "summary": "Chad's army says 56 of its soldiers were killed in an attack by Boko Haram on a patrol. The army also says that 200 Boko Haram fighters were killed during the attack. No further details about the location or timing of the incident were given in the text provided.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-      "publishedAt": "2026-12-26T09:08:28.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🪖"
-    },
-    {
-      "id": "1k71x1r",
-      "feed": "serious",
-      "headline": "Dutch court bans sale of Meta smart glasses over privacy concerns",
-      "summary": "A court in the Netherlands has banned the sale of Meta's smart glasses, amid growing privacy concerns. Empty display shelves were seen in stores in the country after the ruling. The text provided does not give further details on the court's reasoning or how long the ban will last.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-      "publishedAt": "2026-12-26T08:46:41.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕶️"
-    },
-    {
-      "id": "1jc5bks",
-      "feed": "serious",
-      "headline": "Indonesia rejects plan to buy Russian-made S-400 systems from Turkey",
-      "summary": "Indonesia has rejected plans to buy Russian-made S-400 air defence systems from Turkey. US President Donald Trump said last week that Turkey had agreed to \"get rid of\" the S-400s, but he declined to say where they were being sent. No other details of the proposed deal were given.",
+      "headline": "Bus runs over people near Delhi's Lotus Temple, several injured",
+      "summary": "A bus ran over people near Delhi's Lotus Temple, leaving several injured. The incident comes just days after a Delhi Transport Corporation (DTC) bus rammed into multiple vehicles and pedestrians near the Hamdard red light in the national capital.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/indonesia-rejects-plans-to-buy-russian-made-s-400-from-turkey-12514207#publisher=newsstand",
-      "publishedAt": "2026-12-26T08:28:18.000Z",
+      "url": "https://www.ndtv.com/delhi-news/kalkaji-bus-crash-bus-runs-over-people-outside-delhis-lotus-temple-several-injured-sangam-vihar-dtc-bus-crash-12514679#publisher=newsstand",
+      "publishedAt": "2026-12-26T09:36:40.000Z",
       "absurdity": 0,
-      "india": false,
-      "emoji": "🛡️"
+      "india": true,
+      "emoji": "🚌"
     },
     {
-      "id": "iw0w0c",
+      "id": "5g8d6w",
       "feed": "serious",
-      "headline": "Ex-Bangladesh minister claims militant snipers near Benapole border before Hasina's return",
-      "summary": "A former Bangladesh minister has said that militant snipers are present near the Benapole border ahead of Sheikh Hasina's return. The text provided does not give further details, such as evidence for the claim, the minister's name, or any response from authorities.",
+      "headline": "Meghalaya still awaits end to illegal coal trade a decade on",
+      "summary": "A decade after the crisis began, Meghalaya is still waiting for illegal coal trade to end despite monitoring. The problem traces back to April 2014, when the National Green Tribunal banned unscientific rat-hole mining and the unregulated transportation of coal in the state.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/a-decade-on-meghalaya-awaits-end-of-illegal-coal-trade-despite-monitoring-12514675#publisher=newsstand",
+      "publishedAt": "2026-12-26T09:33:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "u4vo7b",
+      "feed": "serious",
+      "headline": "Blast at Meghalaya rat-hole mine kills at least 8 workers",
+      "summary": "A blast at a rat-hole mine in Meghalaya has killed at least eight workers. The headline says it came 11 days after a blast in Asansol. No further details were available in the given text.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/world/video/former-bangladesh-minister-alleges-militant-snipers-near-benapole-ahead-of-hasinas-return-ytvd-3069049-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T08:27:17.000Z",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/11-days-after-asansol-blast-at-a-rat-hole-mine-in-meghalaya-kills-at-least-8-workers-3069065-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T09:33:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚠️"
+    },
+    {
+      "id": "by6jlk",
+      "feed": "serious",
+      "headline": "Sudan accuses Ethiopia of targeting its territory through the RSF",
+      "summary": "Tensions are rising along the Sudan-Ethiopia border. Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim and has called for a ceasefire.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+      "publishedAt": "2026-12-26T09:48:32.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🚧"
+      "emoji": "🌍"
+    },
+    {
+      "id": "se9es6",
+      "feed": "serious",
+      "headline": "US warship USS Hershel 'Woody' Williams seen near Cuban waters",
+      "summary": "The USS Hershel 'Woody' Williams has been seen near Cuban waters. The sighting comes days after reports of US military drills close to Guantanamo Bay, and follows what the headline describes as Donald Trump's latest threat.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+      "publishedAt": "2026-12-26T09:35:41.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚢"
+    },
+    {
+      "id": "hywu3r",
+      "feed": "serious",
+      "headline": "Russia-Ukraine Christmas truce ends with no reports of major strikes",
+      "summary": "The Christmas truce between Russia and Ukraine has ended, with no reports of major strikes. The short ceasefire was the first of three brokered by the US earlier this month, covering Christmas, the New Year and the Orthodox Christmas.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T09:35:19.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕊️"
+    },
+    {
+      "id": "i5m2cf",
+      "feed": "serious",
+      "headline": "Expert says slowing AI is naive, rejects call for federal oversight",
+      "summary": "Pedro Domingos has said that trying to slow down artificial intelligence is extremely naive and will never work. He also rejected OpenAI CEO Sam Altman's call for more comprehensive federal oversight of the AI industry, calling it a \"dangerous idea\".",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/artificial-intelligence/pedro-domingos-slowing-ai-is-extremely-naive-wont-ever-work-expert-on-rising-threats-12514610#publisher=newsstand",
+      "publishedAt": "2026-12-26T09:35:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤖"
+    },
+    {
+      "id": "x0skif",
+      "feed": "serious",
+      "headline": "Antarctic ozone hole reached 27.3 million sq km but depletion was shallow",
+      "summary": "In September 2026, Antarctica's ozone hole reached 27.3 million square kilometres, among the largest recorded. A persistent polar vortex kept the stratosphere cold and extended the season, but satellites found relatively shallow depletion. CAMS reported closure on December 5 after a peak near 27.44 million sq km. Montreal Protocol protections support recovery to 1980 levels by mid-century.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/earth/this-years-ozone-hole-over-antarctica-grew-to-27-3-million-square-kilometres-one-of-the-largest-in-48-years-and-about-31-above-average-but-scientists-say-the-ozone-layers-long-term-recovery-is-still-on-track/articleshow/137002262.cms",
+      "publishedAt": "2026-12-26T09:32:29.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌐"
     },
     {
       "id": "lw16m2",
@@ -461,16 +485,16 @@
       "emoji": "🤖"
     },
     {
-      "id": "kmde8q",
+      "id": "1q7d3dc",
       "feed": "serious",
-      "headline": "SpiceJet employees write to Centre accusing chairman of financial irregularities",
-      "summary": "SpiceJet employees have written to the Centre accusing the airline's chairman of financial irregularities. They claim the airline has accumulated around Rs 1,000 crore through advance bookings, but allege that there is no trace of the money. The text provided does not include any response from the chairman or the company.",
+      "headline": "Karnataka farmer's family evicted, house sealed over Rs 4.5 lakh loan",
+      "summary": "A finance company in Karnataka has reportedly evicted all six members of a farmer's family, including an infant, and sealed their house over a loan of Rs 4.5 lakh. No further details were available in the given text.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/spicejet-crisis-rs-210-crore-in-salary-dues-employees-warn-centre-of-ceos-exit-plan-12511648",
-      "publishedAt": "2026-12-25T13:30:13.000Z",
+      "url": "https://www.ndtv.com/india-news/karnataka-farmers-house-sealed-over-rs-4-5-lakh-loan-family-evicted-12512105",
+      "publishedAt": "2026-12-25T11:21:25.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💼"
+      "emoji": "🏠"
     },
     {
       "id": "8017ao",
@@ -483,30 +507,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "👨‍✈️"
-    },
-    {
-      "id": "1m1v3k4",
-      "feed": "serious",
-      "headline": "Indian-origin astronaut Anil Menon joins Christmas Eve spacewalk to repair ISS",
-      "summary": "NASA astronaut Anil Menon, of Indian origin, took part in a Christmas Eve spacewalk at the International Space Station. With Kutryk, he replaced a pump module. His career spans disaster medicine, military service in Afghanistan, flying F-15s and air transport of patients. NASA selected him in 2021, and he reached the station in July 2026.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/discovery/indian-origin-nasa-astronaut-anil-menon-worked-as-an-emergency-doctor-before-going-into-space-on-christmas-eve-he-stepped-outside-the-iss-on-a-seven-hour-mission-to-help-restore-its-failed-cooling-system/articleshow/137031994.cms",
-      "publishedAt": "2026-12-25T03:52:24.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🧑‍🚀"
-    },
-    {
-      "id": "1fl09h0",
-      "feed": "serious",
-      "headline": "White-footed dunnarts return to Mornington Peninsula after cat removal and conservation work",
-      "summary": "Parks Victoria says white-footed dunnarts are returning across Australia's Mornington Peninsula. Their presence had fallen from ten per cent of sites to one per cent in 2019. Rangers and Balirt Biik teams removed 22 cats in 50 nights. Foxes, feral cats, visitor disturbance and pets remain threats, so monitoring and resident support are needed.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/australias-mornington-peninsula-recorded-white-footed-dunnarts-at-just-1-of-survey-sites-in-2019-rangers-removed-22-feral-cats-and-many-foxes-and-the-tiny-native-mammals-are-now-found-at-most-surveyed-camera-sites/articleshow/137033956.cms",
-      "publishedAt": "2026-12-25T15:31:16.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🐭"
     }
   ],
   "drop": {
@@ -819,6 +819,18 @@
   },
   "held": [
     {
+      "id": "t6cx1j",
+      "feed": "stupid",
+      "headline": "Telangana company gives fully paid 12-day leave to over 100 employees",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/telangana-company-gives-fully-paid-12-day-leave-to-over-100-employees-101798274481439.html",
+      "publishedAt": "2026-12-26T09:56:58.000Z",
+      "absurdity": 2,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "tj9klr",
       "feed": "serious",
       "headline": "NASA astronaut shares green aurora timelapse from space, calls holiday season viewing special",
@@ -864,6 +876,18 @@
       "publishedAt": "2026-12-26T05:48:37.000Z",
       "absurdity": 1,
       "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "29xjz3",
+      "feed": "serious",
+      "headline": "King Gets Legal Notice Over Scene Featuring Women Dressed As Goddess Durga",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/entertainment/shah-rukh-khans-king-faces-legal-notice-over-fight-scene-featuring-women-dressed-as-goddess-durga-12513948",
+      "publishedAt": "2026-12-26T05:16:09.000Z",
+      "absurdity": 0,
+      "india": true,
       "confidence": 0.6
     },
     {
@@ -1006,6 +1030,18 @@
       "source": "NDTV",
       "url": "https://www.ndtv.com/offbeat/sudarsan-pattnaik-creates-25th-world-record-with-130-foot-santa-claus-sculpture-12512127#publisher=newsstand",
       "publishedAt": "2026-12-25T11:44:34.000Z",
+      "absurdity": 2,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "1ayair7",
+      "feed": "stupid",
+      "headline": "75-Foot Santa Balloon Returns To Ahmedabad Mall Roof After Safety Clearances",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/75-foot-santa-balloon-returns-to-ahmedabad-mall-roof-after-safety-clearances-12512117",
+      "publishedAt": "2026-12-25T11:21:22.000Z",
       "absurdity": 2,
       "india": true,
       "confidence": 0.6
@@ -1191,18 +1227,6 @@
       "confidence": 0.5
     },
     {
-      "id": "6w1z1p",
-      "feed": "serious",
-      "headline": "What ‘Gyurareru’ reveals about AI anxiety in a shrinking workforce, going viral in Japan",
-      "summary": "",
-      "source": "India.com",
-      "url": "https://www.india.com/viral/what-is-gyurareru-why-is-it-trending-in-japan-how-is-it-linked-to-ai-taking-jobs-8556095/",
-      "publishedAt": "2026-12-23T10:15:40.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "1msmbtk",
       "feed": "stupid",
       "headline": "Look: Central Florida Zoo introduces Micco, second orphaned Florida panther",
@@ -1215,25 +1239,49 @@
       "confidence": 0.6
     },
     {
-      "id": "1bq7qo6",
+      "id": "rrtni3",
       "feed": "serious",
-      "headline": "CM Kamal Yojana Status : सीएम कमल योजना के 10 हजार का इंतजार, ऐसे चेक करें फॉर्म सही भरा या नहीं",
+      "headline": "Delhi Warm Winter: कश्मीर में बर्फबारी और यूपी-बिहार में कोहरा, फिर दिल्ली में क्यों महसूस हो रही गर्मी?",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/technology/tech-news/story/cm-kamal-yojana-how-to-check-form-status-ttecr-dskc-2731493-2026-12-26?utm_source=rss",
-      "publishedAt": "2026-12-26T09:15:05.000Z",
+      "url": "https://www.aajtak.in/science/story/delhi-winter-temperature-rise-el-nino-western-disturbance-north-india-weather-2026-dskc-2731559-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T10:15:05.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.75
+      "confidence": 0.7
     },
     {
-      "id": "h2xfay",
+      "id": "1u6alkn",
       "feed": "serious",
-      "headline": "Hyderabad Man Snatches Gold Chain For Daughter's Wedding, Cops Let Him Attend",
+      "headline": "King Durga Pandal Fight Scene Removed: 'किंग' पर चली कैंची, शाहरुख खान की फिल्म से हटाया गया विवादित दुर्गा पंडाल सीन",
       "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/hyderabad-news/hyderabad-man-snatches-gold-chain-for-daughters-wedding-cops-let-him-attend-12514343#publisher=newsstand",
-      "publishedAt": "2026-12-26T08:34:56.000Z",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-king-movie-durga-pandal-fight-scene-removed-siddharth-anand-announced-200-crore-box-office-tmovf-dskc-2731556-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T10:15:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "757xdi",
+      "feed": "serious",
+      "headline": "After 100 percentile in JEE, IIT Kharagpur student bags global maths honour",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/education-today/news/story/iit-kharagpur-student-with-100-percentile-in-jee-main-shines-in-global-maths-challenge-3069064-2026-12-26?utm_source=rss",
+      "publishedAt": "2026-12-26T10:02:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
+      "id": "997o1t",
+      "feed": "serious",
+      "headline": "Mallikarjun Kharge recalls his five-decade-long friendship with former CM Dharam Singh",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/mallikarjun-kharge-recalls-his-five-decade-long-friendship-with-former-cm-dharam-singh/article71856610.ece",
+      "publishedAt": "2026-12-26T09:53:36.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
