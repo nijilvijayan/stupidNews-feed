@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T08:27:22.024Z",
+  "generatedAt": "2026-12-27T09:26:43.277Z",
   "stupid": [
+    {
+      "id": "1e0v9df",
+      "feed": "stupid",
+      "headline": "Early-morning bhajan session on train annoys fellow passenger, Reddit offers suggestions",
+      "summary": "A man's bhajan session at 5 am on a train has irked a co-passenger, according to a report. The matter has drawn attention on Reddit, where users have come up with some fun solutions for dealing with such early-morning situations. The available text gives no further details about the train, the passengers or the specific suggestions.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/trending-news/story/mans-5-am-bhajan-session-on-train-irks-co-passenger-reddit-has-some-fun-solutions-3069423-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T08:47:34.000Z",
+      "absurdity": 2,
+      "india": true,
+      "emoji": "🚆"
+    },
     {
       "id": "1n5zc3q",
       "feed": "stupid",
@@ -245,64 +257,52 @@
   ],
   "serious": [
     {
-      "id": "769i6",
+      "id": "165q339",
       "feed": "serious",
-      "headline": "Meghalaya coal mine blast: death toll hits 10, police form SIT",
-      "summary": "The death toll in the Meghalaya coal mine blast has risen to 10. Specialised National Disaster Response Force rescuers descended into the mine's caverns on December 25, the second day of the rescue operation, looking for survivors. The Chief Minister has directed officials to identify those behind the blast, and police have formed an SIT.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-cm-directs-officials-to-identify-those-behind-coal-mine-blast-police-form-sit/article71861527.ece",
-      "publishedAt": "2026-12-27T08:17:30.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛏️"
-    },
-    {
-      "id": "19e2ark",
-      "feed": "serious",
-      "headline": "Vaishno Devi pilgrimage suspended for third day amid heavy rain",
-      "summary": "The Vaishno Devi pilgrimage remains suspended for a third consecutive day because of heavy rains. No further details were available in the report.",
+      "headline": "Bengaluru woman on morning run sexually harassed by biker, incident caught on camera",
+      "summary": "A woman out on a morning run in Bengaluru was sexually harassed by a biker, and the incident was caught on camera. The available report gives no further details about the location, the identity of the biker or any police action taken so far.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/vaishno-devi-yatra-suspended-hundreds-stranded-katra-bad-weather-ptag-3069385-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T08:15:24.000Z",
+      "url": "https://www.indiatoday.in/cities/bengaluru/story/bengaluru-woman-morning-run-sexually-harassed-biker-kasturi-nagar-caught-on-camera-police-fir-3069399-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T09:21:23.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🌧️"
+      "emoji": "🚨"
     },
     {
-      "id": "4bty5s",
+      "id": "11dd0jo",
       "feed": "serious",
-      "headline": "CBI to probe alleged irregularities in PCS recruitment; High Court dissolves lawyers' committee",
-      "summary": "The CBI will investigate allegations of irregularities in PCS recruitment. According to the headline, the High Court has dissolved a committee of lawyers, and 150 trunks of records have been secured. No further details were provided in the text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/education/news/story/punjab-pcs-allied-services-recruitment-irregularities-cbi-investigation-ordered-ngix-rpti-2732220-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T08:15:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "qakyns",
-      "feed": "serious",
-      "headline": "Parliamentary panel flags DGMS staff shortage after Chinakuri mine blast",
-      "summary": "A Parliamentary Standing Committee has warned about staff shortages at the Directorate General of Mines Safety. Its observations come two weeks after the Chinakuri mine blast in West Bengal, which killed at least 42 people.",
+      "headline": "J&K police brave heavy snowfall for medical rescues and keep railway stations accessible",
+      "summary": "Jammu and Kashmir police have been working through heavy snowfall to carry out medical rescues. They have also helped keep railway stations accessible during the bad weather. The available report gives no further details on locations, numbers of people rescued or the duration of the snowfall.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/parliamentary-panel-warns-about-dgms-staff-shortage-two-weeks-after-chinakuri-mine-blast/article71861388.ece",
-      "publishedAt": "2026-12-27T08:10:45.000Z",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-and-kashmir-police-brave-heavy-snowfall-for-medical-rescues-help-keep-railway-stations-accessible/article71861598.ece",
+      "publishedAt": "2026-12-27T09:18:41.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⛏️"
+      "emoji": "❄️"
     },
     {
-      "id": "1dzx29r",
+      "id": "ohzxe3",
       "feed": "serious",
-      "headline": "Hoysala unit police personnel booked for allegedly extorting ₹20,000 from interior designer",
-      "summary": "Police personnel manning a Hoysala unit have been booked for allegedly extorting ₹20,000 from an interior designer. The complainant said he visited a villa to discuss interior work and an argument broke out over delays. He alleged that a woman assaulted him and snatched his laptop before locking herself inside the house.",
+      "headline": "Uddhav Thackeray meets Sena (UBT) BMC councillors amid talk of a split",
+      "summary": "Uddhav Thackeray met Shiv Sena (UBT) corporators of the BMC amid buzz about a split. Forty-nine of the party's 65 corporators attended. The Leader of Opposition in the Mumbai civic body explained the absences by saying the meeting was called suddenly, while some members had already planned to travel out of Mumbai.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/the-complainant-told-police-that-he-visited-a-villa-to-discuss-interior-work-an-argument-broke-out-over-delays-he-alleged-that-the-woman-assaulted-him-and-snatched-his-laptop-before-locking-herself-in/article71861306.ece",
-      "publishedAt": "2026-12-27T07:44:50.000Z",
+      "url": "https://www.thehindu.com/news/cities/mumbai/uddhav-thackeray-meets-shiv-sena-ubt-bmc-councillors-amid-split-buzz/article71861469.ece",
+      "publishedAt": "2026-12-27T09:16:57.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚓"
+      "emoji": "🏛️"
+    },
+    {
+      "id": "1dyksld",
+      "feed": "serious",
+      "headline": "Marandi accuses Jharkhand government of sending legal notices to protesting job aspirants",
+      "summary": "BJP's Babulal Marandi has alleged that the Jharkhand government is threatening job aspirants with legal notices over their protests. He said it was ironic that Chief Minister Hemant Soren had claimed to support the agitators, yet their demand for jobs and fair recruitment processes was met with legal notices.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jharkhand/bjps-marandi-alleges-jharkhand-government-threatening-job-aspirants-with-legal-notices-over-protests/article71861600.ece",
+      "publishedAt": "2026-12-27T09:05:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📝"
     },
     {
       "id": "va8gf6",
@@ -311,10 +311,58 @@
       "summary": "Sheikh Hasina will arrive in Kolkata on December 27, a day before her planned return to Bangladesh. Awami League leader Hasan Mahmud said the timing of her arrival is being kept secret for security reasons. The BSF has intensified surveillance along the India-Bangladesh border at Petrapole in North 24 Parganas, West Bengal.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
-      "publishedAt": "2026-12-27T07:42:23.000Z",
+      "publishedAt": "2026-12-27T08:55:34.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "✈️"
+    },
+    {
+      "id": "19f4s4g",
+      "feed": "serious",
+      "headline": "India says no extradition if charges are political, amid Dhaka's demands over Hasina",
+      "summary": "India has drawn a line on extradition, indicating that it would not extradite anyone if the charges are political. The position comes amid demands from Dhaka concerning Sheikh Hasina. The available text gives no further details on the specific requests or the official statements involved.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/no-extradition-if-charges-political-indias-clear-signal-to-bangladesh-as-sheikh-hasina-prepares-to-return-3069429-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T08:54:34.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "sxgb8m",
+      "feed": "serious",
+      "headline": "West Bengal to provide Hasina security up to border, says CM Suvendu Adhikari",
+      "summary": "West Bengal Chief Minister Suvendu Adhikari said he did not know whether Sheikh Hasina would go or not. If she does, he said, it is the responsibility of the State police and government to provide full security and respect up to the zero point of the border.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-government-to-provide-security-to-sheikh-hasina-till-border-says-cm-adhikari/article71861582.ece",
+      "publishedAt": "2026-12-27T08:52:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛡️"
+    },
+    {
+      "id": "1sqmjvy",
+      "feed": "serious",
+      "headline": "Mohammed Shami joins RLD in Jayant Chaudhary's presence in Amroha village",
+      "summary": "Cricketer Mohammed Shami has joined the Rashtriya Lok Dal in the presence of Minister Jayant Chaudhary at his native village in Amroha, Uttar Pradesh. Neither Shami nor Chaudhary has disclosed which constituency he would contest from in the upcoming 2027 Uttar Pradesh Assembly elections.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/mohammed-shami-joins-rld-in-jayant-chaudharys-presence-at-his-native-village-in-ups-amroha/article71861581.ece",
+      "publishedAt": "2026-12-27T08:46:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏏"
+    },
+    {
+      "id": "eh7555",
+      "feed": "serious",
+      "headline": "Hyderabad wrong-side driving violations rise 129%, with 87 lakh cases recorded",
+      "summary": "Hyderabad traffic police have recorded 87 lakh cases as wrong-side driving violations surged 129%. Helmet violations crossed 45 lakh as enforcement intensified. Road accident deaths fell 16%, even though the total number of accidents rose 7%.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/the-hyderabad-traffic-police-recorded-194-lakh-speeding-violations-in-2026-a-decline-of-462-from-362-lakh-in-2025-signal-jumping-cases-also-fell-by-545-from-157-lakh-to-71557/article71861516.ece",
+      "publishedAt": "2026-12-27T08:34:41.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚦"
     },
     {
       "id": "9ds9ew",
@@ -365,100 +413,88 @@
       "emoji": "🏢"
     },
     {
+      "id": "1lj9rf1",
+      "feed": "serious",
+      "headline": "Four dead in Nepal helicopter crash, including pilot and hydropower official",
+      "summary": "A helicopter crash in Nepal has left four people dead, including the pilot and a hydropower official. The available report gives no further details on the location, the cause of the crash or the identities of the others who died.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/nepal-helicopter-crash-pilot-hydropower-official-among-4-dead-3069440-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T09:20:49.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚁"
+    },
+    {
+      "id": "5d8bfc",
+      "feed": "serious",
+      "headline": "Hezbollah protests again disrupt Beirut airport after Christmas pause",
+      "summary": "Hezbollah protests have again hit Beirut airport after a pause over Christmas. Roads are blocked, and travellers once again have to drag their suitcases to reach the airport. The situation is described as the worst showdown between Hezbollah and the government in years.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T09:18:03.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "✈️"
+    },
+    {
       "id": "luvqjy",
       "feed": "serious",
       "headline": "31 officers injured as pro-Netanyahu protesters clash with Israeli police",
       "summary": "Hundreds of pro-Netanyahu demonstrators broke through barricades onto Tel Aviv's main highway, clashing with Israeli police. Riot police used stun grenades. The report says 31 officers were injured.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T07:45:52.000Z",
+      "publishedAt": "2026-12-27T09:13:58.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "📢"
     },
     {
-      "id": "186c1yf",
+      "id": "1vcmtgc",
       "feed": "serious",
-      "headline": "After BJP's Chandigarh win, what it may mean for Punjab polls",
-      "summary": "AAP fell from 14 wards to two in Chandigarh, and the BJP is upbeat about it being a semifinal for Punjab, which votes in three months. History, data and experts advise caution against reading too much into the result.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/punjab-loading-what-bjps-chandigarh-municipal-election-win-says-about-2027-assembly-polls-in-punjab-12515513",
-      "publishedAt": "2026-12-26T18:51:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1vqpsgs",
-      "feed": "serious",
-      "headline": "South Korean scientists 3D-print spheres that collect more water from fog",
-      "summary": "Scientists in South Korea have 3D-printed spheres that collect seven times more water from fog. The new design could offer a way to tackle water scarcity.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/discovery/scientists-in-south-korea-3d-printed-spheres-and-cylinders-with-areas-that-attract-and-repel-water-when-they-placed-them-in-simulated-fog-the-curved-designs-collected-roughly-seven-times-as-much-water-as-a-flat-one/articleshow/137034408.cms",
-      "publishedAt": "2026-12-26T16:45:35.000Z",
+      "headline": "Chaos continues near Beirut airport after road closures",
+      "summary": "Photos show travellers making their way along dusty roadsides near Beirut airport, where chaos has continued despite efforts to reopen roads. Road closures left people struggling to reach the airport, and volunteers have stepped in to offer help to those stranded or trying to get through the area.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+      "publishedAt": "2026-12-27T09:00:30.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "💧"
+      "emoji": "✈️"
     },
     {
-      "id": "1st9siz",
+      "id": "frojjr",
       "feed": "serious",
-      "headline": "Thousands of pelicans stay on Washington coast in December; at least 100 dead",
-      "summary": "Thousands of brown pelicans have stayed along the Washington and Oregon coasts instead of migrating south for winter. At least 100 have died in Washington since Thanksgiving. At Peninsula Wild Care, Reva Lipe and volunteers warm weak birds, give fluids and slowly reintroduce food. Researchers are studying ocean conditions, fish supplies and weather, but the cause is unknown.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/thousands-of-brown-pelicans-that-usually-leave-washington-for-warmer-waters-are-still-on-its-shores-in-december-at-least-100-have-been-found-dead-since-thanksgiving-and-about-20-are-now-in-wildlife-care/articleshow/136994688.cms",
-      "publishedAt": "2026-12-26T10:29:00.000Z",
+      "headline": "Why China is silent on Sheikh Hasina issue amid Bangladesh flux",
+      "summary": "A report examines why China has stayed silent on the Sheikh Hasina issue while Bangladesh remains in a state of flux. The available text gives no further details, so the reasons behind Beijing's silence are not set out here.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/bangladesh-news-bnp-pm-tarique-rahman-xi-jinping-china-silence-awami-league-sheikh-hasina-return-itspc-3069325-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T08:47:20.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🐦"
+      "emoji": "🇨🇳"
     },
     {
-      "id": "x0skif",
+      "id": "1b2l2bw",
       "feed": "serious",
-      "headline": "Antarctic ozone hole reached 27.3 million sq km but depletion was shallow",
-      "summary": "In September 2026, Antarctica's ozone hole reached 27.3 million square kilometres, among the largest recorded. A persistent polar vortex kept the stratosphere cold and extended the season, but satellites found relatively shallow depletion. CAMS reported closure on December 5 after a peak near 27.44 million sq km. Montreal Protocol protections support recovery to 1980 levels by mid-century.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/earth/this-years-ozone-hole-over-antarctica-grew-to-27-3-million-square-kilometres-one-of-the-largest-in-48-years-and-about-31-above-average-but-scientists-say-the-ozone-layers-long-term-recovery-is-still-on-track/articleshow/137002262.cms",
-      "publishedAt": "2026-12-26T09:32:29.000Z",
+      "headline": "At least 39 killed in Nigeria crowd crushes at Christmas charity events",
+      "summary": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people over two days. No further details, such as locations or causes, were provided in the available text.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+      "publishedAt": "2026-12-27T08:36:45.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🌐"
+      "emoji": "🕯️"
     },
     {
-      "id": "lw16m2",
+      "id": "13knkmy",
       "feed": "serious",
-      "headline": "Study: five minutes with AI made 29% of Americans drop a false belief",
-      "summary": "A study found that five minutes of conversation with an AI chatbot made 29% of Americans abandon a false belief. The chatbot was reportedly even more persuasive when people thought it was a human expert. The findings have raised concerns about AI's growing influence. No further details of the study were provided.",
+      "headline": "AI chat lowered confidence in false political claims, study of 1,730 Americans finds",
+      "summary": "An experiment with 1,730 Americans found that conversations with AI lowered confidence in political claims for three in ten participants. They discussed elections, nuclear power, climate change and vaccine safety with GPT-4o, presented as ChatGPT, an expert or a respondent. Those who believed they spoke to an expert grew less confident, and about 29% changed positions. Researchers said the comparison group limits conclusions.",
       "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/discovery/in-a-study-of-1730-americans-a-five-minute-conversation-with-an-ai-chatbot-made-29-of-people-abandon-a-false-belief-they-held-and-the-same-chatbot-was-even-more-persuasive-when-people-were-told-it-was-a-human-expert/articleshow/137054588.cms",
-      "publishedAt": "2026-12-26T08:26:53.000Z",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/a-five-minute-conversation-with-an-ai-chatbot-was-enough-to-change-the-minds-of-29-of-people-who-held-false-beliefs-a-study-of-1730-americans-found-the-chatbot-was-even-more-persuasive-when-they-thought-they-were-speaking-to-a-human-expert/articleshow/137036357.cms",
+      "publishedAt": "2026-12-27T08:36:00.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🤖"
-    },
-    {
-      "id": "1fl09h0",
-      "feed": "serious",
-      "headline": "White-footed dunnarts return to Mornington Peninsula after cat removal and conservation work",
-      "summary": "Parks Victoria says white-footed dunnarts are returning across Australia's Mornington Peninsula. Their presence had fallen from ten per cent of sites to one per cent in 2019. Rangers and Balirt Biik teams removed 22 cats in 50 nights. Foxes, feral cats, visitor disturbance and pets remain threats, so monitoring and resident support are needed.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/australias-mornington-peninsula-recorded-white-footed-dunnarts-at-just-1-of-survey-sites-in-2019-rangers-removed-22-feral-cats-and-many-foxes-and-the-tiny-native-mammals-are-now-found-at-most-surveyed-camera-sites/articleshow/137033956.cms",
-      "publishedAt": "2026-12-25T15:31:16.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🐭"
-    },
-    {
-      "id": "ouhg4n",
-      "feed": "serious",
-      "headline": "Voyager 1 sends data again after NASA engineers fix onboard fault",
-      "summary": "Voyager 1 is sending measurements to Earth again after engineers fixed an onboard fault. It had stopped returning science and engineering data on November 14, though its carrier signal remained detectable. Telemetry returned on December 8, followed by science transmissions on December 17, with the first measurements arriving two days later. Engineers are reviewing computer memory and spacecraft health, and assessing whether its clock needs resetting.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/space/nasa-engineers-turned-to-records-of-a-problem-from-45-years-ago-when-voyager-1-stopped-sending-data-in-november-the-spacecraft-launched-in-1977-is-once-again-transmitting-scientific-measurements-to-earth/articleshow/137019107.cms",
-      "publishedAt": "2026-12-25T13:38:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛰️"
     }
   ],
   "drop": {
@@ -782,6 +818,18 @@
     ]
   },
   "held": [
+    {
+      "id": "1es5hr6",
+      "feed": "stupid",
+      "headline": "Austrian cow uses a brush to scratch herself in a way rarely seen in animals",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/a-cow-in-austria-has-an-unusual-way-of-dealing-with-itches-she-cannot-reach-researchers-watched-her-use-a-brush-in-two-different-ways-and-uncovered-a-behaviour-previously-associated-with-humans-and-chimpanzees/articleshow/137008486.cms",
+      "publishedAt": "2026-12-27T08:35:03.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.6
+    },
     {
       "id": "19dk9b1",
       "feed": "serious",
@@ -1119,18 +1167,6 @@
       "confidence": 0.6
     },
     {
-      "id": "qn00xp",
-      "feed": "stupid",
-      "headline": "Wisdom Returns To Nesting Grounds: Wisdom prepares nest with new companion; egg-laying remains uncertain",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/nature/a-wild-albatross-banded-in-1956-after-she-had-laid-an-egg-is-now-at-least-75-and-believed-to-be-the-worlds-oldest-wild-bird-this-month-she-was-seen-building-a-nest-on-a-remote-pacific-atoll-with-a-new-partner/articleshow/137036136.cms",
-      "publishedAt": "2026-12-25T10:25:00.000Z",
-      "absurdity": 2,
-      "india": false,
-      "confidence": 0.5
-    },
-    {
       "id": "5zc2ij",
       "feed": "serious",
       "headline": "Robinhood CEO wants employees to be ‘24/7 employees’ with AI help: ‘You can do this while still sleeping’",
@@ -1177,66 +1213,6 @@
       "absurdity": 1,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "a924b4",
-      "feed": "serious",
-      "headline": "Designer posts Meta Muse concept video on X, Alexandr Wang invites for interview",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/designer-posts-meta-muse-concept-video-on-x-alexandr-wang-invites-for-interview-3069410-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T08:15:41.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "6z05dn",
-      "feed": "serious",
-      "headline": "T-80 और T-90M का खतरनाक मेल, रूस ने तैयार किया नया हाइब्रिड टैंक",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/defence-news/story/russia-t80bvm2-ryvok-2-tank-t90m-turret-arena-m-drone-protection-dskc-2732205-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T08:15:08.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.75
-    },
-    {
-      "id": "85xs6i",
-      "feed": "serious",
-      "headline": "Three vehicles in Uma Bharti's convoy collide in MP's Raisen; BJP leader safe, three injured",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/madhya-pradesh/three-vehicles-in-uma-bhartis-convoy-collide-in-mps-raisen-bjp-leader-safe-three-injured/article71861540.ece",
-      "publishedAt": "2026-12-27T08:13:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "s7mz0c",
-      "feed": "serious",
-      "headline": "Kochi police bust couple-swapping racket at Christmas-New Year party; 4 arrested",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/kochi/story/kochi-couple-swapping-racket-busted-four-arrested-police-raid-ptag-3069315-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T08:02:45.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "y5ho7n",
-      "feed": "serious",
-      "headline": "Mohammed Shami in our team, says RLD chief, silent on cricketer's UP poll foray",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/elections/assembly/story/mohammed-shami-rld-in-our-team-time-will-tell-if-part-of-playing-x-jayant-chaudhary-uttar-pradesh-amroha-cricket-match-3069404-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T08:01:20.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.65
     }
   ]
 }
