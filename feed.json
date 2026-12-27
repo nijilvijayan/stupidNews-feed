@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T10:26:39.338Z",
+  "generatedAt": "2026-12-27T11:26:44.212Z",
   "stupid": [
     {
-      "id": "1n5zc3q",
+      "id": "1234zw9",
       "feed": "stupid",
-      "headline": "Mexican dentist accepts Pokémon cards as payment for treatment",
-      "summary": "A dentist in Puebla, Mexico, is letting patients trade Pokémon cards for discounts on dental treatment. The offer covers procedures such as tooth extractions and fillings. Patients with a stash of cards in the cupboard may now find them useful for something other than battles.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/mexican-dentist-accepts-pok-mon-cards-as-payment-for-tooth-extractions-fillings-101798356437647.html",
-      "publishedAt": "2026-12-27T07:52:20.000Z",
+      "headline": "Mexican dentist accepts Pokémon cards as payment for dental treatment",
+      "summary": "A dentist in Mexico is letting patients pay for dental treatment with Pokémon cards. The report, based only on its headline, gives no further details on how the cards are valued or how many patients have paid this way. Trading cards as currency is unusual, but it seems to be a hit with collectors.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/trending-news/story/mexican-dentist-lets-patients-pay-for-dental-treatment-with-pokemon-cards-3069476-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T10:43:49.000Z",
       "absurdity": 3,
       "india": false,
       "emoji": "🦷"
@@ -135,30 +135,6 @@
       "emoji": "🎟️"
     },
     {
-      "id": "1jvysyx",
-      "feed": "stupid",
-      "headline": "US police arrest man in Santa suit for alleged drunk driving",
-      "summary": "Police in the US have arrested a man for allegedly driving under the influence while dressed as Santa Claus. According to the report, the driver in the Santa suit asked deputies after his arrest whether they wanted a photo with him. No further details about the incident were given in the available text.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/santa-claus-makes-it-to-naughty-list-us-police-arrests-man-for-allegedly-driving-under-influence-101798195991652.html",
-      "publishedAt": "2026-12-25T11:01:50.000Z",
-      "absurdity": 3,
-      "india": false,
-      "emoji": "🎅"
-    },
-    {
-      "id": "1euyb00",
-      "feed": "stupid",
-      "headline": "Baghpat girl's leave request to DM amid fog goes viral",
-      "summary": "A little girl from Baghpat in Uttar Pradesh has become popular on social media after asking the District Magistrate for a holiday. She made the appeal while on her way to school amid heavy fog and cold weather. The video has won hearts online, with many viewers finding her request sweet and relatable.",
-      "source": "India.com",
-      "url": "https://www.india.com/viral/dm-sahab-chhutti-please-little-girl-from-uttar-pradeshs-baghpat-appeals-to-dm-for-holidays-wins-hearts-online-viral-8556488/",
-      "publishedAt": "2026-12-24T10:35:31.000Z",
-      "absurdity": 2,
-      "india": true,
-      "emoji": "🧒"
-    },
-    {
       "id": "18l2xak",
       "feed": "stupid",
       "headline": "Minnesota woman's holiday display gives her home a funny nickname",
@@ -245,16 +221,136 @@
   ],
   "serious": [
     {
+      "id": "1y19xq2",
+      "feed": "serious",
+      "headline": "Tourist sends SOS as heavy snow cuts off Kashmir",
+      "summary": "A tourist has made an emergency appeal for help after heavy snowfall cut off parts of Kashmir. In the plea, the tourist asked whether anyone would act only after everyone had died. The available text gives no further details on the number of people affected or the relief efforts under way.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/jammu-kashmir-snowfall-thousands-stranded-rescue-weather-vaishno-devi-srinagar-3069496-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T11:20:32.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "❄️"
+    },
+    {
+      "id": "6azhyj",
+      "feed": "serious",
+      "headline": "Governor launches four diabetes drugs and a nationwide screening drive",
+      "summary": "The Governor has launched four diabetes drugs along with a nationwide screening drive. No further details were provided in the available text, including the names of the drugs, who will be screened, or when the drive will begin.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/governor-launches-four-diabetes-drugs-nationwide-screening-drive/article71861688.ece",
+      "publishedAt": "2026-12-27T11:18:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💊"
+    },
+    {
+      "id": "1t5mlnb",
+      "feed": "serious",
+      "headline": "Telangana Congress leader and grandmother named in tribal youth death case",
+      "summary": "A local Congress leader, Suresh Yadav, and his grandmother have been named in the death case of a tribal youth. According to the family of Zomato rider Rajesh, the dispute began after his scooter allegedly touched Yadav's Audi. No other details of the case were available in the given text.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/telangana-news/telangana-congress-leader-grandmother-named-in-tribal-youth-death-case-12517885#publisher=newsstand",
+      "publishedAt": "2026-12-27T11:04:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "1a9wag6",
+      "feed": "serious",
+      "headline": "Bike-borne chain snatchers drag woman, leaving her with severe neck injuries",
+      "summary": "A woman suffered severe neck injuries after chain snatchers on a bike dragged her. Police said the men left her and sped off only after she cried for help and told them that the chain was not made of gold. No further details on the location or any arrests were given.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/bike-borne-chain-snatchers-drag-woman-victim-sustains-severe-neck-injuries/article71861733.ece",
+      "publishedAt": "2026-12-27T11:03:59.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "1y0qfyt",
+      "feed": "serious",
+      "headline": "Rahul Gandhi alleges 'vote chori' in U.P., seeks impartial probe",
+      "summary": "Congress leader Rahul Gandhi has alleged 'vote chori' in Uttar Pradesh. He shared an investigation video by a leading Hindi daily. He alleges that voters from Bihar are being enrolled in constituencies along the State's border, and has sought an impartial probe into the matter.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/rahul-gandhi-alleges-vote-chori-in-up-shares-investigation-video-of-a-leading-hindi-daily/article71861659.ece",
+      "publishedAt": "2026-12-27T10:59:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "1molobi",
+      "feed": "serious",
+      "headline": "Punjab government to challenge Amritpal Singh's parole",
+      "summary": "The Punjab government has said it will challenge the parole granted to Amritpal Singh. The state's stand is that peace and harmony come first. The available text does not give further details on the parole terms or on where and when the challenge will be filed.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/punjab-government-challenges-amritpal-singh-parliament-custody-parole-3069478-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T10:54:40.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "sxgb8m",
+      "feed": "serious",
+      "headline": "West Bengal to provide Hasina security up to border, says CM Suvendu Adhikari",
+      "summary": "West Bengal Chief Minister Suvendu Adhikari said he did not know whether Sheikh Hasina would go or not. If she does, he said, it is the responsibility of the State police and government to provide full security and respect up to the zero point of the border.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-government-to-provide-security-to-sheikh-hasina-till-border-says-cm-adhikari/article71861582.ece",
+      "publishedAt": "2026-12-27T10:49:43.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛡️"
+    },
+    {
       "id": "zznpgm",
       "feed": "serious",
       "headline": "Hyderabad crime up 7% in 2026, cybercrime rises 47%",
       "summary": "Crime in Hyderabad rose 7% in 2026, according to the figures reported. Crimes against women increased 19% and cybercrime cases climbed 47%. NDPS cases went up 39%, while drug seizures showed a shift in the quantities of substances recovered. Road accident deaths fell 16%.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/telangana/cybercrime-cases-rise-47-and-ndps-cases-increase-39-drug-seizures-show-a-shift-in-the-quantities-of-substances-recovered-while-road-accident-deaths-fall-16/article71861511.ece",
-      "publishedAt": "2026-12-27T10:19:41.000Z",
+      "publishedAt": "2026-12-27T10:43:16.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚓"
+    },
+    {
+      "id": "18r21b6",
+      "feed": "serious",
+      "headline": "J&K CM says every effort being made to rescue people in snowfall crisis",
+      "summary": "Jammu and Kashmir Chief Minister Omar Abdullah said every effort is being made to pull people out of the snowfall crisis. He said he is not sitting in Jammu doing video conferences, nor in Dubai making phone calls, but is on the ground with the people, out in the field.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/making-every-effort-to-pull-people-out-of-snowfall-crisis-jk-cm/article71861563.ece",
+      "publishedAt": "2026-12-27T10:29:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏔️"
+    },
+    {
+      "id": "mrsmm7",
+      "feed": "serious",
+      "headline": "NTA cancels CSIR-UGC NET exam at Srinagar centres; candidates to get another chance",
+      "summary": "The National Testing Agency has cancelled the CSIR-UGC NET exam at its centres in Srinagar. Candidates affected by the cancellation will get a second chance to take the exam. The available text does not specify the reason for the cancellation or the date of the fresh exam.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/education-today/news/story/csir-ugc-net-december-2026-fresh-date-srinagar-baramulla-weather-3069471-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T10:27:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📝"
+    },
+    {
+      "id": "769i6",
+      "feed": "serious",
+      "headline": "Meghalaya coal mine blast: death toll hits 10, police form SIT",
+      "summary": "The death toll in the Meghalaya coal mine blast has risen to 10. Specialised National Disaster Response Force rescuers descended into the mine's caverns on December 25, the second day of the rescue operation, looking for survivors. The Chief Minister has directed officials to identify those behind the blast, and police have formed an SIT.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-cm-directs-officials-to-identify-those-behind-coal-mine-blast-police-form-sit/article71861527.ece",
+      "publishedAt": "2026-12-27T10:23:56.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
     },
     {
       "id": "12wfajn",
@@ -269,186 +365,6 @@
       "emoji": "⚖️"
     },
     {
-      "id": "1ufcj0",
-      "feed": "serious",
-      "headline": "Centre keeps no data on inter-State transfer of captive elephants, Rajya Sabha told",
-      "summary": "The Union government does not maintain data on inter-State transfers of captive elephants, the Minister told the Rajya Sabha. He said such transfers are regulated under the Wildlife (Protection) Act, 1972, and the Captive Elephant (Transfer or Transport) Rules, 2024.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/union-government-does-not-maintain-data-on-inter-state-transfer-of-captive-elephants-minister-tells-rajya-sabha/article71861663.ece",
-      "publishedAt": "2026-12-27T10:14:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🐘"
-    },
-    {
-      "id": "7ndzzy",
-      "feed": "serious",
-      "headline": "Dhaka says only extradition, no forced entry, after receiving Hasina letter",
-      "summary": "Dhaka has said there will be no forced entry, only extradition, after it received a letter from Sheikh Hasina. The available text gives no further details on the contents of the letter or the next steps.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-return-to-bangladesh-pm-tarique-rahman-bnp-government-extradition-awami-league-itspc-3069425-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T10:08:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📩"
-    },
-    {
-      "id": "1dx149w",
-      "feed": "serious",
-      "headline": "Akhilesh Yadav alleges two companies worked for both BJP and U.P. government",
-      "summary": "Akhilesh Yadav alleged that two companies were working simultaneously for the BJP, the Uttar Pradesh government and election authorities. He claimed the two firms had the same directors between 2010 and 2017 and had handled BJP's election campaigns as well as government publicity assignments.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-yadav-alleges-two-companies-working-simultaneously-for-bjp-up-government-election-authorities/article71861667.ece",
-      "publishedAt": "2026-12-27T10:05:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "va8gf6",
-      "feed": "serious",
-      "headline": "Sheikh Hasina to reach Kolkata on December 27, a day before Bangladesh return",
-      "summary": "Sheikh Hasina will arrive in Kolkata on December 27, a day before her planned return to Bangladesh. Awami League leader Hasan Mahmud said the timing of her arrival is being kept secret for security reasons. The BSF has intensified surveillance along the India-Bangladesh border at Petrapole in North 24 Parganas, West Bengal.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
-      "publishedAt": "2026-12-27T10:01:25.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "118kc48",
-      "feed": "serious",
-      "headline": "What Tamil Nadu's drought declaration means for farmers and others",
-      "summary": "An explainer looks at what the Tamil Nadu government's drought declaration means for farmers and other sections of society. The State suffered a huge rainfall deficit during the Northeast monsoon, which ordinarily yields about 50% of its annual rainfall.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece",
-      "publishedAt": "2026-12-27T09:53:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌾"
-    },
-    {
-      "id": "p6epdc",
-      "feed": "serious",
-      "headline": "Bengal CM Suvendu opposes vandalism in cinemas over film 'King'",
-      "summary": "Bengal Chief Minister Suvendu said a scene in the film 'King' hurt Hindu sentiments, but opposed vandalism and protests in cinemas. Protests over the screening of the film were staged in Kolkata, Siliguri, Krishnanagar and Malda.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/bengal-cm-suvendu-says-king-scene-hurt-hindu-sentiments-opposes-vandalism-protests-in-cinemas/article71861645.ece",
-      "publishedAt": "2026-12-27T09:45:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎬"
-    },
-    {
-      "id": "3104o6",
-      "feed": "serious",
-      "headline": "Keralam CM Satheesan criticised by Congress workers over attending lawyer's family wedding",
-      "summary": "Keralam Chief Minister V.D. Satheesan is under fire from Congress workers for attending a family wedding of a lawyer accused of hatemongering. Krishnaraj says he stands by his earlier statement that Rahul Gandhi is a political fraud and Sonia Gandhi a foreigner who later took Indian citizenship.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/keralam-cm-vd-satheesan-under-fire-from-congress-workers-for-attending-family-wedding-of-lawyer-accused-of-hatemongering/article71861612.ece",
-      "publishedAt": "2026-12-27T09:42:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📰"
-    },
-    {
-      "id": "ghmf0a",
-      "feed": "serious",
-      "headline": "AIADMK general council passes 19 resolutions against TVK government, backs Palaniswami",
-      "summary": "The AIADMK general council adopted 19 resolutions and reaffirmed its faith in Palaniswami. A major portion criticised the TVK government, citing custodial deaths, deaths in prisons, the death of 41 people in the Karur incident, sexual assaults and murders of children, and murders of senior citizens for property.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-general-council-adopts-19-resolutions-targeting-tvk-government-reaffirms-faith-in-palaniswami/article71861628.ece",
-      "publishedAt": "2026-12-27T09:42:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "12brsw2",
-      "feed": "serious",
-      "headline": "Extradition or voluntary return: the passport question over Hasina's journey home",
-      "summary": "The report examines whether Sheikh Hasina's journey home would be an extradition or a voluntary return, and points to a puzzle around her passport. The available text gives no further details.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/sheikh-hasina-return-extradition-vs-voluntary-return-passport-puzzle-hasina-journey-home-deadlock-confronts-india-bangladesh-3069448-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T09:41:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛂"
-    },
-    {
-      "id": "u6vskh",
-      "feed": "serious",
-      "headline": "Saraswat Bank suspends online banking after cyber incident, says accounts safe",
-      "summary": "Saraswat Bank has suspended its online banking services following a cyber incident. The bank has said that customer accounts are safe. No further details about the nature of the incident or when services will resume were given in the available report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/saraswat-bank-suspends-online-banking-after-cyber-incident-says-accounts-safe-3069443-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T09:36:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
-    },
-    {
-      "id": "1xtj7vt",
-      "feed": "serious",
-      "headline": "Tourist charges phone in car during J&K power cut, gets buried in snow",
-      "summary": "A tourist named Saqib in Jammu and Kashmir reportedly faced trouble after his hotel had no electricity. He charged his mobile phone in his car and, according to the report, also switched on the car heater to protect himself from the freezing cold. Heavy snow then reportedly buried the vehicle.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/no-power-in-jammu-kashmir-sonamarg-hotel-tourist-charges-phone-in-car-snow-buries-him-12517652#publisher=newsstand",
-      "publishedAt": "2026-12-27T09:33:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "❄️"
-    },
-    {
-      "id": "1htji1s",
-      "feed": "serious",
-      "headline": "Army jawans brave heavy snowfall to evacuate ailing 70-year-old",
-      "summary": "Army jawans braved heavy snowfall to evacuate an ailing 70-year-old. The report gives no further details on the location, the person's condition or how the rescue was carried out.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/newsmo/short-videos/army-jawans-brave-heavy-snowfall-to-evacuate-ailing-70-year-old-3069449-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T09:32:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🪖"
-    },
-    {
-      "id": "1e7m1xi",
-      "feed": "serious",
-      "headline": "Suvendu Adhikari says Bengal will secure Sheikh Hasina up to border if she comes",
-      "summary": "Suvendu Adhikari said Bengal would provide adequate security to Sheikh Hasina if she comes to Kolkata and travels from there towards the India-Bangladesh border. He said she would be protected throughout the journey up to the zero point.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/west-bengal-will-provide-security-for-sheikh-hasina-up-to-zero-point-if-she-comes-suvendu-adhikari-12517637#publisher=newsstand",
-      "publishedAt": "2026-12-27T09:30:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛡️"
-    },
-    {
-      "id": "1dsyiw5",
-      "feed": "serious",
-      "headline": "NTA introduces lifetime profile, one registration for CUET and NEET candidates",
-      "summary": "The National Testing Agency has introduced a lifetime profile for candidates. Under the new system, a single registration will serve for exams such as CUET and NEET. The available report does not provide further details on how the system will work or when it takes effect.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/education-today/news/story/nta-lifetime-profile-cuet-neet-jee-main-ugc-net-candidates-3069441-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T09:28:57.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📝"
-    },
-    {
-      "id": "1kc3rfg",
-      "feed": "serious",
-      "headline": "Pune couple arrested in Rs 93-crore Bank of Maharashtra cyber fraud case",
-      "summary": "A couple from Pune has been arrested in connection with a cyber fraud case involving Rs 93 crore at Bank of Maharashtra. The available report gives no further details about the alleged fraud or the role of the arrested persons.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/bank-of-maharashtra-cyber-fraud-pune-couple-arrested-rs-92-54-crore-case-3069434-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T09:26:43.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
-    },
-    {
       "id": "1om0q64",
       "feed": "serious",
       "headline": "NASA astronaut Anil Menon to spacewalk on December 27 to fix ISS cooling",
@@ -461,18 +377,6 @@
       "emoji": "🚀"
     },
     {
-      "id": "1lvetsa",
-      "feed": "serious",
-      "headline": "Coimbatore techie asked boyfriend 'Will you kill me?' before murder, report says",
-      "summary": "Swathi, a Coimbatore techie who was due to turn 25 on December 25, met R Sanjay, 25, on December 23 for a pre-birthday celebration along with a friend. Sanjay is the accused in her murder. According to the report, she asked him, 'Will you kill me?' before the killing.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/coimbatore-techie-murder-case-will-you-kill-me-coimbatore-techie-asked-accused-boyfriend-before-murder-severed-head-12517465#publisher=newsstand",
-      "publishedAt": "2026-12-27T09:25:54.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
       "id": "9ds9ew",
       "feed": "serious",
       "headline": "Olive Ridley turtle tagged in Odisha travels over 7,000 km to Sri Lanka and back",
@@ -483,6 +387,78 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🐢"
+    },
+    {
+      "id": "cy1a5t",
+      "feed": "serious",
+      "headline": "Karnataka minister says stop at two stanzas of Vande Mataram or face case",
+      "summary": "A Karnataka minister has warned that people should stop at two stanzas of Vande Mataram or face a case. The state's two-stanza rule clashes with the Centre's instructions, which prescribe all six stanzas, and with the Prevention of Insults to National Honour (Amendment) Act, 2026, according to the report.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/karnataka-news/stop-at-2-stanzas-or-face-case-karnataka-minister-shivraj-tangadagi-on-vande-mataram-row-12517036",
+      "publishedAt": "2026-12-27T05:41:44.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🇮🇳"
+    },
+    {
+      "id": "rle5gq",
+      "feed": "serious",
+      "headline": "Iranians fear a difficult year ahead after turbulent 2026",
+      "summary": "Iranians from all walks of life are worried about the year ahead, according to the report. They describe a year defined by protests, war and internet shutdowns. The headline quotes one sentiment: \"You think things can't get worse.\" The text offers few further details on the specific events or people affected.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+      "publishedAt": "2026-12-27T11:11:06.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇮🇷"
+    },
+    {
+      "id": "dnv1sl",
+      "feed": "serious",
+      "headline": "Gaza doctor Abu Safia completes two years in Israeli detention",
+      "summary": "Gaza doctor Abu Safia, aged 53, has now spent two years in Israeli detention. According to the report, he has been held without charge and subjected to torture. There have been repeated calls for his release. The text provides no further details on his case or on the response to those calls.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
+      "publishedAt": "2026-12-27T11:09:07.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚕️"
+    },
+    {
+      "id": "g4pisl",
+      "feed": "serious",
+      "headline": "Hasina urges Awami League supporters to march to Benapole before return",
+      "summary": "Sheikh Hasina has addressed Awami League supporters ahead of her return to Bangladesh, asking them to march to Benapole, according to the headline. The text provides no further details on the timing of her return, the purpose of the march, or any reaction from authorities.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/start-from-your-place-march-for-benapole-sheikh-hasina-to-awami-league-supporters-ahead-of-bangladesh-return-3069493-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T10:52:52.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇧🇩"
+    },
+    {
+      "id": "jcsaf4",
+      "feed": "serious",
+      "headline": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+      "summary": "A fire broke out at a retirement home in southern Brazil on Christmas Day. At least 14 people were killed, according to the report. The blaze engulfed the facility and left more than a dozen residents dead. The text does not give details on the cause of the fire or on any injured survivors.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+      "publishedAt": "2026-12-27T10:33:45.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🔥"
+    },
+    {
+      "id": "13knkmy",
+      "feed": "serious",
+      "headline": "AI chat lowered confidence in false political claims, study of 1,730 Americans finds",
+      "summary": "An experiment with 1,730 Americans found that conversations with AI lowered confidence in political claims for three in ten participants. They discussed elections, nuclear power, climate change and vaccine safety with GPT-4o, presented as ChatGPT, an expert or a respondent. Those who believed they spoke to an expert grew less confident, and about 29% changed positions. Researchers said the comparison group limits conclusions.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/a-five-minute-conversation-with-an-ai-chatbot-was-enough-to-change-the-minds-of-29-of-people-who-held-false-beliefs-a-study-of-1730-americans-found-the-chatbot-was-even-more-persuasive-when-they-thought-they-were-speaking-to-a-human-expert/articleshow/137036357.cms",
+      "publishedAt": "2026-12-27T08:36:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤖"
     }
   ],
   "drop": {
@@ -806,6 +782,18 @@
     ]
   },
   "held": [
+    {
+      "id": "1mg2fgn",
+      "feed": "stupid",
+      "headline": "Mistletoe's genome is 30 times larger than human DNA, earns Guinness record",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/mistletoes-genome-is-30-times-larger-than-human-dna-earns-guinness-record-101798366333538.html",
+      "publishedAt": "2026-12-27T10:35:48.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.6
+    },
     {
       "id": "ga26gw",
       "feed": "stupid",
@@ -1143,30 +1131,6 @@
       "confidence": 0.6
     },
     {
-      "id": "1yptu1m",
-      "feed": "serious",
-      "headline": "IITian founder recalls Mumbai slum roots while thanking Anand Mahindra for hailing his clean-tech startup",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/iitian-founder-recalls-mumbai-slum-roots-while-thanking-anand-mahindra-for-hailing-his-clean-tech-startup-101798194371445.html",
-      "publishedAt": "2026-12-25T10:36:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "5zc2ij",
-      "feed": "serious",
-      "headline": "Robinhood CEO wants employees to be ‘24/7 employees’ with AI help: ‘You can do this while still sleeping’",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/robinhood-ceo-wants-employees-to-be-24-7-employees-with-ai-help-you-can-do-this-while-still-sleeping-101798193513864.html",
-      "publishedAt": "2026-12-25T10:23:35.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "1auxooo",
       "feed": "stupid",
       "headline": "From white to red: Gutkha stains in Gulmarg’s snow leaves internet angry | Viral",
@@ -1200,6 +1164,18 @@
       "publishedAt": "2026-12-25T04:57:53.000Z",
       "absurdity": 1,
       "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "an1z0k",
+      "feed": "serious",
+      "headline": "Sri Lankan Navy rescues drowning elephant",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/sri-lankan-navy-rescues-drowning-elephant-3069491-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T10:49:27.000Z",
+      "absurdity": 0,
+      "india": false,
       "confidence": 0.6
     }
   ]
