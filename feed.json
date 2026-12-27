@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T15:26:42.129Z",
+  "generatedAt": "2026-12-27T15:30:38.291Z",
   "stupid": [
     {
       "id": "bbfibk",
@@ -149,6 +149,18 @@
   ],
   "serious": [
     {
+      "id": "135ai6h",
+      "feed": "serious",
+      "headline": "Stepmother detained over child's killing after alleged assault",
+      "summary": "A stepmother has been taken into custody in connection with the death of a child. According to the headline, the child was allegedly made to stand in a punishment posture with a brick placed on the back, and was then strangled to death. No other details were available.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/ghaziabad-stepmother-of-strangling-10-year-old-son-suhana-village-lclcn-strc-2732467-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T15:24:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
       "id": "f2z4ws",
       "feed": "serious",
       "headline": "Commuters urge Southern Railway to run cheaper AC suburban trains at Arakkonam",
@@ -195,18 +207,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🎓"
-    },
-    {
-      "id": "135ai6h",
-      "feed": "serious",
-      "headline": "Stepmother detained over child's killing after alleged assault",
-      "summary": "A stepmother has been taken into custody in connection with the death of a child. According to the headline, the child was allegedly made to stand in a punishment posture with a brick placed on the back, and was then strangled to death. No other details were available.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/uttar-pradesh/story/ghaziabad-stepmother-of-strangling-10-year-old-son-suhana-village-lclcn-strc-2732467-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T15:15:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
     },
     {
       "id": "zznpgm",
@@ -329,18 +329,6 @@
       "emoji": "🚓"
     },
     {
-      "id": "152eg2m",
-      "feed": "serious",
-      "headline": "DCA drive finds violations in blood centres",
-      "summary": "A drive by the Drugs Control Administration (DCA) has exposed violations in blood centres. Officials say many facilities were found to be running without approved medical officers and technical staff.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/dca-drive-exposes-violations-in-blood-centres/article71862103.ece",
-      "publishedAt": "2026-12-27T15:01:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🩸"
-    },
-    {
       "id": "1om0q64",
       "feed": "serious",
       "headline": "NASA astronaut Anil Menon to spacewalk on December 27 to fix ISS cooling",
@@ -377,16 +365,28 @@
       "emoji": "🚢"
     },
     {
-      "id": "a20hh4",
+      "id": "moicu8",
       "feed": "serious",
-      "headline": "Israel kills Hezbollah commander in Lebanon and Hamas official in Gaza",
-      "summary": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza. The Jerusalem Daily report also mentions protests in Tel Aviv.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-      "publishedAt": "2026-12-27T15:00:43.000Z",
+      "headline": "Asian nations face fresh cyber attacks as hackers widen their targets",
+      "summary": "Nations across Asia are facing new cyber attacks as hackers expand the range of their targets. Banks across the region are calling back staff from leave this weekend to reinforce their systems. Artificial intelligence is adding firepower to the attacks, according to the report. No further details on the attackers or affected institutions were provided.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/technology/asia-nations-face-new-cyber-attacks-as-hackers-expand-targets-12518395",
+      "publishedAt": "2026-12-27T14:05:40.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🌍"
+      "emoji": "🔐"
+    },
+    {
+      "id": "13knkmy",
+      "feed": "serious",
+      "headline": "AI chat lowered confidence in false political claims, study of 1,730 Americans finds",
+      "summary": "An experiment with 1,730 Americans found that conversations with AI lowered confidence in political claims for three in ten participants. They discussed elections, nuclear power, climate change and vaccine safety with GPT-4o, presented as ChatGPT, an expert or a respondent. Those who believed they spoke to an expert grew less confident, and about 29% changed positions. Researchers said the comparison group limits conclusions.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/a-five-minute-conversation-with-an-ai-chatbot-was-enough-to-change-the-minds-of-29-of-people-who-held-false-beliefs-a-study-of-1730-americans-found-the-chatbot-was-even-more-persuasive-when-they-thought-they-were-speaking-to-a-human-expert/articleshow/137036357.cms",
+      "publishedAt": "2026-12-27T08:36:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤖"
     }
   ],
   "drop": {
