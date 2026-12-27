@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T22:26:04.871Z",
+  "generatedAt": "2026-12-27T23:26:17.723Z",
   "stupid": [
     {
       "id": "bbfibk",
@@ -137,6 +137,18 @@
   ],
   "serious": [
     {
+      "id": "6nh9gt",
+      "feed": "serious",
+      "headline": "Record Himalayan snow and rain raise avalanche and landslide threat",
+      "summary": "Record snow and rain in the Himalayan region have raised the threat of avalanches and landslides. At least 10 people have died in the region in the past 48 hours. Experts link the heavier precipitation to El Niño.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T22:37:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏔️"
+    },
+    {
       "id": "f1xs8k",
       "feed": "serious",
       "headline": "Punjab and Haryana HC cancels parole order for Amritpal's Parliament attendance",
@@ -257,16 +269,16 @@
       "emoji": "🛣️"
     },
     {
-      "id": "1fu7hsx",
+      "id": "b7gexo",
       "feed": "serious",
-      "headline": "TDB president K. Jayakumar dies after collapsing at Sabarimala",
-      "summary": "Travancore Devaswom Board president K. Jayakumar died after collapsing at Sabarimala. He complained of physical discomfort and fainted near Appachimedu while walking down the hill to Pampa. He had just chaired a review meeting on preparations for Makaravilakku.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
-      "publishedAt": "2026-12-27T19:30:46.000Z",
+      "headline": "Axis Bank reports cyber security incident, says operations not affected",
+      "summary": "Axis Bank has flagged a cyber security incident in a regulatory filing. The bank said all banking services, including digital banking and payment services, are unimpacted and continuing uninterrupted. The headline says an assessment of the incident is still continuing. No further details about the nature of the incident were given in the available text.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/axis-bank-flags-cyber-security-incident-says-no-impact-on-operations-as-assessment-continues-12519201",
+      "publishedAt": "2026-12-27T19:55:19.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🕯️"
+      "emoji": "🏦"
     },
     {
       "id": "1ft7prm",
@@ -278,6 +290,18 @@
       "publishedAt": "2026-12-27T16:33:01.000Z",
       "absurdity": 0,
       "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "5ly60u",
+      "feed": "serious",
+      "headline": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+      "summary": "Dr Hussam Abu Safia, a doctor from Gaza, has entered his third year in Israeli detention. He is being held without charge or trial. No other details about his case, the conditions of his detention or any official response were provided in the available text.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+      "publishedAt": "2026-12-27T22:41:07.000Z",
+      "absurdity": 0,
+      "india": false,
       "emoji": "⚖️"
     },
     {
@@ -351,30 +375,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🚀"
-    },
-    {
-      "id": "1538hvp",
-      "feed": "serious",
-      "headline": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-      "summary": "Sudan has declared Ethiopia an aggressor state. It accuses Ethiopia of launching attacks from its territory on December 25.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-      "publishedAt": "2026-12-27T19:27:35.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌍"
-    },
-    {
-      "id": "9ds9ew",
-      "feed": "serious",
-      "headline": "Olive Ridley turtle tagged in Odisha travels over 7,000 km to Sri Lanka and back",
-      "summary": "An Olive Ridley turtle tagged at Odisha's Gahirmatha coast has completed a year of satellite tracking. During this period, it travelled more than 7,000 km, reaching Sri Lankan waters and returning to Odisha.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/olive-ridley-turtle-travels-over-7-000-km-from-odisha-to-sri-lanka-and-back-temjen-imna-along-reacts-101798342318663.html",
-      "publishedAt": "2026-12-27T06:12:41.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🐢"
     }
   ],
   "drop": {
@@ -603,6 +603,18 @@
       "confidence": 0.6
     },
     {
+      "id": "1yh0epu",
+      "feed": "serious",
+      "headline": "Woman Stands On Boot Of Moving Car In Santa Outfit, Police Launch Probe",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/woman-dressed-as-santa-performs-stunt-on-moving-car-in-ahmedabad-police-launch-probe-12518726",
+      "publishedAt": "2026-12-27T16:30:24.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.55
+    },
+    {
       "id": "1rmsd4d",
       "feed": "stupid",
       "headline": "Roger, a 35-year-old chimpanzee in Florida, becomes first of his species to get pacemaker",
@@ -623,6 +635,18 @@
       "url": "https://timesofindia.indiatimes.com/science/nature/more-than-28000-hollow-concrete-reef-balls-were-installed-across-eight-acres-in-virginias-lynnhaven-river-basin-oyster-numbers-across-lynnhaven-bay-and-other-restored-sites-rose-from-6-million-to-60-million/articleshow/137054721.cms",
       "publishedAt": "2026-12-27T14:37:55.000Z",
       "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "tmud8u",
+      "feed": "stupid",
+      "headline": "US Presidential Candidate In Jail In India: Many Worlds Of Lucifer Everylove",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/us-man-arrested-in-india-over-fake-papers-fought-2024-presidential-polls-12518094",
+      "publishedAt": "2026-12-27T12:55:55.000Z",
+      "absurdity": 3,
       "india": false,
       "confidence": 0.6
     },
