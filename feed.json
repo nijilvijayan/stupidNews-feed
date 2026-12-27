@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T01:27:04.640Z",
+  "generatedAt": "2026-12-27T02:26:48.807Z",
   "stupid": [
     {
       "id": "147nby3",
@@ -257,6 +257,66 @@
   ],
   "serious": [
     {
+      "id": "1956x89",
+      "feed": "serious",
+      "headline": "Sheikh Hasina to reach Kolkata today, Bangladesh trip planned tomorrow",
+      "summary": "Preparations for Sheikh Hasina's return to Bangladesh have begun, according to the headline. She is due to arrive in Kolkata today. A convoy is reportedly being readied for her journey to Bangladesh tomorrow. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/sheikh-hasina-bangladesh-return-kolkata-benapole-border-security-ntc-aktw-rpti-2732047-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T02:15:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "1o1qibg",
+      "feed": "serious",
+      "headline": "Odisha women trapped in cycles of debt from multiple lenders",
+      "summary": "Women in Odisha are getting caught in cycles of debt, borrowing from several microfinance institutions and private moneylenders to meet household expenses and repay existing loans. Limited access to formal banking, high interest rates and coercive recovery practices have deepened their financial vulnerability. This raises questions about the cost of microfinance-led financial inclusion, according to a report by Satyasundar Barik.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece",
+      "publishedAt": "2026-12-27T02:09:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💸"
+    },
+    {
+      "id": "1fzkx8z",
+      "feed": "serious",
+      "headline": "17-year-old JEE aspirant found dead in Patna hostel room",
+      "summary": "A 17-year-old student preparing for the JEE was found dead in his hostel room in Patna. No further details, including the cause of death, were available in the information provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/patna/story/patna-jee-aspirant-found-dead-hostel-room-police-probe-3069278-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T02:02:37.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "1qu6753",
+      "feed": "serious",
+      "headline": "Campus hiring slows in Tamil Nadu colleges after two decades of boom",
+      "summary": "Campus hiring is under way across colleges and universities in Tamil Nadu, but the numbers differ from the boom the state saw over the last two decades. Mass recruitment has more or less vanished. Companies now prefer students with strong critical thinking and problem-solving skills, AI and other certifications, and industry-ready skills.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/why-hiring-has-slowed-down-on-tamil-nadu-campuses/article71859995.ece",
+      "publishedAt": "2026-12-27T01:59:30.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎓"
+    },
+    {
+      "id": "npxibg",
+      "feed": "serious",
+      "headline": "Nicobar islanders say they are pressured to give up ancestral village",
+      "summary": "Nicobar islanders say they are being pressured to give up their ancestral village. Chingenh village lies along the island's southern coast, where the transhipment port component of the Union government's Great Nicobar Island project is being planned. The report does not give further details on the nature of the pressure or any official response.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/being-asked-to-give-up-ancestral-village-in-exchange-for-returning-to-others-nicobar-islanders/article71859665.ece",
+      "publishedAt": "2026-12-27T01:27:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏝️"
+    },
+    {
       "id": "1t0av21",
       "feed": "serious",
       "headline": "Bus with 51 Telangana students overturns in Andhra Pradesh's Eluru; minor injuries",
@@ -267,54 +327,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚌"
-    },
-    {
-      "id": "1o1qibg",
-      "feed": "serious",
-      "headline": "Odisha women trapped in cycles of debt from multiple lenders",
-      "summary": "Women in Odisha are getting caught in cycles of debt, borrowing from several microfinance institutions and private moneylenders to meet household expenses and repay existing loans. Limited access to formal banking, high interest rates and coercive recovery practices have deepened their financial vulnerability. This raises questions about the cost of microfinance-led financial inclusion, according to a report by Satyasundar Barik.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece",
-      "publishedAt": "2026-12-27T01:07:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💸"
-    },
-    {
-      "id": "1poib9s",
-      "feed": "serious",
-      "headline": "Weather disruption in J&K hits Srinagar flights, strands passengers",
-      "summary": "Bad weather in Jammu and Kashmir has disrupted flights to and from Srinagar, leaving passengers stranded. Special trains have been run in response to the situation. No further details were given in the report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/jk-weather-havoc-srinagar-flights-hit-passengers-stranded-special-trains-deployed-3069264-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-26T23:49:46.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌨️"
-    },
-    {
-      "id": "152nbgw",
-      "feed": "serious",
-      "headline": "Rekha Gupta flags off Delhi Metro Magenta Line extension trials",
-      "summary": "Rekha Gupta flagged off trial runs on the extension of the Delhi Metro's Magenta Line. She also opened an ARPAN Kendra. The available report gives no further details on the stretch covered, the trial schedule, or the services the new centre will offer.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-metro-magenta-line-extension-trials-munirka-arpan-kendra-rekha-gupta-3069266-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-26T22:05:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚇"
-    },
-    {
-      "id": "kldylg",
-      "feed": "serious",
-      "headline": "BJP fields 9 candidates, SP 3, for UP MLC elections",
-      "summary": "Ahead of the Uttar Pradesh Assembly polls, the BJP has fielded nine candidates for the Legislative Council (MLC) elections, while the Samajwadi Party has named three. The available text gives no further details on the candidates or the election schedule.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/elections/story/up-mlc-elections-bjp-nine-candidates-sp-three-2027-assembly-polls-3069265-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-26T22:05:19.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
     },
     {
       "id": "a6o6bo",
@@ -329,40 +341,88 @@
       "emoji": "🕯️"
     },
     {
-      "id": "1kv3e0y",
+      "id": "1qh7n7p",
       "feed": "serious",
-      "headline": "Bishnoi gang claims firing outside Aslam Chicken in Delhi's Matia Mahal",
-      "summary": "Unidentified men opened fire outside Aslam Chicken and Al-Yamin in Delhi's Matia Mahal market. No injuries were reported. The Bishnoi gang has claimed responsibility for the attack and issued a fresh threat, according to the report. No further details about the incident or any arrests were given.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/bishnoi-gang-claims-aslam-chicken-firing-near-delhis-jama-masjid-threatens-another-eatery-12516172",
-      "publishedAt": "2026-12-26T17:36:17.000Z",
+      "headline": "Family stabbing in St Petersburg leaves four dead, including children",
+      "summary": "A stabbing involving a family in St Petersburg, Russia, has left four people dead, including children. No further details, such as the circumstances or any arrests, were available in the information provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/video/family-stabbing-in-st-petersburg-florida-leaves-four-dead-including-children-ytvd-3069287-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T02:13:00.000Z",
       "absurdity": 0,
-      "india": true,
+      "india": false,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "1p4en21",
+      "feed": "serious",
+      "headline": "US warship spotted off Cuba as fears of military strike grow",
+      "summary": "A US warship has been spotted off the coast of Communist-run Cuba, as fears grow of a possible military strike. No further details were available in the information provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/us-warship-spotted-off-cuba-as-fears-of-american-military-strike-grow-3069272-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T02:09:04.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚢"
+    },
+    {
+      "id": "aoqe3e",
+      "feed": "serious",
+      "headline": "Beirut airport to suspend flights as Hezbollah supporters stage longest sit-in",
+      "summary": "Flights at Beirut airport are to be suspended as Hezbollah supporters stage their longest sit-in so far. Lebanon's national carrier has cancelled 36 flights after the protesters blocked access to the airport. No further details were provided.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "publishedAt": "2026-12-27T01:53:44.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛫"
+    },
+    {
+      "id": "es34ft",
+      "feed": "serious",
+      "headline": "Two women killed, 24 injured including Indians, in Houthi missile attack on Saudi Arabia",
+      "summary": "Two women were killed and 24 people injured in a Houthi missile attack on Saudi Arabia. The Saudi Civil Defense said the dead were an Egyptian and a Syrian national. Civilian facilities in Riyadh were damaged. The injured included eight Saudis and people from Yemen, Syria, Egypt, Bangladesh, the Philippines, India and Ethiopia.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/2-women-killed-by-missile-debris-in-saudi-arabia-amid-houthi-attacks-12516279#publisher=newsstand",
+      "publishedAt": "2026-12-27T01:53:27.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚀"
+    },
+    {
+      "id": "197ztmj",
+      "feed": "serious",
+      "headline": "Tel Aviv police use stun grenades on pro-Netanyahu protesters",
+      "summary": "Police in Tel Aviv used stun grenades against protesters supporting Prime Minister Benjamin Netanyahu, referred to as Bibi in the headline. The city saw clashes between police and demonstrators. No further details were available in the information provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/israel-protests-tel-aviv-witnesses-clashes-between-protesters-and-police-after-benjamin-netanyahus-fresh-call-for-anti-government-demonstrations-3069268-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T01:47:25.000Z",
+      "absurdity": 0,
+      "india": false,
       "emoji": "🚨"
     },
     {
-      "id": "80qkm6",
+      "id": "153138q",
       "feed": "serious",
-      "headline": "Israel claims it targeted Hezbollah chief of staff in Beirut",
-      "summary": "Israel has claimed it targeted the Hezbollah chief of staff in Beirut. The report asks whether the chief was killed. No other details were provided in the text.",
+      "headline": "Iraq on highest alert after Iran-backed militia warns residents near US embassy",
+      "summary": "Iraq has gone on its highest alert after an Iran-backed militia warned residents living near the US embassy. No further details were available in the information provided.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/israeli-army-attacks-hezbollah-chief-bilal-abu-issa-mount-lebanon-ntc-acwi-dskc-2732041-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T01:15:05.000Z",
+      "url": "https://www.indiatoday.in/world/story/iraq-puts-security-forces-on-highest-alert-after-iran-backed-militia-warns-residents-near-us-embassy-3069273-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T01:41:13.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇱🇧"
+      "emoji": "⚠️"
     },
     {
-      "id": "luvqjy",
+      "id": "mxkzc9",
       "feed": "serious",
-      "headline": "31 officers injured as pro-Netanyahu protesters clash with Israeli police",
-      "summary": "Hundreds of pro-Netanyahu demonstrators broke through barricades onto Tel Aviv's main highway, clashing with Israeli police. Riot police used stun grenades. The report says 31 officers were injured.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T00:40:13.000Z",
+      "headline": "Clashes erupt at anti-government protests in Tel Aviv, Israel",
+      "summary": "Clashes broke out at anti-government protests in Israel. Thousands of people joined the demonstrations in Tel Aviv on Saturday. No further details were available in the report.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+      "publishedAt": "2026-12-27T01:37:04.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "📢"
+      "emoji": "✊"
     },
     {
       "id": "1qa2vop",
@@ -401,88 +461,16 @@
       "emoji": "🚌"
     },
     {
-      "id": "1sckuq8",
+      "id": "wwihal",
       "feed": "serious",
-      "headline": "Dominican Republic seizes Cuba-bound fuel shipment",
-      "summary": "Dominican authorities have confiscated diesel from a Comoros-flagged vessel that was bound for Cuba. The seizure was carried out with help from two US government agencies. No other details were given in the report.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-      "publishedAt": "2026-12-27T00:00:02.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⛽"
-    },
-    {
-      "id": "1hv25fl",
-      "feed": "serious",
-      "headline": "Iraq deploys forces as Kataib Hezbollah issues US embassy warning",
-      "summary": "Iraq has deployed security forces after Kataib Hezbollah warned residents to avoid the US Embassy and banks linked to the prime minister. The report presents the developments as an explainer of what is known so far.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-      "publishedAt": "2026-12-26T23:53:03.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛡️"
-    },
-    {
-      "id": "yhfbbh",
-      "feed": "serious",
-      "headline": "Man kills woman and three children in Florida apartment, confesses on 911 call",
-      "summary": "A man killed a woman and three children in an apartment in Florida, according to the report. He then called 911 to confess. No further details were provided in the text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/us-news/story/florida-mass-killing-man-kills-woman-and-three-children-in-st-petersburg-apartment-3069270-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-26T23:49:07.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚔"
-    },
-    {
-      "id": "mf8k01",
-      "feed": "serious",
-      "headline": "Netanyahu rallies thousands in Tel Aviv against Israel's new government",
-      "summary": "Netanyahu rallied thousands of people in Tel Aviv against Israel's new government. According to police, five officers were hurt and three people described as rioters were arrested after protesters clashed with security forces.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-      "publishedAt": "2026-12-26T23:26:07.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇮🇱"
-    },
-    {
-      "id": "qeqwix",
-      "feed": "serious",
-      "headline": "Last-minute Vienna compromise saves OSCE from institutional paralysis",
-      "summary": "A diplomatic compromise reached at the eleventh hour in Vienna has pulled the Organization for Security and Co-operation in Europe back from the brink of institutional paralysis. The deal helped Europe's security organisation narrowly avoid a breakdown. The text provided gives no further details on the terms of the agreement.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
-      "publishedAt": "2026-12-26T23:05:52.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🤝"
-    },
-    {
-      "id": "5d8bfc",
-      "feed": "serious",
-      "headline": "Hezbollah protests again disrupt Beirut airport after Christmas pause",
-      "summary": "Hezbollah protests have again hit Beirut airport after a pause over Christmas. Roads are blocked, and travellers once again have to drag their suitcases to reach the airport. The situation is described as the worst showdown between Hezbollah and the government in years.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T23:03:13.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "✈️"
-    },
-    {
-      "id": "1aapq5v",
-      "feed": "serious",
-      "headline": "Woman killed, several injured in multi-vehicle collision on Mumbai-Pune Expressway",
-      "summary": "A woman was killed and several people were injured in a multi-vehicle collision on the Mumbai-Pune Expressway. After the accident, personnel from the Highway Police, Khopoli Police, the IRB Help Foundation and the Devdoot emergency response team reached the spot and launched rescue operations.",
+      "headline": "Housing sales fall 8% in top nine cities; Delhi-NCR down 22%",
+      "summary": "Housing sales in the top nine cities dropped 8%, with Delhi-NCR seeing the steepest fall at 22%. Sales stayed above the one-lakh mark despite the decline. Fresh supply of homes also fell for the second consecutive quarter.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/mumbai-pune-expressway-accident-multi-vehicle-collision-woman-killed-several-injured-what-we-know-12514112",
-      "publishedAt": "2026-12-26T06:56:50.000Z",
+      "url": "https://www.ndtvprofit.com/business/housing-sales-drop-8-in-top-9-cities-delhi-ncr-hit-hardest-with-a-22-fall-12515024",
+      "publishedAt": "2026-12-26T11:18:04.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚧"
+      "emoji": "🏠"
     }
   ],
   "drop": {
@@ -807,6 +795,18 @@
   },
   "held": [
     {
+      "id": "dsfg09",
+      "feed": "stupid",
+      "headline": "Amazon engineer quits $250,000-a-year job for window-cleaning business: ‘My life is way better’",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/amazon-engineer-quits-250-000-a-year-job-for-window-cleaning-business-my-life-is-way-better-101798334692405.html",
+      "publishedAt": "2026-12-27T01:43:08.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
       "id": "w4nbcb",
       "feed": "serious",
       "headline": "Rajasthan boy, 12, receives national bravery award for saving five children from drowning",
@@ -973,6 +973,18 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.5
+    },
+    {
+      "id": "11zvg5",
+      "feed": "serious",
+      "headline": "Mumbai, Pune Gold Rates Stay At Rs 1,25,470 For 24K Over The Holiday Weekend",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-december-26-check-18k-22k-and-24k-gold-prices-in-mumbai-pune-nagpur-and-other-cities-12513583",
+      "publishedAt": "2026-12-26T02:15:25.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
     },
     {
       "id": "1t9imx6",
@@ -1213,42 +1225,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
-    },
-    {
-      "id": "1jpivp",
-      "feed": "serious",
-      "headline": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-      "summary": "",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T00:03:03.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "1eesgi1",
-      "feed": "serious",
-      "headline": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-      "summary": "",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T23:06:43.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.5
-    },
-    {
-      "id": "l3pf4z",
-      "feed": "serious",
-      "headline": "Korean food is having a global moment - but is struggling at home",
-      "summary": "",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T23:05:52.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.5
     }
   ]
 }
