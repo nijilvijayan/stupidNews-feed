@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T02:26:48.807Z",
+  "generatedAt": "2026-12-27T03:26:19.337Z",
   "stupid": [
+    {
+      "id": "usys06",
+      "feed": "stupid",
+      "headline": "Mexican dentist accepts Pokemon cards as payment for extractions and fillings",
+      "summary": "A dentist in Mexico has started letting patients pay for tooth extractions and fillings with Pokemon cards. After he posted about the policy on Instagram, it went viral on social media. The text gives no further details on how the cards are valued or how many patients have used the offer.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/mexican-dentist-lets-patients-pay-for-tooth-extractions-fillings-with-pokemon-cards-12516611#publisher=newsstand",
+      "publishedAt": "2026-12-27T02:19:00.000Z",
+      "absurdity": 3,
+      "india": false,
+      "emoji": "🦷"
+    },
     {
       "id": "147nby3",
       "feed": "stupid",
@@ -257,16 +269,40 @@
   ],
   "serious": [
     {
-      "id": "1956x89",
+      "id": "32w9xt",
       "feed": "serious",
-      "headline": "Sheikh Hasina to reach Kolkata today, Bangladesh trip planned tomorrow",
-      "summary": "Preparations for Sheikh Hasina's return to Bangladesh have begun, according to the headline. She is due to arrive in Kolkata today. A convoy is reportedly being readied for her journey to Bangladesh tomorrow. No further details were provided in the available text.",
+      "headline": "Delhi's winter chill eases as temperature rises; rain expected from today",
+      "summary": "Delhi is seeing less of the winter chill as temperatures climb. Rain is expected from today and is likely to bring a change in the weather. No temperature figures or forecast details were given in the report.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/sheikh-hasina-bangladesh-return-kolkata-benapole-border-security-ntc-aktw-rpti-2732047-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T02:15:08.000Z",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-weather-update-rain-alert-imd-thunderstorms-winter-temperatures-above-normal-3069295-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T03:16:17.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "✈️"
+      "emoji": "🌦️"
+    },
+    {
+      "id": "38yp33",
+      "feed": "serious",
+      "headline": "Tensions rise at India-Bangladesh border ahead of Sheikh Hasina's return",
+      "summary": "Tensions have risen at the India-Bangladesh border ahead of Sheikh Hasina's return. The available text does not give further details on the nature of the tensions, security arrangements or the timing of her return.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/video/sheikh-hasinas-planned-return-escalates-tensions-along-india-bangladesh-border-ytvd-3069291-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T02:52:59.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚧"
+    },
+    {
+      "id": "1q174ta",
+      "feed": "serious",
+      "headline": "Nine killed, including children, as car hits divider on Bengaluru-Mysuru Expressway",
+      "summary": "Nine people, among them children, were killed after a car hit a divider on the Bengaluru-Mysuru Expressway. The available text does not say when the accident happened, what caused it, or who the victims were.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/south/story/car-goes-out-of-control-hits-divider-on-bengaluru-mysuru-expressway-children-among-9-killed-3069289-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T02:48:15.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚗"
     },
     {
       "id": "1o1qibg",
@@ -339,6 +375,30 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🕯️"
+    },
+    {
+      "id": "1fixk8",
+      "feed": "serious",
+      "headline": "Fire at old-age home in Brazil kills 14, seven in hospital",
+      "summary": "A major fire at an old-age home in Brazil has killed 14 people. Seven others are undergoing treatment in hospital. No further details, such as the location of the home or the cause of the fire, were provided in the report.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/brazil-old-age-home-fire-14-dead-7-hospitalized-porto-belo-ntc-apdy-dskc-2732057-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T03:15:06.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🔥"
+    },
+    {
+      "id": "10rsgu3",
+      "feed": "serious",
+      "headline": "Could Sudan's eastern front trigger a wider regional conflict?",
+      "summary": "Border clashes are raising fears that Sudan's war could draw Ethiopia and other regional powers into a wider confrontation. The report looks at whether fighting on Sudan's eastern front could spread beyond the country's borders. No further details were available in the provided text.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+      "publishedAt": "2026-12-27T02:30:37.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌍"
     },
     {
       "id": "1qh7n7p",
@@ -423,42 +483,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "✊"
-    },
-    {
-      "id": "1qa2vop",
-      "feed": "serious",
-      "headline": "Israel says air strike targeted Hezbollah's top military commander",
-      "summary": "Israel says it carried out an air strike targeting Hezbollah's top military commander. The report describes it as the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. No further details on the strike's outcome were given in the text.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T00:38:41.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "✈️"
-    },
-    {
-      "id": "ijk4bc",
-      "feed": "serious",
-      "headline": "Russian drone crashes in Poland, raising fears of wider war",
-      "summary": "A Russian drone has crashed in Poland, raising fears that the war in Ukraine could spill over into Nato territory. The available report gives no further details on where the drone came down, what caused the crash, or how Poland and Nato have responded.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/russian-drone-crashes-in-poland-stoking-fears-of-ukraine-war-spilling-into-nato-territory-3069271-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T00:28:19.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛩️"
-    },
-    {
-      "id": "h0wwqm",
-      "feed": "serious",
-      "headline": "Arab bus driver injured in attack in Israeli settlement",
-      "summary": "An Arab bus driver was injured after being attacked in an Israeli settlement on Saturday. The report says the attackers were a group of yeshiva students. The settlement is described in the report as illegal. No further details were given.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-      "publishedAt": "2026-12-27T00:12:17.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚌"
     },
     {
       "id": "wwihal",
@@ -807,6 +831,18 @@
       "confidence": 0.6
     },
     {
+      "id": "1yuos82",
+      "feed": "serious",
+      "headline": "Helveticosaurus Skull Reconstruction: 3D scans correct bone IDs; lips hid most teeth",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-marine-reptile-that-swam-over-what-is-now-switzerland-and-italy-242-million-years-ago-has-a-new-face-after-scientists-rebuilt-its-skull-in-3d-and-found-that-fleshy-lips-probably-covered-its-jaws/articleshow/137054489.cms",
+      "publishedAt": "2026-12-27T01:31:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
+    },
+    {
       "id": "w4nbcb",
       "feed": "serious",
       "headline": "Rajasthan boy, 12, receives national bravery award for saving five children from drowning",
@@ -922,18 +958,6 @@
       "source": "Times of India",
       "url": "https://timesofindia.indiatimes.com/science/archaeology/archaeologists-uncover-a-skeleton-buried-face-down-with-an-arrowhead-lodged-in-his-ribs-at-a-german-wind-farm-researchers-suspect-a-violent-death/articleshow/137036702.cms",
       "publishedAt": "2026-12-26T07:35:35.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "6mpb50",
-      "feed": "serious",
-      "headline": "Sea otters help slow coastal erosion by 69% in California by eating crabs",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/sea-otters-returned-to-californias-elkhorn-slough-after-decades-of-decline-scientists-found-their-appetite-for-marsh-damaging-crabs-had-slowed-coastal-erosion-by-69-helping-protect-vulnerable-wetlands-from-disappearing/articleshow/136959035.cms",
-      "publishedAt": "2026-12-26T06:30:00.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
@@ -1179,28 +1203,16 @@
       "confidence": 0.6
     },
     {
-      "id": "j73kz7",
+      "id": "ctb8w7",
       "feed": "serious",
-      "headline": "South Korean billionaire ordered to pay $706 million to ex-wife in ‘divorce of the century’",
+      "headline": "TVK removes AMMK functionary’s name from office-bearers’ list following criticism over erroneous inclusion",
       "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/south-korean-billionaire-ordered-to-pay-706-million-to-ex-wife-in-divorce-of-the-century-101798165857906.html",
-      "publishedAt": "2026-12-25T02:34:18.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "g0rbtn",
-      "feed": "serious",
-      "headline": "Assam CM Himanta Biswa Sarma reacts to Harsh Goenka’s post on smartphone addiction, says he’ll cut his own screentime",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/assam-cm-himanta-biswa-sarma-reacts-to-harsh-goenka-s-post-on-smartphone-addiction-says-he-ll-cut-his-own-screentime-101798164710855.html",
-      "publishedAt": "2026-12-25T02:23:37.000Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-removes-ammk-functionarys-name-from-office-bearers-list-following-criticism-over-erroneous-inclusion/article71861234.ece",
+      "publishedAt": "2026-12-27T02:41:43.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.5
+      "confidence": 0.75
     },
     {
       "id": "p1wfou",
@@ -1213,18 +1225,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "nxh4sm",
-      "feed": "serious",
-      "headline": "Grandma's jewellery might get auctioned. Gold-loan taker is helpless. So is the bank",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/sunday-special/story/gold-price-plunge-borrowers-lenders-shrinking-collateral-jewellery-auctions-borrowers-banks-nbfc-helpless-itspc-3069055-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T01:00:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     }
   ]
 }
