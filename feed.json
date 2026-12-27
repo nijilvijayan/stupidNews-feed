@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T18:26:21.129Z",
+  "generatedAt": "2026-12-27T18:37:13.198Z",
   "stupid": [
     {
       "id": "bbfibk",
@@ -161,6 +161,42 @@
       "emoji": "🏔️"
     },
     {
+      "id": "1ngrcj1",
+      "feed": "serious",
+      "headline": "Conrad Sangma orders action over suspected coal mine blast in East Jaintia Hills",
+      "summary": "Meghalaya Chief Minister Conrad Sangma has directed the district administration and the police to identify those responsible for the suspected coal mine explosion at Thlangmoui in East Jaintia Hills. He has also asked them to start legal action against those found responsible.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/conrad-sangma-orders-strict-action-in-jaintia-hills-mine-blast-case-12519057#publisher=newsstand",
+      "publishedAt": "2026-12-27T18:13:41.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚠️"
+    },
+    {
+      "id": "1t5zt6q",
+      "feed": "serious",
+      "headline": "Police rescue 15 tourists trapped in snowbound Guldanda",
+      "summary": "Fifteen tourists were rescued from Guldanda in a police operation after heavy snowfall and bad weather cut off the road. The rescued group included 9 men, 4 women and 2 children. They belonged to Kathua and Udhampur districts.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/15-tourists-rescued-from-snowbound-guldanda-in-daring-police-operation-12519060#publisher=newsstand",
+      "publishedAt": "2026-12-27T18:12:54.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "❄️"
+    },
+    {
+      "id": "iz5jd2",
+      "feed": "serious",
+      "headline": "Floating post office in Dal Lake submerges after heavy snowfall",
+      "summary": "The floating post office in Jammu and Kashmir's Dal Lake has submerged after heavy snowfall. It is the only floating post office, and has long been an iconic landmark and a major tourist attraction. It was started in 1953.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/j-ks-only-floating-post-office-submerges-in-dal-lake-tourists-rescued-to-safer-places-in-srinagar-12518060#publisher=newsstand",
+      "publishedAt": "2026-12-27T18:08:28.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📮"
+    },
+    {
       "id": "1ss6r8e",
       "feed": "serious",
       "headline": "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep",
@@ -183,6 +219,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🎨"
+    },
+    {
+      "id": "vhv8ld",
+      "feed": "serious",
+      "headline": "Action, not mere imagination, gets work done: Mohan Bhagwat",
+      "summary": "RSS chief Mohan Bhagwat said action, not mere imagination, gets work done. He was speaking at the closing ceremony of the three-day 'Shakti Sanghosh' camp in Ahmedabad. The camp marked 90 years of the Rashtra Sevika Samiti.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/action-not-mere-imagination-gets-work-done-rss-chief-mohan-bhagwat-12518896#publisher=newsstand",
+      "publishedAt": "2026-12-27T18:00:41.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎤"
     },
     {
       "id": "1stthkj",
@@ -221,88 +269,16 @@
       "emoji": "🗳️"
     },
     {
-      "id": "1hxpkgx",
+      "id": "euc7d",
       "feed": "serious",
-      "headline": "Rahul Gandhi targets Bengal govt over truck driver's encounter",
-      "summary": "Congress leader Rahul Gandhi has targeted the West Bengal government over the encounter of a truck driver, saying murder is not justice. The given text does not provide further details about the incident or the government's response.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/rubel-sheikh-killing-rahul-gandhi-seeks-supreme-court-monitored-probe-3069705-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T17:42:46.000Z",
+      "headline": "Protests in Bengal over truck driver's death in police encounter",
+      "summary": "Protests have broken out in Bengal over the death of a truck driver in a police encounter. Minister Dilip Ghosh said the government and the police have already announced that an inquiry will be conducted into the encounter that took place.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/protests-across-bengal-over-truck-drivers-death-in-encounter-12518979#publisher=newsstand",
+      "publishedAt": "2026-12-27T17:47:08.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "fgsug2",
-      "feed": "serious",
-      "headline": "PM Modi urges States to tap opportunities from recent FTAs",
-      "summary": "Prime Minister Narendra Modi has called on States to tap into opportunities arising from recent free trade agreements. Speaking at the Chief Secretaries' meet, he also emphasised the need for a 'whole-of-government' and 'whole-of-society' approach to tackle drug abuse.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece",
-      "publishedAt": "2026-12-27T17:42:17.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤝"
-    },
-    {
-      "id": "1lhxa87",
-      "feed": "serious",
-      "headline": "Chhattisgarh civic polls: BJP wins 8 mayor-president posts, Congress 6",
-      "summary": "In Chhattisgarh's civic polls, the BJP has won eight mayor-president posts and the Congress six so far. Results have been declared for 16 of the 17 urban local bodies across 12 districts. Results for the remaining body and for ward corporators are yet to be declared.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-civic-polls-bjp-wins-8-mayor-president-posts-congress-6-counting-underway/article71862193.ece",
-      "publishedAt": "2026-12-27T17:35:36.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1knfxsw",
-      "feed": "serious",
-      "headline": "Anbumani urges govt. to give two sugar cane stalks as Pongal gift",
-      "summary": "Anbumani has urged the government to include two sugar cane stalks in the Pongal gift. No further details were available in the given text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-urges-govt-to-give-2-sugar-cane-stalks-as-pongal-gift/article71861643.ece",
-      "publishedAt": "2026-12-27T17:35:01.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎋"
-    },
-    {
-      "id": "79jqe2",
-      "feed": "serious",
-      "headline": "CPI(M) asks T.N. govt. to cancel Vettri Thiruvizha amid drought",
-      "summary": "The CPI(M) has asked the Tamil Nadu government to cancel the Vettri Thiruvizha festival. The party says holding the festival amid drought is inappropriate. No further details were available in the given text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/cpim-wants-tn-govt-to-cancel-vettri-thiruvizha-says-holding-festival-amid-drought-is-inappropriate/article71861889.ece",
-      "publishedAt": "2026-12-27T17:33:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌾"
-    },
-    {
-      "id": "1sfz9lq",
-      "feed": "serious",
-      "headline": "Control room set up for drinking water complaints in Villupuram",
-      "summary": "A control room has been set up in Villupuram to receive complaints about drinking water shortage. The departments concerned will take appropriate action on the complaints received.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/control-room-set-up-to-receive-complaints-on-drinking-water-shortage-in-villupuram/article71861339.ece",
-      "publishedAt": "2026-12-27T17:31:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚰"
-    },
-    {
-      "id": "1457obe",
-      "feed": "serious",
-      "headline": "Japan's SMFG reportedly eyes Yes Bank takeover, plans to double stake to 51%",
-      "summary": "Japan's Sumitomo Mitsui Financial Group (SMFG) is reportedly looking at a takeover of Yes Bank. According to a report, the group plans to double its stake in the Indian private lender to 51 per cent. The report did not give further details in the text provided, and no official confirmation was included.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/yes-bank-smfg-51-percent-stake-8-billion-open-offer-3069702-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T17:29:24.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
+      "emoji": "🚨"
     },
     {
       "id": "1ft7prm",
@@ -315,6 +291,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
+    },
+    {
+      "id": "jiiw8e",
+      "feed": "serious",
+      "headline": "Mohammed Shami named RLD general secretary ahead of UP polls",
+      "summary": "Cricketer Mohammed Shami has been given the post of general secretary in the RLD ahead of the Uttar Pradesh polls. Asked whether he will contest, he asked for the party president to be consulted. He said he entered politics for people's welfare, with focus on education, healthcare, sports and youth.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/cricketer-mohammed-shami-gets-general-secretary-post-in-rld-ahead-of-up-polls-12518084",
+      "publishedAt": "2026-12-27T13:11:53.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏏"
     },
     {
       "id": "1om0q64",
@@ -335,10 +323,22 @@
       "summary": "A report says a countdown has begun for the return of Sheikh Hasina. Supporters have reportedly started gathering in Bengal, while members of the BNP have set up camp across the border. The available text gives no further details on dates, numbers or official statements.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/sheikh-hasina-possible-bangladesh-return-petrapole-benapole-border-high-alert-ntc-dhrj-rpti-2732541-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T18:15:06.000Z",
+      "publishedAt": "2026-12-27T18:30:10.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🇧🇩"
+    },
+    {
+      "id": "15qwpoi",
+      "feed": "serious",
+      "headline": "Vodafone UK hit by cyberattack; says limited customer data accessed",
+      "summary": "Vodafone UK has been hit by a cyberattack. The company said limited information about some customers was accessed, and that affected users were told by email on Sunday. It added that the incident did not affect communications services.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/vodafone-uk-hit-by-cyberattack-but-says-limited-customer-data-was-accessed-12519069#publisher=newsstand",
+      "publishedAt": "2026-12-27T18:14:21.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🔐"
     },
     {
       "id": "9ds9ew",
@@ -365,16 +365,16 @@
       "emoji": "🤝"
     },
     {
-      "id": "1ckxpfg",
+      "id": "6kd8kq",
       "feed": "serious",
-      "headline": "Ethiopia denies RSF launched attack from its territory",
-      "summary": "Ethiopia has denied that the Rapid Support Forces (RSF) launched attacks from Ethiopian territory. The denial came from the country's Minister Advisor for East African Affairs, who insisted no such attack originated from Ethiopia. The available text does not give further details on the allegation or where it was made.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-      "publishedAt": "2026-12-27T18:04:36.000Z",
+      "headline": "Ukraine hits Russian missile component plant with domestic missiles, says Zelensky",
+      "summary": "Ukrainian President Volodymyr Zelensky said Ukraine struck the Elektrodetal plant in Russia's Bryansk region using domestic missiles. The plant produces electronics for Russian Kinzhal and Iskander missiles. Russia frequently uses the Iskander in its massive attacks on Ukraine.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/ukraine-strikes-russian-missile-plant-using-domestic-missiles-says-zelensky-12519038#publisher=newsstand",
+      "publishedAt": "2026-12-27T18:02:28.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇪🇹"
+      "emoji": "🚀"
     }
   ],
   "drop": {
@@ -627,6 +627,18 @@
       "confidence": 0.6
     },
     {
+      "id": "cdwzvt",
+      "feed": "stupid",
+      "headline": "Japanese Man Meets Strangers In Andhra Pradesh, Lunch Invitation Makes His Day",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://food.ndtv.com/news/japanese-man-meets-strangers-in-andhra-pradesh-their-lunch-invitation-makes-his-day-12517477",
+      "publishedAt": "2026-12-27T13:46:56.000Z",
+      "absurdity": 1,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "1mg2fgn",
       "feed": "stupid",
       "headline": "Mistletoe's genome is 30 times larger than human DNA, earns Guinness record",
@@ -649,18 +661,6 @@
       "absurdity": 2,
       "india": false,
       "confidence": 0.5
-    },
-    {
-      "id": "1nuovsu",
-      "feed": "serious",
-      "headline": "Gold And Silver Rates Live: Where Is Gold The Costliest? Check City-Wise Prices",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-and-silver-rate-on-december-27-live-check-city-wise-18k-24k-22k-gold-prices-in-mumbai-hyderabad-bengaluru-kochi-delhi-12516689",
-      "publishedAt": "2026-12-27T09:10:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "1es5hr6",
@@ -721,18 +721,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
-    },
-    {
-      "id": "s36egp",
-      "feed": "serious",
-      "headline": "Gold Rate Today In Maharashtra: Check 18K, 22K, 24K Prices In Mumbai, Pune, Nagpur",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-december-27-check-18k-22k-and-24k-gold-prices-in-mumbai-pune-nagpur-and-other-cities-12516538",
-      "publishedAt": "2026-12-27T02:27:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
     },
     {
       "id": "dsfg09",
