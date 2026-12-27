@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T18:37:13.198Z",
+  "generatedAt": "2026-12-27T18:40:29.865Z",
   "stupid": [
     {
       "id": "bbfibk",
@@ -257,30 +257,6 @@
       "emoji": "🇮🇳"
     },
     {
-      "id": "1dx149w",
-      "feed": "serious",
-      "headline": "Akhilesh Yadav alleges two companies worked for both BJP and U.P. government",
-      "summary": "Akhilesh Yadav alleged that two companies were working simultaneously for the BJP, the Uttar Pradesh government and election authorities. He claimed the two firms had the same directors between 2010 and 2017 and had handled BJP's election campaigns as well as government publicity assignments.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-yadav-alleges-two-companies-working-simultaneously-for-bjp-up-government-election-authorities/article71861667.ece",
-      "publishedAt": "2026-12-27T17:49:36.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "euc7d",
-      "feed": "serious",
-      "headline": "Protests in Bengal over truck driver's death in police encounter",
-      "summary": "Protests have broken out in Bengal over the death of a truck driver in a police encounter. Minister Dilip Ghosh said the government and the police have already announced that an inquiry will be conducted into the encounter that took place.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/protests-across-bengal-over-truck-drivers-death-in-encounter-12518979#publisher=newsstand",
-      "publishedAt": "2026-12-27T17:47:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
       "id": "1ft7prm",
       "feed": "serious",
       "headline": "Indian-origin CEO pleads guilty to $5.6 million H-1B visa and loan fraud",
@@ -365,6 +341,18 @@
       "emoji": "🤝"
     },
     {
+      "id": "1ckxpfg",
+      "feed": "serious",
+      "headline": "Ethiopia denies RSF launched attack from its territory",
+      "summary": "Ethiopia has denied that the Rapid Support Forces (RSF) launched attacks from Ethiopian territory. The denial came from the country's Minister Advisor for East African Affairs, who insisted no such attack originated from Ethiopia. The available text does not give further details on the allegation or where it was made.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+      "publishedAt": "2026-12-27T18:04:36.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇪🇹"
+    },
+    {
       "id": "6kd8kq",
       "feed": "serious",
       "headline": "Ukraine hits Russian missile component plant with domestic missiles, says Zelensky",
@@ -375,6 +363,18 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🚀"
+    },
+    {
+      "id": "1n7jw59",
+      "feed": "serious",
+      "headline": "Ebola cases in DR Congo rise to 14,000",
+      "summary": "Ebola cases in the Democratic Republic of the Congo have climbed to 14,000, according to the latest figures. The count marks a sharp surge from the previous day's numbers. The rise is the latest development in the country's fastest-growing Ebola outbreak. No further details were provided in the available text.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+      "publishedAt": "2026-12-27T18:01:45.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🦠"
     }
   ],
   "drop": {
