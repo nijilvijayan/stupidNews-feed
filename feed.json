@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T21:27:41.754Z",
+  "generatedAt": "2026-12-27T22:26:04.871Z",
   "stupid": [
     {
       "id": "bbfibk",
@@ -137,16 +137,52 @@
   ],
   "serious": [
     {
-      "id": "1m52cbk",
+      "id": "f1xs8k",
       "feed": "serious",
-      "headline": "High Court denies parole to Amritpal Singh on Punjab government's plea",
-      "summary": "The High Court has ruled against parole for Amritpal Singh, acting on a petition filed by the Punjab government. No further details were provided in the available report.",
+      "headline": "Punjab and Haryana HC cancels parole order for Amritpal's Parliament attendance",
+      "summary": "The Punjab and Haryana High Court has cancelled an earlier parole order that would have allowed Amritpal to attend Parliament. The available report gives no further details on the court's reasoning, the date of the order or what happens next.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/punjab-haryana-high-court-amritpal-singh-parliament-session-petition-decision-ntc-acwi-dskc-2732683-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-27T21:15:08.000Z",
+      "url": "https://www.indiatoday.in/india/law-news/story/amritpal-singh-parole-cancelled-punjab-and-haryana-high-court-sets-aside-order-allowing-jailed-mp-to-attend-parliament-winter-session-3069747-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-27T22:21:13.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
+    },
+    {
+      "id": "17an3s5",
+      "feed": "serious",
+      "headline": "Kavitha seeks ₹200 crore for Kondagattu temple; heavy devotee rush continues",
+      "summary": "Kavitha has sought ₹200 crore for the development of the Kondagattu temple. Meanwhile, the hill shrine saw a heavy influx of devotees on the penultimate day of Nijaroopa Darshan.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
+      "publishedAt": "2026-12-27T21:39:28.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛕"
+    },
+    {
+      "id": "axg69b",
+      "feed": "serious",
+      "headline": "BJP says it will defy Minister's directive on Vande Mataram",
+      "summary": "The BJP has said it will not follow a directive from a Minister on Vande Mataram. N. Ravi Kumar, Chief Whip of the Opposition in the Legislative Council, said the party would sing the song in its entirety. He questioned how many people Mr. Tangadagi would be able to arrest for violation.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/bjp-says-it-will-defy-ministers-directive-on-vande-mataram/article71862550.ece",
+      "publishedAt": "2026-12-27T21:35:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎶"
+    },
+    {
+      "id": "dvx1v2",
+      "feed": "serious",
+      "headline": "Bhopal petrol pump staffer dragged by car after group refuses to pay",
+      "summary": "A petrol pump staffer in Bhopal was dragged by a car after a group refused to pay for fuel, according to the report. No further details were available in the given text, including the staffer's condition, the identity of the group or any police action.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/bhopal/story/bhopal-petrol-pump-employee-dragged-by-car-after-group-refuses-to-pay-for-fuel-video-3069744-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-27T21:34:29.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛽"
     },
     {
       "id": "1454iqx",
@@ -233,42 +269,6 @@
       "emoji": "🕯️"
     },
     {
-      "id": "7eibek",
-      "feed": "serious",
-      "headline": "Astronauts Anil Menon and Joshua Kutryk spacewalk to fix ISS pump",
-      "summary": "Astronauts Anil Menon and Joshua Kutryk completed a spacewalk of about six hours outside the International Space Station. The two spent several hours trying to fix a faulty pump on the orbiting laboratory.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T19:07:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🧑‍🚀"
-    },
-    {
-      "id": "1ug55ec",
-      "feed": "serious",
-      "headline": "NSA Ajit Doval closely watching Sheikh Hasina's Bangladesh return",
-      "summary": "National Security Adviser Ajit Doval is keeping a close watch on Sheikh Hasina's return to Bangladesh. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/sheikh-hasina-bangladesh-return-ajit-doval-keeps-close-watch-on-situation-3069719-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-27T18:54:30.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🇧🇩"
-    },
-    {
-      "id": "19y8dwo",
-      "feed": "serious",
-      "headline": "Amazon, Google, Infosys lead H-1B approvals; Microsoft declines sharply in 2026",
-      "summary": "Amazon, Google and Infosys lead in H-1B approvals, while Microsoft has seen a sharp decline in 2026. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/us-news/story/amazon-google-infosys-lead-h-1b-approvals-microsoft-and-meta-see-sharp-declines-in-fy-2026-3069727-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-27T18:51:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💼"
-    },
-    {
       "id": "1ft7prm",
       "feed": "serious",
       "headline": "Indian-origin CEO pleads guilty to $5.6 million H-1B visa and loan fraud",
@@ -279,6 +279,42 @@
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
+    },
+    {
+      "id": "1qmnhec",
+      "feed": "serious",
+      "headline": "People killed in crowd crush before concert at Cameroon stadium",
+      "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, Cameroon, officials said. The concert was by Tiakola. Further details, including the number of dead, were not given in the text provided.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T21:55:31.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "qhncsu",
+      "feed": "serious",
+      "headline": "Cuba's president warns US invaders of 'hell on earth' amid preparations",
+      "summary": "Cuban President Miguel Diaz-Canel issued a strong warning to Washington on Saturday. He said Cuba would \"end up being hell on earth for any invader\" attempting to attack the country. The warning comes as Cuba prepares for a possible invasion by the United States, with measures including air-raid drills and rocket launchers.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/air-raid-drills-rocket-launchers-how-cuba-is-preparing-for-us-invasion-12519135#publisher=newsstand",
+      "publishedAt": "2026-12-27T21:31:35.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇨🇺"
+    },
+    {
+      "id": "1om0q64",
+      "feed": "serious",
+      "headline": "NASA astronaut Anil Menon to spacewalk on December 27 to fix ISS cooling",
+      "summary": "Indian-origin NASA astronaut Anil Menon will undertake another spacewalk on December 27. The aim is to repair a faulty cooling system aboard the International Space Station.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/indianorigin-nasa-astronaut-anil-menon-to-undertake-spacewalk-to-repair-iss-cooling-system-101798360590097.html",
+      "publishedAt": "2026-12-27T09:26:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚀"
     },
     {
       "id": "11dhqo0",
@@ -329,28 +365,16 @@
       "emoji": "🌍"
     },
     {
-      "id": "1g00vsh",
+      "id": "9ds9ew",
       "feed": "serious",
-      "headline": "Israel launches new strikes in Bekaa Valley after killing Hezbollah military chief",
-      "summary": "Israel has launched new strikes in the Bekaa Valley after killing the military chief of Hezbollah. No further details were provided in the available report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/israel-strikes-lebanon-after-killing-hezbollah-commander-mohammed-ali-sharaf-3069735-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-27T19:24:39.000Z",
+      "headline": "Olive Ridley turtle tagged in Odisha travels over 7,000 km to Sri Lanka and back",
+      "summary": "An Olive Ridley turtle tagged at Odisha's Gahirmatha coast has completed a year of satellite tracking. During this period, it travelled more than 7,000 km, reaching Sri Lankan waters and returning to Odisha.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/olive-ridley-turtle-travels-over-7-000-km-from-odisha-to-sri-lanka-and-back-temjen-imna-along-reacts-101798342318663.html",
+      "publishedAt": "2026-12-27T06:12:41.000Z",
       "absurdity": 0,
-      "india": false,
-      "emoji": "🚨"
-    },
-    {
-      "id": "14i477t",
-      "feed": "serious",
-      "headline": "CARICOM offers to mediate between Cuba and US amid rising tensions",
-      "summary": "CARICOM has offered to mediate between Cuba and the US amid rising tensions. Caribbean leaders have joined other governments in calling for restraint, as Trump weighs military action against the island.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-      "publishedAt": "2026-12-27T19:20:39.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌴"
+      "india": true,
+      "emoji": "🐢"
     }
   ],
   "drop": {
