@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T05:27:20.825Z",
+  "generatedAt": "2026-12-27T06:26:18.948Z",
   "stupid": [
     {
       "id": "usys06",
@@ -159,18 +159,6 @@
       "emoji": "🦛"
     },
     {
-      "id": "bsj62h",
-      "feed": "stupid",
-      "headline": "Canadian police announce playful 'investigation' into Santa's aircraft",
-      "summary": "The Waterloo Regional Police Service in Canada shared a video on X on December 25. In it, the force claimed that reports of a mysterious flying object had prompted an investigation. The festive post gave a humorous nod to Santa's Christmas flight.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/canadian-police-serve-up-festive-mystery-with-investigation-into-santa-s-aircraft-101798176230408.html",
-      "publishedAt": "2026-12-25T05:39:47.000Z",
-      "absurdity": 2,
-      "india": false,
-      "emoji": "🎅"
-    },
-    {
       "id": "1euyb00",
       "feed": "stupid",
       "headline": "Baghpat girl's leave request to DM amid fog goes viral",
@@ -269,64 +257,148 @@
   ],
   "serious": [
     {
-      "id": "19fhuh5",
+      "id": "n0kivl",
       "feed": "serious",
-      "headline": "Hackers hit Jio Payments Bank vendor, steal Rs 3.63 crore in 17 minutes",
-      "summary": "Hackers have targeted a vendor of Jio Payments Bank and stolen Rs 3.63 crore. According to the headline, the theft took place within just 17 minutes. No further details about the method, the vendor or the investigation were available in the text provided.",
+      "headline": "BJP reported ahead in Chhattisgarh civic polls, Congress trailing",
+      "summary": "A live report on the Chhattisgarh civic body elections says the BJP is leading in several areas, from Bastar to Tamnar, while the Congress is trailing. The available text is limited to a live-blog label, so no further figures or details on seats or margins are available at this stage.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/hackers-hit-jio-payments-bank-vendor-steal-rs-363-crore-in-17-minutes-3069340-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T05:19:42.000Z",
+      "url": "https://www.aajtak.in/india/chhattisgarh/story/chhattisgarh-urban-local-body-polls-2026-result-nikay-chunav-live-bjp-congress-ntc-amkr-strc-2732158-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T06:15:03.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🔓"
+      "emoji": "🗳️"
     },
     {
-      "id": "1eflrig",
+      "id": "qakyns",
       "feed": "serious",
-      "headline": "Gold down 24%, but Post Office scheme investors do well, report says",
-      "summary": "A report compares gold with a Post Office savings scheme. It says gold has crashed 24%, while those who put money in the Post Office scheme are doing well. The report explains the calculation behind the comparison. The text provided does not name the scheme or give returns.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/business/utility/story/gold-rate-crash-2026-post-office-best-senior-citizen-saving-scheme-scss-gives-bumper-return-see-calculation-tutc-dskc-2732122-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T05:15:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💰"
-    },
-    {
-      "id": "bbyp13",
-      "feed": "serious",
-      "headline": "Pondicherry University to launch five online degrees in January 2027",
-      "summary": "Pondicherry University will launch five online degrees in January 2027. The launch marks a new chapter for the University's Centre for Distance and Online Education (CDOE), which was formerly known as the Directorate of Distance Education. Details of the programmes were not given in the text provided.",
+      "headline": "Parliamentary panel flags DGMS staff shortage after Chinakuri mine blast",
+      "summary": "A Parliamentary Standing Committee has warned about staff shortages at the Directorate General of Mines Safety. Its observations come two weeks after the Chinakuri mine blast in West Bengal, which killed at least 42 people.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/education/pondicherry-university-to-launch-five-online-degrees-in-january-2027/article71861315.ece",
-      "publishedAt": "2026-12-27T05:14:42.000Z",
+      "url": "https://www.thehindu.com/news/national/west-bengal/parliamentary-panel-warns-about-dgms-staff-shortage-two-weeks-after-chinakuri-mine-blast/article71861388.ece",
+      "publishedAt": "2026-12-27T06:13:19.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🎓"
+      "emoji": "⛏️"
     },
     {
-      "id": "1oyzkcp",
+      "id": "iggkao",
       "feed": "serious",
-      "headline": "Coimbatore techie murder: suspect arrested in Goa brought back, interrogation likely today",
-      "summary": "Police have brought back a suspect arrested in Goa in the Coimbatore techie murder case, and interrogation is likely today. Police sources said the postmortem of the victim's severed head is expected to be completed before noon, after which the body will be handed over to the family members.",
+      "headline": "NRC should not be rushed, says BJP ally in Manipur",
+      "summary": "Manipur Deputy Chief Minister and NPF leader Losii Dikho has said the NRC should not be rushed. He called for consensus on the cut-off year. His remarks came after BJP leader Sambit Patra announced that the NRC will be compiled and infiltrators deported.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-techie-murder-police-bring-back-suspect-arrested-in-goa-updates/article71861295.ece",
-      "publishedAt": "2026-12-27T05:07:15.000Z",
+      "url": "https://www.thehindu.com/news/national/nrc-should-not-be-rushed-says-bjp-ally-in-manipur/article71857110.ece",
+      "publishedAt": "2026-12-27T06:10:45.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚓"
+      "emoji": "📋"
     },
     {
-      "id": "1mdkx1u",
+      "id": "1rx22f4",
       "feed": "serious",
-      "headline": "DMK leader says judges turning into politicians is not good for country",
-      "summary": "A DMK leader has criticised a High Court judge, saying judges turning into politicians is not good for the country. The text provided gives no further details about the judge, the court or the remarks that prompted the criticism.",
+      "headline": "Nearly 3 kg MDMA seized in Kottakkal; Tamil Nadu man arrested",
+      "summary": "Nearly 3 kg of MDMA has been seized from Kottakkal in Keralam. Police arrested Naresh Chauhan, a native of Tiruvallur in Tamil Nadu. He is suspected to be a key member of a drug trafficking network that supplied MDMA in bulk to Malappuram and Kozhikode.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/nearly-3-kg-mdma-seized-from-kottakkal-in-keralam-chennai-native-held/article71861360.ece",
+      "publishedAt": "2026-12-27T06:10:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
+      "id": "1g2loe7",
+      "feed": "serious",
+      "headline": "Congress alleges BJP-ECI collusion, says Bihar voters also listed in U.P.",
+      "summary": "The Congress has accused the BJP and the Election Commission of India of collusion, claiming that Bihar voters are also listed in Uttar Pradesh. The Opposition party repeated its 'vote chori' allegation and demanded an impartial investigation into the matter.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/one-voter-multiple-elections-congress-slams-bjp-ec-collusion-says-bihar-voters-listed-in-up-as-well/article71861371.ece",
+      "publishedAt": "2026-12-27T06:09:19.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "i1qw0s",
+      "feed": "serious",
+      "headline": "Delhi records 15.4°C December night, raising questions on mild winter",
+      "summary": "Delhi recorded a night temperature of 15.4°C in December, prompting the question of why winter is missing its bite in 2026. The available text offers no further details on the causes or on how this compares with usual December temperatures in the capital.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/justice-g-r-swaminathan-reservation-remarks-dmk-criticism-ptag-3069304-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T05:06:12.000Z",
+      "url": "https://www.indiatoday.in/science/story/delhi-records-154degc-december-night-why-is-winter-missing-its-bite-in-2026-imd-3069353-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T06:08:36.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌡️"
+    },
+    {
+      "id": "1iveze",
+      "feed": "serious",
+      "headline": "Delhi High Court rulings that shaped citizens' everyday lives in 2026",
+      "summary": "A look at Delhi High Court rulings that affected ordinary citizens in 2026. In one example, the court intervened in a petition on the accessibility of ride-hailing platform Rapido, since booking or tracking a cab can be difficult for visually impaired users when apps do not support screen-reading software.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/the-high-court-and-the-ordinary-citizen-rulings-that-shaped-everyday-lives-in-2026/article71859014.ece",
+      "publishedAt": "2026-12-27T05:53:59.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
+    },
+    {
+      "id": "oy1uy8",
+      "feed": "serious",
+      "headline": "Delhi air quality 'very poor' with AQI of 312",
+      "summary": "Delhi's air quality was recorded in the 'very poor' category with an AQI of 312. Moderate fog was also reported, with visibility of 400 to 500 metres at Indira Gandhi International Airport and at Safdarjung in Delhi.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-records-very-poor-quality-with-312-aqi/article71861379.ece",
+      "publishedAt": "2026-12-27T05:51:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌫️"
+    },
+    {
+      "id": "124mnw2",
+      "feed": "serious",
+      "headline": "Four killed in road accident on NH-48 in Belagavi",
+      "summary": "Four people died and one was injured in a road accident on NH-48 in Belagavi. The deceased include Aditya Singh Rajput (24) from Sulebhavi village, who was the car driver, Shivashankar Ragi (28), an IT employee, Guru Basarikatti (26), a medical representative, and Raju Murari.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/four-died-one-injured-in-belagavi-road-accident-on-nh-48/article71861356.ece",
+      "publishedAt": "2026-12-27T05:48:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚗"
+    },
+    {
+      "id": "1uurelm",
+      "feed": "serious",
+      "headline": "Delhi man dies after car rammed by drunk group in Scorpio",
+      "summary": "A Delhi man named Rahul died after men in a Scorpio allegedly chased and rammed his car. He and his brother Atul were travelling in a Kia Sonet when they came across a group of men in three vehicles drinking alcohol on the road. The men reportedly refused to move.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/delhi-news/delhi-man-asks-drunk-men-to-move-suv-to-roadside-they-ram-his-car-he-dies-delhi-road-rage-12516877#publisher=newsstand",
+      "publishedAt": "2026-12-27T05:29:39.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "1v7fnci",
+      "feed": "serious",
+      "headline": "Fadnavis meets flydubai captain Smit Machchhar, calls him Maharashtra's son",
+      "summary": "Maharashtra Chief Minister Devendra Fadnavis met flydubai captain Smit Machchhar, saying he was proud of the 'Maharashtra's son'. Earlier on Wednesday, Machchhar, accompanied by his wife, two children and parents, met Prime Minister Narendra Modi in the national capital.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/proud-of-maharashtras-son-d-fadnavis-meets-flydubai-hero-captain-smit-machchhar-12515767#publisher=newsstand",
+      "publishedAt": "2026-12-27T05:29:18.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "1ui22e5",
+      "feed": "serious",
+      "headline": "20-year-old IIT Madras student builds wastewater startup, draws Anand Mahindra's praise",
+      "summary": "A 20-year-old student of IIT Madras has built a startup working in the wastewater space. The venture has impressed industrialist Anand Mahindra. The available text gives no further details about the startup's name, its technology or its funding.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/education-today/news/story/from-mumbais-slums-to-iit-madras-20-year-old-builds-startup-praised-by-anand-mahindra-3069331-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T05:23:41.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💧"
     },
     {
       "id": "xx61kn",
@@ -335,118 +407,46 @@
       "summary": "The rescue operation after the Bengal mine blast has entered its 14th day, with 20 people still feared trapped. Of the 42 confirmed deaths in the December 13 explosion, 36 bodies have been recovered so far and handed over to families after DNA identification.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/west-bengal/asansol-bengal-mine-blast-14th-day-updates/article71861302.ece",
-      "publishedAt": "2026-12-27T04:44:10.000Z",
+      "publishedAt": "2026-12-27T05:21:07.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⛏️"
     },
     {
-      "id": "gys1qa",
+      "id": "juddmg",
       "feed": "serious",
-      "headline": "Pune Police trace pub shooting suspect in four hours, arrest him after shootout",
-      "summary": "Pune Police traced a suspect in a pub shooting within four hours and arrested him after a shootout. The text provided does not give further details about the incident, the suspect or any injuries.",
+      "headline": "Hasina aide claims Pakistan-backed snipers at border in plot before Bangladesh return",
+      "summary": "An aide of Sheikh Hasina has claimed that Pakistan-backed snipers were stationed at the border as part of a plot ahead of her return to Bangladesh. The available text does not give further details, and the claim has not been independently verified here.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/pune/story/pune-pub-shooting-organised-crime-suspect-arrested-within-four-hours-ptag-3069298-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T04:27:55.000Z",
+      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-return-aide-alleges-pakistan-backed-militant-threat-benapole-border-3069351-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T06:07:03.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
-    },
-    {
-      "id": "1oo0rnt",
-      "feed": "serious",
-      "headline": "20-year-old e-rickshaw driver stabbed to death in Delhi over old dispute",
-      "summary": "A 20-year-old e-rickshaw driver has been stabbed to death in Delhi. The report links the killing to an old dispute. No other details, such as the location, the suspects or any arrests, were given in the text available.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-e-rickshaw-driver-stabbed-death-uttam-nagar-old-dispute-ptag-3069310-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T04:23:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "hxdz02",
-      "feed": "serious",
-      "headline": "Sheikh Hasina plans border move on Monday amid tight security",
-      "summary": "A live report says Sheikh Hasina plans a move at the border on Monday, with tight security in place. The text provided gives no further details on the purpose of the move, the location or the arrangements being made.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-bangladesh-return-live-updates-kolkata-petrapole-benapole-border-awami-league-exile-dhaka-india-3069311-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T04:20:39.000Z",
-      "absurdity": 0,
-      "india": true,
+      "india": false,
       "emoji": "🛂"
     },
     {
-      "id": "108sy49",
+      "id": "1fd78w",
       "feed": "serious",
-      "headline": "Dapurmal village near Mumbai's supply dam faces year-round water crisis",
-      "summary": "Dapurmal, a tribal village near the Middle Vaitarna dam that supplies Mumbai, faces a water crisis through the year. A piped water supply scheme remains non-operational because an electricity transformer is missing, leaving villagers anxious about worsening shortages through the summer.",
+      "headline": "S.C. Chandrahasan, son of Thanthai Chelva and OfERR founder, dies at 84",
+      "summary": "S.C. Chandrahasan, son of Thanthai Chelva and founder of OfERR, has died at the age of 84. A lawyer, he began his career in the Supreme Court of Sri Lanka. He later moved to India after three attempts were made on his life.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/photos/news-in-frames-mumbai-drinks-dapurmal-walks/article71861288.ece",
-      "publishedAt": "2026-12-27T04:20:15.000Z",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/sc-chandrahasan-son-of-thanthai-chelva-and-founder-of-oferr-dies-at-84/article71861395.ece",
+      "publishedAt": "2026-12-27T06:00:01.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "💧"
+      "india": false,
+      "emoji": "🕊️"
     },
     {
-      "id": "wfv7dj",
+      "id": "14bvrfj",
       "feed": "serious",
-      "headline": "Border traders fear chaos and disruption as Sheikh Hasina's Bangladesh return looms",
-      "summary": "Traders at the border fear chaos and disruption as Sheikh Hasina's return to Bangladesh approaches. The report highlights their concerns about the possible impact on business. The text provided does not say when she is expected to return or which border areas are affected.",
+      "headline": "Turkey put Hamas chief under protection in Netanyahu's final days in office",
+      "summary": "Turkey placed the Hamas chief under protection during the final days of Benjamin Netanyahu's time in office, according to the report. The available text offers no further details on the circumstances, the timing or the reasons behind the move.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/sheikh-hasina-bangladesh-return-petrapole-traders-fear-trade-disruption-3069305-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T04:03:57.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚚"
-    },
-    {
-      "id": "1vn8we0",
-      "feed": "serious",
-      "headline": "Why heart attacks increase in winter, with warning signs and safety checklist",
-      "summary": "An explainer looks at why heart attacks rise in winter. It covers the warning signs people should watch for and offers a heart safety checklist. The text provided does not give the specific causes, symptoms or tips, so readers should consult a doctor for medical advice.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/health/story/winter-heart-attack-risk-warning-signs-safety-checklist-3064165-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T04:00:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "❤️"
-    },
-    {
-      "id": "1qmnhec",
-      "feed": "serious",
-      "headline": "People killed in crowd crush before concert at Cameroon stadium",
-      "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, Cameroon, officials said. The concert was by Tiakola. Further details, including the number of dead, were not given in the text provided.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T05:20:03.000Z",
+      "url": "https://www.indiatoday.in/world/story/turkey-put-hamas-chief-khalil-al-hayya-under-protection-during-netanyahu-final-days-office-alleged-israeli-assassination-plot-istanbul-3069337-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T05:40:35.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "1qa2vop",
-      "feed": "serious",
-      "headline": "Israel says air strike targeted Hezbollah's top military commander",
-      "summary": "Israel says it carried out an air strike targeting Hezbollah's top military commander. The report describes it as the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. No further details on the strike's outcome were given in the text.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T05:17:18.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "✈️"
-    },
-    {
-      "id": "1ghy6qw",
-      "feed": "serious",
-      "headline": "Israel releases footage of airstrike in southern Syria",
-      "summary": "Israel's military released footage on Sunday of an airstrike in southern Syria. It says the strike killed an individual. No further details were given in the text provided.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-      "publishedAt": "2026-12-27T04:11:01.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "✈️"
+      "emoji": "🛡️"
     },
     {
       "id": "j9tfjq",
@@ -495,18 +495,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🚌"
-    },
-    {
-      "id": "1fw6tdb",
-      "feed": "serious",
-      "headline": "Budget 2027: Jobs, EMIs and rising prices top Indians' expectations",
-      "summary": "Jobs, EMIs and rising prices top Indians' expectations from the Budget 2027. Finance Minister Nirmala Sitharaman will be under pressure to ensure that the benefits of India's economic expansion reach people beyond corporate balance sheets and growth statistics.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-jobs-emis-and-prices-top-the-2027-money-worries-indians-want-the-fm-to-fix-12514925",
-      "publishedAt": "2026-12-26T12:01:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💰"
     }
   ],
   "drop": {
@@ -830,6 +818,30 @@
     ]
   },
   "held": [
+    {
+      "id": "1slbcda",
+      "feed": "serious",
+      "headline": "Elon Musk says he co-founded OpenAI as a ‘side hustle’, recalls disagreement with Google co-founder Larry Page",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/elon-musk-says-he-co-founded-openai-as-a-side-hustle-recalls-disagreement-with-google-co-founder-larry-page-101798349303920.html",
+      "publishedAt": "2026-12-27T05:57:50.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.55
+    },
+    {
+      "id": "18axmh4",
+      "feed": "serious",
+      "headline": "NASA's Curiosity rover had gone five years without taking a selfie to limit wear on its arm",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/space/nasas-curiosity-rover-had-gone-five-years-without-taking-a-selfie-to-limit-wear-on-its-robotic-arm-engineers-adapted-its-movements-to-capture-57-images-ahead-of-a-record-5112-martian-days-on-the-planet/articleshow/137048805.cms",
+      "publishedAt": "2026-12-27T05:31:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
     {
       "id": "14ujlhi",
       "feed": "serious",
@@ -1203,16 +1215,16 @@
       "confidence": 0.6
     },
     {
-      "id": "15i4ue5",
+      "id": "t63d85",
       "feed": "serious",
-      "headline": "Olive Ridley turtle's epic 8,000-km journey comes full circle off Odisha coast",
+      "headline": "In this Japanese office, employees can only do 3 things; AI will do the rest",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/trending-news/story/olive-ridley-turtles-epic-8000-km-journey-comes-full-circle-off-odisha-coast-3069324-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T05:00:51.000Z",
+      "url": "https://www.indiatoday.in/jobs/deep-dive/story/japanese-firm-tells-employees-to-use-ai-for-all-but-3-tasks-under-new-workplace-policy-educ-3069350-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T06:13:49.000Z",
       "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
+      "india": false,
+      "confidence": 0.5
     }
   ]
 }
