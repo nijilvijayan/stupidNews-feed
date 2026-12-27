@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T20:26:06.279Z",
+  "generatedAt": "2026-12-27T20:49:46.660Z",
   "stupid": [
     {
       "id": "bbfibk",
@@ -143,10 +143,34 @@
       "summary": "The High Court has ruled against parole for Amritpal Singh, acting on a petition filed by the Punjab government. No further details were provided in the available report.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/punjab-haryana-high-court-amritpal-singh-parliament-session-petition-decision-ntc-acwi-dskc-2732683-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-27T20:15:08.000Z",
+      "publishedAt": "2026-12-27T20:39:03.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
+    },
+    {
+      "id": "1qhcwxx",
+      "feed": "serious",
+      "headline": "Car driven by teen crashes into portable cabin in Delhi, guard injured",
+      "summary": "A car driven by a teenager crashed into a portable cabin in Delhi, leaving a guard injured. A video of the incident has been released. The available text gives no further details on the location, the extent of the guard's injuries or any action taken.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-accident-video-speeding-car-driven-by-teen-crashes-into-portable-cabin-in-greater-kailash-1-security-guard-injured-3069738-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-27T20:34:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚗"
+    },
+    {
+      "id": "iorrab",
+      "feed": "serious",
+      "headline": "Why India's logistics growth needs roads and railways to work together",
+      "summary": "A report examines why growth in India's logistics sector depends on roads and railways working together rather than separately. The available text carries only the headline and gives no further details, figures or policy specifics.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/authors/story/why-indias-logistics-growth-needs-roads-and-railways-to-work-together-3069742-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-27T20:27:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚚"
     },
     {
       "id": "1i810zp",
@@ -245,42 +269,6 @@
       "emoji": "🏛️"
     },
     {
-      "id": "10ff18o",
-      "feed": "serious",
-      "headline": "PM Modi calls Chief Secretaries' conference fruitful, lists roadmap for Viksit Bharat",
-      "summary": "Prime Minister Narendra Modi described the Chief Secretaries' conference as fruitful and listed a roadmap for Viksit Bharat. He said the conference took up faster infrastructure development and the building of world-class tourism destinations in the states.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/pm-modi-calls-chief-secretaries-meet-fruitful-lists-roadmap-for-viksit-bharat-12519066#publisher=newsstand",
-      "publishedAt": "2026-12-27T18:38:36.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🇮🇳"
-    },
-    {
-      "id": "16gl7zp",
-      "feed": "serious",
-      "headline": "Tamil Nadu orders changes to Muthalvar Padaippagam after 'TVK colours' row",
-      "summary": "The Tamil Nadu government has ordered changes to Muthalvar Padaippagam after a row over 'TVK colours'. A senior GCC official said the government had made it clear that public buildings should not have colours associated with any political party. The issue was earlier raised at the GCC Council meeting.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/chennai/tn-govt-orders-changes-to-muthalvar-padaippagam-after-row-over-tvk-colours/article71862285.ece",
-      "publishedAt": "2026-12-27T18:35:45.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎨"
-    },
-    {
-      "id": "6bn8nh",
-      "feed": "serious",
-      "headline": "Congress, GFP and RGP finalise alliance for Goa polls",
-      "summary": "The Congress, GFP and RGP have finalised an alliance for the Goa elections. D.K. Shivakumar said the three parties agreed to work together to form a government under the leadership of the Congress.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/congress-gfp-and-rgp-finalise-alliance-for-goa-polls/article71862922.ece",
-      "publishedAt": "2026-12-27T18:33:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤝"
-    },
-    {
       "id": "1ft7prm",
       "feed": "serious",
       "headline": "Indian-origin CEO pleads guilty to $5.6 million H-1B visa and loan fraud",
@@ -291,6 +279,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
+    },
+    {
+      "id": "ncpsp3",
+      "feed": "serious",
+      "headline": "Houthis launch 14 ballistic missiles and drones towards Yemen's Taiz",
+      "summary": "The Houthis have launched 14 ballistic missiles and drones towards Taiz in Yemen, according to the report. Fighting has continued to intensify in the besieged city, while officials are calling for stricter protection. The available text does not give details on casualties or damage.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "publishedAt": "2026-12-27T20:37:26.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚀"
     },
     {
       "id": "11dhqo0",
@@ -948,6 +948,18 @@
       "publishedAt": "2026-12-25T10:08:07.000Z",
       "absurdity": 1,
       "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "81c3l2",
+      "feed": "serious",
+      "headline": "Didn't feel like I was abroad: Vivek Ramaswamy attends Ganga aarti in Varanasi",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/vivek-ramaswamy-attends-ganga-aarti-with-family-in-varanasi-3069739-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-27T20:23:55.000Z",
+      "absurdity": 0,
+      "india": true,
       "confidence": 0.6
     },
     {
