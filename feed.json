@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T18:40:29.865Z",
+  "generatedAt": "2026-12-27T19:26:40.096Z",
   "stupid": [
     {
       "id": "bbfibk",
@@ -137,16 +137,88 @@
   ],
   "serious": [
     {
-      "id": "6xq855",
+      "id": "1qvocjl",
       "feed": "serious",
-      "headline": "DMK slams AIADMK leader over remarks on Karunanidhi",
-      "summary": "The DMK has criticised an AIADMK leader over what it called derogatory remarks about former Chief Minister M. Karunanidhi. The available text gives no further details on the remarks, the leader involved or any response from the AIADMK.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/south/story/dmk-criticises-aiadmk-tamil-magan-hussain-derogatory-remarks-m-karunanidhi-ptag-3069700-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T18:19:18.000Z",
+      "headline": "Demand grows for four-lane road linking NH 66 Bypass with Infopark in Kochi",
+      "summary": "Demand is growing in Kochi for a four-lane road linking the NH 66 Bypass with Infopark. RACO will organise an agitation with landowners and others to press agencies to move forward the two east-west road projects. The ₹412-crore project cost is likely to be revised.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/demand-for-four-lane-road-linking-nh-66-bypass-with-infopark-in-kochi-gathers-momentum/article71862367.ece",
+      "publishedAt": "2026-12-27T19:19:14.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗣️"
+      "emoji": "🛣️"
+    },
+    {
+      "id": "7eibek",
+      "feed": "serious",
+      "headline": "Astronauts Anil Menon and Joshua Kutryk spacewalk to fix ISS pump",
+      "summary": "Astronauts Anil Menon and Joshua Kutryk completed a spacewalk of about six hours outside the International Space Station. The two spent several hours trying to fix a faulty pump on the orbiting laboratory.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T19:07:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🧑‍🚀"
+    },
+    {
+      "id": "1ug55ec",
+      "feed": "serious",
+      "headline": "NSA Ajit Doval closely watching Sheikh Hasina's Bangladesh return",
+      "summary": "National Security Adviser Ajit Doval is keeping a close watch on Sheikh Hasina's return to Bangladesh. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/sheikh-hasina-bangladesh-return-ajit-doval-keeps-close-watch-on-situation-3069719-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-27T18:54:30.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🇧🇩"
+    },
+    {
+      "id": "1fu7hsx",
+      "feed": "serious",
+      "headline": "TDB president K. Jayakumar dies after collapsing at Sabarimala",
+      "summary": "Travancore Devaswom Board president K. Jayakumar died after collapsing at Sabarimala. He complained of physical discomfort and fainted near Appachimedu while walking down the hill to Pampa. He had just chaired a review meeting on preparations for Makaravilakku.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
+      "publishedAt": "2026-12-27T18:53:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "19y8dwo",
+      "feed": "serious",
+      "headline": "Amazon, Google, Infosys lead H-1B approvals; Microsoft declines sharply in 2026",
+      "summary": "Amazon, Google and Infosys lead in H-1B approvals, while Microsoft has seen a sharp decline in 2026. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/us-news/story/amazon-google-infosys-lead-h-1b-approvals-microsoft-and-meta-see-sharp-declines-in-fy-2026-3069727-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-27T18:51:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💼"
+    },
+    {
+      "id": "1ktss4u",
+      "feed": "serious",
+      "headline": "Girl dies after falling into uncovered well in Kasaragod",
+      "summary": "A girl has died after falling into an uncovered well in Kasaragod. No further details were available.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/girl-dies-after-falling-into-uncovered-well-in-kasaragod/article71861899.ece",
+      "publishedAt": "2026-12-27T18:49:35.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "16gl7zp",
+      "feed": "serious",
+      "headline": "Tamil Nadu orders changes to Muthalvar Padaippagam after 'TVK colours' row",
+      "summary": "The Tamil Nadu government has ordered changes to Muthalvar Padaippagam after a row over 'TVK colours'. A senior GCC official said the government had made it clear that public buildings should not have colours associated with any political party. The issue was earlier raised at the GCC Council meeting.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/tn-govt-orders-changes-to-muthalvar-padaippagam-after-row-over-tvk-colours/article71862285.ece",
+      "publishedAt": "2026-12-27T18:35:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎨"
     },
     {
       "id": "6nh9gt",
@@ -197,66 +269,6 @@
       "emoji": "📮"
     },
     {
-      "id": "1ss6r8e",
-      "feed": "serious",
-      "headline": "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep",
-      "summary": "Padma Shri awardee Thalappil Pradeep has said that science brings together a world that is otherwise divided. No further details of his remarks or the occasion were available in the given text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/science-unites-a-divided-world-says-padma-shri-awardee-thalappil-pradeep/article71862598.ece",
-      "publishedAt": "2026-12-27T18:01:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔬"
-    },
-    {
-      "id": "14ic42t",
-      "feed": "serious",
-      "headline": "T.N. govt. orders changes to Mudhalvar Padaippagam after 'TVK colours' row",
-      "summary": "The Tamil Nadu government has ordered changes to Mudhalvar Padaippagam following a row over 'TVK colours'. A senior GCC official said the government had made it clear that public buildings should not have colours associated with any political party. The issue was earlier raised at the GCC Council meeting.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/chennai/tn-govt-orders-changes-to-mudhalvar-padaippagam-after-row-over-tvk-colours/article71862285.ece",
-      "publishedAt": "2026-12-27T18:00:58.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎨"
-    },
-    {
-      "id": "vhv8ld",
-      "feed": "serious",
-      "headline": "Action, not mere imagination, gets work done: Mohan Bhagwat",
-      "summary": "RSS chief Mohan Bhagwat said action, not mere imagination, gets work done. He was speaking at the closing ceremony of the three-day 'Shakti Sanghosh' camp in Ahmedabad. The camp marked 90 years of the Rashtra Sevika Samiti.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/action-not-mere-imagination-gets-work-done-rss-chief-mohan-bhagwat-12518896#publisher=newsstand",
-      "publishedAt": "2026-12-27T18:00:41.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎤"
-    },
-    {
-      "id": "1stthkj",
-      "feed": "serious",
-      "headline": "How Punjab govt is pitching women's welfare, healthcare and education gains",
-      "summary": "The Punjab government is pitching what it describes as gains in women's welfare, healthcare and education. The given text offers no further details on specific schemes, figures or claims.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/elections/assembly/story/punjab-assembly-elections-2027-aap-highlights-womens-welfare-schemes-bhagwant-mann-3069708-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T18:00:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📢"
-    },
-    {
-      "id": "1fbanqt",
-      "feed": "serious",
-      "headline": "Only two stanzas of Vande Mataram to be sung at official functions: Karnataka minister",
-      "summary": "Minister Shivraj Tangadagi has said only two stanzas of Vande Mataram will be sung at official functions. He said people need not learn patriotism from the BJP. The minister warned of action against officials who violate the government order.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/only-two-stanzas-of-vande-mataram-to-be-sung-at-official-functions-shivraj-tangadagi/article71861666.ece",
-      "publishedAt": "2026-12-27T17:52:10.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🇮🇳"
-    },
-    {
       "id": "1ft7prm",
       "feed": "serious",
       "headline": "Indian-origin CEO pleads guilty to $5.6 million H-1B visa and loan fraud",
@@ -281,28 +293,28 @@
       "emoji": "🏏"
     },
     {
-      "id": "1om0q64",
-      "feed": "serious",
-      "headline": "NASA astronaut Anil Menon to spacewalk on December 27 to fix ISS cooling",
-      "summary": "Indian-origin NASA astronaut Anil Menon will undertake another spacewalk on December 27. The aim is to repair a faulty cooling system aboard the International Space Station.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/indianorigin-nasa-astronaut-anil-menon-to-undertake-spacewalk-to-repair-iss-cooling-system-101798360590097.html",
-      "publishedAt": "2026-12-27T09:26:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚀"
-    },
-    {
       "id": "1dmcsjt",
       "feed": "serious",
       "headline": "Supporters gather in Bengal as Sheikh Hasina's return reportedly nears; BNP camps across border",
       "summary": "A report says a countdown has begun for the return of Sheikh Hasina. Supporters have reportedly started gathering in Bengal, while members of the BNP have set up camp across the border. The available text gives no further details on dates, numbers or official statements.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/sheikh-hasina-possible-bangladesh-return-petrapole-benapole-border-high-alert-ntc-dhrj-rpti-2732541-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T18:30:10.000Z",
+      "publishedAt": "2026-12-27T19:15:05.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🇧🇩"
+    },
+    {
+      "id": "h0rjp",
+      "feed": "serious",
+      "headline": "Rival protests erupt in Bangladesh over Hasina's return plans",
+      "summary": "Rival groups of protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+      "publishedAt": "2026-12-27T18:46:51.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "📢"
     },
     {
       "id": "15qwpoi",
@@ -351,30 +363,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🇪🇹"
-    },
-    {
-      "id": "6kd8kq",
-      "feed": "serious",
-      "headline": "Ukraine hits Russian missile component plant with domestic missiles, says Zelensky",
-      "summary": "Ukrainian President Volodymyr Zelensky said Ukraine struck the Elektrodetal plant in Russia's Bryansk region using domestic missiles. The plant produces electronics for Russian Kinzhal and Iskander missiles. Russia frequently uses the Iskander in its massive attacks on Ukraine.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/ukraine-strikes-russian-missile-plant-using-domestic-missiles-says-zelensky-12519038#publisher=newsstand",
-      "publishedAt": "2026-12-27T18:02:28.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚀"
-    },
-    {
-      "id": "1n7jw59",
-      "feed": "serious",
-      "headline": "Ebola cases in DR Congo rise to 14,000",
-      "summary": "Ebola cases in the Democratic Republic of the Congo have climbed to 14,000, according to the latest figures. The count marks a sharp surge from the previous day's numbers. The rise is the latest development in the country's fastest-growing Ebola outbreak. No further details were provided in the available text.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-      "publishedAt": "2026-12-27T18:01:45.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🦠"
     }
   ],
   "drop": {
@@ -973,6 +961,18 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.6
+    },
+    {
+      "id": "1ewqlh5",
+      "feed": "serious",
+      "headline": "K. Jayakumar wore many hats with elan",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-wore-many-hats-with-elan/article71862924.ece",
+      "publishedAt": "2026-12-27T18:53:16.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     }
   ]
 }
