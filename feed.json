@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T20:49:46.660Z",
+  "generatedAt": "2026-12-27T21:27:41.754Z",
   "stupid": [
     {
       "id": "bbfibk",
@@ -143,10 +143,34 @@
       "summary": "The High Court has ruled against parole for Amritpal Singh, acting on a petition filed by the Punjab government. No further details were provided in the available report.",
       "source": "India Today",
       "url": "https://www.aajtak.in/india/news/story/punjab-haryana-high-court-amritpal-singh-parliament-session-petition-decision-ntc-acwi-dskc-2732683-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-27T20:39:03.000Z",
+      "publishedAt": "2026-12-27T21:15:08.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
+    },
+    {
+      "id": "1454iqx",
+      "feed": "serious",
+      "headline": "AAP wins another Chandigarh MC ward after repolling, tally rises to 3",
+      "summary": "The Aam Aadmi Party has won another ward in the Chandigarh Municipal Corporation election after repolling at a booth, taking its tally to three. AAP candidate Lalit Mohan defeated Congress nominee Sonia Chanderwal by a margin of 277 votes.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/chandigarh-mc-poll-aap-wins-another-ward-after-repolling-at-booth-tally-rises-to-3/article71862926.ece",
+      "publishedAt": "2026-12-27T21:13:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "1e43279",
+      "feed": "serious",
+      "headline": "Uttar Pradesh sends Centre proposals to tighten tracking of codeine cough syrups",
+      "summary": "The Uttar Pradesh government has sent proposals to the Centre to strengthen regulation and tracking of codeine-based cough syrups and drugs covered under the NDPS Act. Among its suggestions, the state has proposed risk-based inspections of manufacturing units that make codeine-containing cough syrup.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece",
+      "publishedAt": "2026-12-27T21:09:29.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💊"
     },
     {
       "id": "1qhcwxx",
@@ -245,30 +269,6 @@
       "emoji": "💼"
     },
     {
-      "id": "1ktss4u",
-      "feed": "serious",
-      "headline": "Girl dies after falling into uncovered well in Kasaragod",
-      "summary": "A girl has died after falling into an uncovered well in Kasaragod. No further details were available.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/girl-dies-after-falling-into-uncovered-well-in-kasaragod/article71861899.ece",
-      "publishedAt": "2026-12-27T18:49:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "161ykyn",
-      "feed": "serious",
-      "headline": "BJP likely to field only tribal MPs in Monday's Adivasi debate",
-      "summary": "The BJP is likely to field only tribal MPs for the Adivasi debate on Monday. Parliamentary Affairs Minister Kiren Rijiju said they will expose what he called the \"anti-tribal policies\" of the Congress.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/bjp-likely-to-field-only-tribal-mps-for-adivasi-debate-on-monday-12519112#publisher=newsstand",
-      "publishedAt": "2026-12-27T18:48:19.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
       "id": "1ft7prm",
       "feed": "serious",
       "headline": "Indian-origin CEO pleads guilty to $5.6 million H-1B visa and loan fraud",
@@ -281,6 +281,30 @@
       "emoji": "⚖️"
     },
     {
+      "id": "11dhqo0",
+      "feed": "serious",
+      "headline": "Polls close in Serbia's presidential election weeks after Vučić ousted",
+      "summary": "Polls have closed in Serbia's election for a new president, weeks after Vučić was ousted. The campaign was overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T21:08:48.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "5lnklz",
+      "feed": "serious",
+      "headline": "Trump threatens remittance ban over alleged scams by Somali immigrants",
+      "summary": "US President Donald Trump has threatened a ban on remittances to stop what he calls scammers among Somali immigrants. He claims they send stolen welfare funds to armed groups in their home country. The report notes that the president has not provided evidence for the claim.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+      "publishedAt": "2026-12-27T20:45:19.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💸"
+    },
+    {
       "id": "ncpsp3",
       "feed": "serious",
       "headline": "Houthis launch 14 ballistic missiles and drones towards Yemen's Taiz",
@@ -291,18 +315,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🚀"
-    },
-    {
-      "id": "11dhqo0",
-      "feed": "serious",
-      "headline": "Polls close in Serbia's presidential election weeks after Vučić ousted",
-      "summary": "Polls have closed in Serbia's election for a new president, weeks after Vučić was ousted. The campaign was overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T20:01:39.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🗳️"
     },
     {
       "id": "1538hvp",
@@ -339,18 +351,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🌴"
-    },
-    {
-      "id": "qhncsu",
-      "feed": "serious",
-      "headline": "Cuba's president warns US invaders of 'hell on earth' amid preparations",
-      "summary": "Cuban President Miguel Diaz-Canel issued a strong warning to Washington on Saturday. He said Cuba would \"end up being hell on earth for any invader\" attempting to attack the country. The warning comes as Cuba prepares for a possible invasion by the United States, with measures including air-raid drills and rocket launchers.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/air-raid-drills-rocket-launchers-how-cuba-is-preparing-for-us-invasion-12519135#publisher=newsstand",
-      "publishedAt": "2026-12-27T18:55:29.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇨🇺"
     }
   ],
   "drop": {
@@ -599,18 +599,6 @@
       "url": "https://timesofindia.indiatimes.com/science/nature/more-than-28000-hollow-concrete-reef-balls-were-installed-across-eight-acres-in-virginias-lynnhaven-river-basin-oyster-numbers-across-lynnhaven-bay-and-other-restored-sites-rose-from-6-million-to-60-million/articleshow/137054721.cms",
       "publishedAt": "2026-12-27T14:37:55.000Z",
       "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "17gehoq",
-      "feed": "stupid",
-      "headline": "Dog Missing For Months Returns Home On Christmas Eve, Family Gets Emotional",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/dog-missing-for-nine-months-returns-home-on-christmas-eve-family-gets-emotional-12517937",
-      "publishedAt": "2026-12-27T11:32:06.000Z",
-      "absurdity": 1,
       "india": false,
       "confidence": 0.6
     },
@@ -951,9 +939,21 @@
       "confidence": 0.6
     },
     {
+      "id": "1ewqlh5",
+      "feed": "serious",
+      "headline": "K. Jayakumar wore many hats with elan",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-wore-many-hats-with-elan/article71862924.ece",
+      "publishedAt": "2026-12-27T20:53:26.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
       "id": "81c3l2",
       "feed": "serious",
-      "headline": "Didn't feel like I was abroad: Vivek Ramaswamy attends Ganga aarti in Varanasi",
+      "headline": "Watch: Vivek Ramaswamy attends Ganga aarti in Varanasi, calls it special experience",
       "summary": "",
       "source": "India Today",
       "url": "https://www.indiatoday.in/india/story/vivek-ramaswamy-attends-ganga-aarti-with-family-in-varanasi-3069739-2026-12-28?utm_source=rss",
@@ -973,18 +973,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "1ewqlh5",
-      "feed": "serious",
-      "headline": "K. Jayakumar wore many hats with elan",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-wore-many-hats-with-elan/article71862924.ece",
-      "publishedAt": "2026-12-27T18:53:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     }
   ]
 }
