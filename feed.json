@@ -1,27 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T07:29:47.616Z",
+  "generatedAt": "2026-12-27T08:27:22.024Z",
   "stupid": [
     {
-      "id": "mbrqm5",
+      "id": "1n5zc3q",
       "feed": "stupid",
-      "headline": "DTC drivers liken electric buses to 'Tirris', miss manual driving",
-      "summary": "Delhi Transport Corporation drivers have compared the new electric buses to 'Tirris', saying driving manual buses was more engaging. The reported remark points to how some drivers feel about the shift from conventional vehicles to EVs. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/dtc-drivers-compare-electric-buses-tirri-e-rickshaws-training-sangam-vihar-accident-south-delhi-itspc-3068296-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T06:44:12.000Z",
-      "absurdity": 2,
-      "india": true,
-      "emoji": "🚌"
-    },
-    {
-      "id": "usys06",
-      "feed": "stupid",
-      "headline": "Mexican dentist accepts Pokemon cards as payment for extractions and fillings",
-      "summary": "A dentist in Mexico has started letting patients pay for tooth extractions and fillings with Pokemon cards. After he posted about the policy on Instagram, it went viral on social media. The text gives no further details on how the cards are valued or how many patients have used the offer.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/mexican-dentist-lets-patients-pay-for-tooth-extractions-fillings-with-pokemon-cards-12516611#publisher=newsstand",
-      "publishedAt": "2026-12-27T02:19:00.000Z",
+      "headline": "Mexican dentist accepts Pokémon cards as payment for treatment",
+      "summary": "A dentist in Puebla, Mexico, is letting patients trade Pokémon cards for discounts on dental treatment. The offer covers procedures such as tooth extractions and fillings. Patients with a stash of cards in the cupboard may now find them useful for something other than battles.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/mexican-dentist-accepts-pok-mon-cards-as-payment-for-tooth-extractions-fillings-101798356437647.html",
+      "publishedAt": "2026-12-27T07:52:20.000Z",
       "absurdity": 3,
       "india": false,
       "emoji": "🦷"
@@ -159,18 +147,6 @@
       "emoji": "🎅"
     },
     {
-      "id": "1ubkwvm",
-      "feed": "stupid",
-      "headline": "US zoo welcomes male pygmy hippo calf before Christmas",
-      "summary": "A US zoo has welcomed a male pygmy hippo calf weighing 13 pounds, born just before Christmas. The calf, who has not yet been named, was born to parents Iris and Corwin. The newborn's arrival makes Poppy a big sister.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/poppy-is-a-big-sister-us-zoo-welcomes-13-pound-male-pygmy-hippo-calf-before-christmas-101798184709225.html",
-      "publishedAt": "2026-12-25T08:02:39.000Z",
-      "absurdity": 1,
-      "india": false,
-      "emoji": "🦛"
-    },
-    {
       "id": "1euyb00",
       "feed": "stupid",
       "headline": "Baghpat girl's leave request to DM amid fog goes viral",
@@ -269,136 +245,76 @@
   ],
   "serious": [
     {
-      "id": "n0kivl",
+      "id": "769i6",
       "feed": "serious",
-      "headline": "BJP reported ahead in Chhattisgarh civic polls, Congress trailing",
-      "summary": "A live report on the Chhattisgarh civic body elections says the BJP is leading in several areas, from Bastar to Tamnar, while the Congress is trailing. The available text is limited to a live-blog label, so no further figures or details on seats or margins are available at this stage.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/chhattisgarh/story/chhattisgarh-urban-local-body-polls-2026-result-nikay-chunav-live-bjp-congress-ntc-amkr-strc-2732158-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T07:24:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1tid480",
-      "feed": "serious",
-      "headline": "Indian-origin teen dies by suicide in New York after relationship with teacher emerges",
-      "summary": "An Indian-origin teenager in New York City has died by suicide after a relationship with a teacher came to light, according to the report. The available text offers no further details on the circumstances or any investigation. If you or someone you know is struggling, please reach out to a helpline.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/indians-abroad/story/nyc-teacher-inappropriate-relationship-student-kumar-naraine-sci-report-3069373-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T07:09:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "7lxdzv",
-      "feed": "serious",
-      "headline": "Couple arrested in Pune over Bank of Maharashtra cyber fraud",
-      "summary": "Pune police have arrested a couple, Shruti and Mayur Bafna, in connection with a cyber fraud involving Bank of Maharashtra. Cash and bank cards were seized during raids. A senior official said they will be produced before a court, and police will seek seven days' custody for further investigation.",
+      "headline": "Meghalaya coal mine blast: death toll hits 10, police form SIT",
+      "summary": "The death toll in the Meghalaya coal mine blast has risen to 10. Specialised National Disaster Response Force rescuers descended into the mine's caverns on December 25, the second day of the rescue operation, looking for survivors. The Chief Minister has directed officials to identify those behind the blast, and police have formed an SIT.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids/article71861467.ece",
-      "publishedAt": "2026-12-27T07:02:13.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💳"
-    },
-    {
-      "id": "1d1ftdy",
-      "feed": "serious",
-      "headline": "Pune pub firing suspect held within four hours after exchange of fire",
-      "summary": "Police in Pune detained a suspect within four hours of a firing at a pub, following an exchange of fire. Police said preliminary investigation indicates the accused has links to an organised crime syndicate. The shooting may have been meant to create fear and extort money from the pub's owners or managers.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/pune-pub-firing-suspect-held-within-4-hours-after-exchange-of-fire-with-police/article71861468.ece",
-      "publishedAt": "2026-12-27T07:01:40.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚓"
-    },
-    {
-      "id": "1bwd9ou",
-      "feed": "serious",
-      "headline": "Kashmir receives 30 cm snow in a day, highest in 10 years",
-      "summary": "Kashmir has been covered in heavy snow, with 30 cm falling in a single day, the highest in 10 years according to the report. The article examines why the region has seen such a heavy spell. The available text does not provide further details on the impact.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/science/story/whats-behind-the-intense-snowfall-in-kashmir-30-cm-in-a-day-highest-in-10-years-3069361-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T06:54:36.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "❄️"
-    },
-    {
-      "id": "1szshgx",
-      "feed": "serious",
-      "headline": "Water inside Bengal mine hampers rescue; 20 still feared trapped",
-      "summary": "Rescue efforts at a mine in Bengal are proving difficult because of water inside, and around 20 people are still feared trapped. The prolonged delay in retrieving the remaining bodies has taken a severe emotional and physical toll on relatives waiting outside the mine.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/water-inside-bengal-chinakuri-mine-making-rescue-tough-20-still-feared-trapped-12516694#publisher=newsstand",
-      "publishedAt": "2026-12-27T06:51:13.000Z",
+      "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-cm-directs-officials-to-identify-those-behind-coal-mine-blast-police-form-sit/article71861527.ece",
+      "publishedAt": "2026-12-27T08:17:30.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⛏️"
     },
     {
-      "id": "1c62zeg",
+      "id": "19e2ark",
       "feed": "serious",
-      "headline": "Bangladesh begins clampdown as Sheikh Hasina's extradition remains the demand",
-      "summary": "Bangladesh has gone into a lockdown-like clampdown to stop Awami League workers, with the demand being extradition only. Sources said plans are on to ensure Sheikh Hasina reaches the border. The report says Hasina is staying on course. The text gives no more details.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/extradition-only-bangladesh-locks-down-sheikh-hasina-stays-on-course-12517234#publisher=newsstand",
-      "publishedAt": "2026-12-27T06:49:06.000Z",
+      "headline": "Vaishno Devi pilgrimage suspended for third day amid heavy rain",
+      "summary": "The Vaishno Devi pilgrimage remains suspended for a third consecutive day because of heavy rains. No further details were available in the report.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/vaishno-devi-yatra-suspended-hundreds-stranded-katra-bad-weather-ptag-3069385-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T08:15:24.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🇧🇩"
+      "emoji": "🌧️"
     },
     {
-      "id": "1x8zv26",
+      "id": "4bty5s",
       "feed": "serious",
-      "headline": "Four arrested after police raid alleged swingers' party in Aluva",
-      "summary": "Police arrested four men after raiding an alleged swingers' party in Aluva, in Ernakulam district of Kerala. According to the FIR, women were allegedly forced into prostitution for monetary gain during the meet. The available text does not give further details on the investigation.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/four-men-arrested-in-aluva-after-police-raid-alleged-sex-party/article71861427.ece",
-      "publishedAt": "2026-12-27T06:48:49.000Z",
+      "headline": "CBI to probe alleged irregularities in PCS recruitment; High Court dissolves lawyers' committee",
+      "summary": "The CBI will investigate allegations of irregularities in PCS recruitment. According to the headline, the High Court has dissolved a committee of lawyers, and 150 trunks of records have been secured. No further details were provided in the text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/education/news/story/punjab-pcs-allied-services-recruitment-irregularities-cbi-investigation-ordered-ngix-rpti-2732220-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T08:15:08.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚔"
+      "emoji": "⚖️"
     },
     {
-      "id": "a1nri2",
+      "id": "qakyns",
       "feed": "serious",
-      "headline": "Nine killed as car carrying two families from Tirupati crashes on Bengaluru–Mysuru highway",
-      "summary": "Nine people were killed when a car carrying two families returning from Tirupati crashed on the Bengaluru–Mysuru highway. The vehicle hit a road divider and overturned near Ketaganahalli in Bidadi. Two children were critically injured in the accident.",
+      "headline": "Parliamentary panel flags DGMS staff shortage after Chinakuri mine blast",
+      "summary": "A Parliamentary Standing Committee has warned about staff shortages at the Directorate General of Mines Safety. Its observations come two weeks after the Chinakuri mine blast in West Bengal, which killed at least 42 people.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece",
-      "publishedAt": "2026-12-27T06:47:22.000Z",
+      "url": "https://www.thehindu.com/news/national/west-bengal/parliamentary-panel-warns-about-dgms-staff-shortage-two-weeks-after-chinakuri-mine-blast/article71861388.ece",
+      "publishedAt": "2026-12-27T08:10:45.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚗"
+      "emoji": "⛏️"
     },
     {
-      "id": "ujw6m9",
+      "id": "1dzx29r",
       "feed": "serious",
-      "headline": "Ankita Bhandari's parents hold sit-in in Dehradun; Congress extends support",
-      "summary": "The parents of Ankita Bhandari staged a sit-in protest in Dehradun, and the Congress extended solidarity to them. Bhandari was a 19-year-old receptionist at Vanantra Resort in Pauri, Uttarakhand. She was murdered in 2022 by resort owner Pulkit Arya and two of his employees.",
+      "headline": "Hoysala unit police personnel booked for allegedly extorting ₹20,000 from interior designer",
+      "summary": "Police personnel manning a Hoysala unit have been booked for allegedly extorting ₹20,000 from an interior designer. The complainant said he visited a villa to discuss interior work and an argument broke out over delays. He alleged that a woman assaulted him and snatched his laptop before locking herself inside the house.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/uttarakhand/ankita-bhandaris-parents-stage-sit-in-in-dehradun-congress-extends-solidarity/article71861442.ece",
-      "publishedAt": "2026-12-27T06:46:40.000Z",
+      "url": "https://www.thehindu.com/news/national/karnataka/the-complainant-told-police-that-he-visited-a-villa-to-discuss-interior-work-an-argument-broke-out-over-delays-he-alleged-that-the-woman-assaulted-him-and-snatched-his-laptop-before-locking-herself-in/article71861306.ece",
+      "publishedAt": "2026-12-27T07:44:50.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "✊"
+      "emoji": "🚓"
     },
     {
-      "id": "6rs54y",
+      "id": "va8gf6",
       "feed": "serious",
-      "headline": "Jammu-Srinagar highway shut for third day; hundreds rescued in Doda",
-      "summary": "The 250-km Jammu–Srinagar National Highway, the only all-weather road linking Kashmir with the rest of India, remains closed for a third day. It was shut on Friday afternoon as a precaution after snowfall, heavy rain and landslides. Hundreds of people were rescued in overnight operations in Doda.",
+      "headline": "Sheikh Hasina to reach Kolkata on December 27, a day before Bangladesh return",
+      "summary": "Sheikh Hasina will arrive in Kolkata on December 27, a day before her planned return to Bangladesh. Awami League leader Hasan Mahmud said the timing of her arrival is being kept secret for security reasons. The BSF has intensified surveillance along the India-Bangladesh border at Petrapole in North 24 Parganas, West Bengal.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/hundreds-of-tourists-stranded-in-snowbound-areas-of-doda-district-were-rescued-while-several-families-were-evacuated-after-their-houses-were-damaged-due-to-incessant-rainfall-in-ramban-district/article71861426.ece",
-      "publishedAt": "2026-12-27T06:44:31.000Z",
+      "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
+      "publishedAt": "2026-12-27T07:42:23.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏔️"
+      "emoji": "✈️"
     },
     {
       "id": "9ds9ew",
@@ -411,6 +327,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🐢"
+    },
+    {
+      "id": "r3wljz",
+      "feed": "serious",
+      "headline": "Couple arrested in Pune over Bank of Maharashtra cyber fraud",
+      "summary": "Police in Pune have arrested a couple in connection with a cyber fraud involving the Bank of Maharashtra. Police identified the accused as Shruti Bafna and Mayur Bafna. Cash and bank cards were seized during raids.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/india/bank-of-maharashtra-cyberfraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids-12517074",
+      "publishedAt": "2026-12-27T06:11:22.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💻"
     },
     {
       "id": "19bl1oa",
@@ -437,40 +365,16 @@
       "emoji": "🏢"
     },
     {
-      "id": "1qmnhec",
+      "id": "luvqjy",
       "feed": "serious",
-      "headline": "People killed in crowd crush before concert at Cameroon stadium",
-      "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, Cameroon, officials said. The concert was by Tiakola. Further details, including the number of dead, were not given in the text provided.",
+      "headline": "31 officers injured as pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Hundreds of pro-Netanyahu demonstrators broke through barricades onto Tel Aviv's main highway, clashing with Israeli police. Riot police used stun grenades. The report says 31 officers were injured.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T07:26:19.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T07:45:52.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "1t4zo78",
-      "feed": "serious",
-      "headline": "One killed as two trains collide in northern Egypt",
-      "summary": "At least one person was killed and another injured after two trains collided on Saturday in Egypt's Dakahlia governorate, in the north of the country.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
-      "publishedAt": "2026-12-27T06:59:13.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚆"
-    },
-    {
-      "id": "2kpiuj",
-      "feed": "serious",
-      "headline": "Helicopter carrying construction materials crashes in Nepal; pilot and three others killed",
-      "summary": "A helicopter carrying construction materials crashed in Nepal, killing the pilot and three others, according to the report. No further details were available.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/neapl-dolakha-helicopter-crash-4-killed-simrik-air-3069365-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T06:53:23.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚁"
+      "emoji": "📢"
     },
     {
       "id": "186c1yf",
@@ -485,18 +389,6 @@
       "emoji": "🗳️"
     },
     {
-      "id": "1qa2vop",
-      "feed": "serious",
-      "headline": "Israel says air strike targeted Hezbollah's top military commander",
-      "summary": "Israel says it carried out an air strike targeting Hezbollah's top military commander. The report describes it as the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. No further details on the strike's outcome were given in the text.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T06:48:17.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "✈️"
-    },
-    {
       "id": "1vqpsgs",
       "feed": "serious",
       "headline": "South Korean scientists 3D-print spheres that collect more water from fog",
@@ -507,6 +399,66 @@
       "absurdity": 0,
       "india": false,
       "emoji": "💧"
+    },
+    {
+      "id": "1st9siz",
+      "feed": "serious",
+      "headline": "Thousands of pelicans stay on Washington coast in December; at least 100 dead",
+      "summary": "Thousands of brown pelicans have stayed along the Washington and Oregon coasts instead of migrating south for winter. At least 100 have died in Washington since Thanksgiving. At Peninsula Wild Care, Reva Lipe and volunteers warm weak birds, give fluids and slowly reintroduce food. Researchers are studying ocean conditions, fish supplies and weather, but the cause is unknown.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/thousands-of-brown-pelicans-that-usually-leave-washington-for-warmer-waters-are-still-on-its-shores-in-december-at-least-100-have-been-found-dead-since-thanksgiving-and-about-20-are-now-in-wildlife-care/articleshow/136994688.cms",
+      "publishedAt": "2026-12-26T10:29:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🐦"
+    },
+    {
+      "id": "x0skif",
+      "feed": "serious",
+      "headline": "Antarctic ozone hole reached 27.3 million sq km but depletion was shallow",
+      "summary": "In September 2026, Antarctica's ozone hole reached 27.3 million square kilometres, among the largest recorded. A persistent polar vortex kept the stratosphere cold and extended the season, but satellites found relatively shallow depletion. CAMS reported closure on December 5 after a peak near 27.44 million sq km. Montreal Protocol protections support recovery to 1980 levels by mid-century.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/earth/this-years-ozone-hole-over-antarctica-grew-to-27-3-million-square-kilometres-one-of-the-largest-in-48-years-and-about-31-above-average-but-scientists-say-the-ozone-layers-long-term-recovery-is-still-on-track/articleshow/137002262.cms",
+      "publishedAt": "2026-12-26T09:32:29.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌐"
+    },
+    {
+      "id": "lw16m2",
+      "feed": "serious",
+      "headline": "Study: five minutes with AI made 29% of Americans drop a false belief",
+      "summary": "A study found that five minutes of conversation with an AI chatbot made 29% of Americans abandon a false belief. The chatbot was reportedly even more persuasive when people thought it was a human expert. The findings have raised concerns about AI's growing influence. No further details of the study were provided.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/in-a-study-of-1730-americans-a-five-minute-conversation-with-an-ai-chatbot-made-29-of-people-abandon-a-false-belief-they-held-and-the-same-chatbot-was-even-more-persuasive-when-people-were-told-it-was-a-human-expert/articleshow/137054588.cms",
+      "publishedAt": "2026-12-26T08:26:53.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🤖"
+    },
+    {
+      "id": "1fl09h0",
+      "feed": "serious",
+      "headline": "White-footed dunnarts return to Mornington Peninsula after cat removal and conservation work",
+      "summary": "Parks Victoria says white-footed dunnarts are returning across Australia's Mornington Peninsula. Their presence had fallen from ten per cent of sites to one per cent in 2019. Rangers and Balirt Biik teams removed 22 cats in 50 nights. Foxes, feral cats, visitor disturbance and pets remain threats, so monitoring and resident support are needed.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/australias-mornington-peninsula-recorded-white-footed-dunnarts-at-just-1-of-survey-sites-in-2019-rangers-removed-22-feral-cats-and-many-foxes-and-the-tiny-native-mammals-are-now-found-at-most-surveyed-camera-sites/articleshow/137033956.cms",
+      "publishedAt": "2026-12-25T15:31:16.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🐭"
+    },
+    {
+      "id": "ouhg4n",
+      "feed": "serious",
+      "headline": "Voyager 1 sends data again after NASA engineers fix onboard fault",
+      "summary": "Voyager 1 is sending measurements to Earth again after engineers fixed an onboard fault. It had stopped returning science and engineering data on November 14, though its carrier signal remained detectable. Telemetry returned on December 8, followed by science transmissions on December 17, with the first measurements arriving two days later. Engineers are reviewing computer memory and spacecraft health, and assessing whether its clock needs resetting.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/space/nasa-engineers-turned-to-records-of-a-problem-from-45-years-ago-when-voyager-1-stopped-sending-data-in-november-the-spacecraft-launched-in-1977-is-once-again-transmitting-scientific-measurements-to-earth/articleshow/137019107.cms",
+      "publishedAt": "2026-12-25T13:38:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛰️"
     }
   ],
   "drop": {
@@ -1227,16 +1179,64 @@
       "confidence": 0.6
     },
     {
-      "id": "3u5zpi",
+      "id": "a924b4",
       "feed": "serious",
-      "headline": "Anthropic employee says elites who control AGI need not be human, open-source camp hits back",
+      "headline": "Designer posts Meta Muse concept video on X, Alexandr Wang invites for interview",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/anthropic-employee-says-elites-who-control-agi-need-not-be-human-open-source-camp-hits-back-3069377-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T07:17:38.000Z",
+      "url": "https://www.indiatoday.in/technology/news/story/designer-posts-meta-muse-concept-video-on-x-alexandr-wang-invites-for-interview-3069410-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T08:15:41.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
+    },
+    {
+      "id": "6z05dn",
+      "feed": "serious",
+      "headline": "T-80 और T-90M का खतरनाक मेल, रूस ने तैयार किया नया हाइब्रिड टैंक",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/defence-news/story/russia-t80bvm2-ryvok-2-tank-t90m-turret-arena-m-drone-protection-dskc-2732205-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T08:15:08.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.75
+    },
+    {
+      "id": "85xs6i",
+      "feed": "serious",
+      "headline": "Three vehicles in Uma Bharti's convoy collide in MP's Raisen; BJP leader safe, three injured",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/madhya-pradesh/three-vehicles-in-uma-bhartis-convoy-collide-in-mps-raisen-bjp-leader-safe-three-injured/article71861540.ece",
+      "publishedAt": "2026-12-27T08:13:48.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
+      "id": "s7mz0c",
+      "feed": "serious",
+      "headline": "Kochi police bust couple-swapping racket at Christmas-New Year party; 4 arrested",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/kochi/story/kochi-couple-swapping-racket-busted-four-arrested-police-raid-ptag-3069315-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T08:02:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
+      "id": "y5ho7n",
+      "feed": "serious",
+      "headline": "Mohammed Shami in our team, says RLD chief, silent on cricketer's UP poll foray",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/elections/assembly/story/mohammed-shami-rld-in-our-team-time-will-tell-if-part-of-playing-x-jayant-chaudhary-uttar-pradesh-amroha-cricket-match-3069404-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T08:01:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.65
     }
   ]
 }
