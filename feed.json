@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T00:59:17.907Z",
+  "generatedAt": "2026-12-27T01:27:04.640Z",
   "stupid": [
     {
       "id": "147nby3",
@@ -257,6 +257,30 @@
   ],
   "serious": [
     {
+      "id": "1t0av21",
+      "feed": "serious",
+      "headline": "Bus with 51 Telangana students overturns in Andhra Pradesh's Eluru; minor injuries",
+      "summary": "A bus carrying 51 students from Telangana overturned in Eluru, Andhra Pradesh. Minor injuries were reported. Police said the injured have been shifted to the Bhimadole Government Hospital and the Eluru Government Hospital for treatment. No further details on the cause of the accident were available in the report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/bus-carrying-51-students-from-telangana-overturns-in-aps-eluru-minor-injuries-reported/article71861210.ece",
+      "publishedAt": "2026-12-27T01:19:48.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
+    },
+    {
+      "id": "1o1qibg",
+      "feed": "serious",
+      "headline": "Odisha women trapped in cycles of debt from multiple lenders",
+      "summary": "Women in Odisha are getting caught in cycles of debt, borrowing from several microfinance institutions and private moneylenders to meet household expenses and repay existing loans. Limited access to formal banking, high interest rates and coercive recovery practices have deepened their financial vulnerability. This raises questions about the cost of microfinance-led financial inclusion, according to a report by Satyasundar Barik.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece",
+      "publishedAt": "2026-12-27T01:07:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💸"
+    },
+    {
       "id": "1poib9s",
       "feed": "serious",
       "headline": "Weather disruption in J&K hits Srinagar flights, strands passengers",
@@ -293,18 +317,6 @@
       "emoji": "🗳️"
     },
     {
-      "id": "1ob5z07",
-      "feed": "serious",
-      "headline": "Sanjeevani scheme to give health cover to 5.3 crore people, says Minister",
-      "summary": "Health Minister Satya Kumar Yadav said the Sanjeevani scheme will provide health cover to 5.3 crore people. He said 930 health vehicles will offer 42 medical tests free of cost at people's doorsteps. Also, 2.45 lakh mothers will receive the NTR Baby Kit every year.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
-      "publishedAt": "2026-12-26T21:42:31.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏥"
-    },
-    {
       "id": "a6o6bo",
       "feed": "serious",
       "headline": "Indian-origin teen found dead in New York after relationship with teacher emerges",
@@ -335,7 +347,7 @@
       "summary": "Israel has claimed it targeted the Hezbollah chief of staff in Beirut. The report asks whether the chief was killed. No other details were provided in the text.",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/israeli-army-attacks-hezbollah-chief-bilal-abu-issa-mount-lebanon-ntc-acwi-dskc-2732041-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T00:48:04.000Z",
+      "publishedAt": "2026-12-27T01:15:05.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🇱🇧"
@@ -461,16 +473,16 @@
       "emoji": "✈️"
     },
     {
-      "id": "trc1zn",
+      "id": "1aapq5v",
       "feed": "serious",
-      "headline": "Bangladesh prosecutors to visit border; detention plan for Hasina in place",
-      "summary": "Bangladesh prosecutors are due to visit the border today, and a plan to detain Sheikh Hasina is reportedly in place. The available text offers no further details on the purpose of the visit, the border location, or the legal steps involved.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-return-bangladesh-international-crimes-tribunal-team-to-visit-india-border-today-amid-buzz-over-ousted-pms-possible-arrival-3069260-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-26T21:45:14.000Z",
+      "headline": "Woman killed, several injured in multi-vehicle collision on Mumbai-Pune Expressway",
+      "summary": "A woman was killed and several people were injured in a multi-vehicle collision on the Mumbai-Pune Expressway. After the accident, personnel from the Highway Police, Khopoli Police, the IRB Help Foundation and the Devdoot emergency response team reached the spot and launched rescue operations.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/india/mumbai-pune-expressway-accident-multi-vehicle-collision-woman-killed-several-injured-what-we-know-12514112",
+      "publishedAt": "2026-12-26T06:56:50.000Z",
       "absurdity": 0,
-      "india": false,
-      "emoji": "⚖️"
+      "india": true,
+      "emoji": "🚧"
     }
   ],
   "drop": {
@@ -794,6 +806,18 @@
     ]
   },
   "held": [
+    {
+      "id": "w4nbcb",
+      "feed": "serious",
+      "headline": "Rajasthan boy, 12, receives national bravery award for saving five children from drowning",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/rajasthan-boy-12-receives-national-bravery-award-for-saving-five-children-from-drowning-101798332630293.html",
+      "publishedAt": "2026-12-27T01:07:57.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
     {
       "id": "k9u8s7",
       "feed": "serious",
@@ -1165,6 +1189,30 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.5
+    },
+    {
+      "id": "p1wfou",
+      "feed": "serious",
+      "headline": "Amit Shah leads review of India's roadmap for CWG 2030 and Olympics 2036",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/amit-shah-cwg-2030-review-meeting-olympics-2036-ahmedabad-roadmap-3069274-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T01:17:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "nxh4sm",
+      "feed": "serious",
+      "headline": "Grandma's jewellery might get auctioned. Gold-loan taker is helpless. So is the bank",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/sunday-special/story/gold-price-plunge-borrowers-lenders-shrinking-collateral-jewellery-auctions-borrowers-banks-nbfc-helpless-itspc-3069055-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T01:00:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     },
     {
       "id": "1jpivp",
