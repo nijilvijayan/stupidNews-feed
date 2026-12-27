@@ -1,19 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T04:25:59.682Z",
+  "generatedAt": "2026-12-27T05:27:20.825Z",
   "stupid": [
-    {
-      "id": "8gc8cm",
-      "feed": "stupid",
-      "headline": "Zepto annual report: 1,779 Diet Cokes ordered by one Bengaluru customer",
-      "summary": "Zepto's annual report has thrown up some unusual shopping records. A customer in Bengaluru ordered 1,779 Diet Cokes through the platform in 2026, while a user in Chennai spent Rs 5.43 lakh on cat food. The report also covers other unusual purchases and spending records on the quick-commerce app.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/who-ordered-1-779-diet-cokes-zepto-reveals-mumbai-and-bengaluru-users-shopping-records-12515861",
-      "publishedAt": "2026-12-26T17:45:38.000Z",
-      "absurdity": 3,
-      "india": true,
-      "emoji": "🥤"
-    },
     {
       "id": "usys06",
       "feed": "stupid",
@@ -281,6 +269,90 @@
   ],
   "serious": [
     {
+      "id": "19fhuh5",
+      "feed": "serious",
+      "headline": "Hackers hit Jio Payments Bank vendor, steal Rs 3.63 crore in 17 minutes",
+      "summary": "Hackers have targeted a vendor of Jio Payments Bank and stolen Rs 3.63 crore. According to the headline, the theft took place within just 17 minutes. No further details about the method, the vendor or the investigation were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/hackers-hit-jio-payments-bank-vendor-steal-rs-363-crore-in-17-minutes-3069340-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T05:19:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔓"
+    },
+    {
+      "id": "1eflrig",
+      "feed": "serious",
+      "headline": "Gold down 24%, but Post Office scheme investors do well, report says",
+      "summary": "A report compares gold with a Post Office savings scheme. It says gold has crashed 24%, while those who put money in the Post Office scheme are doing well. The report explains the calculation behind the comparison. The text provided does not name the scheme or give returns.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/business/utility/story/gold-rate-crash-2026-post-office-best-senior-citizen-saving-scheme-scss-gives-bumper-return-see-calculation-tutc-dskc-2732122-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T05:15:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💰"
+    },
+    {
+      "id": "bbyp13",
+      "feed": "serious",
+      "headline": "Pondicherry University to launch five online degrees in January 2027",
+      "summary": "Pondicherry University will launch five online degrees in January 2027. The launch marks a new chapter for the University's Centre for Distance and Online Education (CDOE), which was formerly known as the Directorate of Distance Education. Details of the programmes were not given in the text provided.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/education/pondicherry-university-to-launch-five-online-degrees-in-january-2027/article71861315.ece",
+      "publishedAt": "2026-12-27T05:14:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎓"
+    },
+    {
+      "id": "1oyzkcp",
+      "feed": "serious",
+      "headline": "Coimbatore techie murder: suspect arrested in Goa brought back, interrogation likely today",
+      "summary": "Police have brought back a suspect arrested in Goa in the Coimbatore techie murder case, and interrogation is likely today. Police sources said the postmortem of the victim's severed head is expected to be completed before noon, after which the body will be handed over to the family members.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-techie-murder-police-bring-back-suspect-arrested-in-goa-updates/article71861295.ece",
+      "publishedAt": "2026-12-27T05:07:15.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚓"
+    },
+    {
+      "id": "1mdkx1u",
+      "feed": "serious",
+      "headline": "DMK leader says judges turning into politicians is not good for country",
+      "summary": "A DMK leader has criticised a High Court judge, saying judges turning into politicians is not good for the country. The text provided gives no further details about the judge, the court or the remarks that prompted the criticism.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/justice-g-r-swaminathan-reservation-remarks-dmk-criticism-ptag-3069304-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T05:06:12.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "xx61kn",
+      "feed": "serious",
+      "headline": "Bengal mine blast: rescue enters 14th day, 20 still feared trapped",
+      "summary": "The rescue operation after the Bengal mine blast has entered its 14th day, with 20 people still feared trapped. Of the 42 confirmed deaths in the December 13 explosion, 36 bodies have been recovered so far and handed over to families after DNA identification.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/asansol-bengal-mine-blast-14th-day-updates/article71861302.ece",
+      "publishedAt": "2026-12-27T04:44:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "gys1qa",
+      "feed": "serious",
+      "headline": "Pune Police trace pub shooting suspect in four hours, arrest him after shootout",
+      "summary": "Pune Police traced a suspect in a pub shooting within four hours and arrested him after a shootout. The text provided does not give further details about the incident, the suspect or any injuries.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/pune/story/pune-pub-shooting-organised-crime-suspect-arrested-within-four-hours-ptag-3069298-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T04:27:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
       "id": "1oo0rnt",
       "feed": "serious",
       "headline": "20-year-old e-rickshaw driver stabbed to death in Delhi over old dispute",
@@ -305,28 +377,16 @@
       "emoji": "🛂"
     },
     {
-      "id": "cnbj4k",
+      "id": "108sy49",
       "feed": "serious",
-      "headline": "Paliganj murder accused fires at police in Patna, arrested after encounter",
-      "summary": "An accused in the Paliganj murder case in Patna allegedly fired at police and was arrested after an encounter at Neura. The text provided gives no further details about the accused, the victim or any injuries in the exchange of fire.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/patna-neura-encounter-prakash-upadhyay-police-firing-ntc-aktw-rptc-2732126-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T04:15:06.000Z",
+      "headline": "Dapurmal village near Mumbai's supply dam faces year-round water crisis",
+      "summary": "Dapurmal, a tribal village near the Middle Vaitarna dam that supplies Mumbai, faces a water crisis through the year. A piped water supply scheme remains non-operational because an electricity transformer is missing, leaving villagers anxious about worsening shortages through the summer.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/photos/news-in-frames-mumbai-drinks-dapurmal-walks/article71861288.ece",
+      "publishedAt": "2026-12-27T04:20:15.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "👮"
-    },
-    {
-      "id": "1eflrig",
-      "feed": "serious",
-      "headline": "Gold down 24%, but Post Office scheme investors do well, report says",
-      "summary": "A report compares gold with a Post Office savings scheme. It says gold has crashed 24%, while those who put money in the Post Office scheme are doing well. The report explains the calculation behind the comparison. The text provided does not name the scheme or give returns.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/business/utility/story/gold-rate-crash-2026-post-office-best-senior-citizen-saving-scheme-scss-gives-bumper-return-see-calculation-tutc-dskc-2732122-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T04:15:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💰"
+      "emoji": "💧"
     },
     {
       "id": "wfv7dj",
@@ -341,18 +401,6 @@
       "emoji": "🚚"
     },
     {
-      "id": "1sfq83w",
-      "feed": "serious",
-      "headline": "India has no count of AI-linked job losses, government tells Parliament",
-      "summary": "The government has told Parliament that India does not have a count of job losses linked to artificial intelligence. The reply indicates that no official data is currently available on how many jobs may have been affected by AI. No further details were provided in the text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/jobs/story/ai-job-losses-india-government-no-separate-count-it-sector-adds-workers-educ-3069303-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T04:00:47.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤖"
-    },
-    {
       "id": "1vn8we0",
       "feed": "serious",
       "headline": "Why heart attacks increase in winter, with warning signs and safety checklist",
@@ -365,112 +413,28 @@
       "emoji": "❤️"
     },
     {
-      "id": "a1nri2",
-      "feed": "serious",
-      "headline": "Nine killed as car carrying two families from Tirupati crashes on Bengaluru–Mysuru highway",
-      "summary": "Nine people were killed when a car carrying two families returning from Tirupati crashed on the Bengaluru–Mysuru highway. The vehicle hit a road divider and overturned near Ketaganahalli in Bidadi. Two children were critically injured in the accident.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece",
-      "publishedAt": "2026-12-27T03:59:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚗"
-    },
-    {
-      "id": "1wnl9ei",
-      "feed": "serious",
-      "headline": "Neighbour claims he gave Rs 21 lakh to Delhi teen who shot himself",
-      "summary": "A neighbour has claimed he gave Rs 21 lakh to a Delhi teenager who died after shooting himself. A video shows the boy, who had gone out with friends in a rented Mahindra Thar on Christmas, first pointing the weapon upwards and then bringing it towards his head.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/neighbour-claims-he-gave-rs-21-lakh-to-delhi-teen-who-shot-himself-dead-12516309#publisher=newsstand",
-      "publishedAt": "2026-12-27T03:55:13.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "1pvyqzi",
-      "feed": "serious",
-      "headline": "Indian factories are changing fast as AI and robots shape 2027",
-      "summary": "A report says one of the biggest developments in Indian manufacturing is the growing adoption of automation. Companies are increasingly looking to technology to improve speed, accuracy and productivity. The report looks at how AI and robots could shape factories by 2027.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/indian-factories-changing-fast-how-ai-robots-change-manufacturing-2027-12516765#publisher=newsstand",
-      "publishedAt": "2026-12-27T03:53:42.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏭"
-    },
-    {
-      "id": "u5dfvi",
-      "feed": "serious",
-      "headline": "Srinagar gets nearly 30 cm snow in a day, highest in over a decade",
-      "summary": "Srinagar received nearly 30 cm of snow in a single day, the highest in over 10 years. Electricity was suspended in many areas amid reports of electric wires snapping and trees being uprooted. All flights to and from Srinagar airport were cancelled till 11 a.m.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/srinagar-snowfall-highest-in-20-years-flight-disruptions-safety/article71861258.ece",
-      "publishedAt": "2026-12-27T03:53:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "❄️"
-    },
-    {
-      "id": "1tjtk1v",
-      "feed": "serious",
-      "headline": "Coimbatore techie's texts to woman surface days before he beheaded her",
-      "summary": "Texts sent by a Coimbatore techie to a woman, days before he beheaded her, have come to light. In one message he reportedly asked, \"Will you kill me?\" The text provided gives no further details about the case.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/coimbatore/story/will-you-kill-me-coimbatore-techie-swathi-texts-lover-sanjay-days-before-he-cut-her-head-valankulam-lake-chilling-details-3069293-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T03:40:30.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📱"
-    },
-    {
-      "id": "bl8dlu",
-      "feed": "serious",
-      "headline": "One injured, minor detained after firing outside Pune pub; Bishnoi link alleged",
-      "summary": "One person was injured and a minor was detained after firing outside a Pune pub, with a Lawrence Bishnoi link alleged. When police told the accused to surrender, he allegedly opened fire at them. Police retaliated in self-defence and shot him in the leg.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/pune-news/1-injured-minor-detained-after-firing-outside-pune-ballr-pub-lawrence-bishnoi-link-alleged-12516758#publisher=newsstand",
-      "publishedAt": "2026-12-27T03:39:58.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚓"
-    },
-    {
-      "id": "p1g9ic",
-      "feed": "serious",
-      "headline": "Rajasthan man killed by daughter-in-law and her lover after he objected to affair",
-      "summary": "A man in Rajasthan was killed by his daughter-in-law and her lover, according to the report. He had objected to her affair. The text provided gives no further details about the incident or any action taken.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/rajasthan-jhunjhunu-murder-daughter-in-law-lover-arrested-over-plot-to-kill-father-in-law-3069288-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T03:35:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "a6o6bo",
-      "feed": "serious",
-      "headline": "Indian-origin teen found dead in New York after relationship with teacher emerges",
-      "summary": "The body of a Richmond Hill High School student was found in the water near the Cross Bay Bridge on May 1, 2025. He had been studying to become a Hindu priest. The headline says a relationship with a teacher has emerged. No further details are available in the given text.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/teen-hindu-priest-found-dead-in-new-york-city-after-inappropriate-relationship-with-teacher-emerges-12516196",
-      "publishedAt": "2026-12-26T17:52:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
       "id": "1qmnhec",
       "feed": "serious",
       "headline": "People killed in crowd crush before concert at Cameroon stadium",
       "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, Cameroon, officials said. The concert was by Tiakola. Further details, including the number of dead, were not given in the text provided.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T04:12:33.000Z",
+      "publishedAt": "2026-12-27T05:20:03.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🕯️"
+    },
+    {
+      "id": "1qa2vop",
+      "feed": "serious",
+      "headline": "Israel says air strike targeted Hezbollah's top military commander",
+      "summary": "Israel says it carried out an air strike targeting Hezbollah's top military commander. The report describes it as the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. No further details on the strike's outcome were given in the text.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T05:17:18.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "✈️"
     },
     {
       "id": "1ghy6qw",
@@ -485,40 +449,64 @@
       "emoji": "✈️"
     },
     {
-      "id": "2qmowk",
+      "id": "j9tfjq",
       "feed": "serious",
-      "headline": "Serbia votes for president after deadly factory blasts disrupted campaign",
-      "summary": "Serbia is heading to presidential polls after deadly factory blasts disrupted campaigning. A student-backed candidate leads the race.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
-      "publishedAt": "2026-12-27T03:55:34.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "ll8b0u",
-      "feed": "serious",
-      "headline": "Israeli strike on Hezbollah commander threatens fragile Lebanon truce",
-      "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon's fragile truce. No further details were given in the text provided.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
-      "publishedAt": "2026-12-27T03:21:40.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⚠️"
-    },
-    {
-      "id": "1rhcem8",
-      "feed": "serious",
-      "headline": "Husband of viral Kumbh Mela girl arrested; she is alleged to be a minor",
-      "summary": "The husband of a girl who went viral at the Kumbh Mela has been arrested. The headline says she is a minor who was forcibly married. Mohammed Farman Khan allegedly jumped from an apartment window to evade police action and was injured in the fall.",
+      "headline": "BMC removes 199 illegal structures along 19.4-km Kurla-Mulund stretch",
+      "summary": "The Brihanmumbai Municipal Corporation has removed 199 illegal structures along a 19.4-km stretch from Kurla to Mulund. The civic body said the drive was aimed at easing traffic congestion and improving pedestrian movement between Kurla and Mulund.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/shes-a-minor-forcibly-married-husband-of-viral-kumbh-mela-girl-arrested-12515745",
-      "publishedAt": "2026-12-26T14:49:06.000Z",
+      "url": "https://www.ndtvprofit.com/india/mumbai-traffic-relief-bmc-removes-199-illegal-structures-along-19-4-km-stretch-from-kurla-to-mulund-12515668",
+      "publishedAt": "2026-12-26T14:17:14.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⚖️"
+      "emoji": "🚧"
+    },
+    {
+      "id": "4fzdew",
+      "feed": "serious",
+      "headline": "BSE revises price bands for 38 stocks from Monday",
+      "summary": "BSE is revising price bands for 38 stocks from Monday, with Shalimar Paints and SJ Corporation on the list. Shalimar Paints will move to a 10% price band. The stock closed at Rs 105 on BSE in the last trading session, down 18.98% from its previous close.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/bse-revises-price-bands-for-38-stocks-from-monday-shalimar-paints-sj-corporation-on-the-list-12515568",
+      "publishedAt": "2026-12-26T13:48:30.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📉"
+    },
+    {
+      "id": "1qj9k1g",
+      "feed": "serious",
+      "headline": "Infosys, TCS H-1B registrations fall over 90% amid US visa curbs",
+      "summary": "H-1B registrations by Infosys and TCS have dropped by more than 90% amid US visa curbs. The $100,000 fee, introduced in September 2025, increased the cost of bringing certain new H-1B workers into the United States.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/over-90-dip-in-h-1b-registrations-by-infosys-tcs-amid-us-visa-curbs-12515553",
+      "publishedAt": "2026-12-26T13:47:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "2nn64m",
+      "feed": "serious",
+      "headline": "Olectra Greentech arm wins Rs 800 crore order for 700 BMTC e-buses",
+      "summary": "Olectra Greentech has secured an order worth approximately Rs 800 crore for 700 electric buses from Bengaluru's BMTC. The contract covers the supply, operation and maintenance of the buses over a period of 12 years.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/bengaluru-to-get-700-more-e-buses-as-olectra-arm-bags-rs-800-crore-bmtc-contract-12515284",
+      "publishedAt": "2026-12-26T12:27:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
+    },
+    {
+      "id": "1fw6tdb",
+      "feed": "serious",
+      "headline": "Budget 2027: Jobs, EMIs and rising prices top Indians' expectations",
+      "summary": "Jobs, EMIs and rising prices top Indians' expectations from the Budget 2027. Finance Minister Nirmala Sitharaman will be under pressure to ensure that the benefits of India's economic expansion reach people beyond corporate balance sheets and growth statistics.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-jobs-emis-and-prices-top-the-2027-money-worries-indians-want-the-fm-to-fix-12514925",
+      "publishedAt": "2026-12-26T12:01:48.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💰"
     }
   ],
   "drop": {
@@ -842,6 +830,18 @@
     ]
   },
   "held": [
+    {
+      "id": "14ujlhi",
+      "feed": "serious",
+      "headline": "'One Epic Traveller': Olive Ridley Turtle Returns To Odisha After 8,000-Km Journey",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/one-epic-traveller-olive-ridley-turtle-returns-to-odisha-after-8-000-km-journey-12516856#publisher=newsstand",
+      "publishedAt": "2026-12-27T04:17:47.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
     {
       "id": "dsfg09",
       "feed": "stupid",
@@ -1203,16 +1203,16 @@
       "confidence": 0.6
     },
     {
-      "id": "ctb8w7",
+      "id": "15i4ue5",
       "feed": "serious",
-      "headline": "TVK removes AMMK functionary’s name from office-bearers’ list following criticism over erroneous inclusion",
+      "headline": "Olive Ridley turtle's epic 8,000-km journey comes full circle off Odisha coast",
       "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-removes-ammk-functionarys-name-from-office-bearers-list-following-criticism-over-erroneous-inclusion/article71861234.ece",
-      "publishedAt": "2026-12-27T03:44:18.000Z",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/trending-news/story/olive-ridley-turtles-epic-8000-km-journey-comes-full-circle-off-odisha-coast-3069324-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T05:00:51.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.75
+      "confidence": 0.7
     }
   ]
 }
