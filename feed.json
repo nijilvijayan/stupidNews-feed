@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T00:26:37.689Z",
+  "generatedAt": "2026-12-27T00:59:17.907Z",
   "stupid": [
     {
       "id": "147nby3",
@@ -305,28 +305,28 @@
       "emoji": "🏥"
     },
     {
-      "id": "1xth99y",
+      "id": "a6o6bo",
       "feed": "serious",
-      "headline": "Biker gropes woman during morning jog in Bengaluru; incident caught on CCTV",
-      "summary": "A biker allegedly groped a woman who was out for a morning jog in Bengaluru, and the incident was caught on CCTV. The report notes it comes a week after another woman was allegedly harassed while returning home from work in Koramangala.",
+      "headline": "Indian-origin teen found dead in New York after relationship with teacher emerges",
+      "summary": "The body of a Richmond Hill High School student was found in the water near the Cross Bay Bridge on May 1, 2025. He had been studying to become a Hindu priest. The headline says a relationship with a teacher has emerged. No further details are available in the given text.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/biker-gropes-woman-during-morning-jog-in-bengaluru-caught-on-cctv-12516266",
-      "publishedAt": "2026-12-26T18:09:19.000Z",
+      "url": "https://www.ndtv.com/world-news/teen-hindu-priest-found-dead-in-new-york-city-after-inappropriate-relationship-with-teacher-emerges-12516196",
+      "publishedAt": "2026-12-26T17:52:39.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
+    },
+    {
+      "id": "1kv3e0y",
+      "feed": "serious",
+      "headline": "Bishnoi gang claims firing outside Aslam Chicken in Delhi's Matia Mahal",
+      "summary": "Unidentified men opened fire outside Aslam Chicken and Al-Yamin in Delhi's Matia Mahal market. No injuries were reported. The Bishnoi gang has claimed responsibility for the attack and issued a fresh threat, according to the report. No further details about the incident or any arrests were given.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/india/bishnoi-gang-claims-aslam-chicken-firing-near-delhis-jama-masjid-threatens-another-eatery-12516172",
+      "publishedAt": "2026-12-26T17:36:17.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚨"
-    },
-    {
-      "id": "4fzdew",
-      "feed": "serious",
-      "headline": "BSE revises price bands for 38 stocks from Monday",
-      "summary": "BSE is revising price bands for 38 stocks from Monday, with Shalimar Paints and SJ Corporation on the list. Shalimar Paints will move to a 10% price band. The stock closed at Rs 105 on BSE in the last trading session, down 18.98% from its previous close.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/bse-revises-price-bands-for-38-stocks-from-monday-shalimar-paints-sj-corporation-on-the-list-12515568",
-      "publishedAt": "2026-12-26T13:48:30.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📉"
     },
     {
       "id": "80qkm6",
@@ -335,10 +335,46 @@
       "summary": "Israel has claimed it targeted the Hezbollah chief of staff in Beirut. The report asks whether the chief was killed. No other details were provided in the text.",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/israeli-army-attacks-hezbollah-chief-bilal-abu-issa-mount-lebanon-ntc-acwi-dskc-2732041-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T00:15:06.000Z",
+      "publishedAt": "2026-12-27T00:48:04.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🇱🇧"
+    },
+    {
+      "id": "luvqjy",
+      "feed": "serious",
+      "headline": "31 officers injured as pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Hundreds of pro-Netanyahu demonstrators broke through barricades onto Tel Aviv's main highway, clashing with Israeli police. Riot police used stun grenades. The report says 31 officers were injured.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T00:40:13.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "📢"
+    },
+    {
+      "id": "1qa2vop",
+      "feed": "serious",
+      "headline": "Israel says air strike targeted Hezbollah's top military commander",
+      "summary": "Israel says it carried out an air strike targeting Hezbollah's top military commander. The report describes it as the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. No further details on the strike's outcome were given in the text.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T00:38:41.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "✈️"
+    },
+    {
+      "id": "ijk4bc",
+      "feed": "serious",
+      "headline": "Russian drone crashes in Poland, raising fears of wider war",
+      "summary": "A Russian drone has crashed in Poland, raising fears that the war in Ukraine could spill over into Nato territory. The available report gives no further details on where the drone came down, what caused the crash, or how Poland and Nato have responded.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/russian-drone-crashes-in-poland-stoking-fears-of-ukraine-war-spilling-into-nato-territory-3069271-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T00:28:19.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛩️"
     },
     {
       "id": "h0wwqm",
@@ -375,18 +411,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🛡️"
-    },
-    {
-      "id": "luvqjy",
-      "feed": "serious",
-      "headline": "31 officers injured as pro-Netanyahu protesters clash with Israeli police",
-      "summary": "Hundreds of pro-Netanyahu demonstrators broke through barricades onto Tel Aviv's main highway, clashing with Israeli police. Riot police used stun grenades. The report says 31 officers were injured.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T23:50:12.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "📢"
     },
     {
       "id": "yhfbbh",
@@ -447,30 +471,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "⚖️"
-    },
-    {
-      "id": "1qxpq0e",
-      "feed": "serious",
-      "headline": "Halal butchery in Bordeaux, France, faces online anti-Muslim attacks",
-      "summary": "A halal butchery in Bordeaux, France, has become the target of online anti-Muslim attacks. The available report does not give further details about the nature of the abuse, who is behind it, or any action taken in response.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-      "publishedAt": "2026-12-26T21:44:53.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🥩"
-    },
-    {
-      "id": "1qa2vop",
-      "feed": "serious",
-      "headline": "Israel says air strike targeted Hezbollah's top military commander",
-      "summary": "Israel says it carried out an air strike targeting Hezbollah's top military commander. The report describes it as the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. No further details on the strike's outcome were given in the text.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T21:38:10.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "✈️"
     }
   ],
   "drop": {
@@ -927,6 +927,18 @@
       "confidence": 0.6
     },
     {
+      "id": "29xjz3",
+      "feed": "serious",
+      "headline": "King Gets Legal Notice Over Scene Featuring Women Dressed As Goddess Durga",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/entertainment/shah-rukh-khans-king-faces-legal-notice-over-fight-scene-featuring-women-dressed-as-goddess-durga-12513948",
+      "publishedAt": "2026-12-26T05:16:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "1gdkf1d",
       "feed": "stupid",
       "headline": "Cop hands $20 to Florida driver speeding to buy Christmas gifts for foster kids: ‘Heart behind the badge’",
@@ -937,18 +949,6 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.5
-    },
-    {
-      "id": "11zvg5",
-      "feed": "serious",
-      "headline": "Mumbai, Pune Gold Rates Stay At Rs 1,25,470 For 24K Over The Holiday Weekend",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-december-26-check-18k-22k-and-24k-gold-prices-in-mumbai-pune-nagpur-and-other-cities-12513583",
-      "publishedAt": "2026-12-26T02:15:25.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
     },
     {
       "id": "1t9imx6",
@@ -1201,18 +1201,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.5
-    },
-    {
-      "id": "axef7p",
-      "feed": "serious",
-      "headline": "Christmas party turns chaotic as youth, bouncers clash at Noida's Garden Galleria",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/story/youth-left-bloodied-in-clash-with-club-bouncers-at-noidas-garden-galleria-christmas-party-3069263-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-26T21:31:36.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     }
   ]
 }
