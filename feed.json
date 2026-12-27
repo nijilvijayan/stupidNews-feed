@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T19:26:40.096Z",
+  "generatedAt": "2026-12-27T20:26:06.279Z",
   "stupid": [
     {
       "id": "bbfibk",
@@ -137,16 +137,52 @@
   ],
   "serious": [
     {
+      "id": "1m52cbk",
+      "feed": "serious",
+      "headline": "High Court denies parole to Amritpal Singh on Punjab government's plea",
+      "summary": "The High Court has ruled against parole for Amritpal Singh, acting on a petition filed by the Punjab government. No further details were provided in the available report.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/punjab-haryana-high-court-amritpal-singh-parliament-session-petition-decision-ntc-acwi-dskc-2732683-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-27T20:15:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "1i810zp",
+      "feed": "serious",
+      "headline": "Kozhikode police and child protection unit told to step up vigil on child begging",
+      "summary": "Police and the child protection unit in Kozhikode have been directed to increase vigilance against children seeking alms. No further details were provided in the available report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/police-child-protection-unit-told-to-step-up-vigil-against-children-seeking-alms-in-kozhikode/article71862303.ece",
+      "publishedAt": "2026-12-27T20:12:31.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "👧"
+    },
+    {
       "id": "1qvocjl",
       "feed": "serious",
       "headline": "Demand grows for four-lane road linking NH 66 Bypass with Infopark in Kochi",
       "summary": "Demand is growing in Kochi for a four-lane road linking the NH 66 Bypass with Infopark. RACO will organise an agitation with landowners and others to press agencies to move forward the two east-west road projects. The ₹412-crore project cost is likely to be revised.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/kerala/demand-for-four-lane-road-linking-nh-66-bypass-with-infopark-in-kochi-gathers-momentum/article71862367.ece",
-      "publishedAt": "2026-12-27T19:19:14.000Z",
+      "publishedAt": "2026-12-27T20:09:43.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🛣️"
+    },
+    {
+      "id": "1fu7hsx",
+      "feed": "serious",
+      "headline": "TDB president K. Jayakumar dies after collapsing at Sabarimala",
+      "summary": "Travancore Devaswom Board president K. Jayakumar died after collapsing at Sabarimala. He complained of physical discomfort and fainted near Appachimedu while walking down the hill to Pampa. He had just chaired a review meeting on preparations for Makaravilakku.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
+      "publishedAt": "2026-12-27T19:30:46.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕯️"
     },
     {
       "id": "7eibek",
@@ -173,18 +209,6 @@
       "emoji": "🇧🇩"
     },
     {
-      "id": "1fu7hsx",
-      "feed": "serious",
-      "headline": "TDB president K. Jayakumar dies after collapsing at Sabarimala",
-      "summary": "Travancore Devaswom Board president K. Jayakumar died after collapsing at Sabarimala. He complained of physical discomfort and fainted near Appachimedu while walking down the hill to Pampa. He had just chaired a review meeting on preparations for Makaravilakku.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
-      "publishedAt": "2026-12-27T18:53:42.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
       "id": "19y8dwo",
       "feed": "serious",
       "headline": "Amazon, Google, Infosys lead H-1B approvals; Microsoft declines sharply in 2026",
@@ -209,6 +233,30 @@
       "emoji": "🕯️"
     },
     {
+      "id": "161ykyn",
+      "feed": "serious",
+      "headline": "BJP likely to field only tribal MPs in Monday's Adivasi debate",
+      "summary": "The BJP is likely to field only tribal MPs for the Adivasi debate on Monday. Parliamentary Affairs Minister Kiren Rijiju said they will expose what he called the \"anti-tribal policies\" of the Congress.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/bjp-likely-to-field-only-tribal-mps-for-adivasi-debate-on-monday-12519112#publisher=newsstand",
+      "publishedAt": "2026-12-27T18:48:19.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "10ff18o",
+      "feed": "serious",
+      "headline": "PM Modi calls Chief Secretaries' conference fruitful, lists roadmap for Viksit Bharat",
+      "summary": "Prime Minister Narendra Modi described the Chief Secretaries' conference as fruitful and listed a roadmap for Viksit Bharat. He said the conference took up faster infrastructure development and the building of world-class tourism destinations in the states.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/pm-modi-calls-chief-secretaries-meet-fruitful-lists-roadmap-for-viksit-bharat-12519066#publisher=newsstand",
+      "publishedAt": "2026-12-27T18:38:36.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🇮🇳"
+    },
+    {
       "id": "16gl7zp",
       "feed": "serious",
       "headline": "Tamil Nadu orders changes to Muthalvar Padaippagam after 'TVK colours' row",
@@ -221,52 +269,16 @@
       "emoji": "🎨"
     },
     {
-      "id": "6nh9gt",
+      "id": "6bn8nh",
       "feed": "serious",
-      "headline": "Record Himalayan snow and rain raise avalanche and landslide threat",
-      "summary": "Record snow and rain in the Himalayan region have raised the threat of avalanches and landslides. At least 10 people have died in the region in the past 48 hours. Experts link the heavier precipitation to El Niño.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T18:18:37.000Z",
+      "headline": "Congress, GFP and RGP finalise alliance for Goa polls",
+      "summary": "The Congress, GFP and RGP have finalised an alliance for the Goa elections. D.K. Shivakumar said the three parties agreed to work together to form a government under the leadership of the Congress.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/congress-gfp-and-rgp-finalise-alliance-for-goa-polls/article71862922.ece",
+      "publishedAt": "2026-12-27T18:33:04.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏔️"
-    },
-    {
-      "id": "1ngrcj1",
-      "feed": "serious",
-      "headline": "Conrad Sangma orders action over suspected coal mine blast in East Jaintia Hills",
-      "summary": "Meghalaya Chief Minister Conrad Sangma has directed the district administration and the police to identify those responsible for the suspected coal mine explosion at Thlangmoui in East Jaintia Hills. He has also asked them to start legal action against those found responsible.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/conrad-sangma-orders-strict-action-in-jaintia-hills-mine-blast-case-12519057#publisher=newsstand",
-      "publishedAt": "2026-12-27T18:13:41.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚠️"
-    },
-    {
-      "id": "1t5zt6q",
-      "feed": "serious",
-      "headline": "Police rescue 15 tourists trapped in snowbound Guldanda",
-      "summary": "Fifteen tourists were rescued from Guldanda in a police operation after heavy snowfall and bad weather cut off the road. The rescued group included 9 men, 4 women and 2 children. They belonged to Kathua and Udhampur districts.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/15-tourists-rescued-from-snowbound-guldanda-in-daring-police-operation-12519060#publisher=newsstand",
-      "publishedAt": "2026-12-27T18:12:54.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "❄️"
-    },
-    {
-      "id": "iz5jd2",
-      "feed": "serious",
-      "headline": "Floating post office in Dal Lake submerges after heavy snowfall",
-      "summary": "The floating post office in Jammu and Kashmir's Dal Lake has submerged after heavy snowfall. It is the only floating post office, and has long been an iconic landmark and a major tourist attraction. It was started in 1953.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/j-ks-only-floating-post-office-submerges-in-dal-lake-tourists-rescued-to-safer-places-in-srinagar-12518060#publisher=newsstand",
-      "publishedAt": "2026-12-27T18:08:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📮"
+      "emoji": "🤝"
     },
     {
       "id": "1ft7prm",
@@ -281,88 +293,64 @@
       "emoji": "⚖️"
     },
     {
-      "id": "jiiw8e",
+      "id": "11dhqo0",
       "feed": "serious",
-      "headline": "Mohammed Shami named RLD general secretary ahead of UP polls",
-      "summary": "Cricketer Mohammed Shami has been given the post of general secretary in the RLD ahead of the Uttar Pradesh polls. Asked whether he will contest, he asked for the party president to be consulted. He said he entered politics for people's welfare, with focus on education, healthcare, sports and youth.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/cricketer-mohammed-shami-gets-general-secretary-post-in-rld-ahead-of-up-polls-12518084",
-      "publishedAt": "2026-12-27T13:11:53.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏏"
-    },
-    {
-      "id": "1dmcsjt",
-      "feed": "serious",
-      "headline": "Supporters gather in Bengal as Sheikh Hasina's return reportedly nears; BNP camps across border",
-      "summary": "A report says a countdown has begun for the return of Sheikh Hasina. Supporters have reportedly started gathering in Bengal, while members of the BNP have set up camp across the border. The available text gives no further details on dates, numbers or official statements.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/sheikh-hasina-possible-bangladesh-return-petrapole-benapole-border-high-alert-ntc-dhrj-rpti-2732541-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T19:15:05.000Z",
+      "headline": "Polls close in Serbia's presidential election weeks after Vučić ousted",
+      "summary": "Polls have closed in Serbia's election for a new president, weeks after Vučić was ousted. The campaign was overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T20:01:39.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇧🇩"
+      "emoji": "🗳️"
     },
     {
-      "id": "h0rjp",
+      "id": "1538hvp",
       "feed": "serious",
-      "headline": "Rival protests erupt in Bangladesh over Hasina's return plans",
-      "summary": "Rival groups of protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
+      "headline": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "summary": "Sudan has declared Ethiopia an aggressor state. It accuses Ethiopia of launching attacks from its territory on December 25.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
-      "publishedAt": "2026-12-27T18:46:51.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+      "publishedAt": "2026-12-27T19:27:35.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "📢"
+      "emoji": "🌍"
     },
     {
-      "id": "15qwpoi",
+      "id": "1g00vsh",
       "feed": "serious",
-      "headline": "Vodafone UK hit by cyberattack; says limited customer data accessed",
-      "summary": "Vodafone UK has been hit by a cyberattack. The company said limited information about some customers was accessed, and that affected users were told by email on Sunday. It added that the incident did not affect communications services.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/vodafone-uk-hit-by-cyberattack-but-says-limited-customer-data-was-accessed-12519069#publisher=newsstand",
-      "publishedAt": "2026-12-27T18:14:21.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🔐"
-    },
-    {
-      "id": "9ds9ew",
-      "feed": "serious",
-      "headline": "Olive Ridley turtle tagged in Odisha travels over 7,000 km to Sri Lanka and back",
-      "summary": "An Olive Ridley turtle tagged at Odisha's Gahirmatha coast has completed a year of satellite tracking. During this period, it travelled more than 7,000 km, reaching Sri Lankan waters and returning to Odisha.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/olive-ridley-turtle-travels-over-7-000-km-from-odisha-to-sri-lanka-and-back-temjen-imna-along-reacts-101798342318663.html",
-      "publishedAt": "2026-12-27T06:12:41.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🐢"
-    },
-    {
-      "id": "39rpsq",
-      "feed": "serious",
-      "headline": "Putin says he shares certain chemistry with Trump, eyes reset in ties with Europe",
-      "summary": "Russian President Vladimir Putin has said he shares a certain chemistry with US President Donald Trump. He also indicated that he is looking at a reset in relations with Europe. The available text does not carry further details on when or where he made the remarks.",
+      "headline": "Israel launches new strikes in Bekaa Valley after killing Hezbollah military chief",
+      "summary": "Israel has launched new strikes in the Bekaa Valley after killing the military chief of Hezbollah. No further details were provided in the available report.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/putin-trump-chemistry-ukraine-war-peace-talks-europe-ties-3069715-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T18:09:28.000Z",
+      "url": "https://www.indiatoday.in/world/story/israel-strikes-lebanon-after-killing-hezbollah-commander-mohammed-ali-sharaf-3069735-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-27T19:24:39.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🤝"
+      "emoji": "🚨"
     },
     {
-      "id": "1ckxpfg",
+      "id": "14i477t",
       "feed": "serious",
-      "headline": "Ethiopia denies RSF launched attack from its territory",
-      "summary": "Ethiopia has denied that the Rapid Support Forces (RSF) launched attacks from Ethiopian territory. The denial came from the country's Minister Advisor for East African Affairs, who insisted no such attack originated from Ethiopia. The available text does not give further details on the allegation or where it was made.",
+      "headline": "CARICOM offers to mediate between Cuba and US amid rising tensions",
+      "summary": "CARICOM has offered to mediate between Cuba and the US amid rising tensions. Caribbean leaders have joined other governments in calling for restraint, as Trump weighs military action against the island.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-      "publishedAt": "2026-12-27T18:04:36.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+      "publishedAt": "2026-12-27T19:20:39.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇪🇹"
+      "emoji": "🌴"
+    },
+    {
+      "id": "qhncsu",
+      "feed": "serious",
+      "headline": "Cuba's president warns US invaders of 'hell on earth' amid preparations",
+      "summary": "Cuban President Miguel Diaz-Canel issued a strong warning to Washington on Saturday. He said Cuba would \"end up being hell on earth for any invader\" attempting to attack the country. The warning comes as Cuba prepares for a possible invasion by the United States, with measures including air-raid drills and rocket launchers.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/air-raid-drills-rocket-launchers-how-cuba-is-preparing-for-us-invasion-12519135#publisher=newsstand",
+      "publishedAt": "2026-12-27T18:55:29.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇨🇺"
     }
   ],
   "drop": {
@@ -615,15 +603,15 @@
       "confidence": 0.6
     },
     {
-      "id": "cdwzvt",
+      "id": "17gehoq",
       "feed": "stupid",
-      "headline": "Japanese Man Meets Strangers In Andhra Pradesh, Lunch Invitation Makes His Day",
+      "headline": "Dog Missing For Months Returns Home On Christmas Eve, Family Gets Emotional",
       "summary": "",
       "source": "NDTV",
-      "url": "https://food.ndtv.com/news/japanese-man-meets-strangers-in-andhra-pradesh-their-lunch-invitation-makes-his-day-12517477",
-      "publishedAt": "2026-12-27T13:46:56.000Z",
+      "url": "https://www.ndtv.com/world-news/dog-missing-for-nine-months-returns-home-on-christmas-eve-family-gets-emotional-12517937",
+      "publishedAt": "2026-12-27T11:32:06.000Z",
       "absurdity": 1,
-      "india": true,
+      "india": false,
       "confidence": 0.6
     },
     {
@@ -960,6 +948,18 @@
       "publishedAt": "2026-12-25T10:08:07.000Z",
       "absurdity": 1,
       "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "1iiw43",
+      "feed": "serious",
+      "headline": "K. Jayakumar, a devotee until the last breath and a lyricist of soul-stirring melodies",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
+      "publishedAt": "2026-12-27T20:02:11.000Z",
+      "absurdity": 0,
+      "india": true,
       "confidence": 0.6
     },
     {
