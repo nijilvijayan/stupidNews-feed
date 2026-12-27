@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T07:27:19.957Z",
+  "generatedAt": "2026-12-27T07:29:47.616Z",
   "stupid": [
     {
       "id": "mbrqm5",
@@ -269,28 +269,16 @@
   ],
   "serious": [
     {
-      "id": "1uivxou",
+      "id": "n0kivl",
       "feed": "serious",
-      "headline": "Congress questions why 10 kg LPG cylinders carry less gas but cost more",
-      "summary": "A row has erupted over LPG cylinders, with the Congress asking why 10 kg cylinders are said to contain less gas while costing more. The available text gives no further details on prices, the specific claims or any response from oil companies or the government.",
+      "headline": "BJP reported ahead in Chhattisgarh civic polls, Congress trailing",
+      "summary": "A live report on the Chhattisgarh civic body elections says the BJP is leading in several areas, from Bastar to Tamnar, while the Congress is trailing. The available text is limited to a live-blog label, so no further figures or details on seats or margins are available at this stage.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/business/news/story/10kg-lpg-cylinder-congress-targets-modi-govt-over-new-connections-says-less-gas-155-rupee-more-tutc-dskc-2732186-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T07:15:05.000Z",
+      "url": "https://www.aajtak.in/india/chhattisgarh/story/chhattisgarh-urban-local-body-polls-2026-result-nikay-chunav-live-bjp-congress-ntc-amkr-strc-2732158-2026-12-27?utm_source=rss",
+      "publishedAt": "2026-12-27T07:24:04.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🔥"
-    },
-    {
-      "id": "69m828",
-      "feed": "serious",
-      "headline": "Man arrested for QR code fraud through fake gift shop",
-      "summary": "A man has been arrested for allegedly cheating people by setting up a fake shop that lured customers with cheap gifts and collecting money through QR codes. The available text does not give details on the location, the amount involved or the number of victims.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/technology/tech-news/story/fake-gift-shop-qr-code-scam-haryana-man-arrested-prym-dskc-2732184-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T07:15:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📱"
+      "emoji": "🗳️"
     },
     {
       "id": "1tid480",
@@ -447,6 +435,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏢"
+    },
+    {
+      "id": "1qmnhec",
+      "feed": "serious",
+      "headline": "People killed in crowd crush before concert at Cameroon stadium",
+      "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, Cameroon, officials said. The concert was by Tiakola. Further details, including the number of dead, were not given in the text provided.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T07:26:19.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕯️"
     },
     {
       "id": "1t4zo78",
@@ -830,6 +830,18 @@
     ]
   },
   "held": [
+    {
+      "id": "19dk9b1",
+      "feed": "serious",
+      "headline": "Willowsia jaswanti: Tiny blue-spotted springtail from Arunachal Pradesh honours 1962 war hero Jaswant Singh Rawat",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/willowsia-jaswanti-tiny-blue-spotted-springtail-from-arunachal-pradesh-honours-1962-war-hero-jaswant-singh-rawat-101798355249584.html",
+      "publishedAt": "2026-12-27T07:21:13.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
     {
       "id": "1slbcda",
       "feed": "serious",
@@ -1225,30 +1237,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "1la85ov",
-      "feed": "serious",
-      "headline": "8 हजार KM तैरकर ‘घर’ लौटी कछुआ, सैटेलाइट ने बताया कहां-कहां गई",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/trending/story/olive-ridley-turtle-returns-odisha-after-8000-km-sea-journey-tstf-dskc-2732188-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T07:15:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "mqgigr",
-      "feed": "stupid",
-      "headline": "CM योगी से बड़की-चिंकी की ऐसी आत्मीयता, एक आवाज पर दौड़ी चली आईं- VIDEO",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/uttar-pradesh/story/cm-yogi-badki-chinki-viral-video-gaushala-cow-love-emotional-video-gorakhpur-news-lcly-strc-2732182-2026-12-27?utm_source=rss",
-      "publishedAt": "2026-12-27T07:15:05.000Z",
-      "absurdity": 1,
-      "india": true,
-      "confidence": 0.5
     }
   ]
 }
