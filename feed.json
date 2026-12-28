@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T23:30:41.252Z",
+  "generatedAt": "2026-12-28T23:36:22.424Z",
   "stupid": [
     {
       "id": "4zxa3p",
@@ -315,6 +315,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🛂"
+    },
+    {
+      "id": "1oqw99h",
+      "feed": "serious",
+      "headline": "Cuba cuts diplomatic ties with US after American attack",
+      "summary": "Cuba has broken off diplomatic relations with the United States following an American attack, according to the report. The headline describes the move as a major step by Havana. No further details were provided in the available text, including the nature of the attack, the date, or any official reactions from either government.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/us-cuba-tensions-rise-after-military-attack-diplomatic-relations-cut-ntc-acwi-dskc-2733533-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-28T23:30:15.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌐"
     },
     {
       "id": "lhhur1",
@@ -1059,25 +1071,13 @@
       "confidence": 0.5
     },
     {
-      "id": "syzaet",
-      "feed": "serious",
-      "headline": "'क्यूबा नहीं, फ्रांस संभालें', क्यूबा पर मैक्रों के विरोध से भड़के अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/donald-trump-defends-us-action-on-cuba-targets-macron-ntc-acwi-dskc-2733527-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-28T23:24:03.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.75
-    },
-    {
       "id": "1gtulik",
       "feed": "serious",
       "headline": "पाकिस्तान की जर्सी, हाथों में तलवार-कुल्हाड़ी... CCTV में कैद बांग्लादेश की हिंसक भीड़",
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-benapole-immigration-center-violence-cctv-footage-ntc-acwi-rptc-2733524-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-28T23:24:03.000Z",
+      "publishedAt": "2026-12-28T23:30:15.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.7
