@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T23:26:17.723Z",
+  "generatedAt": "2026-12-28T00:27:19.342Z",
   "stupid": [
     {
       "id": "bbfibk",
@@ -137,6 +137,30 @@
   ],
   "serious": [
     {
+      "id": "z9ou6u",
+      "feed": "serious",
+      "headline": "Border on alert, army deployed ahead of Sheikh Hasina's return; Bangladesh PM calls all-party meeting",
+      "summary": "Security has been tightened at the border and the army deployed ahead of the expected return of Sheikh Hasina, according to a live report. Bangladesh's Prime Minister Tarique Rahman has called an all-party meeting. The report gives no further details in the text provided.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-india-bangladesh-border-security-tightened-ntc-acwi-rptc-2732696-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T00:15:07.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛡️"
+    },
+    {
+      "id": "1ihkqcg",
+      "feed": "serious",
+      "headline": "Patna teen shot during clash over girl; friends try to pass death off as road accident",
+      "summary": "A teenager in Patna was shot dead during a clash said to be over a girl. According to the report, his friends then tried to pass off the death as a road accident. No further details, such as arrests or the exact location, are given in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/patna/story/patna-class-11-student-shot-during-clash-over-girl-friends-try-to-pass-off-death-as-road-accident-3069748-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-27T23:24:18.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
       "id": "6nh9gt",
       "feed": "serious",
       "headline": "Record Himalayan snow and rain raise avalanche and landslide threat",
@@ -245,40 +269,16 @@
       "emoji": "🚚"
     },
     {
-      "id": "1i810zp",
+      "id": "1crdstf",
       "feed": "serious",
-      "headline": "Kozhikode police and child protection unit told to step up vigil on child begging",
-      "summary": "Police and the child protection unit in Kozhikode have been directed to increase vigilance against children seeking alms. No further details were provided in the available report.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/police-child-protection-unit-told-to-step-up-vigil-against-children-seeking-alms-in-kozhikode/article71862303.ece",
-      "publishedAt": "2026-12-27T20:12:31.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "👧"
-    },
-    {
-      "id": "1qvocjl",
-      "feed": "serious",
-      "headline": "Demand grows for four-lane road linking NH 66 Bypass with Infopark in Kochi",
-      "summary": "Demand is growing in Kochi for a four-lane road linking the NH 66 Bypass with Infopark. RACO will organise an agitation with landowners and others to press agencies to move forward the two east-west road projects. The ₹412-crore project cost is likely to be revised.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/demand-for-four-lane-road-linking-nh-66-bypass-with-infopark-in-kochi-gathers-momentum/article71862367.ece",
-      "publishedAt": "2026-12-27T20:09:43.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛣️"
-    },
-    {
-      "id": "b7gexo",
-      "feed": "serious",
-      "headline": "Axis Bank reports cyber security incident, says operations not affected",
-      "summary": "Axis Bank has flagged a cyber security incident in a regulatory filing. The bank said all banking services, including digital banking and payment services, are unimpacted and continuing uninterrupted. The headline says an assessment of the incident is still continuing. No further details about the nature of the incident were given in the available text.",
+      "headline": "PM calls Chief Secretaries' conference fruitful, lists roadmap for Viksit Bharat",
+      "summary": "The Prime Minister described the conference of Chief Secretaries as fruitful and listed a roadmap for Viksit Bharat. He said the conference took up faster infrastructure development and the building of world-class tourism destinations in the states.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/axis-bank-flags-cyber-security-incident-says-no-impact-on-operations-as-assessment-continues-12519201",
-      "publishedAt": "2026-12-27T19:55:19.000Z",
+      "url": "https://www.ndtv.com/india-news/pm-modi-calls-chief-secretaries-meet-fruitful-lists-roadmap-for-viksit-bharat-12519066",
+      "publishedAt": "2026-12-27T18:38:36.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏦"
+      "emoji": "🏛️"
     },
     {
       "id": "1ft7prm",
@@ -291,6 +291,30 @@
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
+    },
+    {
+      "id": "8sd88t",
+      "feed": "serious",
+      "headline": "Israel launches major strike on Bekaa Valley after Hezbollah commander's death",
+      "summary": "Israel has carried out a major attack targeting the Bekaa Valley following the death of a Hezbollah commander, according to the report headline. No further details were provided in the text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/israel-hezbollah-lebanon-airstrikes-bekaa-valley-tension-ntc-acwi-dskc-2732694-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T00:15:07.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚀"
+    },
+    {
+      "id": "16fcuof",
+      "feed": "serious",
+      "headline": "Boat accident in Ecuador kills at least six amid El Nino-fuelled storms",
+      "summary": "At least six people died in a boat accident in Ecuador during storms fuelled by El Nino. A capsizing was reported in Esmeraldas province. Three more people, including a teenager, remain missing.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+      "publishedAt": "2026-12-27T23:11:19.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌊"
     },
     {
       "id": "5ly60u",
@@ -338,42 +362,6 @@
       "publishedAt": "2026-12-27T09:26:33.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚀"
-    },
-    {
-      "id": "11dhqo0",
-      "feed": "serious",
-      "headline": "Polls close in Serbia's presidential election weeks after Vučić ousted",
-      "summary": "Polls have closed in Serbia's election for a new president, weeks after Vučić was ousted. The campaign was overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T21:08:48.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "5lnklz",
-      "feed": "serious",
-      "headline": "Trump threatens remittance ban over alleged scams by Somali immigrants",
-      "summary": "US President Donald Trump has threatened a ban on remittances to stop what he calls scammers among Somali immigrants. He claims they send stolen welfare funds to armed groups in their home country. The report notes that the president has not provided evidence for the claim.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
-      "publishedAt": "2026-12-27T20:45:19.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💸"
-    },
-    {
-      "id": "ncpsp3",
-      "feed": "serious",
-      "headline": "Houthis launch 14 ballistic missiles and drones towards Yemen's Taiz",
-      "summary": "The Houthis have launched 14 ballistic missiles and drones towards Taiz in Yemen, according to the report. Fighting has continued to intensify in the besieged city, while officials are calling for stricter protection. The available text does not give details on casualties or damage.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-      "publishedAt": "2026-12-27T20:37:26.000Z",
-      "absurdity": 0,
-      "india": false,
       "emoji": "🚀"
     }
   ],
@@ -591,6 +579,18 @@
   },
   "held": [
     {
+      "id": "177m1vm",
+      "feed": "serious",
+      "headline": "Stocks To Watch Today: SBI, Infosys, Bank of Baroda, Bharat Forge, NTPC Green & More",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-sbi-infosys-bank-of-baroda-waaree-renewable-technologies-bharat-forge-ntpc-green-eternal-more-12519041",
+      "publishedAt": "2026-12-27T18:30:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
       "id": "dvp4wu",
       "feed": "stupid",
       "headline": "Dog missing for 9 months reunited with family on Christmas Eve: 'Best Christmas gift ever!'",
@@ -601,18 +601,6 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "1yh0epu",
-      "feed": "serious",
-      "headline": "Woman Stands On Boot Of Moving Car In Santa Outfit, Police Launch Probe",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/woman-dressed-as-santa-performs-stunt-on-moving-car-in-ahmedabad-police-launch-probe-12518726",
-      "publishedAt": "2026-12-27T16:30:24.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.55
     },
     {
       "id": "1rmsd4d",
@@ -639,14 +627,14 @@
       "confidence": 0.6
     },
     {
-      "id": "tmud8u",
-      "feed": "stupid",
-      "headline": "US Presidential Candidate In Jail In India: Many Worlds Of Lucifer Everylove",
+      "id": "3canax",
+      "feed": "serious",
+      "headline": "Meta AI Chief Impressed By Muse Concept Video, Invites Designer For Interview",
       "summary": "",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/us-man-arrested-in-india-over-fake-papers-fought-2024-presidential-polls-12518094",
-      "publishedAt": "2026-12-27T12:55:55.000Z",
-      "absurdity": 3,
+      "url": "https://www.ndtv.com/offbeat/meta-ai-chief-officer-impressed-by-muse-concept-video-invites-designer-for-interview-12517859",
+      "publishedAt": "2026-12-27T11:00:26.000Z",
+      "absurdity": 0,
       "india": false,
       "confidence": 0.6
     },
@@ -757,6 +745,18 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.7
+    },
+    {
+      "id": "17w71s0",
+      "feed": "serious",
+      "headline": "Gold Rate Today: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-27-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-12516537",
+      "publishedAt": "2026-12-27T01:22:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.75
     },
     {
       "id": "w4nbcb",
@@ -997,30 +997,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
-    },
-    {
-      "id": "81c3l2",
-      "feed": "serious",
-      "headline": "Watch: Vivek Ramaswamy attends Ganga aarti in Varanasi, calls it special experience",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/vivek-ramaswamy-attends-ganga-aarti-with-family-in-varanasi-3069739-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-27T20:23:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "1iiw43",
-      "feed": "serious",
-      "headline": "K. Jayakumar, a devotee until the last breath and a lyricist of soul-stirring melodies",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
-      "publishedAt": "2026-12-27T20:02:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
     }
   ]
 }
