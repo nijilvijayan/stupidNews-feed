@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T19:19:20.247Z",
+  "generatedAt": "2026-12-28T19:26:23.106Z",
   "stupid": [
     {
       "id": "4zxa3p",
@@ -185,6 +185,90 @@
   ],
   "serious": [
     {
+      "id": "1j5svl2",
+      "feed": "serious",
+      "headline": "Lok Sabha expected to discuss tribal development on Day 5 of Winter Session",
+      "summary": "The Lok Sabha is expected to discuss tribal developments on the fifth day of the Winter Session of Parliament. The government agreed to the discussion last week, after Opposition members had repeatedly disrupted proceedings in the House.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+      "publishedAt": "2026-12-28T19:18:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "10q4fvl",
+      "feed": "serious",
+      "headline": "Ernakulam dengue cases stay high beyond peak season as weather shifts",
+      "summary": "Ernakulam district has reported 1,079 dengue cases up to December 26. Of these, 267 are confirmed and 812 are suspected cases. The numbers have stayed high beyond the usual peak season, with shifting weather patterns cited as a factor behind the continued spread of the disease in the district.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/ernakulam-continues-to-grapple-with-high-number-of-dengue-cases/article71864966.ece",
+      "publishedAt": "2026-12-28T19:17:36.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🦟"
+    },
+    {
+      "id": "sbhbo4",
+      "feed": "serious",
+      "headline": "Govindarajanagar police inspector caught accepting ₹20,000 bribe in Lokayukta trap",
+      "summary": "A police inspector from Govindarajanagar was caught accepting a bribe of ₹20,000 in a trap laid by the Lokayukta. No further details about the case, the complainant or the circumstances of the alleged bribe were available in the report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/lokayukta-trap-govindarajanagar-police-inspector-caught-accepting-20000-bribe/article71866275.ece",
+      "publishedAt": "2026-12-28T19:17:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
+    },
+    {
+      "id": "cu2uyn",
+      "feed": "serious",
+      "headline": "Eight Anganwadi students hospitalised in Guntur district after reportedly consuming milk",
+      "summary": "Eight students of an Anganwadi in Guntur district have been hospitalised after reportedly consuming milk. The available text does not give details on their condition, the cause of the illness or any action taken.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/eight-anganwadi-students-hospitalised-after-consuming-milk-in-guntur-district/article71865975.ece",
+      "publishedAt": "2026-12-28T19:16:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏥"
+    },
+    {
+      "id": "1fcl2e1",
+      "feed": "serious",
+      "headline": "Opposition raises tribal rights and land issues in Lok Sabha",
+      "summary": "MPs from the Congress, Samajwadi Party, Trinamool Congress and DMK raised tribal rights, land acquisition and reservation issues in the Lok Sabha. They alleged neglect of tribal communities, citing Chhattisgarh, Hasdeo Arand, Similipal and Manipur.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
+      "publishedAt": "2026-12-28T19:16:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "k2rh9z",
+      "feed": "serious",
+      "headline": "Calls to ease traffic and boost ferries to West Kochi in festive rush",
+      "summary": "An estimated 15 lakh people are expected to converge on Fort Kochi for New Year's Eve celebrations, prompting demands to ease traffic congestion and augment ferry services to West Kochi. Construction of 19 new ferries for the SWTD has been held up indefinitely because of an inordinate delay in clearing dues.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/demand-to-clear-road-bottlenecks-deploy-more-ferries-to-west-kochi-amid-festive-rush/article71864970.ece",
+      "publishedAt": "2026-12-28T19:16:31.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛴️"
+    },
+    {
+      "id": "yq0i1r",
+      "feed": "serious",
+      "headline": "TVK and Congress MLAs petition Speaker against Udhayanidhi Stalin",
+      "summary": "MLAs of the TVK and the Congress have submitted a petition to the Speaker against Udhayanidhi Stalin. The petition alleges a breach of privilege by Udhayanidhi Stalin over his remarks against Tharahai Cuthbert.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-congress-mlas-submit-petition-to-speaker-against-udhayanidhi-stalin/article71866455.ece",
+      "publishedAt": "2026-12-28T19:09:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📜"
+    },
+    {
       "id": "1f0xedz",
       "feed": "serious",
       "headline": "Kerala appoints ADGP Ajith Kumar head of PSC Vigilance wing",
@@ -231,90 +315,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🎓"
-    },
-    {
-      "id": "yq0i1r",
-      "feed": "serious",
-      "headline": "TVK and Congress MLAs petition Speaker against Udhayanidhi Stalin",
-      "summary": "MLAs of the TVK and the Congress have submitted a petition to the Speaker against Udhayanidhi Stalin. The petition alleges a breach of privilege by Udhayanidhi Stalin over his remarks against Tharahai Cuthbert.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-congress-mlas-submit-petition-to-speaker-against-udhayanidhi-stalin/article71866455.ece",
-      "publishedAt": "2026-12-28T18:31:57.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📜"
-    },
-    {
-      "id": "1ebs06a",
-      "feed": "serious",
-      "headline": "Airline body seeks reforms from government amid SpiceJet financial crisis",
-      "summary": "Amid the financial crisis at SpiceJet, FIA Director Ujjwal Dey has written to Union Civil Aviation Minister K Rammohan Naidu. He called for long-term structural reforms to ensure the financial sustainability and global competitiveness of Indian airlines.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/airline-body-seeks-government-reforms-amid-spicejet-financial-crisis-12523662#publisher=newsstand",
-      "publishedAt": "2026-12-28T18:30:41.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "17n1l3o",
-      "feed": "serious",
-      "headline": "Opposition raises tribal rights and reservation issues in Lok Sabha during Winter Session",
-      "summary": "On the Parliament Winter Session 2026 live updates, the Opposition's first speaker, Congress MP Sukhdeo Bhagat, raised the issue of tribals in Chhattisgarh. He alleged that when tribals approached the state government with a 15-point charter of demands, the chief minister dubbed them \"dimagi naxals\".",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-resume-today-lok-sabha-to-debate-tribal-rights-today-amid-government-opposition-12519941#publisher=newsstand",
-      "publishedAt": "2026-12-28T18:27:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "jd62b5",
-      "feed": "serious",
-      "headline": "All 73 residents of Kishtwar village evacuated amid avalanche threat",
-      "summary": "All 73 residents of Humdandoo village in Jammu and Kashmir's Kishtwar have been evacuated amid an avalanche threat. The village now stands completely evacuated, with homes locked and lanes silent, but its residents are safe. The displaced families have been accommodated at secure locations, with arrangements for food, shelter and basic amenities.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/all-73-residents-from-village-in-j-ks-kishtwar-evacuated-amid-avalanche-threat-12523652#publisher=newsstand",
-      "publishedAt": "2026-12-28T18:26:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏔️"
-    },
-    {
-      "id": "63x5bm",
-      "feed": "serious",
-      "headline": "Nirmala Sitharaman hosts women MPs from across parties; PM Modi attends",
-      "summary": "Union Minister Nirmala Sitharaman hosted women MPs from across party lines. Prime Minister Narendra Modi also attended the event.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/nirmala-sitharaman-hosts-women-mps-from-across-party-lines-pm-modi-also-attends-3070476-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T18:23:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤝"
-    },
-    {
-      "id": "1rvm6g8",
-      "feed": "serious",
-      "headline": "Two arrested in Punjab cop murder case; ISI-linked terror module busted",
-      "summary": "Two people have been arrested in the Punjab police officer murder case, and an ISI-linked terror module has been busted. Police recovered two hand grenades, two .30 bore pistols and ammunition from the accused.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/2-arrested-in-punjab-cop-murder-case-isi-linked-terror-module-busted-12523631#publisher=newsstand",
-      "publishedAt": "2026-12-28T18:15:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
-    },
-    {
-      "id": "1fzq0ou",
-      "feed": "serious",
-      "headline": "Jaipur man beaten to death over dog accident; family demands bulldozer action",
-      "summary": "A man in Jaipur has been beaten to death in a dispute linked to an accident involving a dog. His family has demanded bulldozer action against those responsible. No other details, such as arrests or the circumstances of the incident, were given in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/jaipur/story/jaipur-man-dies-assault-dog-hit-dispute-kartarpura-protest-3070471-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T18:12:05.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
     },
     {
       "id": "vz0wck",
@@ -389,6 +389,30 @@
       "emoji": "📉"
     },
     {
+      "id": "lmyquy",
+      "feed": "serious",
+      "headline": "Thailand's Supreme Court suspends 25 senators in alleged vote-rigging case",
+      "summary": "Thailand's Supreme Court has suspended 25 senators in a case over alleged vote rigging. The Election Commission has accused 77 people of colluding to buy and rig votes in the 2024 Senate election. The suspension comes as the court examines the allegations.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+      "publishedAt": "2026-12-28T18:41:07.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "1uzzfs5",
+      "feed": "serious",
+      "headline": "Cuba severs diplomatic ties with US, calls air strike 'treacherous attack'",
+      "summary": "Cuba has severed diplomatic ties with the United States, describing a US air strike as a 'treacherous attack'. Foreign minister Bruno Rodriguez said the country's leaders will not leave the island following the strike. No further details were provided in the report.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+      "publishedAt": "2026-12-28T18:40:56.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇨🇺"
+    },
+    {
       "id": "19gld8f",
       "feed": "serious",
       "headline": "Trump hits back at Macron for opposing Cuba strikes",
@@ -399,30 +423,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🇨🇺"
-    },
-    {
-      "id": "bf24da",
-      "feed": "serious",
-      "headline": "Trump warns Cuba of \"crippling\" attacks if it retaliates to US strikes",
-      "summary": "Donald Trump has warned Cuba of \"crippling\" attacks if it retaliates for US strikes, according to live updates on US-Cuba tensions. For weeks, US media reports have suggested Trump could order an operation to oust the communist Cuban government.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/us-cuba-tensions-live-updates-us-president-donald-trump-launches-strike-on-cuba-trump-claims-missile-programme-destroyed-12520615#publisher=newsstand",
-      "publishedAt": "2026-12-28T18:31:25.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⚠️"
-    },
-    {
-      "id": "7pot13",
-      "feed": "serious",
-      "headline": "Mashrafe Bin Mortaza taken into custody amid political unrest in Bangladesh",
-      "summary": "Former Bangladesh cricketer Mashrafe Bin Mortaza has been taken into custody amid political unrest in Bangladesh, according to the headline. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/video/mashrafe-bin-mortaza-detained-by-dhaka-police-amid-political-unrest-ytvd-3070480-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T18:27:04.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇧🇩"
     }
   ],
   "drop": {
