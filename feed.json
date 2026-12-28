@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T21:26:42.682Z",
+  "generatedAt": "2026-12-28T22:26:39.684Z",
   "stupid": [
     {
       "id": "4zxa3p",
@@ -185,16 +185,40 @@
   ],
   "serious": [
     {
-      "id": "ai1xag",
+      "id": "1fcl2e1",
       "feed": "serious",
-      "headline": "Four more soldiers confirmed dead in Kashmir avalanche; toll rises to 16",
-      "summary": "Four more soldiers have been confirmed dead in an avalanche in Kashmir, taking the death toll to 16. The provided report carries no further details on the location, the units involved or the rescue operation.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/kashmir-avalanches-death-toll-four-indian-army-soldiers-killed-in-kupwara-3070506-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-28T21:21:15.000Z",
+      "headline": "Opposition raises tribal rights and land issues in Lok Sabha",
+      "summary": "MPs from the Congress, Samajwadi Party, Trinamool Congress and DMK raised tribal rights, land acquisition and reservation issues in the Lok Sabha. They alleged neglect of tribal communities, citing Chhattisgarh, Hasdeo Arand, Similipal and Manipur.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
+      "publishedAt": "2026-12-28T21:46:39.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "18p1eqm",
+      "feed": "serious",
+      "headline": "Four soldiers feared dead in avalanches in Kashmir's Kupwara",
+      "summary": "Four soldiers are feared dead after avalanches in Kupwara, Kashmir. The Lieutenant Governor reviewed the situation and ordered all possible assistance in the district. No further details on the incident or the rescue effort were given in the report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/soldiers-feared-dead-in-kashmir-avalanches/article71866177.ece",
+      "publishedAt": "2026-12-28T21:43:15.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏔️"
+    },
+    {
+      "id": "1734isu",
+      "feed": "serious",
+      "headline": "Minister Jual Oram says Rahul Gandhi insulted tribals by calling them 'vanvasi'",
+      "summary": "Minister Jual Oram said Rahul Gandhi insulted tribals by calling them 'vanvasi'. Taking a swipe at the Leader of the Opposition, he challenged him to disclose his 'gotra' and caste. Mr. Oram argued that tribal communities have distinct customs and traditions, including a prohibition on marriage within the same 'gotra'.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/rahul-gandhi-insulted-tribals-by-calling-them-vanvasi-says-minister-jual-oram/article71866560.ece",
+      "publishedAt": "2026-12-28T21:35:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗣️"
     },
     {
       "id": "hjekig",
@@ -207,6 +231,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
+    },
+    {
+      "id": "1rkf70t",
+      "feed": "serious",
+      "headline": "Meghalaya illegal coal mining will go on without accountability, says High Court panel",
+      "summary": "The Justice B.P. Katakey Commission, a High Court panel, has said illegal coal mining in Meghalaya will continue unless accountability is fixed. The commission rejected the State government's claim that such activities have stopped.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/meghalaya/illegal-coal-mining-in-meghalaya-will-continue-unless-accountability-fixed-high-court-panel/article71865850.ece",
+      "publishedAt": "2026-12-28T20:38:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
     },
     {
       "id": "1im4uyj",
@@ -233,6 +269,18 @@
       "emoji": "🚗"
     },
     {
+      "id": "whk1gm",
+      "feed": "serious",
+      "headline": "Bihar CM Samrat Choudhary to hold first Cabinet meeting outside Patna",
+      "summary": "Bihar Chief Minister Samrat Choudhary will hold his first Cabinet meeting outside Patna on December 30, 2026. According to a notification from the Cabinet Secretariat Department, he will chair the meeting at 12:30 pm at the Buddha Samyak Darshan Museum-cum-Memorial Stupa Complex in Vaishali.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/bihar/bihar-cm-samrat-choudhary-to-hold-his-first-ever-cabinet-meeting-out-of-patna-on-december-30-2026/article71865749.ece",
+      "publishedAt": "2026-12-28T20:11:07.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
       "id": "2w0hef",
       "feed": "serious",
       "headline": "India calls US strikes on Cuba deeply concerning, urges restraint and dialogue",
@@ -257,100 +305,28 @@
       "emoji": "🏛️"
     },
     {
-      "id": "k2rh9z",
+      "id": "1rc7m6c",
       "feed": "serious",
-      "headline": "Calls to ease traffic and boost ferries to West Kochi in festive rush",
-      "summary": "An estimated 15 lakh people are expected to converge on Fort Kochi for New Year's Eve celebrations, prompting demands to ease traffic congestion and augment ferry services to West Kochi. Construction of 19 new ferries for the SWTD has been held up indefinitely because of an inordinate delay in clearing dues.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/demand-to-clear-road-bottlenecks-deploy-more-ferries-to-west-kochi-amid-festive-rush/article71864970.ece",
-      "publishedAt": "2026-12-28T20:03:17.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛴️"
-    },
-    {
-      "id": "1w2kas4",
-      "feed": "serious",
-      "headline": "Karnataka CM seeks PM Modi's time for all-party delegation on drought",
-      "summary": "Karnataka Chief Minister D.K. Shivakumar has sought an appointment with Prime Minister Narendra Modi for an all-party delegation on the drought, and has invited the Leader of Opposition, Ashok. He also drew the Prime Minister's attention to his four earlier letters on the severe drought, written on July 14, September 10, September 23 and November 4.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-seeks-pm-modis-appointment-for-all-party-delegation-on-drought-invites-lop-ashok/article71864312.ece",
-      "publishedAt": "2026-12-28T20:00:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌾"
-    },
-    {
-      "id": "1fcl2e1",
-      "feed": "serious",
-      "headline": "Opposition raises tribal rights and land issues in Lok Sabha",
-      "summary": "MPs from the Congress, Samajwadi Party, Trinamool Congress and DMK raised tribal rights, land acquisition and reservation issues in the Lok Sabha. They alleged neglect of tribal communities, citing Chhattisgarh, Hasdeo Arand, Similipal and Manipur.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
-      "publishedAt": "2026-12-28T19:47:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1j5svl2",
-      "feed": "serious",
-      "headline": "Lok Sabha expected to discuss tribal development on Day 5 of Winter Session",
-      "summary": "The Lok Sabha is expected to discuss tribal developments on the fifth day of the Winter Session of Parliament. The government agreed to the discussion last week, after Opposition members had repeatedly disrupted proceedings in the House.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-      "publishedAt": "2026-12-28T19:37:36.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "16kvzy6",
-      "feed": "serious",
-      "headline": "Five killed after car rams into parked truck in Madhya Pradesh",
-      "summary": "Five people were killed after a car rammed into a truck parked off a highway in Madhya Pradesh. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/khargone-road-accident-five-killed-after-car-crashes-into-truck-in-madhya-pradesh-3070494-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-28T19:26:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "1vz56am",
-      "feed": "serious",
-      "headline": "Sabarimala records 45 deaths this season, 44 of them cardiac",
-      "summary": "Data compiled by Kerala health authorities show 45 deaths at Sabarimala this season, of which 44 were due to cardiac events. Cardiac-related deaths have also occurred along the forest route and at referral centres. The report examines how steep climbs and long queues are raising cardiac risks for pilgrims.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/45-deaths-243-heart-attacks-this-season-why-sabarimalas-steep-climbs-and-long-queues-are-raising-cardiac-risks/article71864493.ece",
-      "publishedAt": "2026-12-28T19:23:36.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🫀"
-    },
-    {
-      "id": "1ynd8vy",
-      "feed": "serious",
-      "headline": "Dedicated land acquisition unit sanctioned for Vizhinjam Port",
-      "summary": "A dedicated land acquisition unit has been sanctioned for Vizhinjam Port. The arrangement is expected to speed up the land acquisition process, which was earlier handled by an office that was entrusted with several other projects.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/dedicated-land-acquisition-unit-sanctioned-for-vizhinjam-port/article71865159.ece",
-      "publishedAt": "2026-12-28T19:22:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚢"
-    },
-    {
-      "id": "4s8mmv",
-      "feed": "serious",
-      "headline": "Rahul Gandhi says Adivasis are India's original residents; minister replies",
-      "summary": "Congress leader Rahul Gandhi said Adivasis are the original residents of India and the owners of its land and forests. He said they are not forest dwellers, as the BJP calls them, and that it is the BJP who are Vanvasis. A minister replied by saying he should not provoke.",
+      "headline": "Budget 2027 expectations: income tax relief, new regime and standard deduction in focus",
+      "summary": "NDTV Profit is tracking the latest expectations for Budget 2027. Its coverage includes expert recommendations, income tax demands and developments that matter to the common people, the middle class and salaried employees. Income tax relief, the new tax regime and the standard deduction are among the topics highlighted.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/rahul-gandhis-youre-not-adivasi-attack-ministers-dont-provoke-reply-12521776",
-      "publishedAt": "2026-12-28T13:15:55.000Z",
+      "url": "https://www.ndtvprofit.com/business/union-budget-2027-income-tax-relief-expectations-live-updates-december-28-12519517",
+      "publishedAt": "2026-12-28T17:51:19.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗣️"
+      "emoji": "💰"
+    },
+    {
+      "id": "vz0wck",
+      "feed": "serious",
+      "headline": "Indian-origin CEO Namrata Patnaik pleads guilty to H-1B visa fraud in US",
+      "summary": "Namrata Patnaik, an Indian-origin CEO, has pleaded guilty to H-1B visa fraud in the US. She faces a USD 250,000 fine on counts of visa fraud, laundering and conspiracy, and a USD 1,000,000 fine for bank fraud. The US Attorney's Office said any sentence would take federal sentencing guidelines into account.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/indian-origin-ceo-pleads-guilty-to-visa-fraud-in-us-12523207",
+      "publishedAt": "2026-12-28T17:04:28.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛂"
     },
     {
       "id": "xnv2il",
@@ -365,16 +341,64 @@
       "emoji": "❄️"
     },
     {
-      "id": "12kgtey",
+      "id": "vhud6h",
       "feed": "serious",
-      "headline": "Why India may amend UK trade deal over stuck Scotch whisky consignment",
-      "summary": "About 50,000 litres of Scotch whisky are stuck, prompting a possible amendment to the India-UK trade deal. The Commerce Ministry's draft proposal seeks to address the classification problem by extending preferential tariff treatment across the broader HSN 2208 category.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/50-000-litres-of-scotch-whisky-stuck-why-india-may-amend-uk-trade-deal-12521286",
-      "publishedAt": "2026-12-28T10:00:38.000Z",
+      "headline": "Gaza war death toll reaches 75,000 Palestinians since October 2023",
+      "summary": "The killing of Anwar Abu Rayala brings the death toll in Israel's war on Gaza to 75,000 Palestinians since October 2023, according to the report. The report describes the war as genocidal.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+      "publishedAt": "2026-12-28T21:59:32.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🥃"
+      "india": false,
+      "emoji": "🕊️"
+    },
+    {
+      "id": "1b3tyam",
+      "feed": "serious",
+      "headline": "Five key takeaways from Trump's speech on US strikes in Cuba",
+      "summary": "In a speech on the US strikes in Cuba, Donald Trump invoked the Monroe Doctrine and asserted regional dominance. He defended the strikes as necessary for homeland security. The report lists five key takeaways from the address.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+      "publishedAt": "2026-12-28T21:57:04.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇺🇸"
+    },
+    {
+      "id": "qrvpfb",
+      "feed": "serious",
+      "headline": "Fidel Castro's daughter urges family to negotiate with US",
+      "summary": "Fidel Castro's daughter has called on her family to negotiate with the United States, saying they should realise they have lost. No further details were provided in the report.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/us-strikes-cuba-fidel-castro-daughter-alina-fernandez-urges-family-to-negotiate-with-us-3070508-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-28T21:56:59.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇨🇺"
+    },
+    {
+      "id": "wau0sb",
+      "feed": "serious",
+      "headline": "Protests erupt worldwide after US strikes on Cuba",
+      "summary": "Protests have erupted around the world following US strikes on Cuba. The report offers no further details on where the protests took place or how governments have responded.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+      "publishedAt": "2026-12-28T21:54:37.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌍"
+    },
+    {
+      "id": "1vrhms0",
+      "feed": "serious",
+      "headline": "Putin admits Russian missile violated Finland's airspace, cites technical fault",
+      "summary": "Russian President Vladimir Putin has admitted that a Russian missile violated Finland's airspace. He blamed a technical fault for the incident. No further details were provided in the report.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/vladimir-putin-admits-russian-missile-violated-finland-airspace-blames-technical-fault-3070509-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-28T21:52:43.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚀"
     },
     {
       "id": "m3g7ho",
@@ -399,30 +423,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🚨"
-    },
-    {
-      "id": "ephoc6",
-      "feed": "serious",
-      "headline": "Yemeni army commander leading fight against Houthis killed in Taiz",
-      "summary": "A Yemeni army commander, Major-General Hamdi Shukri, has been killed in Taiz. The Yemeni presidency described him as 'leading the battle to break the siege of Taiz'. He was leading troops against the Houthis. The report provides no further details on how he was killed.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
-      "publishedAt": "2026-12-28T20:23:58.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🪖"
-    },
-    {
-      "id": "tf7s9n",
-      "feed": "serious",
-      "headline": "Experts say US strike on Cuba violates domestic and international law",
-      "summary": "Experts say the US strike on Cuba violates both domestic and international law. Congressional Democrats have vowed action, while international law experts have called on the international community to condemn the strike.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
-      "publishedAt": "2026-12-28T20:02:11.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⚖️"
     }
   ],
   "drop": {
@@ -663,18 +663,6 @@
   },
   "held": [
     {
-      "id": "zt08pu",
-      "feed": "serious",
-      "headline": "Former Bangladesh Captain Mashrafe Mortaza Arrested - What We Know So Far",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://sports.ndtv.com/cricket/former-bangladesh-captain-mashrafe-mortaza-arrested-in-dhaka-what-we-know-so-far-12523433",
-      "publishedAt": "2026-12-28T18:37:25.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
-    },
-    {
       "id": "ld3l0m",
       "feed": "serious",
       "headline": "CISF Finds Bag With Rs 1.3 Lakh Cash At Delhi Metro Station, Returns It To Owner",
@@ -685,18 +673,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.55
-    },
-    {
-      "id": "zqfw8t",
-      "feed": "serious",
-      "headline": "'I Don't Think I'll Visit Again': Nithin Kamath On How Phuket Has Changed After 7 Years",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/trending/i-don-t-think-i-ll-visit-again-nithin-kamath-on-how-phuket-has-changed-after-7-years-12522685",
-      "publishedAt": "2026-12-28T14:34:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.5
     },
     {
       "id": "1spiznn",
@@ -1085,11 +1061,11 @@
     {
       "id": "syzaet",
       "feed": "serious",
-      "headline": "'क्यूबा नहीं, फ्रांस संभालें मैक्रों', ट्रंप ने कसा तंज; हमले के बाद क्यूबा को दी खुली धमकी",
+      "headline": "'क्यूबा नहीं, फ्रांस संभालें', क्यूबा पर मैक्रों के विरोध से भड़के अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप",
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/donald-trump-defends-us-action-on-cuba-targets-macron-ntc-acwi-dskc-2733527-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-28T21:15:08.000Z",
+      "publishedAt": "2026-12-28T22:15:07.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.75
@@ -1101,22 +1077,22 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-benapole-immigration-center-violence-cctv-footage-ntc-acwi-rptc-2733524-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-28T21:15:08.000Z",
+      "publishedAt": "2026-12-28T22:15:07.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.7
     },
     {
-      "id": "x69jfs",
+      "id": "ah49lu",
       "feed": "serious",
-      "headline": "Telangana CM Revanth Reddy assures journalists on house sites, Press Club land lease",
+      "headline": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
       "summary": "",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-cm-revanth-reddy-assures-journalists-on-house-sites-press-club-land-lease/article71866304.ece",
-      "publishedAt": "2026-12-28T19:25:03.000Z",
+      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-approves-hiring-of-head-chef-for-vidhan-sabha-cjp-slamsmove/article71865658.ece",
+      "publishedAt": "2026-12-28T22:02:55.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.75
+      "confidence": 0.7
     }
   ]
 }
