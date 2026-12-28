@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T20:26:42.370Z",
+  "generatedAt": "2026-12-28T21:26:42.682Z",
   "stupid": [
     {
       "id": "4zxa3p",
@@ -185,6 +185,30 @@
   ],
   "serious": [
     {
+      "id": "ai1xag",
+      "feed": "serious",
+      "headline": "Four more soldiers confirmed dead in Kashmir avalanche; toll rises to 16",
+      "summary": "Four more soldiers have been confirmed dead in an avalanche in Kashmir, taking the death toll to 16. The provided report carries no further details on the location, the units involved or the rescue operation.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/kashmir-avalanches-death-toll-four-indian-army-soldiers-killed-in-kupwara-3070506-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-28T21:21:15.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏔️"
+    },
+    {
+      "id": "hjekig",
+      "feed": "serious",
+      "headline": "Calcutta High Court orders DIG CID to probe Rubel Sheikh's encounter",
+      "summary": "The Calcutta High Court has directed the DIG CID to probe the encounter involving Rubel Sheikh. The court noted there is no document on record to substantiate the allegations about how Rubel was arrested and then killed in police firing. A division bench said that in such circumstances, a report is imperative.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-directs-dig-cid-to-probe-into-rubel-sheikhs-encounter/article71865734.ece",
+      "publishedAt": "2026-12-28T21:18:22.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
       "id": "1im4uyj",
       "feed": "serious",
       "headline": "Forest department steps up vigil after leopard sighting report in Kannur's Panunda",
@@ -317,54 +341,6 @@
       "emoji": "🚢"
     },
     {
-      "id": "10q4fvl",
-      "feed": "serious",
-      "headline": "Ernakulam dengue cases stay high beyond peak season as weather shifts",
-      "summary": "Ernakulam district has reported 1,079 dengue cases up to December 26. Of these, 267 are confirmed and 812 are suspected cases. The numbers have stayed high beyond the usual peak season, with shifting weather patterns cited as a factor behind the continued spread of the disease in the district.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/ernakulam-continues-to-grapple-with-high-number-of-dengue-cases/article71864966.ece",
-      "publishedAt": "2026-12-28T19:17:36.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🦟"
-    },
-    {
-      "id": "sbhbo4",
-      "feed": "serious",
-      "headline": "Govindarajanagar police inspector caught accepting ₹20,000 bribe in Lokayukta trap",
-      "summary": "A police inspector from Govindarajanagar was caught accepting a bribe of ₹20,000 in a trap laid by the Lokayukta. No further details about the case, the complainant or the circumstances of the alleged bribe were available in the report.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/lokayukta-trap-govindarajanagar-police-inspector-caught-accepting-20000-bribe/article71866275.ece",
-      "publishedAt": "2026-12-28T19:17:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
-    },
-    {
-      "id": "cu2uyn",
-      "feed": "serious",
-      "headline": "Eight Anganwadi students hospitalised in Guntur district after reportedly consuming milk",
-      "summary": "Eight students of an Anganwadi in Guntur district have been hospitalised after reportedly consuming milk. The available text does not give details on their condition, the cause of the illness or any action taken.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/eight-anganwadi-students-hospitalised-after-consuming-milk-in-guntur-district/article71865975.ece",
-      "publishedAt": "2026-12-28T19:16:42.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏥"
-    },
-    {
-      "id": "yq0i1r",
-      "feed": "serious",
-      "headline": "TVK and Congress MLAs petition Speaker against Udhayanidhi Stalin",
-      "summary": "MLAs of the TVK and the Congress have submitted a petition to the Speaker against Udhayanidhi Stalin. The petition alleges a breach of privilege by Udhayanidhi Stalin over his remarks against Tharahai Cuthbert.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-congress-mlas-submit-petition-to-speaker-against-udhayanidhi-stalin/article71866455.ece",
-      "publishedAt": "2026-12-28T19:09:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📜"
-    },
-    {
       "id": "4s8mmv",
       "feed": "serious",
       "headline": "Rahul Gandhi says Adivasis are India's original residents; minister replies",
@@ -401,6 +377,42 @@
       "emoji": "🥃"
     },
     {
+      "id": "m3g7ho",
+      "feed": "serious",
+      "headline": "Trump says US struck naval facility in Havana, Cuba",
+      "summary": "US President Trump has said the United States struck a naval facility in Havana. The action came after days of speculation that military action would be launched against Cuba. The report asks why the strike took place and what is known so far.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T20:28:25.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇨🇺"
+    },
+    {
+      "id": "sd2dfm",
+      "feed": "serious",
+      "headline": "Six injured in 'targeted' attack at Sikh temple in California",
+      "summary": "Six people were injured in what has been described as a targeted attack at a Sikh temple in California. Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety. No further details were provided in the report.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+      "publishedAt": "2026-12-28T20:28:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚨"
+    },
+    {
+      "id": "ephoc6",
+      "feed": "serious",
+      "headline": "Yemeni army commander leading fight against Houthis killed in Taiz",
+      "summary": "A Yemeni army commander, Major-General Hamdi Shukri, has been killed in Taiz. The Yemeni presidency described him as 'leading the battle to break the siege of Taiz'. He was leading troops against the Houthis. The report provides no further details on how he was killed.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+      "publishedAt": "2026-12-28T20:23:58.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🪖"
+    },
+    {
       "id": "tf7s9n",
       "feed": "serious",
       "headline": "Experts say US strike on Cuba violates domestic and international law",
@@ -411,18 +423,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "⚖️"
-    },
-    {
-      "id": "1jgprce",
-      "feed": "serious",
-      "headline": "Why Sudan is accusing Ethiopia of supporting the RSF",
-      "summary": "Sudan has declared Ethiopia an aggressor state. It accuses Ethiopia of facilitating cross-border attacks by the RSF. No further details were available in the given text.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
-      "publishedAt": "2026-12-28T19:57:42.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌍"
     }
   ],
   "drop": {
@@ -1081,6 +1081,30 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.5
+    },
+    {
+      "id": "syzaet",
+      "feed": "serious",
+      "headline": "'क्यूबा नहीं, फ्रांस संभालें मैक्रों', ट्रंप ने कसा तंज; हमले के बाद क्यूबा को दी खुली धमकी",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/donald-trump-defends-us-action-on-cuba-targets-macron-ntc-acwi-dskc-2733527-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-28T21:15:08.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.75
+    },
+    {
+      "id": "1gtulik",
+      "feed": "serious",
+      "headline": "पाकिस्तान की जर्सी, हाथों में तलवार-कुल्हाड़ी... CCTV में कैद बांग्लादेश की हिंसक भीड़",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-benapole-immigration-center-violence-cctv-footage-ntc-acwi-rptc-2733524-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-28T21:15:08.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
     },
     {
       "id": "x69jfs",
