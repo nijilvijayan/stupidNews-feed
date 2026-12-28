@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T08:26:22.486Z",
+  "generatedAt": "2026-12-28T08:29:35.348Z",
   "stupid": [
     {
       "id": "12hk7f",
@@ -173,6 +173,18 @@
   ],
   "serious": [
     {
+      "id": "x0jd1i",
+      "feed": "serious",
+      "headline": "Three killed, 34 injured as two Tamil Nadu government buses collide near Sriperumbudur",
+      "summary": "Three people were killed and 34 others injured when two Tamil Nadu government buses collided head-on near Sriperumbudur. Preliminary investigations disclosed that the accident was caused by the negligence of one of the drivers.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/three-killed-34-injured-as-two-tn-govt-buses-collide-head-on-near-sriperumbudur/article71864376.ece",
+      "publishedAt": "2026-12-28T08:19:44.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚌"
+    },
+    {
       "id": "z0u1jr",
       "feed": "serious",
       "headline": "Government issues Aadhaar update alert, lists three deadlines to remember in 2027",
@@ -269,30 +281,6 @@
       "emoji": "🤝"
     },
     {
-      "id": "lft9ea",
-      "feed": "serious",
-      "headline": "Karnataka CM Shivakumar ready to talk to Tamil Nadu leaders on Mekedatu",
-      "summary": "Karnataka Chief Minister D.K. Shivakumar has said he is ready to talk to Tamil Nadu leaders on the Mekedatu issue. His statement came ahead of the all-party meeting convened on December 28 by Tamil Nadu Chief Minister C. Joseph Vijay.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/ready-to-talk-to-tamil-nadu-leaders-on-mekedatu-karnataka-cm-dk-shivakumar/article71864355.ece",
-      "publishedAt": "2026-12-28T07:51:49.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💧"
-    },
-    {
-      "id": "1f16uxs",
-      "feed": "serious",
-      "headline": "BJP suspends Pathanamthitta leader after complaints over post on TDB chief's death",
-      "summary": "The BJP has suspended Sooraj Elanthoor, a Pathanamthitta district leader, from its membership following a controversy. The Youth Congress and DYFI had filed complaints against him over a defamatory post that allegedly celebrated the death of Travancore Devaswom Board chief K. Jayakumar.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/youth-congress-dyfi-file-complaints-against-bjp-leader-over-defamatory-post-allegedly-celebrating-death-of-tdb-chief-k-jayakumar/article71864167.ece",
-      "publishedAt": "2026-12-28T07:41:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📜"
-    },
-    {
       "id": "8ri5c5",
       "feed": "serious",
       "headline": "Nikhil Kamath predicts shoppers may shift from e-commerce giants to independent brands",
@@ -327,18 +315,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "📈"
-    },
-    {
-      "id": "1qbk562",
-      "feed": "serious",
-      "headline": "Explainer on how Cuba went from US friend to adversary",
-      "summary": "A Hindi explainer looks at how Cuba, once a friend of the United States, came to be seen as its biggest enemy. The text provided with the story is very thin and offers no further details on the history or recent events.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/information/story/us-cuba-relations-history-why-cuba-became-americas-enemy-tstsd-dskc-2733075-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T08:15:07.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇨🇺"
     },
     {
       "id": "1qap20v",
@@ -377,18 +353,6 @@
       "emoji": "🛩️"
     },
     {
-      "id": "1kaa7ch",
-      "feed": "serious",
-      "headline": "Serbia elects student-backed professor Radomir Saicic as president",
-      "summary": "Anticorruption candidate Radomir Saicic, a professor backed by students, has been elected president of Serbia. His victory ends Aleksandar Vucic's long grip on power, in what the report calls a political earthquake.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-      "publishedAt": "2026-12-28T07:51:47.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🗳️"
-    },
-    {
       "id": "nu6hji",
       "feed": "serious",
       "headline": "Teenager diagnosed with rare brain cancer after headache on Fiji trip",
@@ -411,6 +375,42 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🔒"
+    },
+    {
+      "id": "1ft7prm",
+      "feed": "serious",
+      "headline": "Indian-origin CEO pleads guilty to $5.6 million H-1B visa and loan fraud",
+      "summary": "An Indian-origin CEO has pleaded guilty to H-1B visa fraud, money laundering and Covid loan fraud involving $5.6 million. She admitted directing a scheme in which dozens of fraudulent H-1B visa applications were filed through her San Jose-based company between 2011 and 2017.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/us/indianorigin-ceo-pleads-guilty-to-5-6-million-h-1b-visa-fraud-money-laundering-and-covid-loan-fraud-101798388092256.html",
+      "publishedAt": "2026-12-27T16:33:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "pt0dr1",
+      "feed": "serious",
+      "headline": "Japan's Sumitomo Mitsui reportedly plans to acquire Yes Bank in $8.1 billion deal",
+      "summary": "Sumitomo Mitsui Financial Group is reportedly planning to purchase Mumbai-based private lender Yes Bank. The deal is valued at more than 1.3 trillion yen, or about $8.1 billion, and includes the Japanese group's existing investment in the bank, according to a report.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/japans-sumitomo-mitsui-plans-to-acquire-yes-bank-for-8-1-billion-report-12518075",
+      "publishedAt": "2026-12-27T14:39:17.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
+      "id": "1om0q64",
+      "feed": "serious",
+      "headline": "NASA astronaut Anil Menon to spacewalk on December 27 to fix ISS cooling",
+      "summary": "Indian-origin NASA astronaut Anil Menon will undertake another spacewalk on December 27. The aim is to repair a faulty cooling system aboard the International Space Station.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/indianorigin-nasa-astronaut-anil-menon-to-undertake-spacewalk-to-repair-iss-cooling-system-101798360590097.html",
+      "publishedAt": "2026-12-27T09:26:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚀"
     }
   ],
   "drop": {
@@ -626,6 +626,18 @@
     ]
   },
   "held": [
+    {
+      "id": "sg25i",
+      "feed": "serious",
+      "headline": "Former Amazon scientist reveals why AI images often get lighting, shadows and perspective wrong",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/former-amazon-scientist-reveals-why-ai-images-often-get-lighting-shadows-and-perspective-wrong-101798443209338.html",
+      "publishedAt": "2026-12-28T08:06:29.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
     {
       "id": "t27uwh",
       "feed": "serious",
@@ -939,18 +951,6 @@
       "confidence": 0.6
     },
     {
-      "id": "tj9klr",
-      "feed": "serious",
-      "headline": "NASA astronaut shares green aurora timelapse from space, calls holiday season viewing special",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/nasa-astronaut-shares-green-aurora-timelapse-from-space-calls-holiday-season-viewing-special-101798271803402.html",
-      "publishedAt": "2026-12-26T08:10:27.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.55
-    },
-    {
       "id": "nk2aqp",
       "feed": "serious",
       "headline": "Ancient skeleton found with arrowhead in ribs hints at violent death in Germany",
@@ -1033,6 +1033,54 @@
       "absurdity": 2,
       "india": true,
       "confidence": 0.4
+    },
+    {
+      "id": "ojauvq",
+      "feed": "serious",
+      "headline": "HDFC Bank outage reported, soundbox, merchant services down",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/hdfc-bank-outage-reported-soundbox-merchant-services-down-3069975-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T08:25:31.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
+      "id": "1nkyiab",
+      "feed": "serious",
+      "headline": "हवाना पोर्ट ध्वस्त, शिपयार्ड-ड्रोन तबाह... क्यूबा पर ट्रंप का सरप्राइज अटैक",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/cuba-attacked-by-america-missile-military-facility-and-naval-shipyard-port-of-havana-ntcppl-dskc-2733071-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T08:24:04.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "15ns77g",
+      "feed": "serious",
+      "headline": "Mathura tourism boom brings more passengers and better business for taxi drivers",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/mathura-tourism-boosts-taxi-business-traffic-congestion-worsens-braj-utrith-3069967-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T08:22:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "qzgfrr",
+      "feed": "serious",
+      "headline": "Olive Ridley turtle completes 8,000-km-long ocean journey, returns to Odisha",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/female-olive-ridley-turtle-completes-8000-km-long-ocean-journey-returns-to-odisha-3069970-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T08:22:28.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
     },
     {
       "id": "6mn4vn",
