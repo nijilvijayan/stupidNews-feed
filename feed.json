@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T19:26:23.106Z",
+  "generatedAt": "2026-12-28T20:26:42.370Z",
   "stupid": [
     {
       "id": "4zxa3p",
@@ -185,16 +185,136 @@
   ],
   "serious": [
     {
+      "id": "1im4uyj",
+      "feed": "serious",
+      "headline": "Forest department steps up vigil after leopard sighting report in Kannur's Panunda",
+      "summary": "The forest department has intensified vigil in Panunda, Kannur, after a report of a leopard sighting. The first report came from Panunda, where a resident claimed to have seen a leopard near his house around midnight on Sunday. Further details on the search were not given in the available text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/forest-dept-steps-up-vigil-after-leopard-sighting-report-at-panunda-in-kannur/article71865920.ece",
+      "publishedAt": "2026-12-28T20:16:24.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🐆"
+    },
+    {
+      "id": "pytdn0",
+      "feed": "serious",
+      "headline": "Kochi bar hotels told to arrange drivers to curb drunk driving on New Year",
+      "summary": "A circular addressed to bar hotel managers in Kochi directs them to arrange professional drivers or tie up with designated driver services during New Year celebrations. The drivers are meant to assist customers who are found to be intoxicated and unfit to drive, in an effort to prevent drunk driving.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/bar-hotels-in-kochi-asked-to-arrange-drivers-to-prevent-drunk-driving-during-new-year-celebrations/article71866403.ece",
+      "publishedAt": "2026-12-28T20:13:37.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚗"
+    },
+    {
+      "id": "2w0hef",
+      "feed": "serious",
+      "headline": "India calls US strikes on Cuba deeply concerning, urges restraint and dialogue",
+      "summary": "India has described US strikes on Cuba as deeply concerning. It has urged restraint and dialogue. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/us-strikes-cuba-india-calls-for-restraint-sovereignty-and-diplomatic-resolution-3070504-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-28T20:07:56.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌐"
+    },
+    {
+      "id": "husrsx",
+      "feed": "serious",
+      "headline": "Political blame game over 'fatal duress' faced by K. Jayakumar",
+      "summary": "A political blame game has begun over the 'fatal duress' faced by K. Jayakumar. The CPI(M) blames a Congress MLA for starting a character assassination campaign against him after the recent crisis at Sabarimala. Former CM Antony says the veteran bureaucrat faced cruel criticism. The BJP State president faults the Congress government.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/political-blame-game-erupts-over-fatal-duress-faced-by-k-jayakumar/article71865698.ece",
+      "publishedAt": "2026-12-28T20:05:20.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "k2rh9z",
+      "feed": "serious",
+      "headline": "Calls to ease traffic and boost ferries to West Kochi in festive rush",
+      "summary": "An estimated 15 lakh people are expected to converge on Fort Kochi for New Year's Eve celebrations, prompting demands to ease traffic congestion and augment ferry services to West Kochi. Construction of 19 new ferries for the SWTD has been held up indefinitely because of an inordinate delay in clearing dues.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/demand-to-clear-road-bottlenecks-deploy-more-ferries-to-west-kochi-amid-festive-rush/article71864970.ece",
+      "publishedAt": "2026-12-28T20:03:17.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛴️"
+    },
+    {
+      "id": "1w2kas4",
+      "feed": "serious",
+      "headline": "Karnataka CM seeks PM Modi's time for all-party delegation on drought",
+      "summary": "Karnataka Chief Minister D.K. Shivakumar has sought an appointment with Prime Minister Narendra Modi for an all-party delegation on the drought, and has invited the Leader of Opposition, Ashok. He also drew the Prime Minister's attention to his four earlier letters on the severe drought, written on July 14, September 10, September 23 and November 4.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-seeks-pm-modis-appointment-for-all-party-delegation-on-drought-invites-lop-ashok/article71864312.ece",
+      "publishedAt": "2026-12-28T20:00:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌾"
+    },
+    {
+      "id": "1fcl2e1",
+      "feed": "serious",
+      "headline": "Opposition raises tribal rights and land issues in Lok Sabha",
+      "summary": "MPs from the Congress, Samajwadi Party, Trinamool Congress and DMK raised tribal rights, land acquisition and reservation issues in the Lok Sabha. They alleged neglect of tribal communities, citing Chhattisgarh, Hasdeo Arand, Similipal and Manipur.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
+      "publishedAt": "2026-12-28T19:47:50.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
       "id": "1j5svl2",
       "feed": "serious",
       "headline": "Lok Sabha expected to discuss tribal development on Day 5 of Winter Session",
       "summary": "The Lok Sabha is expected to discuss tribal developments on the fifth day of the Winter Session of Parliament. The government agreed to the discussion last week, after Opposition members had repeatedly disrupted proceedings in the House.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-      "publishedAt": "2026-12-28T19:18:42.000Z",
+      "publishedAt": "2026-12-28T19:37:36.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
+    },
+    {
+      "id": "16kvzy6",
+      "feed": "serious",
+      "headline": "Five killed after car rams into parked truck in Madhya Pradesh",
+      "summary": "Five people were killed after a car rammed into a truck parked off a highway in Madhya Pradesh. No further details were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/khargone-road-accident-five-killed-after-car-crashes-into-truck-in-madhya-pradesh-3070494-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-28T19:26:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "1vz56am",
+      "feed": "serious",
+      "headline": "Sabarimala records 45 deaths this season, 44 of them cardiac",
+      "summary": "Data compiled by Kerala health authorities show 45 deaths at Sabarimala this season, of which 44 were due to cardiac events. Cardiac-related deaths have also occurred along the forest route and at referral centres. The report examines how steep climbs and long queues are raising cardiac risks for pilgrims.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/45-deaths-243-heart-attacks-this-season-why-sabarimalas-steep-climbs-and-long-queues-are-raising-cardiac-risks/article71864493.ece",
+      "publishedAt": "2026-12-28T19:23:36.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🫀"
+    },
+    {
+      "id": "1ynd8vy",
+      "feed": "serious",
+      "headline": "Dedicated land acquisition unit sanctioned for Vizhinjam Port",
+      "summary": "A dedicated land acquisition unit has been sanctioned for Vizhinjam Port. The arrangement is expected to speed up the land acquisition process, which was earlier handled by an office that was entrusted with several other projects.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/dedicated-land-acquisition-unit-sanctioned-for-vizhinjam-port/article71865159.ece",
+      "publishedAt": "2026-12-28T19:22:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚢"
     },
     {
       "id": "10q4fvl",
@@ -233,30 +353,6 @@
       "emoji": "🏥"
     },
     {
-      "id": "1fcl2e1",
-      "feed": "serious",
-      "headline": "Opposition raises tribal rights and land issues in Lok Sabha",
-      "summary": "MPs from the Congress, Samajwadi Party, Trinamool Congress and DMK raised tribal rights, land acquisition and reservation issues in the Lok Sabha. They alleged neglect of tribal communities, citing Chhattisgarh, Hasdeo Arand, Similipal and Manipur.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
-      "publishedAt": "2026-12-28T19:16:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "k2rh9z",
-      "feed": "serious",
-      "headline": "Calls to ease traffic and boost ferries to West Kochi in festive rush",
-      "summary": "An estimated 15 lakh people are expected to converge on Fort Kochi for New Year's Eve celebrations, prompting demands to ease traffic congestion and augment ferry services to West Kochi. Construction of 19 new ferries for the SWTD has been held up indefinitely because of an inordinate delay in clearing dues.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/demand-to-clear-road-bottlenecks-deploy-more-ferries-to-west-kochi-amid-festive-rush/article71864970.ece",
-      "publishedAt": "2026-12-28T19:16:31.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛴️"
-    },
-    {
       "id": "yq0i1r",
       "feed": "serious",
       "headline": "TVK and Congress MLAs petition Speaker against Udhayanidhi Stalin",
@@ -269,76 +365,16 @@
       "emoji": "📜"
     },
     {
-      "id": "1f0xedz",
+      "id": "4s8mmv",
       "feed": "serious",
-      "headline": "Kerala appoints ADGP Ajith Kumar head of PSC Vigilance wing",
-      "summary": "The Kerala government has appointed ADGP Ajith Kumar as head of the internal Vigilance wing of the Public Service Commission. The government has also set a six-month deadline for State Police Chief Ravada Chandrasekhar to complete a departmental inquiry into the charges against Ajith Kumar.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/keralam-government-appoints-adgp-ajith-kumar-as-head-of-psc-internal-vigilance-wing/article71866125.ece",
-      "publishedAt": "2026-12-28T18:41:36.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1c9wv00",
-      "feed": "serious",
-      "headline": "Congress seeks CJI's intervention over Madras HC judge's remarks on reservation",
-      "summary": "Congress has flagged remarks on reservation made by a Madras High Court judge and sought the intervention of the Chief Justice of India. AICC general secretary K.C. Venugopal expressed hope that steps will be taken to curb such statements, which he said could damage the credibility of the judicial system.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/congress-writes-to-cji-flags-madras-hc-judges-remarks-on-reservation/article71862608.ece",
-      "publishedAt": "2026-12-28T18:40:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "1hx06lr",
-      "feed": "serious",
-      "headline": "Supreme Court: Criminal cases cannot be withdrawn merely on government's instructions",
-      "summary": "The Supreme Court has said criminal cases cannot be withdrawn merely on the government's instructions. Section 321 of the CrPC allows a public prosecutor in charge of a case to withdraw from the prosecution of any person, either generally or for specific offences, but only with the consent of the court.",
+      "headline": "Rahul Gandhi says Adivasis are India's original residents; minister replies",
+      "summary": "Congress leader Rahul Gandhi said Adivasis are the original residents of India and the owners of its land and forests. He said they are not forest dwellers, as the BJP calls them, and that it is the BJP who are Vanvasis. A minister replied by saying he should not provoke.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/cant-withdraw-criminal-cases-merely-on-governments-instructions-supreme-court-12523176#publisher=newsstand",
-      "publishedAt": "2026-12-28T18:35:51.000Z",
+      "url": "https://www.ndtv.com/india-news/rahul-gandhis-youre-not-adivasi-attack-ministers-dont-provoke-reply-12521776",
+      "publishedAt": "2026-12-28T13:15:55.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "1uo3f49",
-      "feed": "serious",
-      "headline": "IIT-Madras receives ₹50 crore donation from 1986 batch alumni",
-      "summary": "IIT-Madras has received a donation of ₹50 crore from alumni of its 1986 batch.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/iit-madras-gets-50-crore-as-donation-from-1986-batch-alumni/article71866103.ece",
-      "publishedAt": "2026-12-28T18:33:13.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎓"
-    },
-    {
-      "id": "vz0wck",
-      "feed": "serious",
-      "headline": "Indian-origin CEO Namrata Patnaik pleads guilty to H-1B visa fraud in US",
-      "summary": "Namrata Patnaik, an Indian-origin CEO, has pleaded guilty to H-1B visa fraud in the US. She faces a USD 250,000 fine on counts of visa fraud, laundering and conspiracy, and a USD 1,000,000 fine for bank fraud. The US Attorney's Office said any sentence would take federal sentencing guidelines into account.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/indian-origin-ceo-pleads-guilty-to-visa-fraud-in-us-12523207",
-      "publishedAt": "2026-12-28T17:04:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛂"
-    },
-    {
-      "id": "1tjpzhb",
-      "feed": "serious",
-      "headline": "Biker killed as truck knocks concrete barrier off Ghaziabad flyover",
-      "summary": "A biker was crushed to death in Ghaziabad after a truck hit a flyover barrier and a heavy concrete section broke off. The slab fell onto the service road below. A motorcycle and a car were passing through the stretch at the time and were hit by the falling concrete structure.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/biker-40-crushed-to-death-as-truck-knocks-concrete-slab-off-ghaziabad-flyover-12522269",
-      "publishedAt": "2026-12-28T13:43:15.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚧"
+      "emoji": "🗣️"
     },
     {
       "id": "xnv2il",
@@ -353,76 +389,40 @@
       "emoji": "❄️"
     },
     {
-      "id": "dhs0an",
+      "id": "12kgtey",
       "feed": "serious",
-      "headline": "Bihar woman's e-waste startup grows to ₹3.5 crore, earns PM Modi's praise",
-      "summary": "A Bihar woman's startup, which began with ₹15 lakh, has grown to ₹3.5 crore and won praise from Prime Minister Narendra Modi. She said her company's initiative aims to reduce e-waste through refurbishing rather than recycling. The available text does not give her name or other details about the business.",
+      "headline": "Why India may amend UK trade deal over stuck Scotch whisky consignment",
+      "summary": "About 50,000 litres of Scotch whisky are stuck, prompting a possible amendment to the India-UK trade deal. The Commerce Ministry's draft proposal seeks to address the classification problem by extending preferential tariff treatment across the broader HSN 2208 category.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/from-rs-15-lakh-to-rs-3-5-crore-bihar-womans-startup-success-story-wins-pm-modis-praise-12520669#publisher=newsstand",
-      "publishedAt": "2026-12-28T07:49:34.000Z",
+      "url": "https://www.ndtv.com/business-news/50-000-litres-of-scotch-whisky-stuck-why-india-may-amend-uk-trade-deal-12521286",
+      "publishedAt": "2026-12-28T10:00:38.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "♻️"
+      "emoji": "🥃"
     },
     {
-      "id": "8ri5c5",
+      "id": "tf7s9n",
       "feed": "serious",
-      "headline": "Nikhil Kamath predicts shoppers may shift from e-commerce giants to independent brands",
-      "summary": "Nikhil Kamath has predicted that large online marketplaces could soon be replaced by customers ordering directly from small independent brands. He described these as 'independent brands with personality'. The report does not give a timeline or further detail on how the shift might happen.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/nikhil-kamath-predicts-shoppers-may-ditch-e-commerce-giants-for-independent-brands-with-personality-101798442879297.html",
-      "publishedAt": "2026-12-28T07:35:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛍️"
-    },
-    {
-      "id": "163jyo1",
-      "feed": "serious",
-      "headline": "61 new Polymarket accounts bet on US strike on Cuba, report says",
-      "summary": "A report says 61 newly created Polymarket accounts placed bets on the US striking Cuba before an attack. If substantiated, the potentially suspicious trades would add to recent instances in which prediction-market users appeared to bet on military secrets, raising concerns that the industry can undermine national security.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/61-new-polymarket-accounts-bet-on-us-striking-cuba-before-attack-report-12523692#publisher=newsstand",
-      "publishedAt": "2026-12-28T18:45:30.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "📉"
-    },
-    {
-      "id": "lmyquy",
-      "feed": "serious",
-      "headline": "Thailand's Supreme Court suspends 25 senators in alleged vote-rigging case",
-      "summary": "Thailand's Supreme Court has suspended 25 senators in a case over alleged vote rigging. The Election Commission has accused 77 people of colluding to buy and rig votes in the 2024 Senate election. The suspension comes as the court examines the allegations.",
+      "headline": "Experts say US strike on Cuba violates domestic and international law",
+      "summary": "Experts say the US strike on Cuba violates both domestic and international law. Congressional Democrats have vowed action, while international law experts have called on the international community to condemn the strike.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-      "publishedAt": "2026-12-28T18:41:07.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+      "publishedAt": "2026-12-28T20:02:11.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "⚖️"
     },
     {
-      "id": "1uzzfs5",
+      "id": "1jgprce",
       "feed": "serious",
-      "headline": "Cuba severs diplomatic ties with US, calls air strike 'treacherous attack'",
-      "summary": "Cuba has severed diplomatic ties with the United States, describing a US air strike as a 'treacherous attack'. Foreign minister Bruno Rodriguez said the country's leaders will not leave the island following the strike. No further details were provided in the report.",
+      "headline": "Why Sudan is accusing Ethiopia of supporting the RSF",
+      "summary": "Sudan has declared Ethiopia an aggressor state. It accuses Ethiopia of facilitating cross-border attacks by the RSF. No further details were available in the given text.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
-      "publishedAt": "2026-12-28T18:40:56.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+      "publishedAt": "2026-12-28T19:57:42.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇨🇺"
-    },
-    {
-      "id": "19gld8f",
-      "feed": "serious",
-      "headline": "Trump hits back at Macron for opposing Cuba strikes",
-      "summary": "US President Donald Trump has responded to French President Emmanuel Macron after Macron opposed US strikes on Cuba. The headline says Trump's reply focused on the French Revolution. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/trump-hits-back-at-macron-over-opposition-to-cuba-strikes-says-emmanuel-should-focus-on-french-revolution-3070489-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-28T18:38:32.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇨🇺"
+      "emoji": "🌍"
     }
   ],
   "drop": {
@@ -669,7 +669,7 @@
       "summary": "",
       "source": "NDTV",
       "url": "https://sports.ndtv.com/cricket/former-bangladesh-captain-mashrafe-mortaza-arrested-in-dhaka-what-we-know-so-far-12523433",
-      "publishedAt": "2026-12-28T17:09:25.000Z",
+      "publishedAt": "2026-12-28T18:37:25.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.7
@@ -685,6 +685,18 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.55
+    },
+    {
+      "id": "zqfw8t",
+      "feed": "serious",
+      "headline": "'I Don't Think I'll Visit Again': Nithin Kamath On How Phuket Has Changed After 7 Years",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/trending/i-don-t-think-i-ll-visit-again-nithin-kamath-on-how-phuket-has-changed-after-7-years-12522685",
+      "publishedAt": "2026-12-28T14:34:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.5
     },
     {
       "id": "1spiznn",
@@ -1069,6 +1081,18 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.5
+    },
+    {
+      "id": "x69jfs",
+      "feed": "serious",
+      "headline": "Telangana CM Revanth Reddy assures journalists on house sites, Press Club land lease",
+      "summary": "",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-cm-revanth-reddy-assures-journalists-on-house-sites-press-club-land-lease/article71866304.ece",
+      "publishedAt": "2026-12-28T19:25:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.75
     }
   ]
 }
