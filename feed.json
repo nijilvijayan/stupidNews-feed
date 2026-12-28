@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T11:28:04.842Z",
+  "generatedAt": "2026-12-28T12:27:01.034Z",
   "stupid": [
+    {
+      "id": "1pyhy1f",
+      "feed": "stupid",
+      "headline": "Cubbon Park regular furry visitor spotted backseat driving",
+      "summary": "A furry regular at Bengaluru's Cubbon Park has been spotted in what looks like the backseat of a vehicle, in a post titled \"backseat driving, literally\". No further details were given in the text available.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/this-cubbon-park-regular-furry-is-backseat-driving-literally-3070180-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T11:55:45.000Z",
+      "absurdity": 2,
+      "india": true,
+      "emoji": "🐶"
+    },
     {
       "id": "4zxa3p",
       "feed": "stupid",
@@ -161,160 +173,88 @@
   ],
   "serious": [
     {
-      "id": "ls81il",
+      "id": "en4o1v",
       "feed": "serious",
-      "headline": "Nellore Corporation wins National Water Award for best urban local body in South Zone",
-      "summary": "Nellore Corporation has won the National Water Award as the best urban local body in the South Zone. Andhra Pradesh Minister P. Narayana said the state has won five awards this year, compared with three last year.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/nellore-corporation-wins-national-water-award-for-best-urban-local-body-in-south-zone/article71864804.ece",
-      "publishedAt": "2026-12-28T11:18:36.000Z",
+      "headline": "IISc student's discovery could open new doors in Parkinson's research",
+      "summary": "A student at the Indian Institute of Science (IISc) has made a discovery that could open new doors in research on Parkinson's disease. The text provided does not give further details on the finding or the student.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/education-today/news/story/iisc-researchers-discover-enzyme-that-may-help-clear-toxic-protein-clumps-linked-to-parkinsons-3070184-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T12:21:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🧠"
+    },
+    {
+      "id": "1xofzfo",
+      "feed": "serious",
+      "headline": "Centre proposes major motor vehicle reforms, including licence points system",
+      "summary": "The Centre has proposed major reforms to motor vehicle rules. They include a points system for driving licences and 10-year permits. Further details of the proposals were not available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/auto/latest-auto-news/story/licence-points-system-10-year-permits-centre-proposes-major-motor-vehicle-reforms-3070204-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T12:19:47.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚗"
+    },
+    {
+      "id": "qqjybk",
+      "feed": "serious",
+      "headline": "21 cops suspended after drone breaches no-fly zone during Bihar CM's visit",
+      "summary": "A drone breached a no-fly zone in Bihar during the Chief Minister's visit. Police personnel have been suspended over the lapse. The headline puts the number of suspended cops at 21. No other details were given.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/bihar-drone-security-lapse-21-police-personnel-suspended-three-youtubers-arrested-3070186-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T12:19:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚁"
+    },
+    {
+      "id": "5flxjf",
+      "feed": "serious",
+      "headline": "Kashmir PhD scholar wins Best Paper Award at IIT Madras",
+      "summary": "A PhD scholar from Kashmir has won the Best Paper Award for research on geotextiles at IIT Madras. No further details about the scholar or the paper were given in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/education-today/news/story/masoom-mairaj-wins-igc-2026-best-paper-award-geotextile-research-3070191-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T12:17:21.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏆"
     },
     {
-      "id": "1e7ixkk",
+      "id": "kwxdyh",
       "feed": "serious",
-      "headline": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease burden on farmers",
-      "summary": "The Tobacco Board (Amendment) Bill has been introduced in the Lok Sabha. It seeks to strengthen the Board's governance and simplify compliance requirements. The Bill also proposes replacing criminal prosecution for minor and technical offences with civil penalties, with the stated aim of easing the regulatory burden on farmers.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tobacco-board-amendment-bill-introduced-in-lok-sabha-to-ease-regulatory-burden-on-farmers/article71864468.ece",
-      "publishedAt": "2026-12-28T11:17:46.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📜"
-    },
-    {
-      "id": "70gpv0",
-      "feed": "serious",
-      "headline": "Over 50 Maharashtra farmers seek euthanasia, citing drought and mounting debt",
-      "summary": "More than 50 farmers in Maharashtra have reportedly sought euthanasia, citing drought and mounting debt. They allege that crop insurance claims remain unpaid and that water scarcity is worsening. The farmers claim these hardships have contributed to farmer suicides.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/over-50-farmers-seek-euthanasia-in-maharashtra-cite-drought-and-mounting-debt/article71864841.ece",
-      "publishedAt": "2026-12-28T11:17:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌾"
-    },
-    {
-      "id": "1qm2f99",
-      "feed": "serious",
-      "headline": "Row in Parliament over Rahul Gandhi's Adivasi versus Vanvasi analogy",
-      "summary": "A row has broken out in Parliament over an analogy between the terms Adivasi and Vanvasi attributed to Rahul Gandhi. The controversy arose during a discussion on tribal issues. No further details were available in the report.",
+      "headline": "Oil companies absorb Rs 5,323 crore to shield airlines from ATF hike: Centre",
+      "summary": "The Centre has said oil companies absorbed a burden of Rs 5,323 crore to shield airlines from a hike in aviation turbine fuel (ATF) prices. No further details were provided in the text available.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/rahul-gandhi-draws-adivasi-vs-vanvasi-analogy-in-parliament-sparks-uproar-during-discussion-on-tribals-3070123-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T11:16:48.000Z",
+      "url": "https://www.indiatoday.in/business/story/oil-companies-absorb-rs-5323-crore-burden-to-shield-airlines-from-atf-price-hike-centre-3070192-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T12:16:17.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "12vgopz",
+      "feed": "serious",
+      "headline": "Rahul Gandhi's remarks on tribal identity cause uproar in House",
+      "summary": "Congress leader Rahul Gandhi, gesturing towards the treasury benches, made a remark about the terms \"adivasi\" and \"vanvasi\", according to the headline. The remark led to an uproar in the House. No further details were available.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/rahul-gandhi-criticizes-bjp-over-adivasi-vanvasi-terms-in-lok-sabha-ntc-pvp-dskc-2733267-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T12:15:07.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "14a9lli",
+      "id": "m3759q",
       "feed": "serious",
-      "headline": "Xiaomi India says phone revenue grew 24% in 2026",
-      "summary": "Xiaomi India says its phone revenue grew by 24% in 2026. The company says Mijia and the home category will be its new focus for 2027. No further details were available in the report.",
+      "headline": "25,000 passengers stranded by snowfall reach home, says Railway Minister",
+      "summary": "About 25,000 passengers who were stranded for two days because of snowfall have reached home, according to the headline. The Railway Minister explained how this was done. The text provided gave no further details.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/features/story/xiaomi-india-says-its-phone-revenue-grew-by-24-in-2026-mijia-and-home-new-focus-for-2027-3070119-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T11:15:42.000Z",
+      "url": "https://www.aajtak.in/business/utility/story/kashmir-snowfall-rail-minister-post-how-vande-bharat-became-saviour-for-25000-passenger-in-two-days-tutc-dskc-2733265-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T12:15:07.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📱"
-    },
-    {
-      "id": "l75mpl",
-      "feed": "serious",
-      "headline": "Two more arrested in Bank of Maharashtra cyber fraud case; four held so far",
-      "summary": "Two more people have been arrested in the Bank of Maharashtra cyber fraud case. The accused are reported to be linked to Rajasthan. With these arrests, four people have been caught so far in the case.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/pune-bank-of-maharashtra-cyber-fraud-two-more-arrested-rajasthan-accused-ntc-pvzs-strc-2733239-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T11:15:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚔"
-    },
-    {
-      "id": "1yuf1uf",
-      "feed": "serious",
-      "headline": "Jal Shakti Ministry calls Adilabad's fertilizer sales fall a replicable model",
-      "summary": "The Jal Shakti Ministry has identified a 26.4% fall in fertilizer sales in Adilabad as a replicable model. The district administration attributes the trend to better monitoring, prevention of diversion and more judicious use, under a three-pronged 'sell right, apply right, grow right' approach.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/jal-shakti-ministry-identifies-adilabads-264-fall-in-fertilizer-sales-as-a-replicable-model/article71864508.ece",
-      "publishedAt": "2026-12-28T11:15:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌾"
-    },
-    {
-      "id": "5jh7cx",
-      "feed": "serious",
-      "headline": "Nine polluted river stretches identified in Tamil Nadu; Adyar, Cooum among worst",
-      "summary": "Nine polluted river stretches have been identified in Tamil Nadu, with the Adyar and Cooum among the most polluted. The Central Pollution Control Board had identified 296 polluted river stretches across the country in 2025, of which nine are in Tamil Nadu.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/nine-polluted-river-stretches-identified-in-tamil-nadu-adyar-cooum-among-most-polluted/article71864705.ece",
-      "publishedAt": "2026-12-28T11:14:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌊"
-    },
-    {
-      "id": "1xdixm7",
-      "feed": "serious",
-      "headline": "Karnataka 2026: A change of guard and the churn that followed",
-      "summary": "For the Karnataka government, 2026 was defined by a change of Chief Minister, an infrastructure push and a severe drought. The year also saw rifts within parties and a combative opposition, as the state heads towards local body polls next year.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-2026-a-change-of-guard-and-the-churn-that-followed/article71829985.ece",
-      "publishedAt": "2026-12-28T11:13:25.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "y7ny5u",
-      "feed": "serious",
-      "headline": "Police evacuate family of six after landslip in Jammu and Kashmir's Banihal",
-      "summary": "Police evacuated a family of six after a landslip on the Banihal-Doligam road at Nai Basti in Jammu and Kashmir. The landslip, amid adverse weather, blocked the road and caused cracks in a residential house, posing a potential threat to its occupants. Road connectivity has since been restored, officials said.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/police-evacuate-family-of-six-after-landslip-restore-road-connectivity-in-jammu-and-kashmirs-banihal/article71864316.ece",
-      "publishedAt": "2026-12-28T11:12:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛰️"
-    },
-    {
-      "id": "1viyhzp",
-      "feed": "serious",
-      "headline": "LJP will contest all 403 UP seats if no deal, says Chirag Paswan",
-      "summary": "Chirag Paswan has announced that the LJP will contest all 403 seats in the Uttar Pradesh elections if no seat-sharing deal is reached. No further details were available in the report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/elections/assembly/story/chirag-paswan-party-contest-all-403-uttar-pradesh-assembly-seats-3070100-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T11:09:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "a14a7n",
-      "feed": "serious",
-      "headline": "Cert-In asks Apple users to update iPhone and Mac immediately",
-      "summary": "India's cyber security agency Cert-In has issued a warning to Apple users, advising them to update their iPhones and Macs immediately. The advisory urges users of the devices to install the latest updates. No further details on the nature of the vulnerabilities were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/cert-in-warns-apple-users-update-iphone-and-mac-immediately-3070108-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T11:07:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔐"
-    },
-    {
-      "id": "1kavgr4",
-      "feed": "serious",
-      "headline": "IIT Madras plans MBBS course from 2027 with 1,300-bed medical college",
-      "summary": "IIT Madras is planning to start an MBBS course from 2027. The institute intends to build a medical college with 1,300 beds to support the programme. Further details about seats, admissions, funding or approvals were not available in the information provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/education-today/news/story/iit-madras-mbbs-course-2027-medical-school-1300-bed-teaching-hospital-nmc-approval-awaited-3070090-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T11:07:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏥"
+      "emoji": "🚆"
     },
     {
       "id": "1j5svl2",
@@ -323,22 +263,10 @@
       "summary": "The Lok Sabha is expected to discuss tribal developments on the fifth day of the Winter Session of Parliament. The government agreed to the discussion last week, after Opposition members had repeatedly disrupted proceedings in the House.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-      "publishedAt": "2026-12-28T11:06:53.000Z",
+      "publishedAt": "2026-12-28T12:05:24.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
-    },
-    {
-      "id": "1aynlh6",
-      "feed": "serious",
-      "headline": "New government PU college to come up at Kalaburagi's Wadi for ₹22 crore",
-      "summary": "A new government pre-university college will come up at Wadi in Kalaburagi at a cost of ₹22 crore. The college will have 13 classrooms, two science laboratories, a computer laboratory and a library. It will also have a multipurpose hall, a sports room and a separate room for National Service Scheme activities.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/new-government-pu-college-to-come-up-at-kalaburagis-wadi-at-a-cost-of-22-crore/article71862085.ece",
-      "publishedAt": "2026-12-28T11:04:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏫"
     },
     {
       "id": "kgdi01",
@@ -347,10 +275,58 @@
       "summary": "Three people have been arrested in connection with the Meghalaya coal mine blast. Reports from Assam put the death toll at 18, as rescue workers continued search operations for the third successive day. Pressure groups and activists have demanded an independent probe into the incident.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/meghalaya/reports-from-assam-put-the-death-toll-at-18-as-rescue-workers-continue-search-operation-for-the-third-successive-day-pressure-groups-and-activists-demand-independent-probe/article71864518.ece",
-      "publishedAt": "2026-12-28T11:03:25.000Z",
+      "publishedAt": "2026-12-28T12:05:13.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⛏️"
+    },
+    {
+      "id": "1fcl2e1",
+      "feed": "serious",
+      "headline": "Opposition raises tribal rights and land issues in Lok Sabha",
+      "summary": "MPs from the Congress, Samajwadi Party, Trinamool Congress and DMK raised tribal rights, land acquisition and reservation issues in the Lok Sabha. They alleged neglect of tribal communities, citing Chhattisgarh, Hasdeo Arand, Similipal and Manipur.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
+      "publishedAt": "2026-12-28T12:04:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "18rj2e0",
+      "feed": "serious",
+      "headline": "J&K focusing on restoring electricity and clearing roads: Omar Abdullah",
+      "summary": "Jammu and Kashmir Chief Minister Omar Abdullah said the government's effort since yesterday has been to restore electricity as soon as possible. He said snow is being cleared first from the main roads and then from the inner roads.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-and-kashmir-government-focusing-on-restoring-electricity-clearing-roads-omar-abdullah/article71864906.ece",
+      "publishedAt": "2026-12-28T12:00:56.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "❄️"
+    },
+    {
+      "id": "118kc48",
+      "feed": "serious",
+      "headline": "What Tamil Nadu's drought declaration means for farmers and others",
+      "summary": "An explainer looks at what the Tamil Nadu government's drought declaration means for farmers and other sections of society. The State suffered a huge rainfall deficit during the Northeast monsoon, which ordinarily yields about 50% of its annual rainfall.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece",
+      "publishedAt": "2026-12-28T11:57:58.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌾"
+    },
+    {
+      "id": "70gpv0",
+      "feed": "serious",
+      "headline": "Over 50 Maharashtra farmers seek euthanasia, citing drought and mounting debt",
+      "summary": "More than 50 farmers in Maharashtra have reportedly sought euthanasia, citing drought and mounting debt. They allege that crop insurance claims remain unpaid and that water scarcity is worsening. The farmers claim these hardships have contributed to farmer suicides.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/over-50-farmers-seek-euthanasia-in-maharashtra-cite-drought-and-mounting-debt/article71864841.ece",
+      "publishedAt": "2026-12-28T11:54:12.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌾"
     },
     {
       "id": "xnv2il",
@@ -363,18 +339,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "❄️"
-    },
-    {
-      "id": "1uxz7gb",
-      "feed": "serious",
-      "headline": "HDFC Bank outage: core banking unaffected, static UPI QR payments working",
-      "summary": "HDFC Bank has clarified that its core banking operations remain unaffected during the outage. The bank said transactions through static UPI QR codes are continuing normally. A report explains what services work, what does not and what customers should know, though further details are not given in the available text.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/hdfc-bank-outage-upi-payments-soundbox-smarthub-vyapar-app-services-12521126",
-      "publishedAt": "2026-12-28T09:27:36.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
     },
     {
       "id": "dhs0an",
@@ -399,6 +363,54 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🛍️"
+    },
+    {
+      "id": "5oxzfk",
+      "feed": "serious",
+      "headline": "IBM and Microsoft employees reportedly face December 31 exit date",
+      "summary": "Employees at IBM and Microsoft are facing a December 31 exit date, according to the report. The headline says they have been offered two choices. The available text gives no further details on what those choices are, how many employees are affected or the reasons behind the move.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/jobs/story/ibm-microsoft-employees-face-december-31-exit-date-after-they-offer-2-choices-to-them-tchc-3070187-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T12:20:46.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💼"
+    },
+    {
+      "id": "ne88fv",
+      "feed": "serious",
+      "headline": "Analysis says US strike on Cuba is limited in scale and aim",
+      "summary": "An analysis says the US strike on Cuba is limited in scale and aim, and that Cuba should not be compared with Venezuela or Iran. The available text does not give further details on the strike, its targets or the reaction to it.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/us-strike-cuba-havana-drone-facility-iran-venezuela-comparison-3070146-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T12:18:26.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇨🇺"
+    },
+    {
+      "id": "po91um",
+      "feed": "serious",
+      "headline": "Havana witnesses describe drones and explosions after Trump announces US strike",
+      "summary": "Two witnesses in Havana have described hearing drones and feeling impacts after Donald Trump said the US had carried out a 'precision strike' on Cuba. One headline quotes a witness as saying 'Everyone woke up'. The available text gives no further details on damage or casualties.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T12:07:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚁"
+    },
+    {
+      "id": "90fit6",
+      "feed": "serious",
+      "headline": "WHO lists 12 reasons for optimism about global health in 2026",
+      "summary": "The UN World Health Organization says 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems. This comes despite continuing conflicts, disasters and funding challenges affecting the global health sector. The WHO has listed 12 reasons to be optimistic about global health.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🩺"
     }
   ],
   "drop": {
@@ -663,18 +675,6 @@
       "confidence": 0.55
     },
     {
-      "id": "iq6l64",
-      "feed": "serious",
-      "headline": "Over 600% Return In 3 Years: This Auto Parts Stock Hit A Fresh All-Time High. Here's Why",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/lumax-auto-technologies-share-price-today-over-600-percent-return-in-three-years-why-did-this-auto-parts-stock-hit-a-fresh-all-time-high-today-12520119",
-      "publishedAt": "2026-12-28T08:25:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
       "id": "sg25i",
       "feed": "serious",
       "headline": "Former Amazon scientist reveals why AI images often get lighting, shadows and perspective wrong",
@@ -754,18 +754,6 @@
       "source": "Hindustan Times",
       "url": "https://www.hindustantimes.com/trending/bihar-woman-turns-15-lakh-investment-into-3-5-crore-business-by-repurposing-electronic-waste-101798425003858.html",
       "publishedAt": "2026-12-28T02:49:40.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "q6houd",
-      "feed": "serious",
-      "headline": "South India Gold: Kerala Highest At Rs 1,25,870, Karnataka Lowest On Monday",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-28-check-gold-prices-in-bengaluru-chennai-vizag-city-wise-rates-in-karnataka-tamil-nadu-andhra-kerala-12519433",
-      "publishedAt": "2026-12-28T02:11:37.000Z",
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
@@ -1047,16 +1035,16 @@
       "confidence": 0.55
     },
     {
-      "id": "ola8vf",
-      "feed": "stupid",
-      "headline": "\"You forget things too?\" PM's relatable question to this 6-year-old awardee",
+      "id": "18kh8yr",
+      "feed": "serious",
+      "headline": "12 held as police bust gambling ring in Yadgir, seize ₹21.42 lakh",
       "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/newsmo/short-videos/you-forget-things-too-pms-relatable-question-to-this-6-year-old-awardee-3070121-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T11:14:04.000Z",
-      "absurdity": 1,
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/12-held-as-police-bust-gambling-ring-in-yadgir-seize-2142-lakh/article71864700.ece",
+      "publishedAt": "2026-12-28T12:02:20.000Z",
+      "absurdity": 0,
       "india": true,
-      "confidence": 0.6
+      "confidence": 0.7
     }
   ]
 }
