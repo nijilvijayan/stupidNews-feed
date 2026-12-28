@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T18:27:05.749Z",
+  "generatedAt": "2026-12-28T19:19:20.247Z",
   "stupid": [
     {
       "id": "4zxa3p",
@@ -185,16 +185,124 @@
   ],
   "serious": [
     {
-      "id": "1824xxa",
+      "id": "1f0xedz",
       "feed": "serious",
-      "headline": "Rajendra Pal Gautam hits back at Rajiv Rai over candidates' names",
-      "summary": "Rajendra Pal Gautam has responded to Rajiv Rai in a counter-attack. According to the headline, Gautam said he would never disclose the names of candidates to them, nor ask for them. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/elections/assembly-chunav/story/up-congress-president-rajendra-pal-gautam-reacts-rajeev-rai-statement-ntc-drmt-dskc-2733442-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T18:15:07.000Z",
+      "headline": "Kerala appoints ADGP Ajith Kumar head of PSC Vigilance wing",
+      "summary": "The Kerala government has appointed ADGP Ajith Kumar as head of the internal Vigilance wing of the Public Service Commission. The government has also set a six-month deadline for State Police Chief Ravada Chandrasekhar to complete a departmental inquiry into the charges against Ajith Kumar.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/keralam-government-appoints-adgp-ajith-kumar-as-head-of-psc-internal-vigilance-wing/article71866125.ece",
+      "publishedAt": "2026-12-28T18:41:36.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗣️"
+      "emoji": "🏛️"
+    },
+    {
+      "id": "1c9wv00",
+      "feed": "serious",
+      "headline": "Congress seeks CJI's intervention over Madras HC judge's remarks on reservation",
+      "summary": "Congress has flagged remarks on reservation made by a Madras High Court judge and sought the intervention of the Chief Justice of India. AICC general secretary K.C. Venugopal expressed hope that steps will be taken to curb such statements, which he said could damage the credibility of the judicial system.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/congress-writes-to-cji-flags-madras-hc-judges-remarks-on-reservation/article71862608.ece",
+      "publishedAt": "2026-12-28T18:40:50.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "1hx06lr",
+      "feed": "serious",
+      "headline": "Supreme Court: Criminal cases cannot be withdrawn merely on government's instructions",
+      "summary": "The Supreme Court has said criminal cases cannot be withdrawn merely on the government's instructions. Section 321 of the CrPC allows a public prosecutor in charge of a case to withdraw from the prosecution of any person, either generally or for specific offences, but only with the consent of the court.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/cant-withdraw-criminal-cases-merely-on-governments-instructions-supreme-court-12523176#publisher=newsstand",
+      "publishedAt": "2026-12-28T18:35:51.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "1uo3f49",
+      "feed": "serious",
+      "headline": "IIT-Madras receives ₹50 crore donation from 1986 batch alumni",
+      "summary": "IIT-Madras has received a donation of ₹50 crore from alumni of its 1986 batch.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/iit-madras-gets-50-crore-as-donation-from-1986-batch-alumni/article71866103.ece",
+      "publishedAt": "2026-12-28T18:33:13.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎓"
+    },
+    {
+      "id": "yq0i1r",
+      "feed": "serious",
+      "headline": "TVK and Congress MLAs petition Speaker against Udhayanidhi Stalin",
+      "summary": "MLAs of the TVK and the Congress have submitted a petition to the Speaker against Udhayanidhi Stalin. The petition alleges a breach of privilege by Udhayanidhi Stalin over his remarks against Tharahai Cuthbert.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-congress-mlas-submit-petition-to-speaker-against-udhayanidhi-stalin/article71866455.ece",
+      "publishedAt": "2026-12-28T18:31:57.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📜"
+    },
+    {
+      "id": "1ebs06a",
+      "feed": "serious",
+      "headline": "Airline body seeks reforms from government amid SpiceJet financial crisis",
+      "summary": "Amid the financial crisis at SpiceJet, FIA Director Ujjwal Dey has written to Union Civil Aviation Minister K Rammohan Naidu. He called for long-term structural reforms to ensure the financial sustainability and global competitiveness of Indian airlines.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/airline-body-seeks-government-reforms-amid-spicejet-financial-crisis-12523662#publisher=newsstand",
+      "publishedAt": "2026-12-28T18:30:41.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✈️"
+    },
+    {
+      "id": "17n1l3o",
+      "feed": "serious",
+      "headline": "Opposition raises tribal rights and reservation issues in Lok Sabha during Winter Session",
+      "summary": "On the Parliament Winter Session 2026 live updates, the Opposition's first speaker, Congress MP Sukhdeo Bhagat, raised the issue of tribals in Chhattisgarh. He alleged that when tribals approached the state government with a 15-point charter of demands, the chief minister dubbed them \"dimagi naxals\".",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-resume-today-lok-sabha-to-debate-tribal-rights-today-amid-government-opposition-12519941#publisher=newsstand",
+      "publishedAt": "2026-12-28T18:27:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "jd62b5",
+      "feed": "serious",
+      "headline": "All 73 residents of Kishtwar village evacuated amid avalanche threat",
+      "summary": "All 73 residents of Humdandoo village in Jammu and Kashmir's Kishtwar have been evacuated amid an avalanche threat. The village now stands completely evacuated, with homes locked and lanes silent, but its residents are safe. The displaced families have been accommodated at secure locations, with arrangements for food, shelter and basic amenities.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/all-73-residents-from-village-in-j-ks-kishtwar-evacuated-amid-avalanche-threat-12523652#publisher=newsstand",
+      "publishedAt": "2026-12-28T18:26:07.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏔️"
+    },
+    {
+      "id": "63x5bm",
+      "feed": "serious",
+      "headline": "Nirmala Sitharaman hosts women MPs from across parties; PM Modi attends",
+      "summary": "Union Minister Nirmala Sitharaman hosted women MPs from across party lines. Prime Minister Narendra Modi also attended the event.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/nirmala-sitharaman-hosts-women-mps-from-across-party-lines-pm-modi-also-attends-3070476-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T18:23:56.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🤝"
+    },
+    {
+      "id": "1rvm6g8",
+      "feed": "serious",
+      "headline": "Two arrested in Punjab cop murder case; ISI-linked terror module busted",
+      "summary": "Two people have been arrested in the Punjab police officer murder case, and an ISI-linked terror module has been busted. Police recovered two hand grenades, two .30 bore pistols and ammunition from the accused.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/2-arrested-in-punjab-cop-murder-case-isi-linked-terror-module-busted-12523631#publisher=newsstand",
+      "publishedAt": "2026-12-28T18:15:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚔"
     },
     {
       "id": "1fzq0ou",
@@ -209,196 +317,28 @@
       "emoji": "⚖️"
     },
     {
-      "id": "1j5svl2",
+      "id": "vz0wck",
       "feed": "serious",
-      "headline": "Lok Sabha expected to discuss tribal development on Day 5 of Winter Session",
-      "summary": "The Lok Sabha is expected to discuss tribal developments on the fifth day of the Winter Session of Parliament. The government agreed to the discussion last week, after Opposition members had repeatedly disrupted proceedings in the House.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-      "publishedAt": "2026-12-28T18:11:09.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1xciv3n",
-      "feed": "serious",
-      "headline": "JMM and Bharat Adivasi Party say Adivasis are angry across India",
-      "summary": "Members of the JMM and the Bharat Adivasi Party told the Lok Sabha that Adivasis are angry throughout the country. They said Scheduled Tribe communities face one injustice after another, no matter which government is in power.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/adivasis-are-angry-throughout-the-country-say-jmm-and-bharat-adivasi-party-in-lok-sabha/article71866309.ece",
-      "publishedAt": "2026-12-28T18:10:30.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "cu2uyn",
-      "feed": "serious",
-      "headline": "Eight Anganwadi students hospitalised in Guntur district after reportedly consuming milk",
-      "summary": "Eight students of an Anganwadi in Guntur district have been hospitalised after reportedly consuming milk. The available text does not give details on their condition, the cause of the illness or any action taken.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/eight-anganwadi-students-hospitalised-after-consuming-milk-in-guntur-district/article71865975.ece",
-      "publishedAt": "2026-12-28T18:08:42.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏥"
-    },
-    {
-      "id": "1cvorqq",
-      "feed": "serious",
-      "headline": "Seven Nagas killed as suspected militants fire on vehicles in Manipur's Kamjong",
-      "summary": "Seven Nagas were killed in Manipur's Kamjong district after suspected militants opened fire on vehicles. The available text gives no further details on the time of the attack, the victims or any response from authorities.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/7-naga-community-members-including-4-civil-society-leaders-killed-in-suspected-militant-attack-3070472-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T18:03:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "1fcl2e1",
-      "feed": "serious",
-      "headline": "Opposition raises tribal rights and land issues in Lok Sabha",
-      "summary": "MPs from the Congress, Samajwadi Party, Trinamool Congress and DMK raised tribal rights, land acquisition and reservation issues in the Lok Sabha. They alleged neglect of tribal communities, citing Chhattisgarh, Hasdeo Arand, Similipal and Manipur.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
-      "publishedAt": "2026-12-28T18:01:58.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "5jh7cx",
-      "feed": "serious",
-      "headline": "Nine polluted river stretches identified in Tamil Nadu; Adyar, Cooum among worst",
-      "summary": "Nine polluted river stretches have been identified in Tamil Nadu, with the Adyar and Cooum among the most polluted. The Central Pollution Control Board had identified 296 polluted river stretches across the country in 2025, of which nine are in Tamil Nadu.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/nine-polluted-river-stretches-identified-in-tamil-nadu-adyar-cooum-among-most-polluted/article71864705.ece",
-      "publishedAt": "2026-12-28T17:59:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌊"
-    },
-    {
-      "id": "1adgpe3",
-      "feed": "serious",
-      "headline": "Harish says BRS used 268 TMC of Krishna water yearly, Congress 226 TMC",
-      "summary": "Harish said the BRS government utilised 268 TMC of Krishna water annually, compared with 226 TMC under the Congress. The claim was made in the ongoing political exchange over Krishna water use. No further details were provided in the available text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/brs-utilised-268-tmc-of-krishna-water-annually-against-congresss-226-tmc-harish/article71866184.ece",
-      "publishedAt": "2026-12-28T17:57:43.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💧"
-    },
-    {
-      "id": "1smwkv",
-      "feed": "serious",
-      "headline": "Uttam says BRS conceded 63% of Krishna water to Andhra Pradesh",
-      "summary": "Uttam said the BRS conceded 63 per cent of Krishna water to Andhra Pradesh, leaving 37 per cent for Telangana. The claim comes amid a political debate over the sharing of Krishna river water. No further details were available in the text provided.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/brs-conceded-63-of-krishna-water-to-ap-leaving-37-to-telangana-says-uttam/article71866258.ece",
-      "publishedAt": "2026-12-28T17:53:59.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌊"
-    },
-    {
-      "id": "v7ln6b",
-      "feed": "serious",
-      "headline": "Hyderabad crime trends in 2026 vary across four police commissionerates",
-      "summary": "Hyderabad's expanding boundaries show varied crime trends across its four police commissionerates in 2026. Overall crime declined in Cyberabad and Future City, while Hyderabad City and Malkajgiri recorded increases. Challenges range from cyber fraud to narcotics, thefts and road accidents.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/a-year-in-crime-the-trends-that-shaped-hyderabad-in-2026/article71865295.ece",
-      "publishedAt": "2026-12-28T17:51:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚓"
-    },
-    {
-      "id": "1krvrdn",
-      "feed": "serious",
-      "headline": "Two Tehreek-e-Taliban operatives arrested in Punjab ASI Joga Singh murder case",
-      "summary": "Two operatives of Tehreek-e-Taliban have been arrested in Punjab in connection with the murder of ASI Joga Singh. The available text gives no further information about the arrests, the investigation or the circumstances of the killing.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/asi-joga-singh-murder-two-alleged-tth-operatives-arrested-amritsar-3070450-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T17:51:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "👮"
-    },
-    {
-      "id": "sj9zmt",
-      "feed": "serious",
-      "headline": "Lawyer appeals against Madras High Court order scrapping BC quota for Christians",
-      "summary": "A lawyer has appealed against a Madras High Court order that scrapped the Backward Class quota for Christian communities and converts. The petitioner says a large section of such communities belongs to economically weaker, socially disadvantaged, backward and marginalised sections of society.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/lawyer-appeals-against-madras-high-court-order-scrapping-bc-quota-for-christian-communities-converts/article71866018.ece",
-      "publishedAt": "2026-12-28T17:50:09.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "1qjohg7",
-      "feed": "serious",
-      "headline": "Revanth Reddy tells Assembly Mallannasagar and Kondapochammasagar also have structural defects",
-      "summary": "Chief Minister Revanth Reddy told the Assembly that the Mallannasagar and Kondapochammasagar reservoirs also have structural defects. He cited reports of national agencies and expert committees, saying the reservoirs were built in violation of technical norms and were at risk of structural defects.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/mallannasagar-kondapochammasagar-too-have-structural-defects-chief-minister-tells-assembly/article71866160.ece",
-      "publishedAt": "2026-12-28T17:50:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏗️"
-    },
-    {
-      "id": "tfz427",
-      "feed": "serious",
-      "headline": "CID registers case over objectionable videos of Naidu, Pawan Kalyan, Lokesh",
-      "summary": "The CID has booked a case over \"objectionable videos\" involving Chandrababu Naidu, Pawan Kalyan and Lokesh, according to the headline. No further details, such as who is accused, what the videos contain or under which sections the case was registered, were available in the given text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/cid-books-case-over-objectionable-videos-of-chandrababu-naidu-pawan-kalyan-lokesh/article71866166.ece",
-      "publishedAt": "2026-12-28T17:46:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📹"
-    },
-    {
-      "id": "107i3s0",
-      "feed": "serious",
-      "headline": "Govt shares details of SBI data breach; 4,280 customers affected",
-      "summary": "The government has given details of a data breach involving SBI. Around 3.75 lakh records were reported, and 4,280 customers were affected. CERT-In flagged the breach after SBI records surfaced on the dark web. The bank has notified the affected customers and is undertaking an independent forensic investigation into the incident.",
+      "headline": "Indian-origin CEO Namrata Patnaik pleads guilty to H-1B visa fraud in US",
+      "summary": "Namrata Patnaik, an Indian-origin CEO, has pleaded guilty to H-1B visa fraud in the US. She faces a USD 250,000 fine on counts of visa fraud, laundering and conspiracy, and a USD 1,000,000 fine for bank fraud. The US Attorney's Office said any sentence would take federal sentencing guidelines into account.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/economy/parliament-winter-session-lok-sabha-govt-gives-details-on-state-bank-of-india-sbi-data-breach-12523241",
-      "publishedAt": "2026-12-28T16:27:10.000Z",
+      "url": "https://www.ndtv.com/world-news/indian-origin-ceo-pleads-guilty-to-visa-fraud-in-us-12523207",
+      "publishedAt": "2026-12-28T17:04:28.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🔐"
+      "emoji": "🛂"
     },
     {
-      "id": "k5zo3a",
+      "id": "1tjpzhb",
       "feed": "serious",
-      "headline": "8th Pay Commission: report expected around May 2027, salary impact awaited",
-      "summary": "The 8th Pay Commission began its work after it was constituted in November 2025. It has been given 18 months to submit its recommendations, so its report is expected to be ready around May 2027. The article looks at how much a basic pay of Rs 50,000 could rise under the commission.",
+      "headline": "Biker killed as truck knocks concrete barrier off Ghaziabad flyover",
+      "summary": "A biker was crushed to death in Ghaziabad after a truck hit a flyover barrier and a heavy concrete section broke off. The slab fell onto the service road below. A motorcycle and a car were passing through the stretch at the time and were hit by the falling concrete structure.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-rs-50-000-basic-today-rs-91-500-or-rs-1-25-lakh-tomorrow-the-one-number-that-decides-your-8th-pay-commission-salary-12521898",
-      "publishedAt": "2026-12-28T15:51:14.000Z",
+      "url": "https://www.ndtv.com/india-news/biker-40-crushed-to-death-as-truck-knocks-concrete-slab-off-ghaziabad-flyover-12522269",
+      "publishedAt": "2026-12-28T13:43:15.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🧾"
-    },
-    {
-      "id": "1ft2ous",
-      "feed": "serious",
-      "headline": "How India taxes Rs 1 lakh gains on stocks, gold, property, crypto",
-      "summary": "An explainer on how India taxes Rs 1 lakh in gains from stocks, gold, property, debt funds and cryptocurrency. Crypto carries the highest tax burden, regardless of the investor's income tax slab or holding period. With other assets, investors can plan their entry and exit carefully to optimise tax savings.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-how-india-taxes-rs-1-lakh-gains-on-stocks-gold-property-debt-funds-and-crypto-12522063",
-      "publishedAt": "2026-12-28T15:20:40.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💰"
+      "emoji": "🚧"
     },
     {
       "id": "xnv2il",
@@ -413,16 +353,76 @@
       "emoji": "❄️"
     },
     {
-      "id": "o9f9h9",
+      "id": "dhs0an",
       "feed": "serious",
-      "headline": "Videos show heavy snow blocking roads and burying cars in Sonamarg",
-      "summary": "Videos from Kashmir show the scale of the snow crisis, with roads and cars in Sonamarg disappearing under snow. Some clips also show tourists stuck inside hotels and homestays, as roads remain blocked and movement becomes increasingly difficult.",
+      "headline": "Bihar woman's e-waste startup grows to ₹3.5 crore, earns PM Modi's praise",
+      "summary": "A Bihar woman's startup, which began with ₹15 lakh, has grown to ₹3.5 crore and won praise from Prime Minister Narendra Modi. She said her company's initiative aims to reduce e-waste through refurbishing rather than recycling. The available text does not give her name or other details about the business.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/sonamarg-snowfall-videos-show-scale-of-kashmir-snow-crisis-as-sonamarg-roads-cars-disappear-12520776",
-      "publishedAt": "2026-12-28T08:39:19.000Z",
+      "url": "https://www.ndtv.com/offbeat/from-rs-15-lakh-to-rs-3-5-crore-bihar-womans-startup-success-story-wins-pm-modis-praise-12520669#publisher=newsstand",
+      "publishedAt": "2026-12-28T07:49:34.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "❄️"
+      "emoji": "♻️"
+    },
+    {
+      "id": "8ri5c5",
+      "feed": "serious",
+      "headline": "Nikhil Kamath predicts shoppers may shift from e-commerce giants to independent brands",
+      "summary": "Nikhil Kamath has predicted that large online marketplaces could soon be replaced by customers ordering directly from small independent brands. He described these as 'independent brands with personality'. The report does not give a timeline or further detail on how the shift might happen.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/nikhil-kamath-predicts-shoppers-may-ditch-e-commerce-giants-for-independent-brands-with-personality-101798442879297.html",
+      "publishedAt": "2026-12-28T07:35:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛍️"
+    },
+    {
+      "id": "163jyo1",
+      "feed": "serious",
+      "headline": "61 new Polymarket accounts bet on US strike on Cuba, report says",
+      "summary": "A report says 61 newly created Polymarket accounts placed bets on the US striking Cuba before an attack. If substantiated, the potentially suspicious trades would add to recent instances in which prediction-market users appeared to bet on military secrets, raising concerns that the industry can undermine national security.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/61-new-polymarket-accounts-bet-on-us-striking-cuba-before-attack-report-12523692#publisher=newsstand",
+      "publishedAt": "2026-12-28T18:45:30.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "📉"
+    },
+    {
+      "id": "19gld8f",
+      "feed": "serious",
+      "headline": "Trump hits back at Macron for opposing Cuba strikes",
+      "summary": "US President Donald Trump has responded to French President Emmanuel Macron after Macron opposed US strikes on Cuba. The headline says Trump's reply focused on the French Revolution. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/trump-hits-back-at-macron-over-opposition-to-cuba-strikes-says-emmanuel-should-focus-on-french-revolution-3070489-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-28T18:38:32.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇨🇺"
+    },
+    {
+      "id": "bf24da",
+      "feed": "serious",
+      "headline": "Trump warns Cuba of \"crippling\" attacks if it retaliates to US strikes",
+      "summary": "Donald Trump has warned Cuba of \"crippling\" attacks if it retaliates for US strikes, according to live updates on US-Cuba tensions. For weeks, US media reports have suggested Trump could order an operation to oust the communist Cuban government.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/us-cuba-tensions-live-updates-us-president-donald-trump-launches-strike-on-cuba-trump-claims-missile-programme-destroyed-12520615#publisher=newsstand",
+      "publishedAt": "2026-12-28T18:31:25.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚠️"
+    },
+    {
+      "id": "7pot13",
+      "feed": "serious",
+      "headline": "Mashrafe Bin Mortaza taken into custody amid political unrest in Bangladesh",
+      "summary": "Former Bangladesh cricketer Mashrafe Bin Mortaza has been taken into custody amid political unrest in Bangladesh, according to the headline. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/video/mashrafe-bin-mortaza-detained-by-dhaka-police-amid-political-unrest-ytvd-3070480-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T18:27:04.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇧🇩"
     }
   ],
   "drop": {
@@ -663,6 +663,18 @@
   },
   "held": [
     {
+      "id": "zt08pu",
+      "feed": "serious",
+      "headline": "Former Bangladesh Captain Mashrafe Mortaza Arrested - What We Know So Far",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://sports.ndtv.com/cricket/former-bangladesh-captain-mashrafe-mortaza-arrested-in-dhaka-what-we-know-so-far-12523433",
+      "publishedAt": "2026-12-28T17:09:25.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
+    },
+    {
       "id": "ld3l0m",
       "feed": "serious",
       "headline": "CISF Finds Bag With Rs 1.3 Lakh Cash At Delhi Metro Station, Returns It To Owner",
@@ -673,18 +685,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.55
-    },
-    {
-      "id": "zqfw8t",
-      "feed": "serious",
-      "headline": "'I Don't Think I'll Visit Again': Nithin Kamath On How Phuket Has Changed After 7 Years",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/trending/i-don-t-think-i-ll-visit-again-nithin-kamath-on-how-phuket-has-changed-after-7-years-12522685",
-      "publishedAt": "2026-12-28T14:34:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.5
     },
     {
       "id": "1spiznn",
@@ -817,18 +817,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "1j4cwr9",
-      "feed": "serious",
-      "headline": "Mumbai 24K Gold At Rs 1,25,490: Maharashtra Rates Unmoved To Start The Week",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-december-28-check-18k-22k-and-24k-gold-prices-in-mumbai-pune-nagpur-and-other-cities-12519431",
-      "publishedAt": "2026-12-28T01:40:41.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "dvp4wu",
@@ -1059,18 +1047,6 @@
       "confidence": 0.6
     },
     {
-      "id": "nk2aqp",
-      "feed": "serious",
-      "headline": "Ancient skeleton found with arrowhead in ribs hints at violent death in Germany",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/archaeologists-uncover-a-skeleton-buried-face-down-with-an-arrowhead-lodged-in-his-ribs-at-a-german-wind-farm-researchers-suspect-a-violent-death/articleshow/137036702.cms",
-      "publishedAt": "2026-12-26T07:35:35.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "1evnk69",
       "feed": "stupid",
       "headline": "Look: Stranded dolphin rescued from beach in England",
@@ -1093,54 +1069,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.5
-    },
-    {
-      "id": "19letl0",
-      "feed": "serious",
-      "headline": "Hyderabad’s Numaish 2027 to begin on January 1, run for 46 days",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/numaish-2027-to-begin-on-january-1-run-for-46-days/article71865533.ece",
-      "publishedAt": "2026-12-28T17:58:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "8f5gsv",
-      "feed": "serious",
-      "headline": "Amaravati Quantum Valley to host online meet on testbed for start-ups",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valley-to-host-online-meet-on-testbed-for-start-ups/article71866116.ece",
-      "publishedAt": "2026-12-28T17:56:51.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "nsrq1l",
-      "feed": "stupid",
-      "headline": "Varanasi ropeway gets a spit-free plan: Spittoons, fines for gutka spitters",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/varanasi-ropeway-gutka-spitting-fines-spittoons-3070461-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T17:56:36.000Z",
-      "absurdity": 2,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "1ir5t7z",
-      "feed": "serious",
-      "headline": "Pilgrims seek divine blessings, while civic sense at Kainchi Dham awaits a miracle",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/newsmo/short-videos/pilgrims-seek-divine-blessings-while-civic-sense-at-kainchi-dham-awaits-a-miracle-3070465-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T17:49:46.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
     }
   ]
 }
