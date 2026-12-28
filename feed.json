@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T02:26:17.211Z",
+  "generatedAt": "2026-12-28T03:25:39.428Z",
   "stupid": [
     {
       "id": "1f7c897",
@@ -133,21 +133,141 @@
       "absurdity": 2,
       "india": true,
       "emoji": "📱"
-    },
-    {
-      "id": "eewvzc",
-      "feed": "stupid",
-      "headline": "Retired cop learns son's new NYPD partner is boy she rescued in 1999",
-      "summary": "A retired police officer has said she was stunned to learn that her son's new partner in the NYPD is the little boy she rescued during a 1999 kidnapping. She said she had always wondered what happened to the child she saved. She said she could hardly breathe when she found out.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/retired-cop-stunned-to-learn-her-son-s-new-nypd-partner-is-the-boy-she-rescued-from-a-1999-kidnapping-i-could-hardly-breathe-101798251291230.html",
-      "publishedAt": "2026-12-26T02:26:27.000Z",
-      "absurdity": 2,
-      "india": false,
-      "emoji": "🚓"
     }
   ],
   "serious": [
+    {
+      "id": "1j5svl2",
+      "feed": "serious",
+      "headline": "Lok Sabha expected to discuss tribal development on Day 5 of Winter Session",
+      "summary": "The Lok Sabha is expected to discuss tribal developments on the fifth day of the Winter Session of Parliament. The government agreed to the discussion last week, after Opposition members had repeatedly disrupted proceedings in the House.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+      "publishedAt": "2026-12-28T03:15:41.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "x99mga",
+      "feed": "serious",
+      "headline": "Uttar Pradesh weather alert: rain, hailstones and fog warning till New Year",
+      "summary": "A weather alert has been issued for Uttar Pradesh, with the weather expected to change again. According to the headline, rain accompanied by hailstones is likely, and an alert for fog has been issued until the New Year.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/up-weather-update-rain-hailstorm-dense-fog-alert-imd-forecast-today-meerut-noida-varanasi-ballia-lclg-strc-2732756-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T03:15:05.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌫️"
+    },
+    {
+      "id": "4idy7r",
+      "feed": "serious",
+      "headline": "Two dead, seven injured in fire at Delhi guest house",
+      "summary": "Two people, including a woman, died and seven were injured after a fire broke out at Muskan Guest House in Kabir Nagar, northeast Delhi. The blaze began in the basement and spread through the five-storey building. Nine people were rescued. Ten fire service vehicles were deployed to the spot.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/fire-in-oyo-guest-house-in-kabir-nagar-delhi/article71863862.ece",
+      "publishedAt": "2026-12-28T03:09:31.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔥"
+    },
+    {
+      "id": "15d6jac",
+      "feed": "serious",
+      "headline": "Bengal mine blast: rescue enters 15th day, 20 still feared trapped",
+      "summary": "Rescue operations following the blast at a mine in Bengal have entered their 15th day, with 20 people still feared trapped. Teams from ECL, Coal India, the Army and the NDRF are working to install a third pump to boost dewatering capacity and speed up the process.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-15th-day-on-december-28-2026-rescue-operations/article71863860.ece",
+      "publishedAt": "2026-12-28T03:04:39.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⛏️"
+    },
+    {
+      "id": "1ryz40d",
+      "feed": "serious",
+      "headline": "Axis Bank reports cybersecurity incident; investigation underway",
+      "summary": "Axis Bank has reported a cybersecurity incident and said an investigation is underway. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/axis-bank-reports-cybersecurity-incident-says-investigation-is-underway-3069781-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T03:01:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
+      "id": "1fccjji",
+      "feed": "serious",
+      "headline": "Six young cricketers killed in road accident in Kurnool district",
+      "summary": "Six young cricketers were killed in a road accident in Kurnool district. A Toofan multi-utility vehicle carrying 16 youngsters rammed into a lorry parked on the roadside near Nalakadoddi Cross in Aspari mandal, on the Kurnool-Bellary highway.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/many-killed-scores-injured-in-road-accident-in-kurnool-district/article71863843.ece",
+      "publishedAt": "2026-12-28T02:50:27.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚑"
+    },
+    {
+      "id": "kn4aus",
+      "feed": "serious",
+      "headline": "Axis Bank reports cyberattack; what it means for customers' money",
+      "summary": "Axis Bank has reported a cyberattack. The report raises the question of whether customers should worry about their money. No further details about the incident or its impact were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/business/story/axis-bank-cybersecurity-incident-customer-money-safe-data-digital-services-3069780-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T02:49:24.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔐"
+    },
+    {
+      "id": "1voqmjp",
+      "feed": "serious",
+      "headline": "Jailed MP Amritpal Singh to skip Parliament as HC quashes parole order",
+      "summary": "Jailed MP Amritpal Singh will not attend Parliament after the High Court quashed his parole order. The Waris Punjab De chief has been held in Assam's Dibrugarh jail since his arrest in April 2023. He was arrested after the February 2023 attack on the Ajnala police station in Amritsar district.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece",
+      "publishedAt": "2026-12-28T02:36:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "boir0y",
+      "feed": "serious",
+      "headline": "Six athletes killed, 10 injured as vehicle hits truck in Andhra",
+      "summary": "Six athletes were killed and 10 others injured after the vehicle they were travelling in collided with a truck in Andhra Pradesh. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/south/story/6-cricket-players-killed-injured-vehicle-collides-truck-andhra-pradesh-kurnool-karnataka-3069775-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T02:31:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "4upyiu",
+      "feed": "serious",
+      "headline": "Chennai woman dragged on road by bike-borne men in chain-snatching bid",
+      "summary": "A video shows a woman in Chennai being dragged along the road by men on a bike during an attempted chain-snatching. No further details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/chennai/story/chennai-domestic-help-dragged-10-feet-imitation-chain-snatching-tambaram-tamil-nadu-3069763-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T02:24:14.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏍️"
+    },
+    {
+      "id": "1f1vfxf",
+      "feed": "serious",
+      "headline": "Manoj Jarange ends ninth-day hunger strike after government assurances",
+      "summary": "Manoj Jarange has ended his hunger strike on the ninth day after receiving assurances from the government. The government agreed to begin making 58 lakh Kunbi records publicly available from December 28. Jarange has given the government three months to fulfil its promises and warned of an agitation in Mumbai.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/manoj-jarange-ends-hunger-strike-on-ninth-day-after-government-assurances-warns-of-mumbai-agitation/article71862911.ece",
+      "publishedAt": "2026-12-28T02:22:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✊"
+    },
     {
       "id": "1z09m6x",
       "feed": "serious",
@@ -161,112 +281,16 @@
       "emoji": "🚨"
     },
     {
-      "id": "14g3n84",
+      "id": "y2388a",
       "feed": "serious",
-      "headline": "Bangladesh on edge ahead of Sheikh Hasina's potential return from India",
-      "summary": "Bangladesh is tense ahead of a possible return by ousted Prime Minister Sheikh Hasina from India. Authorities say she faces a death sentence and would be arrested immediately if she comes back. The story is being followed in a live blog.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-      "publishedAt": "2026-12-28T02:00:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🇧🇩"
-    },
-    {
-      "id": "1wk5sld",
-      "feed": "serious",
-      "headline": "India moves to fix Scotch whisky error in UK trade deal",
-      "summary": "India is working to correct a mistake related to Scotch whisky in its trade deal with the United Kingdom. The available text carries only the headline and gives no details on the nature of the error, the changes planned or the timeline for the fix.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/commodities/story/india-uk-trade-deal-fta-bulk-scotch-whisky-tariff-dispute-amendment-itspc-3065824-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T02:00:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🥃"
-    },
-    {
-      "id": "1rrm1rf",
-      "feed": "serious",
-      "headline": "Sheikh Hasina lands in Kolkata, plans to cross into Bangladesh on foot",
-      "summary": "Sheikh Hasina has reached Kolkata and plans to cross into Bangladesh on foot. Awami League leaders and supporters have gathered at Akankha More in Kolkata to board transport to Petrapole. From there, they plan to cross the border into Benapole in Bangladesh.",
+      "headline": "Sheikh Hasina in Kolkata, to attempt return via land border",
+      "summary": "Sheikh Hasina is in Kolkata and will attempt to return to her country via the land border, according to live updates. She has asked her supporters to gather on the other side of the border between India's West Bengal state and Bangladesh to receive her.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/sheikh-hasina-bangladesh-return-hasina-in-kolkata-awami-league-leaders-plans-to-cross-petrapole-benapole-border-on-foot-12519485#publisher=newsstand",
-      "publishedAt": "2026-12-28T01:49:10.000Z",
+      "url": "https://www.ndtv.com/world-news/sheikh-hasina-return-bangladesh-live-updates-awami-league-india-bangladesh-border-dhaka-news-12518197",
+      "publishedAt": "2026-12-28T02:03:18.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚶"
-    },
-    {
-      "id": "1w4uerz",
-      "feed": "serious",
-      "headline": "UP: 10-year-old boy found dead under quilt, stepmother accused of strangling him",
-      "summary": "A 10-year-old boy in Uttar Pradesh was found dead under a quilt. His stepmother has been accused of strangling him. The available text does not give further details about the location, the investigation or any action taken against the accused.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/ghaziabad-boy-death-stepmother-accused-of-strangling-10-year-old-stepson-boy-found-under-quilt-3069756-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T01:42:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "1vafut6",
-      "feed": "serious",
-      "headline": "Travancore Devaswom Board president K Jayakumar dies of cardiac arrest at 75",
-      "summary": "K Jayakumar, president of the Travancore Devaswom Board, has died of cardiac arrest at the age of 75. He was the son of renowned Malayalam film director M Krishnan Nair. Jayakumar had retired as Kerala's chief secretary.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/kerala-news/travancore-devaswom-board-president-k-jayakumar-dies-of-cardiac-arrest-at-75-12519177#publisher=newsstand",
-      "publishedAt": "2026-12-28T01:27:12.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🕯️"
-    },
-    {
-      "id": "1izrz4o",
-      "feed": "serious",
-      "headline": "Several banks hit by cyber attacks; Axis and Saraswat disclose incidents",
-      "summary": "Several banks, including SBI, Axis Bank and Bank of India, are reported to have been hit by cyber attacks. Axis Bank and Saraswat Bank both disclosed a cybersecurity incident on December 27. Some banking services were suspended after the incident. The report seeks to explain what is going on.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/sbi-axis-bank-of-india-among-banks-hit-by-cyber-attacks-whats-going-on-12519432#publisher=newsstand",
-      "publishedAt": "2026-12-28T01:25:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
-    },
-    {
-      "id": "1vko6yo",
-      "feed": "serious",
-      "headline": "Trucker killed in Bengal police firing; transport hit, BJP leadership split",
-      "summary": "A trucker has been killed in police firing in Bengal. The incident has disrupted transport services in the state. It has also exposed a split within the BJP leadership. The available report gives no further details on the circumstances of the firing or the positions taken by the leaders.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/west-bengal-news-nadia-accident-driver-rubel-sheikh-encounter-truck-driver-strike-bjp-suvendu-adhikari-itspc-3069585-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T01:00:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚛"
-    },
-    {
-      "id": "kj7nd6",
-      "feed": "serious",
-      "headline": "Tipra Motha dissolves all party committees in sudden move",
-      "summary": "Tipra Motha has dissolved all its committees suddenly. The party said the decision was part of an internal reshuffle. Sources, however, said the party wanted to include leaders who are exclusively loyal to Pradyot Kishore Debbarman. No further details on the new committees were given in the report.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tripura/tipra-motha-dissolved-all-committees-in-a-sudden-move/article71863782.ece",
-      "publishedAt": "2026-12-28T00:54:44.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "b7gexo",
-      "feed": "serious",
-      "headline": "Axis Bank reports cyber security incident, says operations not affected",
-      "summary": "Axis Bank has flagged a cyber security incident in a regulatory filing. The bank said all banking services, including digital banking and payment services, are unimpacted and continuing uninterrupted. The headline says an assessment of the incident is still continuing. No further details about the nature of the incident were given in the available text.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/axis-bank-flags-cyber-security-incident-says-no-impact-on-operations-as-assessment-continues-12519201",
-      "publishedAt": "2026-12-27T19:55:19.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
+      "emoji": "🛂"
     },
     {
       "id": "1ft7prm",
@@ -281,88 +305,76 @@
       "emoji": "⚖️"
     },
     {
-      "id": "1arplrn",
+      "id": "fzd96i",
       "feed": "serious",
-      "headline": "India imposes five-year duty on jute imports from Bangladesh and Nepal",
-      "summary": "India has imposed a five-year duty on jute imports from Bangladesh and Nepal, making the material costlier. The levy is up to $140.04 per tonne on Bangladeshi jute and up to $60.54 on shipments from Nepal. Existing anti-dumping measures will remain in force alongside the new duties.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/india-imposes-five-year-cvd-on-jute-imports-from-bangladesh-nepal-alongside-anti-dumping-duty-12518586",
-      "publishedAt": "2026-12-27T15:25:23.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🧵"
-    },
-    {
-      "id": "1vxmm0r",
-      "feed": "serious",
-      "headline": "Three explosions reported in Beirut's southern suburbs",
-      "summary": "Three explosions have been reported in the southern suburbs of Beirut, an area regarded as a stronghold of Hezbollah. No further details were given in the available report, including the cause of the blasts or whether anyone was hurt.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-      "publishedAt": "2026-12-28T02:16:37.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "💥"
-    },
-    {
-      "id": "iz5qer",
-      "feed": "serious",
-      "headline": "21 dead, 31 injured in stampede before French rapper Tiakola's concert",
-      "summary": "A stampede before a concert by French rapper Tiakola has left 21 people dead and 31 injured, according to the report's headline. No other details were available in the text provided.",
+      "headline": "Sheikh Hasina returning to Bangladesh after about two and a half years",
+      "summary": "A report says former Bangladesh prime minister Sheikh Hasina is returning to the country after about two and a half years. The title refers to a timeline that runs from the toppling of her government to efforts to have her extradited. No further details were available in the text provided.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/cameroon-yaounde-tiakola-concert-stampede-ngoa-ekelle-stadium-ntc-apdy-dskc-2732708-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T02:15:05.000Z",
+      "url": "https://www.aajtak.in/world/story/sheikh-hasina-bangladesh-return-kolkata-petrapole-benapole-timeline-ntc-apdy-dskc-2732721-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T03:15:05.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🚨"
+      "emoji": "🇧🇩"
     },
     {
-      "id": "1rl39ie",
+      "id": "11dhqo0",
       "feed": "serious",
-      "headline": "China enters 2027 with weak consumer spending and heavy reliance on exports",
-      "summary": "China's economy is entering 2027 burdened by consumers who are not spending. The world's second-largest economy is increasingly reliant on exports, which leaves it vulnerable to rising protectionism.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
-      "publishedAt": "2026-12-28T02:04:35.000Z",
+      "headline": "Polls close in Serbia's presidential election weeks after Vučić ousted",
+      "summary": "Polls have closed in Serbia's election for a new president, weeks after Vučić was ousted. The campaign was overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T03:10:33.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "📉"
+      "emoji": "🗳️"
     },
     {
-      "id": "8hhu75",
+      "id": "emvqrc",
       "feed": "serious",
-      "headline": "21 killed at rapper's Cameroon concert as crowds rush narrow gates",
-      "summary": "Twenty-one people were killed at a rapper's concert in Cameroon after thousands of people rushed through narrow gates. No further details, such as the name of the venue or the cause of the crush, were given in the available text.",
+      "headline": "Samsung vendor hack leaks over 1,600 phone numbers and 145 names",
+      "summary": "A hack at a Samsung vendor has leaked more than 1,600 employee phone numbers and 145 names, according to the report. No other details, such as how the breach happened or what Samsung has done in response, were available in the text provided.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/cameroon-concert-crush-kills-tiakola-yaounde-stampede-3069759-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T01:50:14.000Z",
+      "url": "https://www.indiatoday.in/technology/news/story/samsung-vendor-hack-leaks-over-1600-employee-phone-numbers-145-names-3069782-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T03:00:56.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🕯️"
+      "emoji": "🔓"
     },
     {
-      "id": "6dx063",
+      "id": "1b0gp1g",
       "feed": "serious",
-      "headline": "Google adds safeguards to Gemini over fears AI could break encryption",
-      "summary": "Google is worried that AI could break encryption and has added new safeguards to its Gemini model. The company said defenders doing cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software using cryptographic libraries.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/artificial-intelligence/google-fears-ai-could-break-encryption-adds-new-safeguards-to-gemini-12519481#publisher=newsstand",
-      "publishedAt": "2026-12-28T01:48:34.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🔐"
-    },
-    {
-      "id": "2kk3yf",
-      "feed": "serious",
-      "headline": "Trump to let bill limiting Chinese access to AI chips become law",
-      "summary": "US President Donald Trump will let a bill that curbs Chinese access to AI chips become law without giving his assent. No other details about the bill's provisions or timeline were provided in the available text.",
+      "headline": "Trump issues warning over US chip curbs bill, citing China and Taiwan",
+      "summary": "The report says Donald Trump has issued a warning about a US bill to curb chips. The headline mentions the possibility of World War 3 and a Chinese attack on Taiwan in this context. The text provided gives no further details on the bill or what exactly Trump said.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/donald-trump-to-let-bill-meant-for-restricting-china-access-to-ai-chips-become-law-without-his-signature-3069752-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T01:37:50.000Z",
+      "url": "https://www.indiatoday.in/world/us-news/story/us-president-donald-trump-warns-of-world-war-iii-and-china-attack-on-taiwan-over-legislation-restricting-american-chip-exports-to-beijing-3069774-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T03:00:48.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇺🇸"
+      "emoji": "💻"
+    },
+    {
+      "id": "18cn9d6",
+      "feed": "serious",
+      "headline": "Singapore first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "Singapore has become the first country to bring charges against Megaspeed in the Nvidia chip scandal. The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang. The text provided does not specify the charges or other details of the case.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T02:47:31.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "indzsd",
+      "feed": "serious",
+      "headline": "Sudan declares Ethiopia an 'aggressor state' over cross-border attacks",
+      "summary": "Sudan has declared Ethiopia an 'aggressor state' over cross-border attacks, and thousands of people have fled, according to the report. The text provided does not give further details on where the attacks took place or how Ethiopia has responded.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/sudan-ethiopia-border-clashes-khartoum-declares-addis-ababa-aggressor-state-fighting-displaces-thousands-3069770-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T02:29:30.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌍"
     }
   ],
   "drop": {
@@ -579,6 +591,30 @@
   },
   "held": [
     {
+      "id": "1b621rl",
+      "feed": "serious",
+      "headline": "Bihar woman turns ₹15 lakh investment into ₹3.5 crore business by repurposing electronic waste",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/bihar-woman-turns-15-lakh-investment-into-3-5-crore-business-by-repurposing-electronic-waste-101798425003858.html",
+      "publishedAt": "2026-12-28T02:49:40.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "q6houd",
+      "feed": "serious",
+      "headline": "South India Gold: Kerala Highest At Rs 1,25,870, Karnataka Lowest On Monday",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-28-check-gold-prices-in-bengaluru-chennai-vizag-city-wise-rates-in-karnataka-tamil-nadu-andhra-kerala-12519433",
+      "publishedAt": "2026-12-28T02:11:37.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "dvp4wu",
       "feed": "stupid",
       "headline": "Dog missing for 9 months reunited with family on Christmas Eve: 'Best Christmas gift ever!'",
@@ -589,18 +625,6 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "1yh0epu",
-      "feed": "serious",
-      "headline": "Woman Stands On Boot Of Moving Car In Santa Outfit, Police Launch Probe",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/woman-dressed-as-santa-performs-stunt-on-moving-car-in-ahmedabad-police-launch-probe-12518726",
-      "publishedAt": "2026-12-27T16:30:24.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.55
     },
     {
       "id": "1rmsd4d",
@@ -961,18 +985,6 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "1knmbbk",
-      "feed": "serious",
-      "headline": "King Durga Puja scene row: Certification chief reveals how films are screened",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/movies/bollywood/story/king-durga-puja-scene-row-certification-chief-reveals-how-films-are-screened-3069754-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T01:52:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     }
   ]
 }
