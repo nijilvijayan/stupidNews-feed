@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T01:25:33.803Z",
+  "generatedAt": "2026-12-28T01:28:45.142Z",
   "stupid": [
     {
       "id": "bbfibk",
@@ -137,6 +137,18 @@
   ],
   "serious": [
     {
+      "id": "z9ou6u",
+      "feed": "serious",
+      "headline": "Border on alert, army deployed ahead of Sheikh Hasina's return; Bangladesh PM calls all-party meeting",
+      "summary": "Security has been tightened at the border and the army deployed ahead of the expected return of Sheikh Hasina, according to a live report. Bangladesh's Prime Minister Tarique Rahman has called an all-party meeting. The report gives no further details in the text provided.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-india-bangladesh-border-security-tightened-ntc-acwi-rptc-2732696-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T01:24:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛡️"
+    },
+    {
       "id": "17nsg5i",
       "feed": "serious",
       "headline": "Travancore Devaswom Board chief dies while returning from Sabarimala",
@@ -269,6 +281,18 @@
       "emoji": "🧵"
     },
     {
+      "id": "57lljr",
+      "feed": "serious",
+      "headline": "Malaysia's Barisan Nasional agrees to stay in government after king's order",
+      "summary": "A key Malaysian political coalition, Barisan Nasional, has agreed to remain in government after the king ordered its ministers to stay in office. The royal directive was aimed at ensuring stability. No further details were given in the report about the circumstances or what any change in the coalition's position might have meant.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+      "publishedAt": "2026-12-28T00:52:59.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇲🇾"
+    },
+    {
       "id": "otpb8d",
       "feed": "serious",
       "headline": "Serbia's Saicic set to win presidential vote",
@@ -329,18 +353,6 @@
       "emoji": "🛢️"
     },
     {
-      "id": "2tq23m",
-      "feed": "serious",
-      "headline": "Deadly riots hit Bangladesh ahead of Sheikh Hasina's anticipated return",
-      "summary": "Deadly riots have broken out in Bangladesh ahead of the anticipated return of former prime minister Sheikh Hasina. One police officer was killed and another injured. The Bangladeshi government has promised to arrest her.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-      "publishedAt": "2026-12-27T23:30:10.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⚠️"
-    },
-    {
       "id": "16fcuof",
       "feed": "serious",
       "headline": "Boat accident in Ecuador kills at least six amid El Nino-fuelled storms",
@@ -351,30 +363,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🌊"
-    },
-    {
-      "id": "5ly60u",
-      "feed": "serious",
-      "headline": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-      "summary": "Dr Hussam Abu Safia, a doctor from Gaza, has entered his third year in Israeli detention. He is being held without charge or trial. No other details about his case, the conditions of his detention or any official response were provided in the available text.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
-      "publishedAt": "2026-12-27T22:41:07.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "1qmnhec",
-      "feed": "serious",
-      "headline": "People killed in crowd crush before concert at Cameroon stadium",
-      "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, Cameroon, officials said. The concert was by Tiakola. Further details, including the number of dead, were not given in the text provided.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T21:55:31.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🕯️"
     }
   ],
   "drop": {
@@ -971,6 +959,18 @@
       "url": "https://www.ndtv.com/offbeat/elon-musks-x-gives-like-button-a-christmas-makeover-with-reindeer-animation-12511824#publisher=newsstand",
       "publishedAt": "2026-12-25T10:08:07.000Z",
       "absurdity": 1,
+      "india": false,
+      "confidence": 0.6
+    },
+    {
+      "id": "6uwgnt",
+      "feed": "serious",
+      "headline": "'आज मैं आ रही हूं', बांग्लादेश वापसी से पहले शेख हसीना का मैसेज",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-bangladesh-border-security-increased-ntc-acwi-rptc-2732699-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T01:24:03.000Z",
+      "absurdity": 0,
       "india": false,
       "confidence": 0.6
     },
