@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T01:28:45.142Z",
+  "generatedAt": "2026-12-28T02:26:17.211Z",
   "stupid": [
+    {
+      "id": "1f7c897",
+      "feed": "stupid",
+      "headline": "Little Caesars temporarily closes Canadian outlet over photos of barefoot man on counter",
+      "summary": "Pizza chain Little Caesars has temporarily shut one of its outlets in Canada after photographs surfaced showing a man sitting barefoot on the kitchen counter. The company closed the store over the images. No further details were given in the available report.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/little-caesars-shuts-canada-outlet-temporarily-over-photo-of-man-sitting-barefoot-on-kitchen-counter-101798422810456.html",
+      "publishedAt": "2026-12-28T02:04:34.000Z",
+      "absurdity": 3,
+      "india": false,
+      "emoji": "🍕"
+    },
     {
       "id": "bbfibk",
       "feed": "stupid",
@@ -137,28 +149,88 @@
   ],
   "serious": [
     {
-      "id": "z9ou6u",
+      "id": "1z09m6x",
       "feed": "serious",
-      "headline": "Border on alert, army deployed ahead of Sheikh Hasina's return; Bangladesh PM calls all-party meeting",
-      "summary": "Security has been tightened at the border and the army deployed ahead of the expected return of Sheikh Hasina, according to a live report. Bangladesh's Prime Minister Tarique Rahman has called an all-party meeting. The report gives no further details in the text provided.",
+      "headline": "Jharkhand man stages crash to kill wife; she survives, he hires hitmen",
+      "summary": "A man in Jharkhand allegedly staged an accident in an attempt to kill his wife, but she survived. He then reportedly hired hitmen to carry out the killing. The available text gives no further details about the case, the investigation or any arrests.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-india-bangladesh-border-security-tightened-ntc-acwi-rptc-2732696-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T01:24:03.000Z",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/jharkhand-jamshedpur-shooting-husband-hired-contract-killers-10-lakh0to-murder-wife-police-3069762-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T02:19:42.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛡️"
+      "emoji": "🚨"
     },
     {
-      "id": "17nsg5i",
+      "id": "14g3n84",
       "feed": "serious",
-      "headline": "Travancore Devaswom Board chief dies while returning from Sabarimala",
-      "summary": "The head of the Travancore Devaswom Board has died while returning from Sabarimala. The available report gives no further details on the cause of death, the time or the place where it happened. The board manages a large number of temples in Kerala, including the Sabarimala shrine.",
+      "headline": "Bangladesh on edge ahead of Sheikh Hasina's potential return from India",
+      "summary": "Bangladesh is tense ahead of a possible return by ousted Prime Minister Sheikh Hasina from India. Authorities say she faces a death sentence and would be arrested immediately if she comes back. The story is being followed in a live blog.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+      "publishedAt": "2026-12-28T02:00:39.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🇧🇩"
+    },
+    {
+      "id": "1wk5sld",
+      "feed": "serious",
+      "headline": "India moves to fix Scotch whisky error in UK trade deal",
+      "summary": "India is working to correct a mistake related to Scotch whisky in its trade deal with the United Kingdom. The available text carries only the headline and gives no details on the nature of the error, the changes planned or the timeline for the fix.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/kerala/story/sabarimala-travancore-devaswom-board-chief-k-jayakumar-dies-of-cardiac-arrest-while-returning-from-shrine-ptag-3069740-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T01:11:10.000Z",
+      "url": "https://www.indiatoday.in/business/commodities/story/india-uk-trade-deal-fta-bulk-scotch-whisky-tariff-dispute-amendment-itspc-3065824-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T02:00:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🥃"
+    },
+    {
+      "id": "1rrm1rf",
+      "feed": "serious",
+      "headline": "Sheikh Hasina lands in Kolkata, plans to cross into Bangladesh on foot",
+      "summary": "Sheikh Hasina has reached Kolkata and plans to cross into Bangladesh on foot. Awami League leaders and supporters have gathered at Akankha More in Kolkata to board transport to Petrapole. From there, they plan to cross the border into Benapole in Bangladesh.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/sheikh-hasina-bangladesh-return-hasina-in-kolkata-awami-league-leaders-plans-to-cross-petrapole-benapole-border-on-foot-12519485#publisher=newsstand",
+      "publishedAt": "2026-12-28T01:49:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚶"
+    },
+    {
+      "id": "1w4uerz",
+      "feed": "serious",
+      "headline": "UP: 10-year-old boy found dead under quilt, stepmother accused of strangling him",
+      "summary": "A 10-year-old boy in Uttar Pradesh was found dead under a quilt. His stepmother has been accused of strangling him. The available text does not give further details about the location, the investigation or any action taken against the accused.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/uttar-pradesh/story/ghaziabad-boy-death-stepmother-accused-of-strangling-10-year-old-stepson-boy-found-under-quilt-3069756-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T01:42:28.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "1vafut6",
+      "feed": "serious",
+      "headline": "Travancore Devaswom Board president K Jayakumar dies of cardiac arrest at 75",
+      "summary": "K Jayakumar, president of the Travancore Devaswom Board, has died of cardiac arrest at the age of 75. He was the son of renowned Malayalam film director M Krishnan Nair. Jayakumar had retired as Kerala's chief secretary.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/kerala-news/travancore-devaswom-board-president-k-jayakumar-dies-of-cardiac-arrest-at-75-12519177#publisher=newsstand",
+      "publishedAt": "2026-12-28T01:27:12.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🕯️"
+    },
+    {
+      "id": "1izrz4o",
+      "feed": "serious",
+      "headline": "Several banks hit by cyber attacks; Axis and Saraswat disclose incidents",
+      "summary": "Several banks, including SBI, Axis Bank and Bank of India, are reported to have been hit by cyber attacks. Axis Bank and Saraswat Bank both disclosed a cybersecurity incident on December 27. Some banking services were suspended after the incident. The report seeks to explain what is going on.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/business-news/sbi-axis-bank-of-india-among-banks-hit-by-cyber-attacks-whats-going-on-12519432#publisher=newsstand",
+      "publishedAt": "2026-12-28T01:25:39.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
     },
     {
       "id": "1vko6yo",
@@ -183,66 +255,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
-    },
-    {
-      "id": "1f1vfxf",
-      "feed": "serious",
-      "headline": "Manoj Jarange ends ninth-day hunger strike after government assurances",
-      "summary": "Manoj Jarange has ended his hunger strike on the ninth day after receiving assurances from the government. The government agreed to begin making 58 lakh Kunbi records publicly available from December 28. Jarange has given the government three months to fulfil its promises and warned of an agitation in Mumbai.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/manoj-jarange-ends-hunger-strike-on-ninth-day-after-government-assurances-warns-of-mumbai-agitation/article71862911.ece",
-      "publishedAt": "2026-12-28T00:47:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✊"
-    },
-    {
-      "id": "1voqmjp",
-      "feed": "serious",
-      "headline": "Jailed MP Amritpal Singh to skip Parliament as HC quashes parole order",
-      "summary": "Jailed MP Amritpal Singh will not attend Parliament after the High Court quashed his parole order. The Waris Punjab De chief has been held in Assam's Dibrugarh jail since his arrest in April 2023. He was arrested after the February 2023 attack on the Ajnala police station in Amritsar district.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece",
-      "publishedAt": "2026-12-28T00:35:42.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "1lmp184",
-      "feed": "serious",
-      "headline": "More rain and snow expected in Kashmir; Delhi to turn colder",
-      "summary": "Kashmir is expected to receive more rain and snow today. Meanwhile, Delhi is set to begin turning cold. The available report does not give temperature figures or details on the areas likely to be most affected by the weather.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/science/story/western-disturbance-to-bring-more-rain-snow-to-kashmir-delhi-to-begin-turning-cold-3069691-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T00:30:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "❄️"
-    },
-    {
-      "id": "1ihkqcg",
-      "feed": "serious",
-      "headline": "Patna teen shot during clash over girl; friends try to pass death off as road accident",
-      "summary": "A teenager in Patna was shot dead during a clash said to be over a girl. According to the report, his friends then tried to pass off the death as a road accident. No further details, such as arrests or the exact location, are given in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/patna/story/patna-class-11-student-shot-during-clash-over-girl-friends-try-to-pass-off-death-as-road-accident-3069748-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-27T23:24:18.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚨"
-    },
-    {
-      "id": "6nh9gt",
-      "feed": "serious",
-      "headline": "Record Himalayan snow and rain raise avalanche and landslide threat",
-      "summary": "Record snow and rain in the Himalayan region have raised the threat of avalanches and landslides. At least 10 people have died in the region in the past 48 hours. Experts link the heavier precipitation to El Niño.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T22:37:54.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏔️"
     },
     {
       "id": "b7gexo",
@@ -281,88 +293,76 @@
       "emoji": "🧵"
     },
     {
-      "id": "57lljr",
+      "id": "1vxmm0r",
       "feed": "serious",
-      "headline": "Malaysia's Barisan Nasional agrees to stay in government after king's order",
-      "summary": "A key Malaysian political coalition, Barisan Nasional, has agreed to remain in government after the king ordered its ministers to stay in office. The royal directive was aimed at ensuring stability. No further details were given in the report about the circumstances or what any change in the coalition's position might have meant.",
+      "headline": "Three explosions reported in Beirut's southern suburbs",
+      "summary": "Three explosions have been reported in the southern suburbs of Beirut, an area regarded as a stronghold of Hezbollah. No further details were given in the available report, including the cause of the blasts or whether anyone was hurt.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
-      "publishedAt": "2026-12-28T00:52:59.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+      "publishedAt": "2026-12-28T02:16:37.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🇲🇾"
+      "emoji": "💥"
     },
     {
-      "id": "otpb8d",
+      "id": "iz5qer",
       "feed": "serious",
-      "headline": "Serbia's Saicic set to win presidential vote",
-      "summary": "Radomir Saicic, a university professor backed by Serbia's student-led protest movement, is set to win the presidential vote. He has declared victory. The available report gives no further details on the vote count or reactions from other candidates.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-      "publishedAt": "2026-12-28T00:37:14.000Z",
+      "headline": "21 dead, 31 injured in stampede before French rapper Tiakola's concert",
+      "summary": "A stampede before a concert by French rapper Tiakola has left 21 people dead and 31 injured, according to the report's headline. No other details were available in the text provided.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/cameroon-yaounde-tiakola-concert-stampede-ngoa-ekelle-stadium-ntc-apdy-dskc-2732708-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T02:15:05.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🗳️"
+      "emoji": "🚨"
     },
     {
-      "id": "jc18fp",
+      "id": "1rl39ie",
       "feed": "serious",
-      "headline": "After France, who will shape the Sahel?",
-      "summary": "Mali, Burkina Faso and Niger are seeking greater independence in the Sahel after France's exit from the region. However, the three countries still remain reliant on foreign powers. The question of which outside powers will shape the region's future is the focus of the report.",
+      "headline": "China enters 2027 with weak consumer spending and heavy reliance on exports",
+      "summary": "China's economy is entering 2027 burdened by consumers who are not spending. The world's second-largest economy is increasingly reliant on exports, which leaves it vulnerable to rising protectionism.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
-      "publishedAt": "2026-12-28T00:33:07.000Z",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+      "publishedAt": "2026-12-28T02:04:35.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🌍"
+      "emoji": "📉"
     },
     {
-      "id": "jz6y6c",
+      "id": "8hhu75",
       "feed": "serious",
-      "headline": "UN warns US sanctions are deepening Cuba's healthcare crisis",
-      "summary": "The United Nations has warned that a deepening healthcare crisis under US sanctions has pushed Cuba into its most difficult year in recent history. The report links the damage to healthcare to a fuel embargo under Trump. No further figures were given in the available text.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
-      "publishedAt": "2026-12-28T00:17:14.000Z",
+      "headline": "21 killed at rapper's Cameroon concert as crowds rush narrow gates",
+      "summary": "Twenty-one people were killed at a rapper's concert in Cameroon after thousands of people rushed through narrow gates. No further details, such as the name of the venue or the cause of the crush, were given in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/cameroon-concert-crush-kills-tiakola-yaounde-stampede-3069759-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T01:50:14.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🏥"
+      "emoji": "🕯️"
     },
     {
-      "id": "1358u9s",
+      "id": "6dx063",
       "feed": "serious",
-      "headline": "Trump refuses to sign Congress effort to restrict chip sales to China",
-      "summary": "US President Donald Trump has refused to sign a bill from Congress aimed at restricting chip sales to China. He accused the Export Controls Modernization Act of 2026 of harming the United States' relationship with China. The text provided gives no further details on the bill's provisions or on what happens next.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
-      "publishedAt": "2026-12-28T00:09:28.000Z",
+      "headline": "Google adds safeguards to Gemini over fears AI could break encryption",
+      "summary": "Google is worried that AI could break encryption and has added new safeguards to its Gemini model. The company said defenders doing cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software using cryptographic libraries.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/artificial-intelligence/google-fears-ai-could-break-encryption-adds-new-safeguards-to-gemini-12519481#publisher=newsstand",
+      "publishedAt": "2026-12-28T01:48:34.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "💻"
+      "emoji": "🔐"
     },
     {
-      "id": "16v14di",
+      "id": "2kk3yf",
       "feed": "serious",
-      "headline": "Iran says it downed US drone; two tankers hit mines in Hormuz",
-      "summary": "Iran says it has shot down a US drone and that two oil tankers caught fire after hitting mines in the Strait of Hormuz. The headline also says Tehran plans to boost its defence spending. These are claims made by Iran, and the text provided does not offer independent confirmation or further details.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "headline": "Trump to let bill limiting Chinese access to AI chips become law",
+      "summary": "US President Donald Trump will let a bill that curbs Chinese access to AI chips become law without giving his assent. No other details about the bill's provisions or timeline were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/donald-trump-to-let-bill-meant-for-restricting-china-access-to-ai-chips-become-law-without-his-signature-3069752-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T01:37:50.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🛢️"
-    },
-    {
-      "id": "16fcuof",
-      "feed": "serious",
-      "headline": "Boat accident in Ecuador kills at least six amid El Nino-fuelled storms",
-      "summary": "At least six people died in a boat accident in Ecuador during storms fuelled by El Nino. A capsizing was reported in Esmeraldas province. Three more people, including a teenager, remain missing.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
-      "publishedAt": "2026-12-27T23:11:19.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🌊"
+      "emoji": "🇺🇸"
     }
   ],
   "drop": {
@@ -963,28 +963,16 @@
       "confidence": 0.6
     },
     {
-      "id": "6uwgnt",
+      "id": "1knmbbk",
       "feed": "serious",
-      "headline": "'आज मैं आ रही हूं', बांग्लादेश वापसी से पहले शेख हसीना का मैसेज",
+      "headline": "King Durga Puja scene row: Certification chief reveals how films are screened",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-bangladesh-border-security-increased-ntc-acwi-rptc-2732699-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T01:24:03.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "1iiw43",
-      "feed": "serious",
-      "headline": "K. Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
-      "publishedAt": "2026-12-28T00:14:48.000Z",
+      "url": "https://www.indiatoday.in/movies/bollywood/story/king-durga-puja-scene-row-certification-chief-reveals-how-films-are-screened-3069754-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T01:52:37.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.6
+      "confidence": 0.7
     }
   ]
 }
