@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T09:27:03.211Z",
+  "generatedAt": "2026-12-28T10:46:54.979Z",
   "stupid": [
+    {
+      "id": "4zxa3p",
+      "feed": "stupid",
+      "headline": "Parents' scuffle at Delhi school sports day goes viral",
+      "summary": "A video of parents trading punches and shoves at a school sports day in Delhi has gone viral. The background music playing at the event appears to sync with the scuffle, which has made the clip look more dramatic and amusing to viewers online.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/viral-video-punches-shoves-and-perfect-music-sync-parents-fight-at-delhi-school-sports-day-event-12521055#publisher=newsstand",
+      "publishedAt": "2026-12-28T09:30:10.000Z",
+      "absurdity": 3,
+      "india": true,
+      "emoji": "🥊"
+    },
     {
       "id": "12hk7f",
       "feed": "stupid",
@@ -161,40 +173,136 @@
   ],
   "serious": [
     {
-      "id": "1qriv5w",
+      "id": "18x8goq",
       "feed": "serious",
-      "headline": "Congress still awaits Akhilesh Yadav's reply after six days; Priyanka Gandhi responds",
-      "summary": "Six days on, the Congress is still waiting for a response from Samajwadi Party chief Akhilesh Yadav, according to the report. Priyanka Gandhi was asked about the status of talks and said that whether matters have progressed or got complicated is something Akhilesh Yadav should be asked. No further details were provided in the given text.",
+      "headline": "More women and homemakers are buying term insurance, with a 46% rise",
+      "summary": "A report says more women, including homemakers, are now buying term insurance, with the rise put at 46%. The story looks at what is driving this increase. No further details were available in the provided text.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/elections/assembly-chunav/story/priyanka-gandhi-sp-congress-alliance-akhilesh-yadav-seat-sharing-up-2027-ntcpkb-rpti-2733081-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T09:15:04.000Z",
+      "url": "https://www.indiatoday.in/business/story/more-women-homemakers-are-buying-term-insurance-whats-driving-the-46-rise-3069979-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T10:18:56.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🤝"
+      "emoji": "👩‍👧"
     },
     {
-      "id": "790nc8",
+      "id": "1733owr",
       "feed": "serious",
-      "headline": "Heavy snow and rain disrupt life across Jammu and Kashmir",
-      "summary": "Heavy snowfall and rain have disrupted normal life across Jammu and Kashmir. The weather has triggered avalanches, damaged houses and left thousands of people without electricity. Reports also say tourists have been stranded in the region. Further details on casualties or relief efforts were not provided in the available text.",
+      "headline": "Raut and BJP clash over remark on Sambhaji Maharaj",
+      "summary": "A war of words has broken out between Sanjay Raut and the BJP after a statement about Sambhaji Maharaj. The headline quotes a demand for an apology within an hour, warning that the person would not be able to enter Maharashtra otherwise.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/maharashtra/story/bjp-sanjay-raut-sambhaji-maharaj-remarks-controversy-maharashtra-ntc-amkr-rptc-2733145-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T10:15:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗣️"
+    },
+    {
+      "id": "19yvfws",
+      "feed": "serious",
+      "headline": "Gold and silver prices fall sharply again today",
+      "summary": "Gold and silver prices have fallen sharply once again today, according to the report. The story also looks at what the new year could hold for the precious metals. No further details were provided in the text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/business/utility/photo/gold-and-silver-extend-slide-in-final-trading-week-of-2026-tuta-2733122-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T10:15:03.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📉"
+    },
+    {
+      "id": "1g9wgmx",
+      "feed": "serious",
+      "headline": "Infosys may not give salary hikes to all employees",
+      "summary": "Infosys may not offer salary hikes to all its employees. The report says employees will have to meet four conditions to qualify for a raise. The provided text does not spell out what those conditions are.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/infosys-may-not-offer-salary-hikes-to-all-employees-4-conditions-to-qualify-3070073-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T10:13:24.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💼"
+    },
+    {
+      "id": "yudz69",
+      "feed": "serious",
+      "headline": "Vaishno Devi Yatra halted in Katra due to heavy devotee rush",
+      "summary": "The Vaishno Devi Yatra has been stopped in Katra, Jammu and Kashmir, because of a heavy rush of devotees. No further details on when the pilgrimage will resume were given in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/vaishno-devi-yatra-stopped-in-jks-katra-due-to-heavy-rush-of-devotees-3070078-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T10:10:07.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛕"
+    },
+    {
+      "id": "1yuf1uf",
+      "feed": "serious",
+      "headline": "Jal Shakti Ministry calls Adilabad's fertilizer sales fall a replicable model",
+      "summary": "The Jal Shakti Ministry has identified a 26.4% fall in fertilizer sales in Adilabad as a replicable model. The district administration attributes the trend to better monitoring, prevention of diversion and more judicious use, under a three-pronged 'sell right, apply right, grow right' approach.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/videos/kashmir-snow-havoc-avalanches-houses-collapse-tourists-stranded/article71864560.ece",
-      "publishedAt": "2026-12-28T09:14:19.000Z",
+      "url": "https://www.thehindu.com/news/national/telangana/jal-shakti-ministry-identifies-adilabads-264-fall-in-fertilizer-sales-as-a-replicable-model/article71864508.ece",
+      "publishedAt": "2026-12-28T10:07:38.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "❄️"
+      "emoji": "🌾"
     },
     {
-      "id": "rytt69",
+      "id": "mu23fc",
       "feed": "serious",
-      "headline": "Calcutta High Court reopens demand for second autopsy in Bengal trucker death",
-      "summary": "The Calcutta High Court has reopened the demand for a second autopsy in the death of a trucker in Bengal. The court has also sought a report in the matter. The available text does not give further details about the circumstances of the death or the parties involved.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/law-news/story/bengal-trucker-rubel-sheikh-encounter-calcutta-high-court-reopens-2nd-autopsy-demand-seeks-report-3070033-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T09:11:30.000Z",
+      "headline": "Sensex jumps 300 points despite foreign outflows; Brent crude falls",
+      "summary": "The Sensex rose about 300 points in live market updates, even as foreign outflows continued. Brent crude futures fell to $89.98 a barrel, while US WTI crude was at $80.25 a barrel.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-28-december-oil-prices-12519520#publisher=newsstand",
+      "publishedAt": "2026-12-28T10:04:18.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⚖️"
+      "emoji": "📈"
+    },
+    {
+      "id": "1ijadmy",
+      "feed": "serious",
+      "headline": "Sensex and Nifty recover from day's lows on IT, banking gains",
+      "summary": "The Sensex and Nifty recovered from their lows for the day, helped by gains in IT and banking stocks, which lifted the broader markets.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/business/market/story/closing-bell-sensex-ends-296-points-higher-nifty-above-25300-yes-bank-up-8-3070072-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T10:04:12.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📈"
+    },
+    {
+      "id": "1vz56am",
+      "feed": "serious",
+      "headline": "Sabarimala records 45 deaths this season, 44 of them cardiac",
+      "summary": "Data compiled by Kerala health authorities show 45 deaths at Sabarimala this season, of which 44 were due to cardiac events. Cardiac-related deaths have also occurred along the forest route and at referral centres. The report examines how steep climbs and long queues are raising cardiac risks for pilgrims.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/45-deaths-243-heart-attacks-this-season-why-sabarimalas-steep-climbs-and-long-queues-are-raising-cardiac-risks/article71864493.ece",
+      "publishedAt": "2026-12-28T10:02:43.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🫀"
+    },
+    {
+      "id": "1ivqxjj",
+      "feed": "serious",
+      "headline": "India may amend UK trade deal over stuck Scotch whisky",
+      "summary": "About 50,000 litres of Scotch whisky are stuck, and India may amend its trade deal with the UK. The Commerce Ministry's draft proposal seeks to fix the classification problem by extending preferential tariff treatment across the broader HSN 2208 category.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/business-news/50-000-litres-of-scotch-whisky-stuck-why-india-may-amend-uk-trade-deal-12521286#publisher=newsstand",
+      "publishedAt": "2026-12-28T10:00:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🥃"
+    },
+    {
+      "id": "1m9tygj",
+      "feed": "serious",
+      "headline": "Government responds on whether Old Pension Scheme will be restored",
+      "summary": "A report asks whether the government will bring back the Old Pension Scheme and says the government has given a reply. The available text does not spell out what that reply was. The story is framed around the question of an OPS comeback, a long-running demand among government employees.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/business/story/old-pension-scheme-restoration-ruled-out-nps-corpus-transfer-states-govt-reply-3070058-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T09:59:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💰"
     },
     {
       "id": "1j5svl2",
@@ -203,70 +311,34 @@
       "summary": "The Lok Sabha is expected to discuss tribal developments on the fifth day of the Winter Session of Parliament. The government agreed to the discussion last week, after Opposition members had repeatedly disrupted proceedings in the House.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-      "publishedAt": "2026-12-28T09:11:19.000Z",
+      "publishedAt": "2026-12-28T09:58:47.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "phha1h",
+      "id": "1xte543",
       "feed": "serious",
-      "headline": "SpiceJet CMD Ajay Singh tells staff there are no plans to shut down",
-      "summary": "SpiceJet chairman and managing director Ajay Singh has told employees that the airline has no plans to shut shop. His assurance comes amid concerns over the company's funding. The available text does not provide further details on the funding situation or any measures planned by the airline.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/no-plans-to-shut-shop-spicejet-cmd-ajay-singh-tells-staff-amid-funding-concerns-3070025-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T09:10:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "ztcj63",
-      "feed": "serious",
-      "headline": "Raghav Chadha raises five questions in Parliament on WhatsApp SIM-binding rule",
-      "summary": "Raghav Chadha raised five questions in Parliament about a new WhatsApp SIM-binding rule due from January 1. He also voiced concern about businesses that rely on WhatsApp Web to communicate with customers and manage daily operations. The available text does not detail the rule itself or any government response.",
+      "headline": "Samajwadi Party tells Congress to share candidate names first, then seal deal",
+      "summary": "The Samajwadi Party has told the Congress to give candidate names today and the deal can follow tomorrow. Earlier, UP Congress in-charge Rajendra Pal Gautam had said negotiations between the two parties were moving in the right direction.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/whatsapp-new-sim-binding-rule-from-january-1-raghav-chadha-raises-5-questions-in-parliament-12520985#publisher=newsstand",
-      "publishedAt": "2026-12-28T09:02:17.000Z",
+      "url": "https://www.ndtv.com/india-news/give-candidate-names-today-deal-tomorrow-samajwadi-party-to-congress-on-up-seat-sharing-12521203#publisher=newsstand",
+      "publishedAt": "2026-12-28T09:46:46.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📱"
+      "emoji": "🤝"
     },
     {
-      "id": "2ne10j",
+      "id": "1uxz7gb",
       "feed": "serious",
-      "headline": "RJD hits out at Congress as Bihar alliance rift deepens",
-      "summary": "The RJD has criticised the Congress, saying something is \"not anyone's father's property\", as differences within the alliance in Bihar deepen. The remark points to growing friction between the partners. The available text does not give further details on the specific dispute, such as seats or leadership issues.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/rjd-congress-alliance-tensions-india-bloc-future-bihar-bhai-virendra-rajesh-ram-bihar-patna-mahagathbandhan-3070019-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T09:02:01.000Z",
+      "headline": "HDFC Bank outage: core banking unaffected, static UPI QR payments working",
+      "summary": "HDFC Bank has clarified that its core banking operations remain unaffected during the outage. The bank said transactions through static UPI QR codes are continuing normally. A report explains what services work, what does not and what customers should know, though further details are not given in the available text.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/business-news/hdfc-bank-outage-upi-payments-soundbox-smarthub-vyapar-app-services-12521126",
+      "publishedAt": "2026-12-28T09:27:36.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1mu8dr8",
-      "feed": "serious",
-      "headline": "HYDRAA protected 3,750 acres of Telangana government land, says minister",
-      "summary": "Telangana Legislative Affairs Minister Sridhar Babu said the Hyderabad Disaster Response and Asset Protection Agency, or HYDRAA, has protected 3,750 acres of government properties worth ₹1.8 lakh crore. This includes 93 acres and 12 guntas of parks, and 55 acres and 33 guntas of roads, footpaths and other properties.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/hydraa-protected-3750-acres-telangana-govt-properties-legislative-affairs-minister/article71864507.ece",
-      "publishedAt": "2026-12-28T08:58:51.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏗️"
-    },
-    {
-      "id": "1bsz4w4",
-      "feed": "serious",
-      "headline": "Odisha SI exam hit by fresh row after two cancellations",
-      "summary": "The Odisha Sub-Inspector recruitment exam has run into a fresh row after two cancellations. According to the headline, around 90,000 candidates are competing for 933 posts. The available text does not explain the reasons for the cancellations or what the authorities plan to do next.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/education-today/news/story/odisha-si-exam-paper-surfaces-online-opposition-demands-judicial-probe-3069944-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T08:49:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📝"
+      "emoji": "🏦"
     },
     {
       "id": "dhs0an",
@@ -293,76 +365,16 @@
       "emoji": "🛍️"
     },
     {
-      "id": "14jo9xp",
+      "id": "19qz9ui",
       "feed": "serious",
-      "headline": "Gold and silver prices fall in domestic market",
-      "summary": "Gold and silver prices have fallen in the domestic market. According to Bullion.com, 24-carat gold was priced at Rs 1,25,720 per 10 grams on December 28, while silver stood at Rs 1,50,250 per kg. City-wise rates for 18-carat, 22-carat and 24-carat gold are also tracked in the live report.",
+      "headline": "HDFC Bank merchant app hit by third-party glitch; core banking unaffected",
+      "summary": "HDFC Bank said access to its merchant app was affected by a glitch in a third-party service. The bank said its core banking services, including NetBanking and Mobile Banking, are working normally. Transactions initiated through static UPI QR codes are also continuing to be processed.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-gold-and-silver-live-updates-today-december-28-check-18k-24k-22k-gold-prices-in-mumbai-delhi-chennai-bengaluru-and-othe-12519389",
-      "publishedAt": "2026-12-28T06:40:45.000Z",
+      "url": "https://www.ndtvprofit.com/business/hdfc-bank-merchant-app-access-hit-by-third-party-service-glitch-core-banking-unaffected-12520524",
+      "publishedAt": "2026-12-28T07:21:09.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🪙"
-    },
-    {
-      "id": "629m7",
-      "feed": "serious",
-      "headline": "Joint homeowners can claim separate home loan deductions under old tax regime",
-      "summary": "Couples who jointly own a home can each claim separate deductions on home loan principal and interest repayment under the old tax regime. However, whether this makes financial sense depends on each partner's salary bracket. The report is part of a Budget 2027 explainer on tax moves couples should know.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-two-incomes-one-home-loan-the-tax-moves-couples-should-know-12520257",
-      "publishedAt": "2026-12-28T06:15:18.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏠"
-    },
-    {
-      "id": "ii3b8w",
-      "feed": "serious",
-      "headline": "Budget 2027 explainer asks if India could ever abolish income tax",
-      "summary": "A Budget 2027 explainer looks at the idea of abolishing income tax in India, a proposal that keeps resurfacing. It notes that much of what salaried Indians buy, from groceries to household appliances, also attracts GST.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-could-india-ever-abolish-income-tax-the-idea-that-keeps-coming-back-12519777",
-      "publishedAt": "2026-12-28T05:38:25.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💰"
-    },
-    {
-      "id": "16v1lbx",
-      "feed": "serious",
-      "headline": "Sheikh Hasina's son says she is unlikely to return while BNP is in power",
-      "summary": "Sheikh Hasina's son has said she is unlikely to return to Bangladesh while the BNP is in power. He said there is nowhere else for her to go. No further details were provided in the report.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/nowhere-else-for-her-to-go-sheikh-hasinas-son-says-shes-unlikely-to-return-to-bangladesh-while-bnp-in-power-3070040-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T09:19:08.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇧🇩"
-    },
-    {
-      "id": "15bna7i",
-      "feed": "serious",
-      "headline": "Report on US airstrike on Cuba looks at F-35 stealth fighter",
-      "summary": "A Hindi report on a US airstrike on Cuba examines the F-35 stealth fighter, asking how dangerous it is and what weapons it can carry. The available text is limited and gives no further details of the strike itself.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/defence-news/story/us-f35-fighter-jet-cuba-havana-strike-weapons-specifications-dskc-2733083-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T09:15:04.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "✈️"
-    },
-    {
-      "id": "90ssq5",
-      "feed": "serious",
-      "headline": "Sheikh Hasina blocked from entering Bangladesh after mob attack at border",
-      "summary": "Sheikh Hasina has been blocked from entering Bangladesh after a mob attack at the border, according to the report. No further details were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/video/sheikh-hasina-prevented-from-crossing-bangladesh-border-after-mob-attack-ytvd-3070030-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T09:04:03.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🛂"
+      "emoji": "🏦"
     },
     {
       "id": "m3g7ho",
@@ -371,34 +383,22 @@
       "summary": "US President Trump has said the United States struck a naval facility in Havana. The action came after days of speculation that military action would be launched against Cuba. The report asks why the strike took place and what is known so far.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T08:56:46.000Z",
+      "publishedAt": "2026-12-28T10:11:54.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🇨🇺"
     },
     {
-      "id": "17qll8r",
+      "id": "k5frk4",
       "feed": "serious",
-      "headline": "Trump says China could attack Taiwan over US semiconductor curbs: report",
-      "summary": "Trump has reportedly said China could attack Taiwan over US semiconductor curbs. China has warned of retaliatory measures against the legislation, arguing that the proposed restrictions would disrupt global production and supply chains.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/donald-trump-says-china-could-attack-taiwan-over-us-semiconductor-curbs-report-12520051#publisher=newsstand",
-      "publishedAt": "2026-12-28T08:55:09.000Z",
+      "headline": "US military strikes hit military facilities in Havana amid regional tensions",
+      "summary": "US military strikes targeted military facilities in Havana, according to a report. The strikes come amid regional tensions. No further details are available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/video/us-military-conducts-precision-air-strikes-on-military-targets-in-havana-ytvd-3070064-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T09:52:01.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "💻"
-    },
-    {
-      "id": "b7gexo",
-      "feed": "serious",
-      "headline": "Axis Bank reports cyber security incident, says operations not affected",
-      "summary": "Axis Bank has flagged a cyber security incident in a regulatory filing. The bank said all banking services, including digital banking and payment services, are unimpacted and continuing uninterrupted. The headline says an assessment of the incident is still continuing. No further details about the nature of the incident were given in the available text.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/axis-bank-flags-cyber-security-incident-says-no-impact-on-operations-as-assessment-continues-12519201",
-      "publishedAt": "2026-12-27T19:55:19.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
+      "emoji": "🚨"
     }
   ],
   "drop": {
@@ -615,6 +615,42 @@
   },
   "held": [
     {
+      "id": "1spiznn",
+      "feed": "serious",
+      "headline": "Kashmir tour operator shows Sonamarg hotel amid heavy snowfall: ‘All routes out are blocked’",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/kashmir-tour-operator-shows-sonamarg-hotel-amid-heavy-snowfall-all-routes-out-are-blocked-101798450392006.html",
+      "publishedAt": "2026-12-28T10:01:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "12l47lu",
+      "feed": "serious",
+      "headline": "Two Indians among five residents honoured by Dubai Police for returning lost cash, gold jewellery",
+      "summary": "",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/two-indians-among-five-residents-honoured-by-dubai-police-for-returning-lost-cash-gold-jewellery-101798449745822.html",
+      "publishedAt": "2026-12-28T09:40:51.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.5
+    },
+    {
+      "id": "9cfsco",
+      "feed": "stupid",
+      "headline": "Utah visitor spots tiny stone tool; archaeologists identify it as a 13,000-year-old first for Arches National Park",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-visitor-to-utahs-arches-national-park-spotted-a-small-stone-object-and-reported-it-without-picking-it-up-archaeologists-identified-it-as-a-12000-to-13000-year-old-tool-the-first-of-its-kind-found-in-the-park/articleshow/136715528.cms",
+      "publishedAt": "2026-12-28T09:37:48.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.55
+    },
+    {
       "id": "bn1dse",
       "feed": "serious",
       "headline": "Swiggy Rider Balances Physics Degree With Deliveries, Earns Praise Online",
@@ -625,6 +661,18 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.55
+    },
+    {
+      "id": "iq6l64",
+      "feed": "serious",
+      "headline": "Over 600% Return In 3 Years: This Auto Parts Stock Hit A Fresh All-Time High. Here's Why",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/lumax-auto-technologies-share-price-today-over-600-percent-return-in-three-years-why-did-this-auto-parts-stock-hit-a-fresh-all-time-high-today-12520119",
+      "publishedAt": "2026-12-28T08:25:55.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
     },
     {
       "id": "sg25i",
@@ -709,6 +757,30 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
+    },
+    {
+      "id": "q6houd",
+      "feed": "serious",
+      "headline": "South India Gold: Kerala Highest At Rs 1,25,870, Karnataka Lowest On Monday",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-28-check-gold-prices-in-bengaluru-chennai-vizag-city-wise-rates-in-karnataka-tamil-nadu-andhra-kerala-12519433",
+      "publishedAt": "2026-12-28T02:11:37.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "1f1gdvd",
+      "feed": "serious",
+      "headline": "Gold Rate Today, December 28: Check Rates In Your City",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-28-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-and-other-indian-cities-12519430",
+      "publishedAt": "2026-12-28T01:29:16.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
     },
     {
       "id": "dvp4wu",
@@ -939,18 +1011,6 @@
       "confidence": 0.6
     },
     {
-      "id": "t6cx1j",
-      "feed": "stupid",
-      "headline": "Telangana company gives fully paid 12-day leave to over 100 employees",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/telangana-company-gives-fully-paid-12-day-leave-to-over-100-employees-101798274481439.html",
-      "publishedAt": "2026-12-26T09:56:58.000Z",
-      "absurdity": 2,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
       "id": "nk2aqp",
       "feed": "serious",
       "headline": "Ancient skeleton found with arrowhead in ribs hints at violent death in Germany",
@@ -987,64 +1047,40 @@
       "confidence": 0.55
     },
     {
-      "id": "15datll",
+      "id": "1p95zkz",
       "feed": "serious",
-      "headline": "Wisconsin doctor restored farmland for endangered butterflies; land trust buys 230 acres",
+      "headline": "Will a united Opposition be enough to stop the BJP in Goa?",
       "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/nature/a-wisconsin-eye-doctor-turned-old-farmland-into-habitat-for-endangered-butterflies-planting-the-wild-lupine-their-larvae-need-a-year-after-his-death-a-land-trust-reportedly-bought-230-acres-for-a-public-preserve/articleshow/137014127.cms",
-      "publishedAt": "2026-12-25T19:20:00.000Z",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/diu/story/goa-assembly-election-2027-united-opposition-bjp-lead-3070061-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T10:15:24.000Z",
       "absurdity": 0,
-      "india": false,
+      "india": true,
       "confidence": 0.6
     },
     {
-      "id": "atjd1c",
+      "id": "pejm8v",
       "feed": "serious",
-      "headline": "Veer Baal Diwas 2026: Date, History And Significance Of The Day",
+      "headline": "'Am I Doing The Right Thing Here?' Anthropic CEO Asks His Own AI",
       "summary": "",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/veer-bal-diwas-2026-date-significance-and-history-of-the-day-honouring-young-sahibzadas-12512959#publisher=newsstand",
-      "publishedAt": "2026-12-25T17:45:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
-    },
-    {
-      "id": "1auxooo",
-      "feed": "stupid",
-      "headline": "From white to red: Gutkha stains in Gulmarg’s snow leaves internet angry | Viral",
-      "summary": "",
-      "source": "India.com",
-      "url": "https://www.india.com/viral/from-white-to-red-gutkha-stains-in-gulmargs-snow-leaves-internet-angry-viral-8556778/",
-      "publishedAt": "2026-12-25T10:14:03.000Z",
-      "absurdity": 2,
-      "india": true,
-      "confidence": 0.4
-    },
-    {
-      "id": "vf5n7m",
-      "feed": "serious",
-      "headline": "Infosys salary hike: How much increment can employees expect in January?",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/infosys-salary-hike-2027-percent-increment-january-arrears-eligibility-how-much-3070022-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T09:11:58.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
-      "id": "2ju190",
-      "feed": "serious",
-      "headline": "AI taking over jobs? Japan has coined a new word for the fear of being replaced",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/ai-taking-over-jobs-japan-has-coined-a-new-word-for-the-fear-of-being-replaced-3069993-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T09:00:20.000Z",
+      "url": "https://www.ndtv.com/artificial-intelligence/am-i-doing-the-right-thing-here-anthropic-ceo-asks-his-own-ai-12521381#publisher=newsstand",
+      "publishedAt": "2026-12-28T10:13:39.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
+    },
+    {
+      "id": "1wjkjck",
+      "feed": "serious",
+      "headline": "Sri Lanka Navy rescues elephant struggling in sea after hour-long operation",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/trending-news/story/sri-lanka-navy-rescues-elephant-struggling-in-sea-after-hour-long-operation-3070000-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T10:04:43.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.7
     }
   ]
 }
