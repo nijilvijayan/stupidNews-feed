@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T13:38:32.668Z",
+  "generatedAt": "2026-12-28T14:26:40.485Z",
   "stupid": [
     {
       "id": "4zxa3p",
@@ -27,6 +27,18 @@
       "emoji": "❄️"
     },
     {
+      "id": "qkh0nd",
+      "feed": "stupid",
+      "headline": "Firefighters rescue dog that fell into abandoned well in New Jersey",
+      "summary": "Firefighters in New Jersey rescued a dog that fell into an abandoned well. The dog had been walking in a field when it dropped into the well, which was 40 feet deep. The rescue ended well for the animal, and video of the operation has been shared online.",
+      "source": "UPI",
+      "url": "https://www.upi.com/Odd_News/2026/12/28/dog-well-Chester-New-Jersey-rescue/9561798467118/",
+      "publishedAt": "2026-12-28T14:14:58.000Z",
+      "absurdity": 1,
+      "india": false,
+      "emoji": "🐕"
+    },
+    {
       "id": "1grv3tp",
       "feed": "stupid",
       "headline": "Idaho man regains Guinness record by bursting 747 balloons in a minute",
@@ -37,6 +49,18 @@
       "absurdity": 3,
       "india": false,
       "emoji": "🎈"
+    },
+    {
+      "id": "smtt3p",
+      "feed": "stupid",
+      "headline": "San Francisco bakery's $12 croissant-style samosa draws online reactions",
+      "summary": "A bakery in San Francisco is selling a samosa for $12. The pastry has finely laminated layers that resemble a croissant, and a flower is placed on top as garnish. The makeover has set off reactions online, with one person joking that they have gentrified the samosa.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/san-francisco-bakery-gives-samosa-a-croissant-like-makeover-internet-reacts-they-gentrified-my-samosa-101798461487743.html",
+      "publishedAt": "2026-12-28T13:23:07.000Z",
+      "absurdity": 2,
+      "india": false,
+      "emoji": "🥐"
     },
     {
       "id": "aogigt",
@@ -99,18 +123,6 @@
       "emoji": "🦷"
     },
     {
-      "id": "147nby3",
-      "feed": "stupid",
-      "headline": "Singapore High Commissioner tries making Deoghar peda during Jharkhand visit",
-      "summary": "Singapore High Commissioner Simon Wong tried his hand at making Deoghar's well-known peda during a visit to Jharkhand. He shared a video of himself making the sweet on X. No other details about the visit were given in the report.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/singapore-envoy-simon-wong-tries-making-deoghar-s-famous-peda-during-jharkhand-visit-101798290071228.html",
-      "publishedAt": "2026-12-26T13:52:08.000Z",
-      "absurdity": 2,
-      "india": true,
-      "emoji": "🍬"
-    },
-    {
       "id": "1672y2w",
       "feed": "stupid",
       "headline": "Shashi Tharoor's Christmas message carries a witty, unusual request",
@@ -147,18 +159,6 @@
       "emoji": "🐀"
     },
     {
-      "id": "gkruwz",
-      "feed": "stupid",
-      "headline": "UK lottery winner of £2.4 million becomes world pool champion 16 years later",
-      "summary": "Neil Jones, who won £2.4 million (about ₹28 crore) in the lottery 16 years ago, has become a world pool champion. Reports say he bought a pool table after his win. It is a happy turn for a man whose big payout led to a title.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/uk-man-who-won-rs-28-crore-lottery-bought-a-pool-table-becomes-world-champion-16-years-later-101798286824877.html",
-      "publishedAt": "2026-12-26T13:24:30.000Z",
-      "absurdity": 3,
-      "india": false,
-      "emoji": "🎱"
-    },
-    {
       "id": "1656amn",
       "feed": "stupid",
       "headline": "Russian humanoid robot Syoma drops shovel while clearing snow",
@@ -173,100 +173,124 @@
   ],
   "serious": [
     {
-      "id": "1ho9ls9",
+      "id": "iup08i",
       "feed": "serious",
-      "headline": "Biker crushed to death as concrete divider falls from highway onto road",
-      "summary": "A biker was crushed to death after a concrete divider fell from a highway onto the road below. A video of the incident has been shared. The available details are limited, and no further information on the location or the victim was provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/ghaziabad-nh-9-accident-concrete-divider-falls-kills-motorcyclist-3070253-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T13:33:44.000Z",
+      "headline": "Yogi Adityanath attacks Samajwadi Party over 'kabristans' remark",
+      "summary": "Uttar Pradesh Chief Minister Yogi Adityanath attacked the Samajwadi Party, saying kabristans will go to Pakistan. He added that India will instead promote the glory of its Sanatan traditions through temples and its historical heritage. The report does not give further details of the occasion or the party's response.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/kabristans-will-go-to-pakistan-india-does-not-need-them-adityanath-12522144#publisher=newsstand",
+      "publishedAt": "2026-12-28T14:20:58.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏍️"
+      "emoji": "🎤"
     },
     {
-      "id": "x20gl9",
+      "id": "1kln4o3",
       "feed": "serious",
-      "headline": "Sajeeb Wazed speaks on Sheikh Hasina's blocked return and border violence",
-      "summary": "Sajeeb Wazed has spoken about Sheikh Hasina's blocked return and about violence at the border. The available text gives only the headline and no further details of his remarks.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/video/sajeeb-wazed-on-sheikh-hasinas-denied-return-to-bangladesh-after-exile-ytvd-3070272-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T13:33:26.000Z",
+      "headline": "Telangana Assembly passes Fire Service Amendment Bill despite Opposition concerns",
+      "summary": "The Telangana Assembly has passed the Fire Service Amendment Bill. The Opposition questioned the relaxation of building height norms and the reduction in penalties. The legislation provides for third-party safety audits and for the sealing of unsafe premises.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-assembly-passes-fire-service-amendment-bill-amid-opposition-concerns/article71865029.ece",
+      "publishedAt": "2026-12-28T14:19:54.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🇧🇩"
+      "emoji": "🚒"
     },
     {
-      "id": "1lja0i2",
+      "id": "m3q77c",
       "feed": "serious",
-      "headline": "SpiceJet employee in video says they cannot pay rent and children are hungry",
-      "summary": "A video shows a SpiceJet employee expressing distress over financial hardship. According to the headline, the employee says they are unable to pay rent, that their children are hungry, and that their lives have been ruined. No further details are available in the given text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/spicejet-airline-crisis-employees-protest-gurugram-headquarters-unpaid-salaries-ntc-vdot-dskc-2733333-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T13:30:13.000Z",
+      "headline": "18 UDAN airports have no scheduled flights, Government tells Parliament",
+      "summary": "The Government has said 18 airports developed under the UDAN scheme have no scheduled flights. Minister of State for Civil Aviation Murlidhar Mohol put the cost of reviving 16 of these 18 airports at ₹707 crore.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/18-airports-developed-under-udan-scheme-have-no-scheduled-flights-government/article71865345.ece",
+      "publishedAt": "2026-12-28T14:18:04.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "✈️"
     },
     {
-      "id": "18hqodk",
+      "id": "odiq7c",
       "feed": "serious",
-      "headline": "On the road with Sheikh Hasina from Kolkata to Petrapole",
-      "summary": "A report follows the journey of Sheikh Hasina from Kolkata to Petrapole, described in the headline as a trip to no man's land. The available text offers no further details of the route or events along the way.",
+      "headline": "Punjab's Mukh Mantri Sehat Yojana provides Rs 1,400 crore of free care",
+      "summary": "Punjab's Mukh Mantri Sehat Yojana has given free medical care worth Rs 1,400 crore, according to the headline. No further details are available in the text provided.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/sheikh-hasina-petrapole-border-visit-bangladesh-denies-entry-zero-line-3070249-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T13:29:17.000Z",
+      "url": "https://www.indiatoday.in/india/story/punjab-mukh-mantri-sehat-yojana-rs-1400-crore-free-treatment-ptag-3070251-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T14:17:29.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛣️"
+      "emoji": "🏥"
     },
     {
-      "id": "1xqfj61",
+      "id": "gw0cbq",
       "feed": "serious",
-      "headline": "Karnataka Chief Minister rules out release of water for irrigation",
-      "summary": "Karnataka's Chief Minister has ruled out releasing water for irrigation. No further details were provided in the available text.",
+      "headline": "Congress ensured universal adult franchise, says Keralam minister Sunny Joseph",
+      "summary": "Sunny Joseph, the KPCC president and Keralam Electricity Minister, said Congress ensured universal adult franchise in India. Speaking at the State-level launch of the Congress Janasabha in Thrissur, he accused the Modi government of weakening democratic institutions.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-rules-out-release-of-water-for-irrigation/article71864838.ece",
-      "publishedAt": "2026-12-28T13:25:46.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💧"
-    },
-    {
-      "id": "13y6yfu",
-      "feed": "serious",
-      "headline": "SP-Congress deadlock continues over candidate names despite 80 seats in sight",
-      "summary": "The Samajwadi Party and the Congress remain deadlocked over candidate names, even though 80 seats are in sight. The available text gives no further details on the specific seats or names under discussion.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/elections/assembly/story/sp-congress-seat-sharing-talks-candidate-details-2027-up-assembly-elections-3070259-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T13:25:25.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🤝"
-    },
-    {
-      "id": "1qool5j",
-      "feed": "serious",
-      "headline": "Hooda pits Congress 'Parivar Pramukhs' against BJP's Panna Pramukhs",
-      "summary": "Hooda is setting the Congress's 'Parivar Pramukhs' against the BJP's Panna Pramukhs. No further details were provided in the available text.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/haryana/hooda-pits-cong-parivar-pramukhs-against-bjps-panna-pramukhs/article71865027.ece",
-      "publishedAt": "2026-12-28T13:24:49.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/congress-ensured-universal-adult-franchise-in-india-says-keralam-electricity-minister-sunny-joseph/article71865473.ece",
+      "publishedAt": "2026-12-28T14:16:33.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🗳️"
     },
     {
-      "id": "1bhxdww",
+      "id": "q6p0ek",
       "feed": "serious",
-      "headline": "Bengaluru-Mysuru Highway deaths in 2026 highest in three years",
-      "summary": "Including the 10 deaths in an accident near Bidadi early on Sunday morning, the total number of deaths on the Bengaluru-Mysuru Highway in 2026 is the highest recorded in the last three years. The report asks whether casualties are rising again on the route.",
+      "headline": "Tamil Nadu all-party meeting on Mekedatu begins in Chennai",
+      "summary": "An all-party meeting in Chennai on the Mekedatu issue is under way in Tamil Nadu. Chief Minister C. Joseph Vijay is chairing it. A resolution opposing the construction of the dam is expected to be adopted at the meeting.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/are-casualties-rising-again-on-bengaluru-mysuru-highway/article71861934.ece",
-      "publishedAt": "2026-12-28T13:23:24.000Z",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-all-party-meeting-mekedatu-dam-cm-vijay-chennai/article71864177.ece",
+      "publishedAt": "2026-12-28T14:15:09.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚧"
+      "emoji": "🏛️"
+    },
+    {
+      "id": "1ynd8vy",
+      "feed": "serious",
+      "headline": "Dedicated land acquisition unit sanctioned for Vizhinjam Port",
+      "summary": "A dedicated land acquisition unit has been sanctioned for Vizhinjam Port. The arrangement is expected to speed up the land acquisition process, which was earlier handled by an office that was entrusted with several other projects.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/dedicated-land-acquisition-unit-sanctioned-for-vizhinjam-port/article71865159.ece",
+      "publishedAt": "2026-12-28T14:14:58.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚢"
+    },
+    {
+      "id": "4idy7r",
+      "feed": "serious",
+      "headline": "Two dead, seven injured in fire at Delhi guest house",
+      "summary": "Two people, including a woman, died and seven were injured after a fire broke out at Muskan Guest House in Kabir Nagar, northeast Delhi. The blaze began in the basement and spread through the five-storey building. Nine people were rescued. Ten fire service vehicles were deployed to the spot.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/fire-in-oyo-guest-house-in-kabir-nagar-delhi/article71863862.ece",
+      "publishedAt": "2026-12-28T14:13:27.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔥"
+    },
+    {
+      "id": "nuoop9",
+      "feed": "serious",
+      "headline": "SpiceJet staff demand unpaid dues, say 'you are ruining our lives'",
+      "summary": "SpiceJet employees have demanded their unpaid dues, saying the situation is ruining their lives. The text provided gives no further details on the amount owed or the airline's response.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/you-are-ruining-our-lives-spicejet-staff-demand-their-unpaid-dues-3070302-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T14:13:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💸"
+    },
+    {
+      "id": "1g9crpa",
+      "feed": "serious",
+      "headline": "New arch bridge linking Ernakulam and Idukki opens to trial traffic",
+      "summary": "A new 214-metre-long bowstring steel arch bridge connecting Ernakulam and Idukki has opened to trial traffic. It is modelled on the old arch bridge built during the erstwhile Travancore rule, in the British era.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/arch-bridge-modelled-on-british-era-structure-connecting-ernakulam-and-idukki-opens-to-trial-traffic/article71865327.ece",
+      "publishedAt": "2026-12-28T14:10:38.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌉"
     },
     {
       "id": "1j5svl2",
@@ -275,94 +299,94 @@
       "summary": "The Lok Sabha is expected to discuss tribal developments on the fifth day of the Winter Session of Parliament. The government agreed to the discussion last week, after Opposition members had repeatedly disrupted proceedings in the House.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-      "publishedAt": "2026-12-28T13:22:29.000Z",
+      "publishedAt": "2026-12-28T14:10:22.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "zeh8et",
+      "id": "1fjxglx",
       "feed": "serious",
-      "headline": "BPO employee, 25, arrested in Kasturinagar harassment case",
-      "summary": "A 25-year-old BPO employee has been arrested in connection with a harassment case in Kasturinagar. East Division Police Commissioner P.S. Harsha has warned that strict legal action will be taken against those who harass women. No further details of the case were given in the available text.",
+      "headline": "Five arrested, over 21 kg ganja seized in Kurnool raid",
+      "summary": "Police in Kurnool arrested five people after catching them in possession of ganja during a raid on the outskirts of Panchalingala village. The seizure totalled 21.290 kg of the contraband. A motorcycle without a number plate was also seized during the operation.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/kasturinagar-harassment-case-25-year-old-bpo-employee-arrested/article71864168.ece",
-      "publishedAt": "2026-12-28T13:20:34.000Z",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/five-held-21290-kg-of-ganja-seized-in-kurnool-raid/article71865344.ece",
+      "publishedAt": "2026-12-28T14:06:26.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🚔"
     },
     {
-      "id": "14tjai0",
+      "id": "ibni75",
       "feed": "serious",
-      "headline": "Man accused in U.P. 'love jihad' case gets bail; woman alleges Bajrang Dal pressure",
-      "summary": "A man accused of 'love jihad' in Uttar Pradesh has been granted bail. The alleged victim has complained of pressure from the Bajrang Dal. She said the group forced the police to record statements and register an FIR that contained allegations she had not made.",
+      "headline": "Minister urges Nandyal youth to build skills for construction sector",
+      "summary": "N. Md. Farooq performed the bhumi puja for the NAC training centre building in Nandyal. He said demand is growing for skills linked to modern construction technology, not only within India but also in international markets such as Germany, Europe and Saudi Arabia. He urged local youth to develop such skills.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/elections/uttar-pradesh-assembly/man-accused-of-love-jihad-in-up-granted-bail-alleged-victim-complains-of-bajrang-dal-pressure/article71865003.ece",
-      "publishedAt": "2026-12-28T13:19:27.000Z",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/minister-urges-local-youth-to-develop-skills-in-construction-industry/article71865426.ece",
+      "publishedAt": "2026-12-28T14:04:02.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏗️"
+    },
+    {
+      "id": "1wn8ka9",
+      "feed": "serious",
+      "headline": "Two killed, seven injured in accident near Rupena Agrahara Metro station",
+      "summary": "Two people were killed and seven others injured in a road accident near the Rupena Agrahara Metro station in Bengaluru. No further details about the cause of the accident or the condition of the injured were available in the report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/two-killed-and-seven-others-injured-in-road-accident-near-rupena-agrahara-metro-station-in-bengaluru/article71865476.ece",
+      "publishedAt": "2026-12-28T14:02:46.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚧"
+    },
+    {
+      "id": "1i0preq",
+      "feed": "serious",
+      "headline": "Over 50,000 devotees expected at Vaishno Devi on New Year's Eve",
+      "summary": "Security has been tightened at Vaishno Devi ahead of New Year's Eve, with over 50,000 devotees expected. Only pilgrims holding valid RFID cards will be allowed on the track. Crowd control will be handled sector-wise and monitored live from the Integrated Command and Control Centre (ICCC) at Katra.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/over-50-000-devotees-expected-at-vaishno-devi-on-new-years-eve-security-tightened-12522561#publisher=newsstand",
+      "publishedAt": "2026-12-28T14:01:40.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🛕"
+    },
+    {
+      "id": "1ogoeb5",
+      "feed": "serious",
+      "headline": "Left parties urge Centre to condemn US strike, back Cuba",
+      "summary": "India's Left parties have urged the Centre to condemn a US strike and to stand in solidarity with Cuba. The report provides no further details on the strike or on the parties' specific demands.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/us-strike-cuba-indian-left-parties-demand-protests-centre-condemnation-ptag-3070263-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T13:59:52.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🕊️"
+    },
+    {
+      "id": "15k0uv1",
+      "feed": "serious",
+      "headline": "Siddalinga Swami seeks stringent action against main accused in Yadgir gambling racket",
+      "summary": "Siddalinga Swami has sought stringent action against the prime accused in a gambling racket in Yadgir. No further details about the case, the accused or the investigation were available in the report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/siddalinga-swami-seeks-stringent-action-against-prime-accused-in-yadgir-gambling-racket/article71865063.ece",
+      "publishedAt": "2026-12-28T13:59:38.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "⚖️"
     },
     {
-      "id": "jykm5j",
+      "id": "4s8mmv",
       "feed": "serious",
-      "headline": "Bengaluru Traffic Police book 1,482 drunk-driving cases in week-long drive",
-      "summary": "Bengaluru Traffic Police have booked 1,482 drunk-driving cases during a week-long special drive. The police said the drive will continue in the coming days to ensure safer roads in and around the city.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-traffic-police-book-1482-drunk-driving-cases-in-week-long-special-drive/article71863943.ece",
-      "publishedAt": "2026-12-28T13:18:28.000Z",
+      "headline": "Rahul Gandhi says Adivasis are India's original residents; minister replies",
+      "summary": "Congress leader Rahul Gandhi said Adivasis are the original residents of India and the owners of its land and forests. He said they are not forest dwellers, as the BJP calls them, and that it is the BJP who are Vanvasis. A minister replied by saying he should not provoke.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/rahul-gandhis-youre-not-adivasi-attack-ministers-dont-provoke-reply-12521776",
+      "publishedAt": "2026-12-28T12:08:31.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚓"
-    },
-    {
-      "id": "xt17bx",
-      "feed": "serious",
-      "headline": "RBI says banks remain strong as bad loans fall to multi-decadal low",
-      "summary": "The Reserve Bank of India has said banks remain strong as bad loans have fallen to a multi-decadal low. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/banks-remain-strong-as-bad-loans-fall-to-multi-decadal-low-rbi-3070247-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T13:15:58.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
-    },
-    {
-      "id": "a1nri2",
-      "feed": "serious",
-      "headline": "Nine killed as car carrying two families from Tirupati crashes on Bengaluru–Mysuru highway",
-      "summary": "Nine people were killed when a car carrying two families returning from Tirupati crashed on the Bengaluru–Mysuru highway. The vehicle hit a road divider and overturned near Ketaganahalli in Bidadi. Two children were critically injured in the accident.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece",
-      "publishedAt": "2026-12-28T13:14:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚗"
-    },
-    {
-      "id": "12ol648",
-      "feed": "serious",
-      "headline": "Islamist outfit plans siege of Indian High Commission in Dhaka on December 31",
-      "summary": "An Islamist outfit has reportedly planned a siege of the Indian High Commission in Dhaka on December 31. No further details were available in the given text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/islamist-outfit-announces-the-seize-of-the-indian-high-commission-in-dhaka-on-december-31-reports-daily-star-itspc-3070257-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T13:13:30.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🇧🇩"
-    },
-    {
-      "id": "1y2b8ka",
-      "feed": "serious",
-      "headline": "CPI(M) seeks public consultation before tourism development of Phalguni river islands",
-      "summary": "The CPI(M) has urged the Karnataka government to hold a public consultation before developing two islands on the Phalguni river for tourism. The Karnataka Maritime Board has invited tenders for developing the North and South islands on the river for tourism purposes.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Mangalore/cpim-urges-karnataka-government-to-hold-public-consultation-before-developing-two-islands-on-phalguni-river-for-tourism-purposes/article71864860.ece",
-      "publishedAt": "2026-12-28T13:12:52.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏝️"
+      "emoji": "🗣️"
     },
     {
       "id": "u8iomq",
@@ -387,30 +411,6 @@
       "absurdity": 0,
       "india": true,
       "emoji": "❄️"
-    },
-    {
-      "id": "1khjdec",
-      "feed": "serious",
-      "headline": "TVS Motor's Rs 530-crore STPL buyout may enter family partition dispute",
-      "summary": "TVS Motor's Rs 530-crore buyout of STPL is set to become part of the TVS family partition battle. Lakshmi Venu's lawyers are expected to challenge the transaction before the Madras High Court. They allege that value originating in family property has shifted to a Singapore entity linked to Sudarshan Venu.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/tvs-motors-rs-530-crore-stpl-buyout-set-to-enter-tvs-family-partition-battle-12521210",
-      "publishedAt": "2026-12-28T09:45:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "dhs0an",
-      "feed": "serious",
-      "headline": "Bihar woman's e-waste startup grows to ₹3.5 crore, earns PM Modi's praise",
-      "summary": "A Bihar woman's startup, which began with ₹15 lakh, has grown to ₹3.5 crore and won praise from Prime Minister Narendra Modi. She said her company's initiative aims to reduce e-waste through refurbishing rather than recycling. The available text does not give her name or other details about the business.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/from-rs-15-lakh-to-rs-3-5-crore-bihar-womans-startup-success-story-wins-pm-modis-praise-12520669#publisher=newsstand",
-      "publishedAt": "2026-12-28T07:49:34.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "♻️"
     }
   ],
   "drop": {
@@ -1059,16 +1059,16 @@
       "confidence": 0.55
     },
     {
-      "id": "ofase0",
+      "id": "1pz66ta",
       "feed": "serious",
-      "headline": "Talk of replacing KPCC president is a myth created by media, says Minister",
+      "headline": "Watch: Swimming elephant rescued from the sea in Sri Lanka",
       "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/talk-of-replacing-kpcc-president-is-a-myth-created-by-media-says-minister/article71861627.ece",
-      "publishedAt": "2026-12-28T13:30:34.000Z",
+      "source": "UPI",
+      "url": "https://www.upi.com/Odd_News/2026/12/28/srilanka-elephant-rescue-sri-lanka-navy/4301798465616/",
+      "publishedAt": "2026-12-28T13:52:13.000Z",
       "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
+      "india": false,
+      "confidence": 0.5
     }
   ]
 }
