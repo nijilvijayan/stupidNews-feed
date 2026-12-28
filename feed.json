@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T00:27:19.342Z",
+  "generatedAt": "2026-12-28T01:25:33.803Z",
   "stupid": [
     {
       "id": "bbfibk",
@@ -137,16 +137,76 @@
   ],
   "serious": [
     {
-      "id": "z9ou6u",
+      "id": "17nsg5i",
       "feed": "serious",
-      "headline": "Border on alert, army deployed ahead of Sheikh Hasina's return; Bangladesh PM calls all-party meeting",
-      "summary": "Security has been tightened at the border and the army deployed ahead of the expected return of Sheikh Hasina, according to a live report. Bangladesh's Prime Minister Tarique Rahman has called an all-party meeting. The report gives no further details in the text provided.",
+      "headline": "Travancore Devaswom Board chief dies while returning from Sabarimala",
+      "summary": "The head of the Travancore Devaswom Board has died while returning from Sabarimala. The available report gives no further details on the cause of death, the time or the place where it happened. The board manages a large number of temples in Kerala, including the Sabarimala shrine.",
       "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-india-bangladesh-border-security-tightened-ntc-acwi-rptc-2732696-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T00:15:07.000Z",
+      "url": "https://www.indiatoday.in/india/kerala/story/sabarimala-travancore-devaswom-board-chief-k-jayakumar-dies-of-cardiac-arrest-while-returning-from-shrine-ptag-3069740-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T01:11:10.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🛡️"
+      "emoji": "🕯️"
+    },
+    {
+      "id": "1vko6yo",
+      "feed": "serious",
+      "headline": "Trucker killed in Bengal police firing; transport hit, BJP leadership split",
+      "summary": "A trucker has been killed in police firing in Bengal. The incident has disrupted transport services in the state. It has also exposed a split within the BJP leadership. The available report gives no further details on the circumstances of the firing or the positions taken by the leaders.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/west-bengal-news-nadia-accident-driver-rubel-sheikh-encounter-truck-driver-strike-bjp-suvendu-adhikari-itspc-3069585-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T01:00:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚛"
+    },
+    {
+      "id": "kj7nd6",
+      "feed": "serious",
+      "headline": "Tipra Motha dissolves all party committees in sudden move",
+      "summary": "Tipra Motha has dissolved all its committees suddenly. The party said the decision was part of an internal reshuffle. Sources, however, said the party wanted to include leaders who are exclusively loyal to Pradyot Kishore Debbarman. No further details on the new committees were given in the report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tripura/tipra-motha-dissolved-all-committees-in-a-sudden-move/article71863782.ece",
+      "publishedAt": "2026-12-28T00:54:44.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "1f1vfxf",
+      "feed": "serious",
+      "headline": "Manoj Jarange ends ninth-day hunger strike after government assurances",
+      "summary": "Manoj Jarange has ended his hunger strike on the ninth day after receiving assurances from the government. The government agreed to begin making 58 lakh Kunbi records publicly available from December 28. Jarange has given the government three months to fulfil its promises and warned of an agitation in Mumbai.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/manoj-jarange-ends-hunger-strike-on-ninth-day-after-government-assurances-warns-of-mumbai-agitation/article71862911.ece",
+      "publishedAt": "2026-12-28T00:47:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "✊"
+    },
+    {
+      "id": "1voqmjp",
+      "feed": "serious",
+      "headline": "Jailed MP Amritpal Singh to skip Parliament as HC quashes parole order",
+      "summary": "Jailed MP Amritpal Singh will not attend Parliament after the High Court quashed his parole order. The Waris Punjab De chief has been held in Assam's Dibrugarh jail since his arrest in April 2023. He was arrested after the February 2023 attack on the Ajnala police station in Amritsar district.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece",
+      "publishedAt": "2026-12-28T00:35:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "1lmp184",
+      "feed": "serious",
+      "headline": "More rain and snow expected in Kashmir; Delhi to turn colder",
+      "summary": "Kashmir is expected to receive more rain and snow today. Meanwhile, Delhi is set to begin turning cold. The available report does not give temperature figures or details on the areas likely to be most affected by the weather.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/western-disturbance-to-bring-more-rain-snow-to-kashmir-delhi-to-begin-turning-cold-3069691-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T00:30:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "❄️"
     },
     {
       "id": "1ihkqcg",
@@ -173,112 +233,16 @@
       "emoji": "🏔️"
     },
     {
-      "id": "f1xs8k",
+      "id": "b7gexo",
       "feed": "serious",
-      "headline": "Punjab and Haryana HC cancels parole order for Amritpal's Parliament attendance",
-      "summary": "The Punjab and Haryana High Court has cancelled an earlier parole order that would have allowed Amritpal to attend Parliament. The available report gives no further details on the court's reasoning, the date of the order or what happens next.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/law-news/story/amritpal-singh-parole-cancelled-punjab-and-haryana-high-court-sets-aside-order-allowing-jailed-mp-to-attend-parliament-winter-session-3069747-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-27T22:21:13.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "17an3s5",
-      "feed": "serious",
-      "headline": "Kavitha seeks ₹200 crore for Kondagattu temple; heavy devotee rush continues",
-      "summary": "Kavitha has sought ₹200 crore for the development of the Kondagattu temple. Meanwhile, the hill shrine saw a heavy influx of devotees on the penultimate day of Nijaroopa Darshan.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
-      "publishedAt": "2026-12-27T21:39:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛕"
-    },
-    {
-      "id": "axg69b",
-      "feed": "serious",
-      "headline": "BJP says it will defy Minister's directive on Vande Mataram",
-      "summary": "The BJP has said it will not follow a directive from a Minister on Vande Mataram. N. Ravi Kumar, Chief Whip of the Opposition in the Legislative Council, said the party would sing the song in its entirety. He questioned how many people Mr. Tangadagi would be able to arrest for violation.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/bjp-says-it-will-defy-ministers-directive-on-vande-mataram/article71862550.ece",
-      "publishedAt": "2026-12-27T21:35:38.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎶"
-    },
-    {
-      "id": "dvx1v2",
-      "feed": "serious",
-      "headline": "Bhopal petrol pump staffer dragged by car after group refuses to pay",
-      "summary": "A petrol pump staffer in Bhopal was dragged by a car after a group refused to pay for fuel, according to the report. No further details were available in the given text, including the staffer's condition, the identity of the group or any police action.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/bhopal/story/bhopal-petrol-pump-employee-dragged-by-car-after-group-refuses-to-pay-for-fuel-video-3069744-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-27T21:34:29.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⛽"
-    },
-    {
-      "id": "1454iqx",
-      "feed": "serious",
-      "headline": "AAP wins another Chandigarh MC ward after repolling, tally rises to 3",
-      "summary": "The Aam Aadmi Party has won another ward in the Chandigarh Municipal Corporation election after repolling at a booth, taking its tally to three. AAP candidate Lalit Mohan defeated Congress nominee Sonia Chanderwal by a margin of 277 votes.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/chandigarh-mc-poll-aap-wins-another-ward-after-repolling-at-booth-tally-rises-to-3/article71862926.ece",
-      "publishedAt": "2026-12-27T21:13:08.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1e43279",
-      "feed": "serious",
-      "headline": "Uttar Pradesh sends Centre proposals to tighten tracking of codeine cough syrups",
-      "summary": "The Uttar Pradesh government has sent proposals to the Centre to strengthen regulation and tracking of codeine-based cough syrups and drugs covered under the NDPS Act. Among its suggestions, the state has proposed risk-based inspections of manufacturing units that make codeine-containing cough syrup.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece",
-      "publishedAt": "2026-12-27T21:09:29.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💊"
-    },
-    {
-      "id": "1qhcwxx",
-      "feed": "serious",
-      "headline": "Car driven by teen crashes into portable cabin in Delhi, guard injured",
-      "summary": "A car driven by a teenager crashed into a portable cabin in Delhi, leaving a guard injured. A video of the incident has been released. The available text gives no further details on the location, the extent of the guard's injuries or any action taken.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/delhi/story/delhi-accident-video-speeding-car-driven-by-teen-crashes-into-portable-cabin-in-greater-kailash-1-security-guard-injured-3069738-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-27T20:34:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚗"
-    },
-    {
-      "id": "iorrab",
-      "feed": "serious",
-      "headline": "Why India's logistics growth needs roads and railways to work together",
-      "summary": "A report examines why growth in India's logistics sector depends on roads and railways working together rather than separately. The available text carries only the headline and gives no further details, figures or policy specifics.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/authors/story/why-indias-logistics-growth-needs-roads-and-railways-to-work-together-3069742-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-27T20:27:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚚"
-    },
-    {
-      "id": "1crdstf",
-      "feed": "serious",
-      "headline": "PM calls Chief Secretaries' conference fruitful, lists roadmap for Viksit Bharat",
-      "summary": "The Prime Minister described the conference of Chief Secretaries as fruitful and listed a roadmap for Viksit Bharat. He said the conference took up faster infrastructure development and the building of world-class tourism destinations in the states.",
+      "headline": "Axis Bank reports cyber security incident, says operations not affected",
+      "summary": "Axis Bank has flagged a cyber security incident in a regulatory filing. The bank said all banking services, including digital banking and payment services, are unimpacted and continuing uninterrupted. The headline says an assessment of the incident is still continuing. No further details about the nature of the incident were given in the available text.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/pm-modi-calls-chief-secretaries-meet-fruitful-lists-roadmap-for-viksit-bharat-12519066",
-      "publishedAt": "2026-12-27T18:38:36.000Z",
+      "url": "https://www.ndtvprofit.com/business/axis-bank-flags-cyber-security-incident-says-no-impact-on-operations-as-assessment-continues-12519201",
+      "publishedAt": "2026-12-27T19:55:19.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏛️"
+      "emoji": "🏦"
     },
     {
       "id": "1ft7prm",
@@ -293,16 +257,88 @@
       "emoji": "⚖️"
     },
     {
-      "id": "8sd88t",
+      "id": "1arplrn",
       "feed": "serious",
-      "headline": "Israel launches major strike on Bekaa Valley after Hezbollah commander's death",
-      "summary": "Israel has carried out a major attack targeting the Bekaa Valley following the death of a Hezbollah commander, according to the report headline. No further details were provided in the text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/israel-hezbollah-lebanon-airstrikes-bekaa-valley-tension-ntc-acwi-dskc-2732694-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T00:15:07.000Z",
+      "headline": "India imposes five-year duty on jute imports from Bangladesh and Nepal",
+      "summary": "India has imposed a five-year duty on jute imports from Bangladesh and Nepal, making the material costlier. The levy is up to $140.04 per tonne on Bangladeshi jute and up to $60.54 on shipments from Nepal. Existing anti-dumping measures will remain in force alongside the new duties.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/india/india-imposes-five-year-cvd-on-jute-imports-from-bangladesh-nepal-alongside-anti-dumping-duty-12518586",
+      "publishedAt": "2026-12-27T15:25:23.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🧵"
+    },
+    {
+      "id": "otpb8d",
+      "feed": "serious",
+      "headline": "Serbia's Saicic set to win presidential vote",
+      "summary": "Radomir Saicic, a university professor backed by Serbia's student-led protest movement, is set to win the presidential vote. He has declared victory. The available report gives no further details on the vote count or reactions from other candidates.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+      "publishedAt": "2026-12-28T00:37:14.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🚀"
+      "emoji": "🗳️"
+    },
+    {
+      "id": "jc18fp",
+      "feed": "serious",
+      "headline": "After France, who will shape the Sahel?",
+      "summary": "Mali, Burkina Faso and Niger are seeking greater independence in the Sahel after France's exit from the region. However, the three countries still remain reliant on foreign powers. The question of which outside powers will shape the region's future is the focus of the report.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+      "publishedAt": "2026-12-28T00:33:07.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌍"
+    },
+    {
+      "id": "jz6y6c",
+      "feed": "serious",
+      "headline": "UN warns US sanctions are deepening Cuba's healthcare crisis",
+      "summary": "The United Nations has warned that a deepening healthcare crisis under US sanctions has pushed Cuba into its most difficult year in recent history. The report links the damage to healthcare to a fuel embargo under Trump. No further figures were given in the available text.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "publishedAt": "2026-12-28T00:17:14.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🏥"
+    },
+    {
+      "id": "1358u9s",
+      "feed": "serious",
+      "headline": "Trump refuses to sign Congress effort to restrict chip sales to China",
+      "summary": "US President Donald Trump has refused to sign a bill from Congress aimed at restricting chip sales to China. He accused the Export Controls Modernization Act of 2026 of harming the United States' relationship with China. The text provided gives no further details on the bill's provisions or on what happens next.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+      "publishedAt": "2026-12-28T00:09:28.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "💻"
+    },
+    {
+      "id": "16v14di",
+      "feed": "serious",
+      "headline": "Iran says it downed US drone; two tankers hit mines in Hormuz",
+      "summary": "Iran says it has shot down a US drone and that two oil tankers caught fire after hitting mines in the Strait of Hormuz. The headline also says Tehran plans to boost its defence spending. These are claims made by Iran, and the text provided does not offer independent confirmation or further details.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🛢️"
+    },
+    {
+      "id": "2tq23m",
+      "feed": "serious",
+      "headline": "Deadly riots hit Bangladesh ahead of Sheikh Hasina's anticipated return",
+      "summary": "Deadly riots have broken out in Bangladesh ahead of the anticipated return of former prime minister Sheikh Hasina. One police officer was killed and another injured. The Bangladeshi government has promised to arrest her.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+      "publishedAt": "2026-12-27T23:30:10.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚠️"
     },
     {
       "id": "16fcuof",
@@ -339,30 +375,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🕯️"
-    },
-    {
-      "id": "qhncsu",
-      "feed": "serious",
-      "headline": "Cuba's president warns US invaders of 'hell on earth' amid preparations",
-      "summary": "Cuban President Miguel Diaz-Canel issued a strong warning to Washington on Saturday. He said Cuba would \"end up being hell on earth for any invader\" attempting to attack the country. The warning comes as Cuba prepares for a possible invasion by the United States, with measures including air-raid drills and rocket launchers.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/air-raid-drills-rocket-launchers-how-cuba-is-preparing-for-us-invasion-12519135#publisher=newsstand",
-      "publishedAt": "2026-12-27T21:31:35.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇨🇺"
-    },
-    {
-      "id": "1om0q64",
-      "feed": "serious",
-      "headline": "NASA astronaut Anil Menon to spacewalk on December 27 to fix ISS cooling",
-      "summary": "Indian-origin NASA astronaut Anil Menon will undertake another spacewalk on December 27. The aim is to repair a faulty cooling system aboard the International Space Station.",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/indianorigin-nasa-astronaut-anil-menon-to-undertake-spacewalk-to-repair-iss-cooling-system-101798360590097.html",
-      "publishedAt": "2026-12-27T09:26:33.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚀"
     }
   ],
   "drop": {
@@ -579,18 +591,6 @@
   },
   "held": [
     {
-      "id": "177m1vm",
-      "feed": "serious",
-      "headline": "Stocks To Watch Today: SBI, Infosys, Bank of Baroda, Bharat Forge, NTPC Green & More",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-sbi-infosys-bank-of-baroda-waaree-renewable-technologies-bharat-forge-ntpc-green-eternal-more-12519041",
-      "publishedAt": "2026-12-27T18:30:01.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
       "id": "dvp4wu",
       "feed": "stupid",
       "headline": "Dog missing for 9 months reunited with family on Christmas Eve: 'Best Christmas gift ever!'",
@@ -601,6 +601,18 @@
       "absurdity": 1,
       "india": false,
       "confidence": 0.6
+    },
+    {
+      "id": "1yh0epu",
+      "feed": "serious",
+      "headline": "Woman Stands On Boot Of Moving Car In Santa Outfit, Police Launch Probe",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/woman-dressed-as-santa-performs-stunt-on-moving-car-in-ahmedabad-police-launch-probe-12518726",
+      "publishedAt": "2026-12-27T16:30:24.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.55
     },
     {
       "id": "1rmsd4d",
@@ -622,18 +634,6 @@
       "source": "Times of India",
       "url": "https://timesofindia.indiatimes.com/science/nature/more-than-28000-hollow-concrete-reef-balls-were-installed-across-eight-acres-in-virginias-lynnhaven-river-basin-oyster-numbers-across-lynnhaven-bay-and-other-restored-sites-rose-from-6-million-to-60-million/articleshow/137054721.cms",
       "publishedAt": "2026-12-27T14:37:55.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
-      "id": "3canax",
-      "feed": "serious",
-      "headline": "Meta AI Chief Impressed By Muse Concept Video, Invites Designer For Interview",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/offbeat/meta-ai-chief-officer-impressed-by-muse-concept-video-invites-designer-for-interview-12517859",
-      "publishedAt": "2026-12-27T11:00:26.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
@@ -745,18 +745,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.7
-    },
-    {
-      "id": "17w71s0",
-      "feed": "serious",
-      "headline": "Gold Rate Today: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-27-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-12516537",
-      "publishedAt": "2026-12-27T01:22:14.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.75
     },
     {
       "id": "w4nbcb",
@@ -987,16 +975,16 @@
       "confidence": 0.6
     },
     {
-      "id": "1ewqlh5",
+      "id": "1iiw43",
       "feed": "serious",
-      "headline": "K. Jayakumar wore many hats with elan",
+      "headline": "K. Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies",
       "summary": "",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-wore-many-hats-with-elan/article71862924.ece",
-      "publishedAt": "2026-12-27T20:53:26.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
+      "publishedAt": "2026-12-28T00:14:48.000Z",
       "absurdity": 0,
       "india": true,
-      "confidence": 0.7
+      "confidence": 0.6
     }
   ]
 }
