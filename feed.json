@@ -1,19 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T12:27:01.034Z",
+  "generatedAt": "2026-12-28T13:27:40.963Z",
   "stupid": [
-    {
-      "id": "1pyhy1f",
-      "feed": "stupid",
-      "headline": "Cubbon Park regular furry visitor spotted backseat driving",
-      "summary": "A furry regular at Bengaluru's Cubbon Park has been spotted in what looks like the backseat of a vehicle, in a post titled \"backseat driving, literally\". No further details were given in the text available.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/newsmo/short-videos/this-cubbon-park-regular-furry-is-backseat-driving-literally-3070180-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T11:55:45.000Z",
-      "absurdity": 2,
-      "india": true,
-      "emoji": "🐶"
-    },
     {
       "id": "4zxa3p",
       "feed": "stupid",
@@ -173,88 +161,16 @@
   ],
   "serious": [
     {
-      "id": "en4o1v",
+      "id": "zeh8et",
       "feed": "serious",
-      "headline": "IISc student's discovery could open new doors in Parkinson's research",
-      "summary": "A student at the Indian Institute of Science (IISc) has made a discovery that could open new doors in research on Parkinson's disease. The text provided does not give further details on the finding or the student.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/education-today/news/story/iisc-researchers-discover-enzyme-that-may-help-clear-toxic-protein-clumps-linked-to-parkinsons-3070184-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T12:21:02.000Z",
+      "headline": "BPO employee, 25, arrested in Kasturinagar harassment case",
+      "summary": "A 25-year-old BPO employee has been arrested in connection with a harassment case in Kasturinagar. East Division Police Commissioner P.S. Harsha has warned that strict legal action will be taken against those who harass women. No further details of the case were given in the available text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/kasturinagar-harassment-case-25-year-old-bpo-employee-arrested/article71864168.ece",
+      "publishedAt": "2026-12-28T13:20:34.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🧠"
-    },
-    {
-      "id": "1xofzfo",
-      "feed": "serious",
-      "headline": "Centre proposes major motor vehicle reforms, including licence points system",
-      "summary": "The Centre has proposed major reforms to motor vehicle rules. They include a points system for driving licences and 10-year permits. Further details of the proposals were not available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/auto/latest-auto-news/story/licence-points-system-10-year-permits-centre-proposes-major-motor-vehicle-reforms-3070204-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T12:19:47.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚗"
-    },
-    {
-      "id": "qqjybk",
-      "feed": "serious",
-      "headline": "21 cops suspended after drone breaches no-fly zone during Bihar CM's visit",
-      "summary": "A drone breached a no-fly zone in Bihar during the Chief Minister's visit. Police personnel have been suspended over the lapse. The headline puts the number of suspended cops at 21. No other details were given.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/bihar-drone-security-lapse-21-police-personnel-suspended-three-youtubers-arrested-3070186-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T12:19:04.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚁"
-    },
-    {
-      "id": "5flxjf",
-      "feed": "serious",
-      "headline": "Kashmir PhD scholar wins Best Paper Award at IIT Madras",
-      "summary": "A PhD scholar from Kashmir has won the Best Paper Award for research on geotextiles at IIT Madras. No further details about the scholar or the paper were given in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/education-today/news/story/masoom-mairaj-wins-igc-2026-best-paper-award-geotextile-research-3070191-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T12:17:21.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏆"
-    },
-    {
-      "id": "kwxdyh",
-      "feed": "serious",
-      "headline": "Oil companies absorb Rs 5,323 crore to shield airlines from ATF hike: Centre",
-      "summary": "The Centre has said oil companies absorbed a burden of Rs 5,323 crore to shield airlines from a hike in aviation turbine fuel (ATF) prices. No further details were provided in the text available.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/oil-companies-absorb-rs-5323-crore-burden-to-shield-airlines-from-atf-price-hike-centre-3070192-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T12:16:17.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "✈️"
-    },
-    {
-      "id": "12vgopz",
-      "feed": "serious",
-      "headline": "Rahul Gandhi's remarks on tribal identity cause uproar in House",
-      "summary": "Congress leader Rahul Gandhi, gesturing towards the treasury benches, made a remark about the terms \"adivasi\" and \"vanvasi\", according to the headline. The remark led to an uproar in the House. No further details were available.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/india/news/story/rahul-gandhi-criticizes-bjp-over-adivasi-vanvasi-terms-in-lok-sabha-ntc-pvp-dskc-2733267-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T12:15:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "m3759q",
-      "feed": "serious",
-      "headline": "25,000 passengers stranded by snowfall reach home, says Railway Minister",
-      "summary": "About 25,000 passengers who were stranded for two days because of snowfall have reached home, according to the headline. The Railway Minister explained how this was done. The text provided gave no further details.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/business/utility/story/kashmir-snowfall-rail-minister-post-how-vande-bharat-became-saviour-for-25000-passenger-in-two-days-tutc-dskc-2733265-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T12:15:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚆"
+      "emoji": "🚔"
     },
     {
       "id": "1j5svl2",
@@ -263,70 +179,166 @@
       "summary": "The Lok Sabha is expected to discuss tribal developments on the fifth day of the Winter Session of Parliament. The government agreed to the discussion last week, after Opposition members had repeatedly disrupted proceedings in the House.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-      "publishedAt": "2026-12-28T12:05:24.000Z",
+      "publishedAt": "2026-12-28T13:19:30.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "kgdi01",
+      "id": "14tjai0",
       "feed": "serious",
-      "headline": "Three arrested in Meghalaya coal mine blast; toll may reach 18",
-      "summary": "Three people have been arrested in connection with the Meghalaya coal mine blast. Reports from Assam put the death toll at 18, as rescue workers continued search operations for the third successive day. Pressure groups and activists have demanded an independent probe into the incident.",
+      "headline": "Man accused in U.P. 'love jihad' case gets bail; woman alleges Bajrang Dal pressure",
+      "summary": "A man accused of 'love jihad' in Uttar Pradesh has been granted bail. The alleged victim has complained of pressure from the Bajrang Dal. She said the group forced the police to record statements and register an FIR that contained allegations she had not made.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/meghalaya/reports-from-assam-put-the-death-toll-at-18-as-rescue-workers-continue-search-operation-for-the-third-successive-day-pressure-groups-and-activists-demand-independent-probe/article71864518.ece",
-      "publishedAt": "2026-12-28T12:05:13.000Z",
+      "url": "https://www.thehindu.com/elections/uttar-pradesh-assembly/man-accused-of-love-jihad-in-up-granted-bail-alleged-victim-complains-of-bajrang-dal-pressure/article71865003.ece",
+      "publishedAt": "2026-12-28T13:19:27.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "⛏️"
+      "emoji": "⚖️"
     },
     {
-      "id": "1fcl2e1",
+      "id": "jykm5j",
       "feed": "serious",
-      "headline": "Opposition raises tribal rights and land issues in Lok Sabha",
-      "summary": "MPs from the Congress, Samajwadi Party, Trinamool Congress and DMK raised tribal rights, land acquisition and reservation issues in the Lok Sabha. They alleged neglect of tribal communities, citing Chhattisgarh, Hasdeo Arand, Similipal and Manipur.",
+      "headline": "Bengaluru Traffic Police book 1,482 drunk-driving cases in week-long drive",
+      "summary": "Bengaluru Traffic Police have booked 1,482 drunk-driving cases during a week-long special drive. The police said the drive will continue in the coming days to ensure safer roads in and around the city.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
-      "publishedAt": "2026-12-28T12:04:33.000Z",
+      "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-traffic-police-book-1482-drunk-driving-cases-in-week-long-special-drive/article71863943.ece",
+      "publishedAt": "2026-12-28T13:18:28.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚓"
+    },
+    {
+      "id": "xt17bx",
+      "feed": "serious",
+      "headline": "RBI says banks remain strong as bad loans fall to multi-decadal low",
+      "summary": "The Reserve Bank of India has said banks remain strong as bad loans have fallen to a multi-decadal low. No further details were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/business/story/banks-remain-strong-as-bad-loans-fall-to-multi-decadal-low-rbi-3070247-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T13:15:58.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
+      "id": "xd9wim",
+      "feed": "serious",
+      "headline": "Rijiju challenges Rahul Gandhi in Lok Sabha to produce proof",
+      "summary": "Union Minister Kiren Rijiju challenged Rahul Gandhi in the Lok Sabha to produce evidence, asking him not to make claims involving thousands of crores without proof. The available text gives only the headline, with no further details of the exchange.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/lok-sabha-tribal-issue-rahul-gandhi-kiren-rijiju-dispute-om-birla-intervention-dskc-2733310-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T13:15:04.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "18rj2e0",
+      "id": "a1nri2",
       "feed": "serious",
-      "headline": "J&K focusing on restoring electricity and clearing roads: Omar Abdullah",
-      "summary": "Jammu and Kashmir Chief Minister Omar Abdullah said the government's effort since yesterday has been to restore electricity as soon as possible. He said snow is being cleared first from the main roads and then from the inner roads.",
+      "headline": "Nine killed as car carrying two families from Tirupati crashes on Bengaluru–Mysuru highway",
+      "summary": "Nine people were killed when a car carrying two families returning from Tirupati crashed on the Bengaluru–Mysuru highway. The vehicle hit a road divider and overturned near Ketaganahalli in Bidadi. Two children were critically injured in the accident.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-and-kashmir-government-focusing-on-restoring-electricity-clearing-roads-omar-abdullah/article71864906.ece",
-      "publishedAt": "2026-12-28T12:00:56.000Z",
+      "url": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece",
+      "publishedAt": "2026-12-28T13:14:21.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "❄️"
+      "emoji": "🚗"
     },
     {
-      "id": "118kc48",
+      "id": "12ol648",
       "feed": "serious",
-      "headline": "What Tamil Nadu's drought declaration means for farmers and others",
-      "summary": "An explainer looks at what the Tamil Nadu government's drought declaration means for farmers and other sections of society. The State suffered a huge rainfall deficit during the Northeast monsoon, which ordinarily yields about 50% of its annual rainfall.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece",
-      "publishedAt": "2026-12-28T11:57:58.000Z",
+      "headline": "Islamist outfit plans siege of Indian High Commission in Dhaka on December 31",
+      "summary": "An Islamist outfit has reportedly planned a siege of the Indian High Commission in Dhaka on December 31. No further details were available in the given text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/story/islamist-outfit-announces-the-seize-of-the-indian-high-commission-in-dhaka-on-december-31-reports-daily-star-itspc-3070257-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T13:13:30.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🌾"
+      "emoji": "🇧🇩"
     },
     {
-      "id": "70gpv0",
+      "id": "1y2b8ka",
       "feed": "serious",
-      "headline": "Over 50 Maharashtra farmers seek euthanasia, citing drought and mounting debt",
-      "summary": "More than 50 farmers in Maharashtra have reportedly sought euthanasia, citing drought and mounting debt. They allege that crop insurance claims remain unpaid and that water scarcity is worsening. The farmers claim these hardships have contributed to farmer suicides.",
+      "headline": "CPI(M) seeks public consultation before tourism development of Phalguni river islands",
+      "summary": "The CPI(M) has urged the Karnataka government to hold a public consultation before developing two islands on the Phalguni river for tourism. The Karnataka Maritime Board has invited tenders for developing the North and South islands on the river for tourism purposes.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/over-50-farmers-seek-euthanasia-in-maharashtra-cite-drought-and-mounting-debt/article71864841.ece",
-      "publishedAt": "2026-12-28T11:54:12.000Z",
+      "url": "https://www.thehindu.com/news/cities/Mangalore/cpim-urges-karnataka-government-to-hold-public-consultation-before-developing-two-islands-on-phalguni-river-for-tourism-purposes/article71864860.ece",
+      "publishedAt": "2026-12-28T13:12:52.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🌾"
+      "emoji": "🏝️"
+    },
+    {
+      "id": "63vdfu",
+      "feed": "serious",
+      "headline": "Hariprasad asks Congress workers to go beyond 'good morning' messages",
+      "summary": "B.K. Hariprasad told Congress workers to go beyond 'good morning' messages and tell people about history and the Constitution. He said Foundation Day celebrations should not be limited to festivities but should be an occasion to pledge to protect the Constitution and democracy.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/go-beyond-good-morning-messages-tell-people-about-history-and-the-constitution-bk-hariprasad-tells-congress-workers/article71864636.ece",
+      "publishedAt": "2026-12-28T13:12:08.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📜"
+    },
+    {
+      "id": "1xuywze",
+      "feed": "serious",
+      "headline": "Rahul Gandhi objects to term 'Vanvasi', says Adivasis are original inhabitants",
+      "summary": "Rahul Gandhi said Adivasis are India's original inhabitants and objected to calling them 'Vanvasi'. He alleged that the BJP introduced the term, arguing that it reduces their identity to forest dwellers and obscures their status as the country's original inhabitants.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/rahul-gandhi-says-adivasis-are-indias-original-inhabitants-objects-to-calling-them-vanvasi/article71865109.ece",
+      "publishedAt": "2026-12-28T13:11:25.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗣️"
+    },
+    {
+      "id": "49phxt",
+      "feed": "serious",
+      "headline": "Parliament approves three GST amendment bills",
+      "summary": "Parliament has approved three GST amendment bills. Replying to a discussion on the bills in the Rajya Sabha, Finance Minister Nirmala Sitharaman said they will benefit consumers and businesses, particularly MSMEs.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/parliament-approves-3-gst-amendment-bills/article71865179.ece",
+      "publishedAt": "2026-12-28T13:07:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🧾"
+    },
+    {
+      "id": "rq51hw",
+      "feed": "serious",
+      "headline": "Southern Railway to speed up 74 trains from January 1",
+      "summary": "Southern Railway will speed up 74 trains from January 1. The revision covers changes in train timings, new services, extensions and additional stoppages across the zone. Further details on the specific trains and routes were not given in the available text.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/southern-railway-to-speed-up-74-trains-from-january-1/article71864802.ece",
+      "publishedAt": "2026-12-28T13:04:37.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚆"
+    },
+    {
+      "id": "llsc9x",
+      "feed": "serious",
+      "headline": "CAT 2026 candidates allege slot bias, seek answers from IIM Indore",
+      "summary": "Candidates who took CAT 2026 have flagged what they describe as slot bias and are demanding answers from IIM Indore on how scores are scaled. The concerns relate to the score scaling process across exam slots. No response from the institute was mentioned in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/education-today/news/story/cat-2026-result-slot-3-iim-indore-normalisation-percentile-row-legal-action-3070216-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T13:02:30.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "📝"
+    },
+    {
+      "id": "u8iomq",
+      "feed": "serious",
+      "headline": "Investors urged to use Rs 1.25 lakh tax-free gains window before March",
+      "summary": "Under the tax law, equity investors get an annual window to realise up to Rs 1.25 lakh in long-term profits without incurring any tax liability. The report, linked to Budget 2027, urges investors to make use of this limit before March.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-use-your-rs-1-25-lakh-tax-free-gains-before-march-the-harvesting-trick-most-investors-skip-12521224",
+      "publishedAt": "2026-12-28T11:05:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💰"
     },
     {
       "id": "xnv2il",
@@ -339,6 +351,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "❄️"
+    },
+    {
+      "id": "1khjdec",
+      "feed": "serious",
+      "headline": "TVS Motor's Rs 530-crore STPL buyout may enter family partition dispute",
+      "summary": "TVS Motor's Rs 530-crore buyout of STPL is set to become part of the TVS family partition battle. Lakshmi Venu's lawyers are expected to challenge the transaction before the Madras High Court. They allege that value originating in family property has shifted to a Singapore entity linked to Sudarshan Venu.",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/business/tvs-motors-rs-530-crore-stpl-buyout-set-to-enter-tvs-family-partition-battle-12521210",
+      "publishedAt": "2026-12-28T09:45:28.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
     },
     {
       "id": "dhs0an",
@@ -365,52 +389,16 @@
       "emoji": "🛍️"
     },
     {
-      "id": "5oxzfk",
+      "id": "p6w776",
       "feed": "serious",
-      "headline": "IBM and Microsoft employees reportedly face December 31 exit date",
-      "summary": "Employees at IBM and Microsoft are facing a December 31 exit date, according to the report. The headline says they have been offered two choices. The available text gives no further details on what those choices are, how many employees are affected or the reasons behind the move.",
+      "headline": "Hasina's son Sajeeb says she was at border if Tarique govt wanted her",
+      "summary": "Sheikh Hasina's son Sajeeb has said that if the Tarique government wanted Hasina in handcuffs, she was standing at the border. The remark was made in response to the government's stance on her. No further details were available in the text provided.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/jobs/story/ibm-microsoft-employees-face-december-31-exit-date-after-they-offer-2-choices-to-them-tchc-3070187-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T12:20:46.000Z",
+      "url": "https://www.indiatoday.in/world/story/sheikh-hasina-return-sajeeb-wazed-tarique-government-bangladesh-border-3070245-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T13:18:06.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "💼"
-    },
-    {
-      "id": "ne88fv",
-      "feed": "serious",
-      "headline": "Analysis says US strike on Cuba is limited in scale and aim",
-      "summary": "An analysis says the US strike on Cuba is limited in scale and aim, and that Cuba should not be compared with Venezuela or Iran. The available text does not give further details on the strike, its targets or the reaction to it.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/us-strike-cuba-havana-drone-facility-iran-venezuela-comparison-3070146-2026-12-28?utm_source=rss",
-      "publishedAt": "2026-12-28T12:18:26.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇨🇺"
-    },
-    {
-      "id": "po91um",
-      "feed": "serious",
-      "headline": "Havana witnesses describe drones and explosions after Trump announces US strike",
-      "summary": "Two witnesses in Havana have described hearing drones and feeling impacts after Donald Trump said the US had carried out a 'precision strike' on Cuba. One headline quotes a witness as saying 'Everyone woke up'. The available text gives no further details on damage or casualties.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T12:07:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚁"
-    },
-    {
-      "id": "90fit6",
-      "feed": "serious",
-      "headline": "WHO lists 12 reasons for optimism about global health in 2026",
-      "summary": "The UN World Health Organization says 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems. This comes despite continuing conflicts, disasters and funding challenges affecting the global health sector. The WHO has listed 12 reasons to be optimistic about global health.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🩺"
+      "emoji": "🇧🇩"
     }
   ],
   "drop": {
@@ -627,6 +615,18 @@
   },
   "held": [
     {
+      "id": "a8ar7",
+      "feed": "serious",
+      "headline": "Villagers Catch Man At Girlfriend's Home, Force Him To Marry Her. He Says No",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/bihar-villagers-catch-man-at-girlfriends-home-force-him-to-get-married-he-says-no-12521801",
+      "publishedAt": "2026-12-28T12:09:33.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "1spiznn",
       "feed": "serious",
       "headline": "Kashmir tour operator shows Sonamarg hotel amid heavy snowfall: ‘All routes out are blocked’",
@@ -757,18 +757,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "1f1gdvd",
-      "feed": "serious",
-      "headline": "Gold Rate Today, December 28: Check Rates In Your City",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-28-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-and-other-indian-cities-12519430",
-      "publishedAt": "2026-12-28T01:29:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "dvp4wu",
@@ -1035,16 +1023,16 @@
       "confidence": 0.55
     },
     {
-      "id": "18kh8yr",
+      "id": "14cyrqy",
       "feed": "serious",
-      "headline": "12 held as police bust gambling ring in Yadgir, seize ₹21.42 lakh",
+      "headline": "Sam Altman's fortified Napa Valley estate sparks debate on AI safety and risk",
       "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/12-held-as-police-bust-gambling-ring-in-yadgir-seize-2142-lakh/article71864700.ece",
-      "publishedAt": "2026-12-28T12:02:20.000Z",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/video/sam-altmans-fortified-napa-valley-estate-raises-ai-safety-concerns-ytvd-3070255-2026-12-28?utm_source=rss",
+      "publishedAt": "2026-12-28T13:10:46.000Z",
       "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
+      "india": false,
+      "confidence": 0.6
     }
   ]
 }
