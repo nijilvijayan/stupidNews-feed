@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T22:26:39.684Z",
+  "generatedAt": "2026-12-28T23:26:41.270Z",
   "stupid": [
     {
       "id": "4zxa3p",
@@ -185,6 +185,42 @@
   ],
   "serious": [
     {
+      "id": "1mm7iia",
+      "feed": "serious",
+      "headline": "Andhra CM backs extending APSRTC cargo services to villages",
+      "summary": "Andhra Pradesh Chief Minister Naidu has spoken in favour of expanding APSRTC cargo services to villages. He instructed officials to prepare an action plan to handle the increasing rush during holiday seasons and festivals. No further details on the plan were given.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-bats-for-expansion-of-apsrtc-cargo-services-to-villages/article71865045.ece",
+      "publishedAt": "2026-12-28T23:17:11.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚚"
+    },
+    {
+      "id": "1t77i0g",
+      "feed": "serious",
+      "headline": "Kerala BJP leader suspended over video seen as celebrating Jayakumar's illness",
+      "summary": "A BJP leader in Kerala posted a video of himself bursting crackers after news of Jayakumar's hospitalisation. The post drew condemnation across the political spectrum, including from BJP's Kummanam Rajasekharan. The Chief Minister ordered a police investigation, and the BJP suspended the leader from the party's primary membership.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/kerala-bjp-faces-intense-backlash-over-fb-post-celebratingjayakumars-passing/article71864878.ece",
+      "publishedAt": "2026-12-28T22:59:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "10u5oml",
+      "feed": "serious",
+      "headline": "Delhi AQI improves after overnight rain following cloud-seeding, officials say",
+      "summary": "A document prepared under the Delhi Pollution Mitigation Programme says the Air Quality Index fell by 89 to 116 points at five monitoring stations in northern Delhi. The improvement came within 24 hours of the cloud-seeding operation, which was followed by overnight rain, according to officials.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/delhi-news/overnight-rain-after-cloud-seeding-improves-delhis-aqi-officials-12523920#publisher=newsstand",
+      "publishedAt": "2026-12-28T22:05:35.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌧️"
+    },
+    {
       "id": "1fcl2e1",
       "feed": "serious",
       "headline": "Opposition raises tribal rights and land issues in Lok Sabha",
@@ -257,54 +293,6 @@
       "emoji": "🐆"
     },
     {
-      "id": "pytdn0",
-      "feed": "serious",
-      "headline": "Kochi bar hotels told to arrange drivers to curb drunk driving on New Year",
-      "summary": "A circular addressed to bar hotel managers in Kochi directs them to arrange professional drivers or tie up with designated driver services during New Year celebrations. The drivers are meant to assist customers who are found to be intoxicated and unfit to drive, in an effort to prevent drunk driving.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/bar-hotels-in-kochi-asked-to-arrange-drivers-to-prevent-drunk-driving-during-new-year-celebrations/article71866403.ece",
-      "publishedAt": "2026-12-28T20:13:37.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚗"
-    },
-    {
-      "id": "whk1gm",
-      "feed": "serious",
-      "headline": "Bihar CM Samrat Choudhary to hold first Cabinet meeting outside Patna",
-      "summary": "Bihar Chief Minister Samrat Choudhary will hold his first Cabinet meeting outside Patna on December 30, 2026. According to a notification from the Cabinet Secretariat Department, he will chair the meeting at 12:30 pm at the Buddha Samyak Darshan Museum-cum-Memorial Stupa Complex in Vaishali.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/bihar/bihar-cm-samrat-choudhary-to-hold-his-first-ever-cabinet-meeting-out-of-patna-on-december-30-2026/article71865749.ece",
-      "publishedAt": "2026-12-28T20:11:07.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "2w0hef",
-      "feed": "serious",
-      "headline": "India calls US strikes on Cuba deeply concerning, urges restraint and dialogue",
-      "summary": "India has described US strikes on Cuba as deeply concerning. It has urged restraint and dialogue. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/india/story/us-strikes-cuba-india-calls-for-restraint-sovereignty-and-diplomatic-resolution-3070504-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-28T20:07:56.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌐"
-    },
-    {
-      "id": "husrsx",
-      "feed": "serious",
-      "headline": "Political blame game over 'fatal duress' faced by K. Jayakumar",
-      "summary": "A political blame game has begun over the 'fatal duress' faced by K. Jayakumar. The CPI(M) blames a Congress MLA for starting a character assassination campaign against him after the recent crisis at Sabarimala. Former CM Antony says the veteran bureaucrat faced cruel criticism. The BJP State president faults the Congress government.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/political-blame-game-erupts-over-fatal-duress-faced-by-k-jayakumar/article71865698.ece",
-      "publishedAt": "2026-12-28T20:05:20.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
       "id": "1rc7m6c",
       "feed": "serious",
       "headline": "Budget 2027 expectations: income tax relief, new regime and standard deduction in focus",
@@ -329,6 +317,18 @@
       "emoji": "🛂"
     },
     {
+      "id": "lhhur1",
+      "feed": "serious",
+      "headline": "Gunmen kill at least 21 in Nigeria's Zamfara ahead of election rally",
+      "summary": "Gunmen have killed at least 21 people in Nigeria's northwest, ahead of an election rally. The attack is part of a wave of recent violence in Zamfara State that has killed dozens of people.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+      "publishedAt": "2026-12-28T23:01:08.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇳🇬"
+    },
+    {
       "id": "xnv2il",
       "feed": "serious",
       "headline": "Army personnel carry pregnant woman through heavy snowfall to health centre in Kupwara",
@@ -339,6 +339,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "❄️"
+    },
+    {
+      "id": "1r9ltwk",
+      "feed": "serious",
+      "headline": "Why the Trump administration struck Cuba now",
+      "summary": "The Trump administration's latest move against Cuba builds on an ongoing US campaign against Havana. The available text gives no further details on the action or the reasons behind its timing.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+      "publishedAt": "2026-12-28T22:34:25.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇨🇺"
     },
     {
       "id": "vhud6h",
@@ -399,30 +411,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🚀"
-    },
-    {
-      "id": "m3g7ho",
-      "feed": "serious",
-      "headline": "Trump says US struck naval facility in Havana, Cuba",
-      "summary": "US President Trump has said the United States struck a naval facility in Havana. The action came after days of speculation that military action would be launched against Cuba. The report asks why the strike took place and what is known so far.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T20:28:25.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇨🇺"
-    },
-    {
-      "id": "sd2dfm",
-      "feed": "serious",
-      "headline": "Six injured in 'targeted' attack at Sikh temple in California",
-      "summary": "Six people were injured in what has been described as a targeted attack at a Sikh temple in California. Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety. No further details were provided in the report.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
-      "publishedAt": "2026-12-28T20:28:00.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚨"
     }
   ],
   "drop": {
@@ -662,6 +650,18 @@
     ]
   },
   "held": [
+    {
+      "id": "11aystv",
+      "feed": "stupid",
+      "headline": "60-year-old bottle from Pacific Ocean experiment resurfaces with a mystery",
+      "summary": "",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/scientists-released-52650-salad-dressing-bottles-into-the-pacific-between-1954-and-1960-to-study-ocean-currents-one-resurfaced-in-california-more-than-60-years-later-with-an-unanswered-mystery/articleshow/137107253.cms",
+      "publishedAt": "2026-12-28T22:25:00.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.6
+    },
     {
       "id": "ld3l0m",
       "feed": "serious",
@@ -1065,7 +1065,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/donald-trump-defends-us-action-on-cuba-targets-macron-ntc-acwi-dskc-2733527-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-28T22:15:07.000Z",
+      "publishedAt": "2026-12-28T23:15:04.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.75
@@ -1077,7 +1077,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-benapole-immigration-center-violence-cctv-footage-ntc-acwi-rptc-2733524-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-28T22:15:07.000Z",
+      "publishedAt": "2026-12-28T23:15:04.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.7
