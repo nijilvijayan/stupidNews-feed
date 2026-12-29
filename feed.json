@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T02:25:43.572Z",
+  "generatedAt": "2026-12-29T02:34:25.431Z",
   "stupid": [
     {
       "id": "4zxa3p",
@@ -185,6 +185,18 @@
   ],
   "serious": [
     {
+      "id": "rqveg",
+      "feed": "serious",
+      "headline": "Bandhan Bank hit by cyber crisis, some services disrupted",
+      "summary": "Bandhan Bank has reportedly been caught up in a cyber crisis, with some of its services disrupted. The report's title says it is the latest bank to face such trouble, with a new bank affected almost every day. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/business/news/story/bandhan-bank-info-edge-report-cybersecurity-incidents-jeevansathi-and-zwayam-systems-hit-dpmx-strc-2733571-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T02:30:15.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏦"
+    },
+    {
       "id": "duqmo",
       "feed": "serious",
       "headline": "Ranchi Class 10 student goes missing after father questions him over marks",
@@ -269,30 +281,6 @@
       "emoji": "🏛️"
     },
     {
-      "id": "1cjpegc",
-      "feed": "serious",
-      "headline": "Sandeep Pathak says AAP deviated from ideology, explains joining BJP",
-      "summary": "Sandeep Pathak told NDTV that AAP deviated from its ideology as he explained why he joined the BJP. He said he did not leave, adding that he is still standing with honest politics and the politics of work, and that it is they who have left these principles behind.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/sandeep-pathak-exclusive-aap-deviated-from-ideology-sandeep-pathak-tells-ndtv-why-he-joined-bjp-12522649#publisher=newsstand",
-      "publishedAt": "2026-12-29T01:00:09.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🎤"
-    },
-    {
-      "id": "atj9ct",
-      "feed": "serious",
-      "headline": "Layoffs and stagnant pay mark year for Keralam's salaried class",
-      "summary": "Keralam's salaried class faced a year of layoffs and stagnant pay. Techies say holding on to a job was the biggest challenge in the IT sector. They also say 2027 is unlikely to be any different, pointing to continued uncertainty for employees in the industry.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/year-of-layoffs-stagnant-pay-for-keralams-salaried-class/article71865905.ece",
-      "publishedAt": "2026-12-29T00:30:53.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💼"
-    },
-    {
       "id": "y14gvp",
       "feed": "serious",
       "headline": "Snake-inspired artificial vision system converts heat into 4K images",
@@ -305,13 +293,37 @@
       "emoji": "🐍"
     },
     {
-      "id": "181a7r0",
+      "id": "30o391",
       "feed": "serious",
-      "headline": "Cuban President Canel rejects Trump's claim on offensive weapons",
-      "summary": "Cuban President Miguel Díaz-Canel has rejected a claim by US President Donald Trump. According to the headline, he said Cuba does not make offensive weapons. No further details were provided in the available text.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/cuba-president-miguel-diaz-canel-statement-trump-drone-missile-allegation-diplomatic-ties-ntc-apdy-dskc-2733549-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T02:15:06.000Z",
+      "headline": "Thousands flee fighting on Sudan border as Ethiopia tensions rise",
+      "summary": "Thousands of people have fled fighting along the Sudan border as tensions with Ethiopia rise. The UN chief has warned of devastating consequences if Sudan, Ethiopia and regional powers fail to bring the hostilities to an end.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+      "publishedAt": "2026-12-29T02:11:39.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚶"
+    },
+    {
+      "id": "10ckcyx",
+      "feed": "serious",
+      "headline": "Saddam Haftar takes oath as eastern Libya's new military commander",
+      "summary": "Saddam Haftar has taken the oath as the new military commander of eastern Libya. No further details about the appointment or the swearing-in were available in the text provided.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+      "publishedAt": "2026-12-29T01:57:06.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇱🇾"
+    },
+    {
+      "id": "14zo0qo",
+      "feed": "serious",
+      "headline": "What would the US gain from attacking Cuba? Experts weigh in",
+      "summary": "Experts are questioning the security rationale put forward by US President Trump for attacking Cuba. They point instead to American political and economic interests in the country as the likelier motivations behind such a move.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+      "publishedAt": "2026-12-29T01:54:56.000Z",
       "absurdity": 0,
       "india": false,
       "emoji": "🇨🇺"
@@ -351,30 +363,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "⚠️"
-    },
-    {
-      "id": "6s84hm",
-      "feed": "serious",
-      "headline": "Southern Australia warned of 'catastrophic' bushfire risk",
-      "summary": "Southern Australia has been warned of a catastrophic bushfire risk. Total fire bans are in force across parts of Victoria and South Australia, as heat and strong winds raise the danger of fires spreading in the region.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
-      "publishedAt": "2026-12-29T00:56:13.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🔥"
-    },
-    {
-      "id": "1okxazh",
-      "feed": "serious",
-      "headline": "UN holds emergency meeting on Cuba strikes; Guterres condemns US action",
-      "summary": "The UN is holding an emergency meeting on the strikes on Cuba. Secretary-General Antonio Guterres condemned the military action, describing it as a violation of international law. He also warned against further escalation of the situation.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint-12523983#publisher=newsstand",
-      "publishedAt": "2026-12-29T00:44:26.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇺🇳"
     },
     {
       "id": "u8iomq",
@@ -423,6 +411,18 @@
       "absurdity": 0,
       "india": true,
       "emoji": "🛍️"
+    },
+    {
+      "id": "1jzreb5",
+      "feed": "serious",
+      "headline": "Floating kelp reaches Antarctica, revealing hidden links between marine ecosystems",
+      "summary": "Floating kelp has reached Antarctica, according to the report. The finding reveals hidden links between marine ecosystems. No further details were available in the text provided.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/earth/floating-kelp-travels-thousands-of-kilometres-to-reach-antarctica-dna-evidence-reveals-hidden-links-between-seemingly-isolated-marine-ecosystems/articleshow/137101559.cms",
+      "publishedAt": "2026-12-28T16:55:00.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🌊"
     }
   ],
   "drop": {
@@ -1047,16 +1047,28 @@
       "confidence": 0.5
     },
     {
-      "id": "1gtulik",
+      "id": "x1fypd",
       "feed": "serious",
-      "headline": "पाकिस्तान की जर्सी, हाथों में तलवार-कुल्हाड़ी... CCTV में कैद बांग्लादेश की हिंसक भीड़",
+      "headline": "CM कमल योजना: फॉर्म एक्सेप्ट होने का मैसेज आ गया? जानें कब आएंगे ₹10000",
       "summary": "",
       "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-benapole-immigration-center-violence-cctv-footage-ntc-acwi-rptc-2733524-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T02:15:06.000Z",
+      "url": "https://www.aajtak.in/business/utility/story/cm-kamal-yojana-first-installment-january-2027-cm-yogi-announce-dates-up-scheme-forwomen-dpmx-smsr-2733568-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T02:30:15.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
+      "id": "1rrppqo",
+      "feed": "serious",
+      "headline": "2026 was the year AI became everyone's colleague, not just a tech tool",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/jobs/deep-dive/story/ai-workplace-2026-agents-reshape-jobs-hiring-employee-appraisals-educ-3070036-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T02:00:02.000Z",
       "absurdity": 0,
       "india": false,
-      "confidence": 0.7
+      "confidence": 0.55
     }
   ]
 }
