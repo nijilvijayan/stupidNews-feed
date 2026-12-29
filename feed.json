@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T00:26:18.640Z",
+  "generatedAt": "2026-12-29T01:26:21.447Z",
   "stupid": [
     {
       "id": "4zxa3p",
@@ -185,6 +185,30 @@
   ],
   "serious": [
     {
+      "id": "atj9ct",
+      "feed": "serious",
+      "headline": "Layoffs and stagnant pay mark year for Keralam's salaried class",
+      "summary": "Keralam's salaried class faced a year of layoffs and stagnant pay. Techies say holding on to a job was the biggest challenge in the IT sector. They also say 2027 is unlikely to be any different, pointing to continued uncertainty for employees in the industry.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/year-of-layoffs-stagnant-pay-for-keralams-salaried-class/article71865905.ece",
+      "publishedAt": "2026-12-29T00:30:53.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "💼"
+    },
+    {
+      "id": "1768bor",
+      "feed": "serious",
+      "headline": "Snowfall eases in Himalayas as dense fog grips North India",
+      "summary": "Snowfall has eased in the Himalayas, while dense fog has gripped North India as temperatures fall. The report gives no further details on the regions affected, the extent of the temperature drop or the effect on travel and daily life.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/snowfall-eases-in-himalayas-dense-fog-grips-north-india-as-temperature-falls-3070236-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T00:30:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🌫️"
+    },
+    {
       "id": "hmrh3w",
       "feed": "serious",
       "headline": "Hasina's failed homecoming tests India's bet on Bangladesh's Awami League",
@@ -221,54 +245,6 @@
       "emoji": "🚚"
     },
     {
-      "id": "1t77i0g",
-      "feed": "serious",
-      "headline": "Kerala BJP leader suspended over video seen as celebrating Jayakumar's illness",
-      "summary": "A BJP leader in Kerala posted a video of himself bursting crackers after news of Jayakumar's hospitalisation. The post drew condemnation across the political spectrum, including from BJP's Kummanam Rajasekharan. The Chief Minister ordered a police investigation, and the BJP suspended the leader from the party's primary membership.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/kerala-bjp-faces-intense-backlash-over-fb-post-celebratingjayakumars-passing/article71864878.ece",
-      "publishedAt": "2026-12-28T22:59:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "10u5oml",
-      "feed": "serious",
-      "headline": "Delhi AQI improves after overnight rain following cloud-seeding, officials say",
-      "summary": "A document prepared under the Delhi Pollution Mitigation Programme says the Air Quality Index fell by 89 to 116 points at five monitoring stations in northern Delhi. The improvement came within 24 hours of the cloud-seeding operation, which was followed by overnight rain, according to officials.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/delhi-news/overnight-rain-after-cloud-seeding-improves-delhis-aqi-officials-12523920#publisher=newsstand",
-      "publishedAt": "2026-12-28T22:05:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌧️"
-    },
-    {
-      "id": "1fcl2e1",
-      "feed": "serious",
-      "headline": "Opposition raises tribal rights and land issues in Lok Sabha",
-      "summary": "MPs from the Congress, Samajwadi Party, Trinamool Congress and DMK raised tribal rights, land acquisition and reservation issues in the Lok Sabha. They alleged neglect of tribal communities, citing Chhattisgarh, Hasdeo Arand, Similipal and Manipur.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
-      "publishedAt": "2026-12-28T21:46:39.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏛️"
-    },
-    {
-      "id": "1gfhbhw",
-      "feed": "serious",
-      "headline": "Suvendu Adhikari promises Bengal land to Jharkhand entrepreneurs within 60 days",
-      "summary": "Suvendu Adhikari has promised land in Bengal to Jharkhand entrepreneurs within 60 days. On concerns raised by tribals, he said he had held discussions with 17 groups and agreed to three conditions. These include protection of the natural hill formations in the Ayodhya Hills. The text is cut off after that.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/india/suvendu-promises-land-in-bengal-to-jharkhand-entrepreneurs-within-60-days-12523529",
-      "publishedAt": "2026-12-28T17:35:03.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏞️"
-    },
-    {
       "id": "1tcfcv1",
       "feed": "serious",
       "headline": "PM Modi discusses FTAs, exports and jobs with economic advisers before Budget",
@@ -281,16 +257,16 @@
       "emoji": "📊"
     },
     {
-      "id": "1ft2ous",
+      "id": "vz0wck",
       "feed": "serious",
-      "headline": "How India taxes Rs 1 lakh gains on stocks, gold, property, crypto",
-      "summary": "An explainer on how India taxes Rs 1 lakh in gains from stocks, gold, property, debt funds and cryptocurrency. Crypto carries the highest tax burden, regardless of the investor's income tax slab or holding period. With other assets, investors can plan their entry and exit carefully to optimise tax savings.",
+      "headline": "Indian-origin CEO Namrata Patnaik pleads guilty to H-1B visa fraud in US",
+      "summary": "Namrata Patnaik, an Indian-origin CEO, has pleaded guilty to H-1B visa fraud in the US. She faces a USD 250,000 fine on counts of visa fraud, laundering and conspiracy, and a USD 1,000,000 fine for bank fraud. The US Attorney's Office said any sentence would take federal sentencing guidelines into account.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-how-india-taxes-rs-1-lakh-gains-on-stocks-gold-property-debt-funds-and-crypto-12522063",
-      "publishedAt": "2026-12-28T15:20:40.000Z",
+      "url": "https://www.ndtv.com/world-news/indian-origin-ceo-pleads-guilty-to-visa-fraud-in-us-12523207",
+      "publishedAt": "2026-12-28T17:04:28.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💰"
+      "emoji": "🛂"
     },
     {
       "id": "18opauu",
@@ -305,16 +281,40 @@
       "emoji": "🏦"
     },
     {
-      "id": "ybr9jk",
+      "id": "1oqw99h",
       "feed": "serious",
-      "headline": "Gen Z wants a four-day work week: what India's labour laws say",
-      "summary": "Gen Z workers are asking for a four-day work week, and the report looks at what India's labour laws say. Working fewer days does not mean employees will have fewer working hours. They will still have to complete the required 48 hours in a week.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-gen-z-wants-four-day-weeks-and-remote-work-do-labour-codes-allow-it-12522141",
-      "publishedAt": "2026-12-28T15:03:55.000Z",
+      "headline": "Cuba cuts diplomatic ties with US after American attack",
+      "summary": "Cuba has broken off diplomatic relations with the United States following an American attack, according to the report. The headline describes the move as a major step by Havana. No further details were provided in the available text, including the nature of the attack, the date, or any official reactions from either government.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/us-cuba-tensions-rise-after-military-attack-diplomatic-relations-cut-ntc-acwi-dskc-2733533-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T01:15:04.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🗓️"
+      "india": false,
+      "emoji": "🌐"
+    },
+    {
+      "id": "6s84hm",
+      "feed": "serious",
+      "headline": "Southern Australia warned of 'catastrophic' bushfire risk",
+      "summary": "Southern Australia has been warned of a catastrophic bushfire risk. Total fire bans are in force across parts of Victoria and South Australia, as heat and strong winds raise the danger of fires spreading in the region.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+      "publishedAt": "2026-12-29T00:56:13.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🔥"
+    },
+    {
+      "id": "1okxazh",
+      "feed": "serious",
+      "headline": "UN holds emergency meeting on Cuba strikes; Guterres condemns US action",
+      "summary": "The UN is holding an emergency meeting on the strikes on Cuba. Secretary-General Antonio Guterres condemned the military action, describing it as a violation of international law. He also warned against further escalation of the situation.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint-12523983#publisher=newsstand",
+      "publishedAt": "2026-12-29T00:44:26.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇺🇳"
     },
     {
       "id": "1yuy5kl",
@@ -329,16 +329,28 @@
       "emoji": "🚨"
     },
     {
-      "id": "1oqw99h",
+      "id": "1k2i6zy",
       "feed": "serious",
-      "headline": "Cuba cuts diplomatic ties with US after American attack",
-      "summary": "Cuba has broken off diplomatic relations with the United States following an American attack, according to the report. The headline describes the move as a major step by Havana. No further details were provided in the available text, including the nature of the attack, the date, or any official reactions from either government.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/us-cuba-tensions-rise-after-military-attack-diplomatic-relations-cut-ntc-acwi-dskc-2733533-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T00:15:06.000Z",
+      "headline": "Trump accuses Cuba of funding Black Lives Matter protests",
+      "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota. The report does not provide further details or evidence for the claim.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+      "publishedAt": "2026-12-29T00:18:06.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🌐"
+      "emoji": "🇺🇸"
+    },
+    {
+      "id": "ksn8sq",
+      "feed": "serious",
+      "headline": "Brazil, Canada and Mexico urge US to avoid further military action on Cuba",
+      "summary": "Brazil, Canada and Mexico urged the United States on Monday to refrain from \"further military action\" against Cuba. The three countries also asked Washington to respect the island's sovereignty and self-determination.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/brazil-canada-mexico-urge-us-to-avoid-further-military-action-against-cuba-12524011#publisher=newsstand",
+      "publishedAt": "2026-12-29T00:14:24.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🕊️"
     },
     {
       "id": "1wz2otr",
@@ -365,16 +377,16 @@
       "emoji": "🇨🇺"
     },
     {
-      "id": "o2uy71",
+      "id": "14lcnxh",
       "feed": "serious",
-      "headline": "Bihar entrepreneur turns Rs 15 lakh into Rs 3.5 crore gadget repair business",
-      "summary": "Bihar entrepreneur Ranjana Raj turned an initial investment of Rs 15 lakh into a business with a turnover of nearly Rs 3.5 crore in three years. Her startup, Being Electro, focuses on repairing old gadgets, according to the report.",
+      "headline": "US court closes Musk, Tesla Fair Fund after investor payouts",
+      "summary": "US District Judge Lewis Liman in Manhattan has closed the Fair Fund created under a securities settlement involving Elon Musk and Tesla. He ordered the remaining $448,830 transferred to the US Treasury, after $41.53 million was distributed to 3,350 investor victims of Musk's alleged fraud.",
       "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/from-rs-15-lakh-to-rs-3-5-crore-how-a-bihar-woman-built-a-business-out-of-old-gadgets-12521524",
-      "publishedAt": "2026-12-28T12:03:36.000Z",
+      "url": "https://www.ndtv.com/world-news/us-court-closes-musk-tesla-fund-created-under-securities-settlement-12523994#publisher=newsstand",
+      "publishedAt": "2026-12-28T23:59:27.000Z",
       "absurdity": 0,
-      "india": true,
-      "emoji": "🔧"
+      "india": false,
+      "emoji": "⚖️"
     },
     {
       "id": "kqrw88",
@@ -399,18 +411,6 @@
       "absurdity": 0,
       "india": false,
       "emoji": "🇬🇧"
-    },
-    {
-      "id": "lhhur1",
-      "feed": "serious",
-      "headline": "Gunmen kill at least 21 in Nigeria's Zamfara ahead of election rally",
-      "summary": "Gunmen have killed at least 21 people in Nigeria's northwest, ahead of an election rally. The attack is part of a wave of recent violence in Zamfara State that has killed dozens of people.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
-      "publishedAt": "2026-12-28T23:01:08.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇳🇬"
     }
   ],
   "drop": {
@@ -651,16 +651,16 @@
   },
   "held": [
     {
-      "id": "15qlos0",
-      "feed": "serious",
-      "headline": "Stock Market Today: All You Need To Know Going Into Trade On Dec 29",
+      "id": "1fcq0m2",
+      "feed": "stupid",
+      "headline": "Scientists create luminous wood with potential for glowing necklaces",
       "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-29-12523540",
-      "publishedAt": "2026-12-28T23:30:01.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/discovery/scientists-develop-self-glowing-wood-using-a-naturally-luminous-fungus-tests-on-four-wood-species-reveal-how-moisture-affects-brightness-and-how-fungal-growth-affects-strength-while-a-wearable-necklace-demonstrates-its-decorative-potential/articleshow/137104200.cms",
+      "publishedAt": "2026-12-29T00:25:00.000Z",
+      "absurdity": 2,
+      "india": false,
+      "confidence": 0.6
     },
     {
       "id": "11aystv",
@@ -675,6 +675,18 @@
       "confidence": 0.6
     },
     {
+      "id": "ho44m4",
+      "feed": "serious",
+      "headline": "Stocks To Watch Today: Shriram Finance, PC Jeweller, Canara Bank, Aditya Birla Capital",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-shriram-finance-pc-jeweller-canara-bank-aditya-birla-capital-tvs-supply-chain-and-bank-of-india-12523593",
+      "publishedAt": "2026-12-28T18:30:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.7
+    },
+    {
       "id": "ld3l0m",
       "feed": "serious",
       "headline": "CISF Finds Bag With Rs 1.3 Lakh Cash At Delhi Metro Station, Returns It To Owner",
@@ -685,6 +697,18 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.55
+    },
+    {
+      "id": "zqfw8t",
+      "feed": "serious",
+      "headline": "'I Don't Think I'll Visit Again': Nithin Kamath On How Phuket Has Changed After 7 Years",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtvprofit.com/trending/i-don-t-think-i-ll-visit-again-nithin-kamath-on-how-phuket-has-changed-after-7-years-12522685",
+      "publishedAt": "2026-12-28T14:34:06.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.5
     },
     {
       "id": "1spiznn",
@@ -733,18 +757,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.55
-    },
-    {
-      "id": "1wybow2",
-      "feed": "serious",
-      "headline": "Guns, Gold, Land: Why Are The People Building AI Reportedly Stocking Up?",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/artificial-intelligence/guns-gold-land-why-are-the-people-building-ai-stocking-up-12520637",
-      "publishedAt": "2026-12-28T08:12:39.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
     },
     {
       "id": "sg25i",
@@ -829,18 +841,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.6
-    },
-    {
-      "id": "1f1gdvd",
-      "feed": "serious",
-      "headline": "Gold Rate Today, December 28: Check Rates In Your City",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-28-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-and-other-indian-cities-12519430",
-      "publishedAt": "2026-12-28T01:29:16.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     },
     {
       "id": "dvp4wu",
@@ -1101,7 +1101,7 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-benapole-immigration-center-violence-cctv-footage-ntc-acwi-rptc-2733524-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T00:15:06.000Z",
+      "publishedAt": "2026-12-29T01:15:04.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.7
@@ -1117,18 +1117,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.6
-    },
-    {
-      "id": "ah49lu",
-      "feed": "serious",
-      "headline": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-approves-hiring-of-head-chef-for-vidhan-sabha-cjp-slamsmove/article71865658.ece",
-      "publishedAt": "2026-12-28T22:02:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
     }
   ]
 }
