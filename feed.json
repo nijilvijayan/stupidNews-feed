@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T03:58:10.659Z",
+  "generatedAt": "2026-12-29T04:26:38.514Z",
   "stupid": [
+    {
+      "id": "1o6ilti",
+      "feed": "stupid",
+      "headline": "BHU flower exhibition ends in chaos as visitors grab plants",
+      "summary": "A flower exhibition at Banaras Hindu University (BHU) ended on a chaotic note, with visitors scrambling to grab plants on display. The available report gives no further details on how many people were involved, whether anyone was hurt, or what organisers did in response.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/trending-news/story/bhu-flower-exhibition-ends-on-chaotic-note-as-visitors-scramble-to-grab-plants-3070546-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T03:54:35.000Z",
+      "absurdity": 2,
+      "india": true,
+      "emoji": "🌸"
+    },
+    {
+      "id": "evp9gf",
+      "feed": "stupid",
+      "headline": "Indonesia's Ibu Baron measured as longest wild snake ever, at 23 feet",
+      "summary": "A snake named Ibu Baron from Indonesia has become the longest wild snake ever measured, at 23 feet. No other details were provided in the available text.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/meet-ibu-baron-indonesias-23-foot-8-inch-reticulated-python-who-became-the-longest-wild-snake-ever-measured-explorers-followed-rumours-of-a-giant-snake-to-document-her-and-help-protect-her/articleshow/137107169.cms",
+      "publishedAt": "2026-12-29T03:50:00.000Z",
+      "absurdity": 2,
+      "india": false,
+      "emoji": "🐍"
+    },
     {
       "id": "1g4hqvr",
       "feed": "stupid",
@@ -215,106 +239,94 @@
       "summary": "On Day 6 of the Winter Session of Parliament, three Bills are up for debate in the Lok Sabha, including the National Anti-Doping (Amendment) Bill and the Railways (Amendment) Bill. Both of these Bills have already been cleared by the Rajya Sabha.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
-      "publishedAt": "2026-12-29T03:51:20.000Z",
+      "publishedAt": "2026-12-29T04:22:01.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
     },
     {
-      "id": "1xqfj61",
+      "id": "1pbh7ew",
       "feed": "serious",
-      "headline": "Karnataka Chief Minister rules out release of water for irrigation",
-      "summary": "Karnataka's Chief Minister has ruled out releasing water for irrigation. No further details were provided in the available text.",
+      "headline": "Bengal mine blast: rescue enters 16th day, 20 still feared trapped",
+      "summary": "The rescue operation after the Bengal mine explosion of December 13 has entered its 16th day, with 20 people still feared trapped. According to the latest Eastern Coalfields Limited (ECL) bulletin, nearly 300 mine rescue team deployments have been made since the blast.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-rules-out-release-of-water-for-irrigation/article71864838.ece",
-      "publishedAt": "2026-12-29T03:46:56.000Z",
+      "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-rescue-operation-enters-16th-day-20-still-feared-trapped/article71867406.ece",
+      "publishedAt": "2026-12-29T04:21:02.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "💧"
+      "emoji": "⛏️"
     },
     {
-      "id": "1b3pmy5",
+      "id": "1onlss1",
       "feed": "serious",
-      "headline": "Govt details October SBI dark web leak: 3.75 lakh records claimed, 4,280 impacted",
-      "summary": "The government has given details of an October data leak linked to SBI on the dark web. Around 3.75 lakh records were claimed to have been leaked, while 4,280 were found to be impacted.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/375-lakh-records-claimed-4280-impacted-govt-details-october-sbi-dark-web-leak-3070540-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T03:46:36.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🔓"
-    },
-    {
-      "id": "cb2wam",
-      "feed": "serious",
-      "headline": "Azam Khan advises Akhilesh Yadav on vote base ahead of UP polls",
-      "summary": "Samajwadi Party leader Azam Khan has offered advice to Akhilesh Yadav ahead of the Uttar Pradesh elections. The report's headline frames the advice around a big tilak and a bigger vote base. Further details were not available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/elections/assembly/story/uttar-pradesh-assembly-elections-samajwadi-party-leader-azam-khan-advices-akhilesh-yadav-to-wear-tilak-retain-muslim-representation-ptag-3070538-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T03:34:44.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🗳️"
-    },
-    {
-      "id": "1w3lvw0",
-      "feed": "serious",
-      "headline": "Tata Trusts given January 15 deadline to settle disputes or face legal action",
-      "summary": "Tata Trusts have been given a deadline of January 15 to settle their disputes. If the differences are not resolved by then, the trusts could face legal action. No further details were provided in the text available.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/tata-trusts-dispute-january-15-deadline-legal-action-tata-sons-agm-maharashtra-charity-commissioner-3070537-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T03:33:48.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "⚖️"
-    },
-    {
-      "id": "rqt45i",
-      "feed": "serious",
-      "headline": "32 cattle die at Gurugram cow shelter; two arrested over suspected poisoning",
-      "summary": "A total of 32 cattle have died at a cow shelter in Gurugram. Two people have been arrested over suspected poisoning. No further details on the circumstances or the cause of death were given in the text available.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/cities/gurugram/story/gurugram-cattle-deaths-two-arrested-over-suspected-poisoning-after-32-animals-die-at-cow-shelter-ptag-3070503-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T03:25:55.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🐄"
-    },
-    {
-      "id": "1iqiy8i",
-      "feed": "serious",
-      "headline": "India's space economy has fallen out of step with its space programme",
-      "summary": "The Indian space programme has historically been an instrument of scientific and socioeconomic development. However, the report points to at least four signs this year that even if the space economy grows, the space programme no longer advances as well alongside it.",
+      "headline": "Historian and women's rights activist Meera Velayudhan passes away at 78",
+      "summary": "Meera Velayudhan, a historian and women's rights activist, has died at the age of 78. She was the daughter of Dakshayani Velayudhan, the only Dalit woman in the Constituent Assembly and one of its 15 women members.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-      "publishedAt": "2026-12-29T03:14:49.000Z",
+      "url": "https://www.thehindu.com/news/national/kerala/meera-velayudhan-historian-and-womens-rights-activist-passes-away-at-78/article71867340.ece",
+      "publishedAt": "2026-12-29T04:19:28.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🚀"
+      "emoji": "🕯️"
     },
     {
-      "id": "408j5l",
+      "id": "85hn4f",
       "feed": "serious",
-      "headline": "Govt tells Parliament about possible cut or scrapping of LTCG tax and STT",
-      "summary": "The government has responded in Parliament on whether the long-term capital gains (LTCG) tax and the securities transaction tax (STT) will be reduced or scrapped. The text provided does not include the details of the government's reply.",
+      "headline": "Sensex, Nifty open lower as crude oil rises and global tensions persist",
+      "summary": "The Sensex and Nifty opened lower as crude oil prices climbed and global tensions kept investors on edge. No further figures were provided in the available text.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/ltcg-tax-stt-cuts-government-proposals-annual-budget-exercise-parliament-reply-3070533-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T03:10:04.000Z",
+      "url": "https://www.indiatoday.in/business/market/story/sensex-falls-119-points-nifty-below-25300-brent-crude-above-91-3070547-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T04:11:38.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "📈"
+      "emoji": "📉"
     },
     {
-      "id": "tpnrtj",
+      "id": "136wdlk",
       "feed": "serious",
-      "headline": "SBI YONO and digital banking hit by overnight outage",
-      "summary": "SBI's YONO app and other digital banking services were hit by an overnight outage. The bank has blamed a technical issue for the disruption. No further details on duration or the number of customers affected were given in the text.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/technology/news/story/sbi-yono-digital-banking-hit-by-overnight-outage-bank-blames-technical-issue-3070532-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T03:05:47.000Z",
+      "headline": "Telangana hospital declares newborn dead, tries to sell baby; four arrested",
+      "summary": "A hospital in Telangana's Medak declared a newborn dead and then tried to sell the baby. Four people have been arrested, including the nursing home's managing director and his brother. A doctor named in the case remains absconding.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/hospital-declares-newborn-dead-tries-to-sell-baby-in-medak/article71865679.ece",
+      "publishedAt": "2026-12-29T04:10:43.000Z",
       "absurdity": 0,
       "india": true,
-      "emoji": "🏦"
+      "emoji": "🚨"
+    },
+    {
+      "id": "1udflom",
+      "feed": "serious",
+      "headline": "Nearly half of India's road deaths involve two-wheelers; helmet use remains low",
+      "summary": "Nearly half of India's road deaths involve two-wheelers. Fatalities among two-wheeler users in road accidents are rising, and those not wearing helmets continue to account for more than half of the deaths, according to the report.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/data/nearly-half-of-indias-road-deaths-involve-two-wheelers-but-helmet-use-remains-low/article71866264.ece",
+      "publishedAt": "2026-12-29T04:08:35.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏍️"
+    },
+    {
+      "id": "cxj4m6",
+      "feed": "serious",
+      "headline": "Tamil Nadu to set up TB wards in five government hospitals",
+      "summary": "Tuberculosis wards will be set up in five government hospitals in Tamil Nadu at a cost of ₹5.30 crore. They will come up at the government medical college hospitals at Erode, Kanniyakumari, Tiruvarur and Dharmapuri, and at Government Hospital, Capper Hill, in Cuddalore.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tb-wards-to-be-set-up-in-five-government-hospitals-in-tamil-nadu/article71865367.ece",
+      "publishedAt": "2026-12-29T04:07:01.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏥"
+    },
+    {
+      "id": "1vz56am",
+      "feed": "serious",
+      "headline": "Sabarimala records 45 deaths this season, 44 of them cardiac",
+      "summary": "Data compiled by Kerala health authorities show 45 deaths at Sabarimala this season, of which 44 were due to cardiac events. Cardiac-related deaths have also occurred along the forest route and at referral centres. The report examines how steep climbs and long queues are raising cardiac risks for pilgrims.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/45-deaths-243-heart-attacks-this-season-why-sabarimalas-steep-climbs-and-long-queues-are-raising-cardiac-risks/article71864493.ece",
+      "publishedAt": "2026-12-29T04:06:34.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🫀"
     },
     {
       "id": "w7rgg",
@@ -323,19 +335,67 @@
       "summary": "As many as 74,49,957 voters have been removed from the electoral rolls in Telangana as part of the Special Intensive Revision (SIR). None of those removed have been served copies of the speaking orders explaining the reasons for their deletion. Without these orders, the deleted voters are deprived of their right to appeal against the removal.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/news/national/telangana/telangana-sir-speaking-orders-not-handed-deleted-voters-deprived-of-their-right-to-appeal/article71865910.ece",
-      "publishedAt": "2026-12-29T03:03:09.000Z",
+      "publishedAt": "2026-12-29T04:03:28.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🗳️"
     },
     {
-      "id": "1mpr1si",
+      "id": "af4rcl",
       "feed": "serious",
-      "headline": "CPI(M) accuses Centre and State of withholding funds for Madurai Corporation",
-      "summary": "The CPI(M) has accused the Centre and the State government of holding back funds meant for the Madurai Corporation. No further details were available in the given text.",
+      "headline": "Over 2,600 kg of plastic waste cleared from Sabarimala pilgrimage routes",
+      "summary": "More than 2,600 kg of plastic waste has been cleared from the pilgrimage routes at Sabarimala, according to the report headline. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/kerala/story/sabarimala-cleanup-over-2600-kg-of-plastic-waste-collected-from-pilgrim-hiking-trails-ptag-3070543-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T03:59:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "♻️"
+    },
+    {
+      "id": "mpnayr",
+      "feed": "serious",
+      "headline": "₹8-crore project to radio-collar elephants in Kodagu and Hassan",
+      "summary": "A ₹8-crore project will radio-collar elephants in Kodagu and Hassan to address human-animal conflict. Karnataka's Principal Chief Conservator of Forests (Wildlife), Kumar Pushkar, says it is the biggest such project to be undertaken in India.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/cities/Madurai/cpim-accuses-centre-state-of-holding-back-funds-for-madurai-corporation/article71866126.ece",
-      "publishedAt": "2026-12-29T02:54:26.000Z",
+      "url": "https://www.thehindu.com/news/national/karnataka/human-animal-conflict-8-crore-project-to-radio-collar-elephants-in-kodagu-and-hassan/article71865707.ece",
+      "publishedAt": "2026-12-29T03:57:53.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🐘"
+    },
+    {
+      "id": "1idj1nj",
+      "feed": "serious",
+      "headline": "Two sisters killed, three injured as water tanker hits Telangana bus stop",
+      "summary": "Two sisters died and three other people were injured after a water tanker crashed into a roadside bus stop in Telangana. The driver reportedly lost control of the vehicle, which veered towards the bus stop and rammed into commuters who were waiting there.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/telangana-news/2-sisters-dead-3-injured-as-water-tanker-rams-bus-stop-in-telangana-12524378#publisher=newsstand",
+      "publishedAt": "2026-12-29T03:57:47.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚨"
+    },
+    {
+      "id": "q6lqbw",
+      "feed": "serious",
+      "headline": "Karnataka scraps 17,932 vehicles since 2023-24, but has few scrapping facilities",
+      "summary": "Karnataka has scrapped 17,932 vehicles since 2023-24, according to a Union government reply in the Rajya Sabha. Of these, 13,111 were private vehicles and 4,821 were government vehicles. However, the State has only three operational Registered Vehicle Scrapping Facilities and three Automated Testing Stations.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-scraps-nearly-18000-vehicles-over-13000-privately-owned-and-4821-government-vehicles/article71865810.ece",
+      "publishedAt": "2026-12-29T03:55:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "♻️"
+    },
+    {
+      "id": "1ezz0gb",
+      "feed": "serious",
+      "headline": "Rajya Sabha to discuss tribal rights after Lok Sabha; BJP issues whip",
+      "summary": "The Rajya Sabha will take up a discussion on tribal rights after the Lok Sabha, during the Winter Session of Parliament. The BJP has whipped its MPs to attend. Rahul Gandhi and Mallikarjun Kharge had given notices last week seeking suspension of other business for the discussion, an unusual move.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-rajya-sabha-tribal-rights-debate-today-after-lok-sabha-rajya-sabha-to-discuss-tribal-rights-bjp-whips-mps-to-attend-12524317#publisher=newsstand",
+      "publishedAt": "2026-12-29T03:51:07.000Z",
       "absurdity": 0,
       "india": true,
       "emoji": "🏛️"
@@ -389,64 +449,28 @@
       "emoji": "🛂"
     },
     {
-      "id": "15k722h",
+      "id": "6p011z",
       "feed": "serious",
-      "headline": "At least two dead, several missing in Germany building collapse",
-      "summary": "At least two people have died and several are missing after a building collapsed in Leverkusen, in western Germany, early on Monday. The Leverkusen fire department believes 16 people were in the building when it collapsed.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
-      "publishedAt": "2026-12-29T03:20:50.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🏚️"
-    },
-    {
-      "id": "18opauu",
-      "feed": "serious",
-      "headline": "RBI approves Jaideep Hansraj and Paritosh Kashyap as Kotak Bank joint MDs",
-      "summary": "The Reserve Bank of India has approved the elevation of Jaideep Hansraj and Paritosh Kashyap as joint managing directors of Kotak Bank. Both are currently executive directors at the private lender. The approval takes effect from January 1, 2027, placing the two in key leadership positions.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/kotak-mahindra-bank-gets-two-joint-mds-rbi-approves-elevation-of-jaideep-hansraj-paritosh-kashyap-12522863",
-      "publishedAt": "2026-12-28T15:07:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
-    },
-    {
-      "id": "m3g7ho",
-      "feed": "serious",
-      "headline": "Trump says US struck naval facility in Havana, Cuba",
-      "summary": "US President Trump has said the United States struck a naval facility in Havana. The action came after days of speculation that military action would be launched against Cuba. The report asks why the strike took place and what is known so far.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T02:58:07.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇨🇺"
-    },
-    {
-      "id": "wf8c20",
-      "feed": "serious",
-      "headline": "Bangladeshi man working as NYC traffic cop arrested by ICE",
-      "summary": "A Bangladeshi man employed as a traffic officer in New York City has been arrested by US Immigration and Customs Enforcement (ICE). According to the report, he faces rape charges. No further details were provided in the available text.",
+      "headline": "Maldives President Muizzu issues new order on ministers' contact with Indian High Commission",
+      "summary": "According to the headline, Maldives President Mohamed Muizzu has issued a new directive that no minister should contact the Indian High Commission directly. No further details were provided in the text available.",
       "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/ice-arrests-nypd-traffic-officer-md-karibul-hasan-kabbo-visa-revocation-facing-rape-charges-illegal-criminal-alien-new-york-3070526-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T02:54:40.000Z",
+      "url": "https://www.aajtak.in/world/story/maldives-president-mohamed-muizzu-directive-indian-high-commission-cabinet-whatsapp-ntc-apdy-dskc-2733647-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T04:15:04.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🚔"
+      "emoji": "🇲🇻"
     },
     {
-      "id": "y14gvp",
+      "id": "1e51imo",
       "feed": "serious",
-      "headline": "Snake-inspired artificial vision system converts heat into 4K images",
-      "summary": "A snake-inspired artificial vision system has been developed that converts heat into 4K images. No further details were provided in the available text.",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/scientists-develop-artificial-infrared-vision-inspired-by-snakes-ability-to-sense-heat-the-new-system-converts-invisible-infrared-signals-into-high-resolution-4k-images-using-conventional-camera-sensors/articleshow/137110433.cms",
-      "publishedAt": "2026-12-29T02:20:00.000Z",
+      "headline": "Meta and Oracle employees receive layoff emails in 2026",
+      "summary": "Employees at Meta and Oracle received layoff emails in 2026. Meta staff began getting notifications in May. Oracle carried out two major rounds of job cuts, with termination emails reaching employees in March and September. One email reportedly read, \"Your role has been eliminated.\"",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/business-news/meta-oracle-layoffs-2026-thousands-employees-fired-early-morning-emails-ai-job-cuts-12524319#publisher=newsstand",
+      "publishedAt": "2026-12-29T04:00:15.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🐍"
+      "emoji": "💼"
     }
   ],
   "drop": {
@@ -686,6 +710,18 @@
     ]
   },
   "held": [
+    {
+      "id": "1oe0i77",
+      "feed": "serious",
+      "headline": "AI Flags Possible Flash From 1968 Chinese Nuclear Test In Old Apollo 8 Photos",
+      "summary": "",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/offbeat/ai-flags-possible-flash-from-1968-chinese-nuclear-test-in-old-apollo-8-photos-12524219#publisher=newsstand",
+      "publishedAt": "2026-12-29T03:01:33.000Z",
+      "absurdity": 0,
+      "india": false,
+      "confidence": 0.6
+    },
     {
       "id": "9p112t",
       "feed": "serious",
@@ -1083,6 +1119,18 @@
       "confidence": 0.5
     },
     {
+      "id": "apyxy",
+      "feed": "serious",
+      "headline": "नए साल की पार्टी के नाम पर 'पत्नियों की अदला-बदली' का खेल! बना Fantasy World ग्रुप, 50 लोग जुटे तो खुला राज",
+      "summary": "",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/india/news/story/couple-entry-new-year-party-wife-swapping-fantasy-world-whatsapp-group-kochi-lclg-strc-2733634-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T04:15:04.000Z",
+      "absurdity": 0,
+      "india": true,
+      "confidence": 0.6
+    },
+    {
       "id": "1yv1tdr",
       "feed": "serious",
       "headline": "Sridhar Vembu says AI may not replace software engineers, even if 100x faster",
@@ -1093,18 +1141,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.7
-    },
-    {
-      "id": "3fpnst",
-      "feed": "serious",
-      "headline": "Andhra man moved to Dubai as office boy in 2008. Now, he runs luxury car rental firm",
-      "summary": "",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/jobs/story/andhra-mans-journey-from-dubai-office-boy-to-founder-of-a-luxury-car-rental-firm-educ-3070071-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T03:32:35.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.55
     }
   ]
 }
