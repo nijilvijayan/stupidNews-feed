@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T01:26:21.447Z",
+  "generatedAt": "2026-12-29T02:25:43.572Z",
   "stupid": [
     {
       "id": "4zxa3p",
@@ -185,6 +185,102 @@
   ],
   "serious": [
     {
+      "id": "duqmo",
+      "feed": "serious",
+      "headline": "Ranchi Class 10 student goes missing after father questions him over marks",
+      "summary": "A Class 10 student in Ranchi has gone missing after his father questioned him over poor marks. The available report gives no further details on when he was last seen or on any search by the police or family.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/ranchi-class-ten-student-goes-missing-father-questions-him-over-poor-marks-schoolbag-found-near-swarnarekha-river-search-continues-3070524-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T02:21:45.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🔍"
+    },
+    {
+      "id": "1ja8onm",
+      "feed": "serious",
+      "headline": "Rajasthan farmers occupy water tank staircase demanding canal water supply",
+      "summary": "Farmers in Rajasthan laid siege to a water tank and occupied its staircase as part of a protest over their demand for canal water supply. The report available gives no further details on the location, the number of protesters or any response from the authorities.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/cities/other-cities/story/rajasthan-farmers-protest-protesters-climb-water-tank-staircase-in-hanumangarh-over-canal-supply-demand-3070516-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T02:17:21.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚜"
+    },
+    {
+      "id": "1i0y8bv",
+      "feed": "serious",
+      "headline": "SP accuses Congress leader of cash-for-tickets deals ahead of UP polls",
+      "summary": "The Samajwadi Party has accused a Congress leader of cash-for-tickets deals in Uttar Pradesh ahead of the elections. The available text does not name the leader or give details of the allegation, and no response from the Congress is mentioned.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/elections/assembly/story/2027-uttar-pradesh-assembly-elections-samajwadi-party-accuses-congress-leader-of-cash-for-tickets-deals-amid-seat-sharing-row-3070521-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T02:13:43.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🗳️"
+    },
+    {
+      "id": "qwry93",
+      "feed": "serious",
+      "headline": "Expert Ishwar Gilada urges India to stay alert about Covid variant",
+      "summary": "Infectious disease expert Ishwar Gilada has urged India to remain alert about a Covid variant. The available text does not give details of the variant, its spread or any specific precautions he has recommended.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/health/story/india-should-stay-vigilant-but-not-panic-over-new-covid-variant-pj21-says-expert-3070076-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T02:00:00.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🦠"
+    },
+    {
+      "id": "nqt3wy",
+      "feed": "serious",
+      "headline": "Uttarakhand Congress targets BJP, seeks faster CBI probe in Ankita Bhandari case",
+      "summary": "The Uttarakhand Congress has targeted the BJP and asked the CBI to speed up its investigation in the Ankita Bhandari case. A Congress leader said the party had backed the demand for justice from the start and urged that everyone involved be identified and brought to book.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/uttarakhand-congress-targets-bjp-seeks-faster-cbi-probe-in-ankita-bhandari-case-12524096#publisher=newsstand",
+      "publishedAt": "2026-12-29T01:39:10.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "⚖️"
+    },
+    {
+      "id": "1wfkjq9",
+      "feed": "serious",
+      "headline": "Delhi man drives SUV into police station to escape attackers",
+      "summary": "A man in Delhi drove his SUV into a police station to escape attackers chasing him. The incident took place on December 22 in the Mukherjee Nagar area. The victim, named as Siddharth Singh, was allegedly assaulted and his SUV was vandalised.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/delhi-news/delhi-man-drives-suv-into-police-station-to-escape-chasing-attackers-12524067#publisher=newsstand",
+      "publishedAt": "2026-12-29T01:17:57.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🚓"
+    },
+    {
+      "id": "15id6u7",
+      "feed": "serious",
+      "headline": "Tata Trusts row: regulator sets January 15, 2027 deadline for trustees",
+      "summary": "The regulator has given trustees of Sir Ratan Tata Trust and Sir Dorabji Tata Trust until January 15, 2027, to resolve their differences through discussions. The date could be crucial for the group amid the ongoing row between the trustees.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/business-news/tata-sons-tata-trusts-dispute-noel-tata-chandrasekaran-agm-charity-commissioner-january-15-deadline-12524061#publisher=newsstand",
+      "publishedAt": "2026-12-29T01:15:42.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🏛️"
+    },
+    {
+      "id": "1cjpegc",
+      "feed": "serious",
+      "headline": "Sandeep Pathak says AAP deviated from ideology, explains joining BJP",
+      "summary": "Sandeep Pathak told NDTV that AAP deviated from its ideology as he explained why he joined the BJP. He said he did not leave, adding that he is still standing with honest politics and the politics of work, and that it is they who have left these principles behind.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/sandeep-pathak-exclusive-aap-deviated-from-ideology-sandeep-pathak-tells-ndtv-why-he-joined-bjp-12522649#publisher=newsstand",
+      "publishedAt": "2026-12-29T01:00:09.000Z",
+      "absurdity": 0,
+      "india": true,
+      "emoji": "🎤"
+    },
+    {
       "id": "atj9ct",
       "feed": "serious",
       "headline": "Layoffs and stagnant pay mark year for Keralam's salaried class",
@@ -197,100 +293,64 @@
       "emoji": "💼"
     },
     {
-      "id": "1768bor",
+      "id": "y14gvp",
       "feed": "serious",
-      "headline": "Snowfall eases in Himalayas as dense fog grips North India",
-      "summary": "Snowfall has eased in the Himalayas, while dense fog has gripped North India as temperatures fall. The report gives no further details on the regions affected, the extent of the temperature drop or the effect on travel and daily life.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/science/story/snowfall-eases-in-himalayas-dense-fog-grips-north-india-as-temperature-falls-3070236-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T00:30:00.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🌫️"
-    },
-    {
-      "id": "hmrh3w",
-      "feed": "serious",
-      "headline": "Hasina's failed homecoming tests India's bet on Bangladesh's Awami League",
-      "summary": "Sheikh Hasina's failed attempt to return home has exposed the risks of India's bet on the Awami League, according to the report. The episode is also said to be straining India's ties with Dhaka. No further details were given in the text provided.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T00:02:30.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🇧🇩"
-    },
-    {
-      "id": "ha69w8",
-      "feed": "serious",
-      "headline": "BJP, JD(S) allege Karnataka Congress MLAs get double the Opposition's funds",
-      "summary": "The BJP and JD(S) have alleged that Congress MLAs in Karnataka are getting twice the development funds given to Opposition legislators. In that year, Congress MLAs were allocated Rs 50 crore each, while Opposition legislators got Rs 25 crore each. For 2026-27, works worth Rs 4,000 crore have been planned.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/india-news/bjp-jd-s-allege-karnataka-congress-mlas-to-get-double-funds-of-opposition-12523977#publisher=newsstand",
-      "publishedAt": "2026-12-28T23:33:29.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "💰"
-    },
-    {
-      "id": "1mm7iia",
-      "feed": "serious",
-      "headline": "Andhra CM backs extending APSRTC cargo services to villages",
-      "summary": "Andhra Pradesh Chief Minister Naidu has spoken in favour of expanding APSRTC cargo services to villages. He instructed officials to prepare an action plan to handle the increasing rush during holiday seasons and festivals. No further details on the plan were given.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-bats-for-expansion-of-apsrtc-cargo-services-to-villages/article71865045.ece",
-      "publishedAt": "2026-12-28T23:17:11.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🚚"
-    },
-    {
-      "id": "1tcfcv1",
-      "feed": "serious",
-      "headline": "PM Modi discusses FTAs, exports and jobs with economic advisers before Budget",
-      "summary": "Prime Minister Narendra Modi held discussions with economic advisers ahead of Budget 2027. The talks focused on leveraging free trade agreements, accelerating exports and sustaining India's economic growth momentum. Jobs were also part of the agenda, according to the headline.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/economy/ftas-exports-jobs-what-pm-modi-discussed-with-his-economic-advisers-ahead-of-budget-2027-12523250",
-      "publishedAt": "2026-12-28T17:06:50.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "📊"
-    },
-    {
-      "id": "vz0wck",
-      "feed": "serious",
-      "headline": "Indian-origin CEO Namrata Patnaik pleads guilty to H-1B visa fraud in US",
-      "summary": "Namrata Patnaik, an Indian-origin CEO, has pleaded guilty to H-1B visa fraud in the US. She faces a USD 250,000 fine on counts of visa fraud, laundering and conspiracy, and a USD 1,000,000 fine for bank fraud. The US Attorney's Office said any sentence would take federal sentencing guidelines into account.",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/indian-origin-ceo-pleads-guilty-to-visa-fraud-in-us-12523207",
-      "publishedAt": "2026-12-28T17:04:28.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🛂"
-    },
-    {
-      "id": "18opauu",
-      "feed": "serious",
-      "headline": "RBI approves Jaideep Hansraj and Paritosh Kashyap as Kotak Bank joint MDs",
-      "summary": "The Reserve Bank of India has approved the elevation of Jaideep Hansraj and Paritosh Kashyap as joint managing directors of Kotak Bank. Both are currently executive directors at the private lender. The approval takes effect from January 1, 2027, placing the two in key leadership positions.",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/business/kotak-mahindra-bank-gets-two-joint-mds-rbi-approves-elevation-of-jaideep-hansraj-paritosh-kashyap-12522863",
-      "publishedAt": "2026-12-28T15:07:02.000Z",
-      "absurdity": 0,
-      "india": true,
-      "emoji": "🏦"
-    },
-    {
-      "id": "1oqw99h",
-      "feed": "serious",
-      "headline": "Cuba cuts diplomatic ties with US after American attack",
-      "summary": "Cuba has broken off diplomatic relations with the United States following an American attack, according to the report. The headline describes the move as a major step by Havana. No further details were provided in the available text, including the nature of the attack, the date, or any official reactions from either government.",
-      "source": "India Today",
-      "url": "https://www.aajtak.in/world/story/us-cuba-tensions-rise-after-military-attack-diplomatic-relations-cut-ntc-acwi-dskc-2733533-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T01:15:04.000Z",
+      "headline": "Snake-inspired artificial vision system converts heat into 4K images",
+      "summary": "A snake-inspired artificial vision system has been developed that converts heat into 4K images. No further details were provided in the available text.",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/scientists-develop-artificial-infrared-vision-inspired-by-snakes-ability-to-sense-heat-the-new-system-converts-invisible-infrared-signals-into-high-resolution-4k-images-using-conventional-camera-sensors/articleshow/137110433.cms",
+      "publishedAt": "2026-12-29T02:20:00.000Z",
       "absurdity": 0,
       "india": false,
-      "emoji": "🌐"
+      "emoji": "🐍"
+    },
+    {
+      "id": "181a7r0",
+      "feed": "serious",
+      "headline": "Cuban President Canel rejects Trump's claim on offensive weapons",
+      "summary": "Cuban President Miguel Díaz-Canel has rejected a claim by US President Donald Trump. According to the headline, he said Cuba does not make offensive weapons. No further details were provided in the available text.",
+      "source": "India Today",
+      "url": "https://www.aajtak.in/world/story/cuba-president-miguel-diaz-canel-statement-trump-drone-missile-allegation-diplomatic-ties-ntc-apdy-dskc-2733549-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T02:15:06.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🇨🇺"
+    },
+    {
+      "id": "je39qt",
+      "feed": "serious",
+      "headline": "US man's final cries for help caught on doorbell camera after stabbing",
+      "summary": "A man in the United States was stabbed, allegedly by his daughter, and his final cries for help were captured on a doorbell camera, according to the report's headline. No further details were provided in the text available, so the circumstances and any legal proceedings remain unclear.",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/world/us-news/story/florida-teen-charged-with-murder-after-father-dies-in-christmas-day-phone-dispute-his-final-cries-caught-on-neighbours-ring-doorbell-camera-3070518-2026-12-29?utm_source=rss",
+      "publishedAt": "2026-12-29T01:38:38.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚨"
+    },
+    {
+      "id": "qpepsc",
+      "feed": "serious",
+      "headline": "Putin confirms Russian missile crossed into Finland last week",
+      "summary": "Russian President Vladimir Putin has confirmed that a Russian missile crossed into Finland last week. Finnish fighter jets shot it down over a forested area on Wednesday. The incident deepened European fears about Moscow's ambitions on the continent. Finland joined NATO in 2023 after decades of military nonalignment.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/vladimir-putin-confirms-russian-missile-crossed-into-finland-last-week-12523825#publisher=newsstand",
+      "publishedAt": "2026-12-29T01:20:43.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "🚀"
+    },
+    {
+      "id": "bf24da",
+      "feed": "serious",
+      "headline": "Trump warns Cuba of \"crippling\" attacks if it retaliates to US strikes",
+      "summary": "Donald Trump has warned Cuba of \"crippling\" attacks if it retaliates for US strikes, according to live updates on US-Cuba tensions. For weeks, US media reports have suggested Trump could order an operation to oust the communist Cuban government.",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/us-cuba-tensions-live-updates-us-president-donald-trump-launches-strike-on-cuba-trump-claims-missile-programme-destroyed-12520615#publisher=newsstand",
+      "publishedAt": "2026-12-29T01:05:47.000Z",
+      "absurdity": 0,
+      "india": false,
+      "emoji": "⚠️"
     },
     {
       "id": "6s84hm",
@@ -317,100 +377,52 @@
       "emoji": "🇺🇳"
     },
     {
-      "id": "1yuy5kl",
+      "id": "u8iomq",
       "feed": "serious",
-      "headline": "One dead, five wounded in shooting at Northern California gurdwara",
-      "summary": "One person has died and five others were wounded in a shooting at a gurdwara in Northern California. No other details, including the circumstances or the identity of those involved, were available in the text provided.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/us-news/story/northern-california-shooting-one-dead-five-wounded-after-firing-at-gurdwara-3070512-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T00:21:14.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🚨"
-    },
-    {
-      "id": "1k2i6zy",
-      "feed": "serious",
-      "headline": "Trump accuses Cuba of funding Black Lives Matter protests",
-      "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota. The report does not provide further details or evidence for the claim.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-      "publishedAt": "2026-12-29T00:18:06.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇺🇸"
-    },
-    {
-      "id": "ksn8sq",
-      "feed": "serious",
-      "headline": "Brazil, Canada and Mexico urge US to avoid further military action on Cuba",
-      "summary": "Brazil, Canada and Mexico urged the United States on Monday to refrain from \"further military action\" against Cuba. The three countries also asked Washington to respect the island's sovereignty and self-determination.",
+      "headline": "Investors urged to use Rs 1.25 lakh tax-free gains window before March",
+      "summary": "Under the tax law, equity investors get an annual window to realise up to Rs 1.25 lakh in long-term profits without incurring any tax liability. The report, linked to Budget 2027, urges investors to make use of this limit before March.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/brazil-canada-mexico-urge-us-to-avoid-further-military-action-against-cuba-12524011#publisher=newsstand",
-      "publishedAt": "2026-12-29T00:14:24.000Z",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-use-your-rs-1-25-lakh-tax-free-gains-before-march-the-harvesting-trick-most-investors-skip-12521224",
+      "publishedAt": "2026-12-28T11:05:33.000Z",
       "absurdity": 0,
-      "india": false,
-      "emoji": "🕊️"
+      "india": true,
+      "emoji": "💰"
     },
     {
-      "id": "1wz2otr",
+      "id": "xnv2il",
       "feed": "serious",
-      "headline": "Morocco's ties with Israel face public opposition over Gaza war",
-      "summary": "Zineb Bentahila's appointment as Morocco's first ambassador to Israel has renewed opposition to normalisation of ties. The opposition comes amid the war in Gaza. No further details were given in the text provided.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-      "publishedAt": "2026-12-29T00:11:14.000Z",
+      "headline": "Army personnel carry pregnant woman through heavy snowfall to health centre in Kupwara",
+      "summary": "Army personnel in Jammu and Kashmir's Kupwara braved heavy snowfall to help a pregnant woman reach the nearest health centre. The rescue took place amid challenging weather conditions. The effort was described with the words 'Humanity above all'.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/army-personnel-brave-heavy-snowfall-to-carry-pregnant-woman-to-health-centre-in-j-k-s-kupwara-humanity-above-all-101798452145383.html",
+      "publishedAt": "2026-12-28T10:38:44.000Z",
       "absurdity": 0,
-      "india": false,
-      "emoji": "🇲🇦"
+      "india": true,
+      "emoji": "❄️"
     },
     {
-      "id": "1nv4cf6",
+      "id": "dhs0an",
       "feed": "serious",
-      "headline": "Al Jazeera explains why the US attacked Cuba now",
-      "summary": "Al Jazeera's Hala Al Shami explains why the United States attacked Cuba now. The text provided does not give details of the attack or the reasons behind it.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
-      "publishedAt": "2026-12-29T00:09:28.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇨🇺"
-    },
-    {
-      "id": "14lcnxh",
-      "feed": "serious",
-      "headline": "US court closes Musk, Tesla Fair Fund after investor payouts",
-      "summary": "US District Judge Lewis Liman in Manhattan has closed the Fair Fund created under a securities settlement involving Elon Musk and Tesla. He ordered the remaining $448,830 transferred to the US Treasury, after $41.53 million was distributed to 3,350 investor victims of Musk's alleged fraud.",
+      "headline": "Bihar woman's e-waste startup grows to ₹3.5 crore, earns PM Modi's praise",
+      "summary": "A Bihar woman's startup, which began with ₹15 lakh, has grown to ₹3.5 crore and won praise from Prime Minister Narendra Modi. She said her company's initiative aims to reduce e-waste through refurbishing rather than recycling. The available text does not give her name or other details about the business.",
       "source": "NDTV",
-      "url": "https://www.ndtv.com/world-news/us-court-closes-musk-tesla-fund-created-under-securities-settlement-12523994#publisher=newsstand",
-      "publishedAt": "2026-12-28T23:59:27.000Z",
+      "url": "https://www.ndtv.com/offbeat/from-rs-15-lakh-to-rs-3-5-crore-bihar-womans-startup-success-story-wins-pm-modis-praise-12520669#publisher=newsstand",
+      "publishedAt": "2026-12-28T07:49:34.000Z",
       "absurdity": 0,
-      "india": false,
-      "emoji": "⚖️"
+      "india": true,
+      "emoji": "♻️"
     },
     {
-      "id": "kqrw88",
+      "id": "8ri5c5",
       "feed": "serious",
-      "headline": "Experts doubt Trump's claim of drone threat to US after Cuba strikes",
-      "summary": "Following strikes on Cuba, experts have cast doubt on President Trump's claim that drones posed a threat to the United States. The available text gives no further details on the strikes, the experts or the basis of their doubts.",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/world/story/us-strikes-cuba-drone-experts-cast-doubt-on-donald-trump-claim-of-immediate-threat-to-united-states-3070511-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-28T23:37:00.000Z",
+      "headline": "Nikhil Kamath predicts shoppers may shift from e-commerce giants to independent brands",
+      "summary": "Nikhil Kamath has predicted that large online marketplaces could soon be replaced by customers ordering directly from small independent brands. He described these as 'independent brands with personality'. The report does not give a timeline or further detail on how the shift might happen.",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/trending/nikhil-kamath-predicts-shoppers-may-ditch-e-commerce-giants-for-independent-brands-with-personality-101798442879297.html",
+      "publishedAt": "2026-12-28T07:35:03.000Z",
       "absurdity": 0,
-      "india": false,
-      "emoji": "🛩️"
-    },
-    {
-      "id": "df39sf",
-      "feed": "serious",
-      "headline": "British couple held in Iran's Evin Prison appeal for international help",
-      "summary": "Craig and Lindsay Foreman, a British couple imprisoned in Iran, are on hunger strike in Evin Prison. They have urged governments and global bodies to help secure their release. The available text does not say why they were detained or give further details of their case.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
-      "publishedAt": "2026-12-28T23:34:13.000Z",
-      "absurdity": 0,
-      "india": false,
-      "emoji": "🇬🇧"
+      "india": true,
+      "emoji": "🛍️"
     }
   ],
   "drop": {
@@ -675,18 +687,6 @@
       "confidence": 0.6
     },
     {
-      "id": "ho44m4",
-      "feed": "serious",
-      "headline": "Stocks To Watch Today: Shriram Finance, PC Jeweller, Canara Bank, Aditya Birla Capital",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-shriram-finance-pc-jeweller-canara-bank-aditya-birla-capital-tvs-supply-chain-and-bank-of-india-12523593",
-      "publishedAt": "2026-12-28T18:30:01.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.7
-    },
-    {
       "id": "ld3l0m",
       "feed": "serious",
       "headline": "CISF Finds Bag With Rs 1.3 Lakh Cash At Delhi Metro Station, Returns It To Owner",
@@ -697,18 +697,6 @@
       "absurdity": 0,
       "india": true,
       "confidence": 0.55
-    },
-    {
-      "id": "zqfw8t",
-      "feed": "serious",
-      "headline": "'I Don't Think I'll Visit Again': Nithin Kamath On How Phuket Has Changed After 7 Years",
-      "summary": "",
-      "source": "NDTV",
-      "url": "https://www.ndtvprofit.com/trending/i-don-t-think-i-ll-visit-again-nithin-kamath-on-how-phuket-has-changed-after-7-years-12522685",
-      "publishedAt": "2026-12-28T14:34:06.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.5
     },
     {
       "id": "1spiznn",
@@ -963,18 +951,6 @@
       "confidence": 0.7
     },
     {
-      "id": "dsfg09",
-      "feed": "stupid",
-      "headline": "Amazon engineer quits $250,000-a-year job for window-cleaning business: ‘My life is way better’",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/amazon-engineer-quits-250-000-a-year-job-for-window-cleaning-business-my-life-is-way-better-101798334692405.html",
-      "publishedAt": "2026-12-27T01:43:08.000Z",
-      "absurdity": 2,
-      "india": false,
-      "confidence": 0.6
-    },
-    {
       "id": "1yuos82",
       "feed": "serious",
       "headline": "Helveticosaurus Skull Reconstruction: 3D scans correct bone IDs; lips hid most teeth",
@@ -985,18 +961,6 @@
       "absurdity": 0,
       "india": false,
       "confidence": 0.7
-    },
-    {
-      "id": "w4nbcb",
-      "feed": "serious",
-      "headline": "Rajasthan boy, 12, receives National Bravery Award for saving five children from drowning",
-      "summary": "",
-      "source": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/trending/rajasthan-boy-12-receives-national-bravery-award-for-saving-five-children-from-drowning-101798332630293.html",
-      "publishedAt": "2026-12-27T01:07:57.000Z",
-      "absurdity": 0,
-      "india": true,
-      "confidence": 0.6
     },
     {
       "id": "k9u8s7",
@@ -1047,18 +1011,6 @@
       "confidence": 0.7
     },
     {
-      "id": "1niy359",
-      "feed": "serious",
-      "headline": "Wolf 2403 Returned: Colorado released wolf in Lake County; future conflicts judged case by case",
-      "summary": "",
-      "source": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/science/wildlife/a-2-year-old-colorado-wolf-keeps-escaping-to-new-mexico-and-after-he-was-blamed-for-killing-a-heifer-there-officers-darted-him-and-released-him-170-miles-away-the-second-time-he-has-been-caught-and-sent-back/articleshow/137020867.cms",
-      "publishedAt": "2026-12-26T11:38:21.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.7
-    },
-    {
       "id": "11mku0y",
       "feed": "stupid",
       "headline": "Screentime reality: Harsh Goenka’s video strikes a chord with Himanta Biswa Sarma | Viral",
@@ -1101,22 +1053,10 @@
       "summary": "",
       "source": "India Today",
       "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-benapole-immigration-center-violence-cctv-footage-ntc-acwi-rptc-2733524-2026-12-29?utm_source=rss",
-      "publishedAt": "2026-12-29T01:15:04.000Z",
+      "publishedAt": "2026-12-29T02:15:06.000Z",
       "absurdity": 0,
       "india": false,
       "confidence": 0.7
-    },
-    {
-      "id": "1o5oqft",
-      "feed": "serious",
-      "headline": "How Canada is turning its cultural hits into a soft power play",
-      "summary": "",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T00:08:40.000Z",
-      "absurdity": 0,
-      "india": false,
-      "confidence": 0.6
     }
   ]
 }
